@@ -1234,7 +1234,7 @@ function viewDeal(slug, q) {
             h('dt', null, 'seen'), h('dd', null, `${fmtDate(d.firstSeen)} → ${d.live ? 'now' : fmtDate(d.lastSeen)}`),
             shots.length ? [h('dt', null, 'screens'), h('dd', null, ...shots.flatMap(([n, p], k) => [k ? ' · ' : '', h('a', { href: BASE + p }, n)]))] : null),
           d.live ? couponLine(d.perTitle, d.kind.key === 'packs' ? 'per movie' : 'per title') : null,
-          d.shares ? h('div', { class: 'card', style: 'margin-top:14px;padding:14px 18px' },
+          d.shares ? h('div', { class: 'card', style: 'margin:14px 0 22px;padding:14px 18px' },
             h('b', null, 'Suggested split'), h('span', { class: 'sub' }, ' · from the r/fanflixco mods, based on earlier split prices'),
             h('ul', { style: 'margin:8px 0 6px 18px' }, d.items.map(it => d.shares[it.title] != null ? h('li', null, h('b', { class: 'gold' }, money(d.shares[it.title])), ` · ${it.title}` + (it.pack?.length ? ` (one code, ${it.pack.length} movies, ${money(d.shares[it.title] / it.pack.length)} a movie)` : ' (one code)')) : null)),
             h('p', { class: 'sub', style: 'margin:0' }, 'Each code goes to one person. Both buyers agree on the final price.')) : null,
