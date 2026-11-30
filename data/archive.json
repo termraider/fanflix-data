@@ -162239,7 +162239,12 @@
       "Fandango at Home": "images/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20--fandango-at-home.png",
       "Movies Anywhere": "images/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20--movies-anywhere.png"
     },
-    "bundle": null,
+    "bundle": {
+      "count": 2,
+      "price": 20,
+      "perItem": 10,
+      "whole": true
+    },
     "resolutions": {
       "UHD": 2
     },

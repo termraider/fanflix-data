@@ -12,7 +12,12 @@
         "Movies Anywhere": "images/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20--movies-anywhere.png"
       },
       "bannerAlt": "World of Wick Superbundle - $20 - 1 Day Flash Sale",
-      "bundle": null,
+      "bundle": {
+        "count": 2,
+        "price": 20,
+        "perItem": 10,
+        "whole": true
+      },
       "resolutions": {
         "UHD": 2
       },
