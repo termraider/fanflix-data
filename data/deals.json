@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-11-28T08:05:26.330Z",
+  "updatedAt": "2026-11-30T09:02:02.797Z",
   "deals": [
+    {
+      "id": "/c/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20",
+      "url": "https://fanflix.co/c/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20",
+      "banner": "https://img.fanflix.co/T12Y/4744d4661bda21781178c9c1b5df265a3a5ea1d07e042e3679a882d905c152db",
+      "bannerFile": "images/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20--banner.png",
+      "screenshot": "images/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20.png",
+      "locationScreenshots": {
+        "Fandango at Home": "images/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20--fandango-at-home.png",
+        "Movies Anywhere": "images/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20--movies-anywhere.png"
+      },
+      "bannerAlt": "World of Wick Superbundle - $20 - 1 Day Flash Sale",
+      "bundle": null,
+      "resolutions": {
+        "UHD": 2
+      },
+      "title": "Flash Sale - World of Wick Superbundle - $20",
+      "canSplit": true,
+      "checkoutPrice": "",
+      "platforms": [
+        "Fandango at Home",
+        "Movies Anywhere"
+      ],
+      "itemCount": 2,
+      "items": [
+        {
+          "title": "The World of John Wick 5-Film Collection",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/LG/c7c89f5c83bc8699078a465f3076ac2dd87ff270b14f69b6b142128360edc1ca",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "pack": [
+            {
+              "title": "Ballerina",
+              "resolution": "UHD",
+              "year": 2025,
+              "image": "https://img.fanflix.co/LG/0157fc213efd5a9f0cdabc42d213ac59aec2fd0afedd9e20d56a200f0200187e"
+            },
+            {
+              "title": "John Wick",
+              "resolution": "UHD",
+              "year": 2014,
+              "image": "https://img.fanflix.co/LG/17bfd044a6b6b88d9cec328fb74652611981b7c458e219bc82894c1820ebf1b4"
+            },
+            {
+              "title": "John Wick Chapter 2",
+              "resolution": "UHD",
+              "year": 2017,
+              "image": "https://img.fanflix.co/LG/614811e3e2c962d1ac4a64d8cc70549c7f7fa65ed63d292fe79f85bab17b8d1b"
+            },
+            {
+              "title": "John Wick: Chapter 3 - Parabellum",
+              "resolution": "UHD",
+              "year": 2019,
+              "image": "https://img.mdeo.co/mh-08256d8e3427ba9c08cc0d55f226c83cc9aa295dd72c3e33d35322273cc2c4ab"
+            },
+            {
+              "title": "John Wick: Chapter 4",
+              "resolution": "UHD",
+              "year": 2023,
+              "image": "https://img.fanflix.co/LG/be2b68f1b80a905d64a8b2b8d95a85af4349a2e7df7399565967c3e86d34ae1e"
+            }
+          ]
+        },
+        {
+          "title": "The Continental: Season 1",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/LG/eeac0b42fb10d1dd23288682b125c839c7a25120ecdd53eed3b5bfae797210cb",
+          "seasons": 1,
+          "platforms": [
+            "Fandango at Home"
+          ],
+          "year": 2023
+        }
+      ]
+    },
     {
       "id": "/c/1mkn2toqs7ygn-family-time-2-or-more-starting-at-4-99",
       "url": "https://fanflix.co/c/1mkn2toqs7ygn-family-time-2-or-more-starting-at-4-99",
@@ -120986,7 +121064,8 @@
         }
       ],
       "hidden": true,
-      "bannerPlaceholder": true
+      "bannerPlaceholder": true,
+      "hiddenEndedRuns": 1
     }
   ]
 }
