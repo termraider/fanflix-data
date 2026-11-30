@@ -759,6 +759,7 @@ function prepare(archive, endsData, postedHidden) {
     d.endsAt = ends[id]?.endsAt || null;
     const titleCount = d.items.reduce((s, i) => s + (i.pack ? i.pack.length : 1), 0);
     d.titleCount = titleCount || d.items.length;
+    d.shares = SPLIT_SHARES[id] || null;
     const checkout = num(d.checkoutPrice);
     // One total for the whole set (World of Wick: 2 codes for $20 = 6 titles): average per title, not per code
     if (d.bundle?.whole) d.perTitle = Math.round(d.bundle.price / d.titleCount * 100) / 100;
@@ -770,7 +771,7 @@ function prepare(archive, endsData, postedHidden) {
     d.res = new Set();
     // per-title rows
     for (const it of d.items) {
-      const rows = it.pack ? it.pack.map(p => ({ ...p, packName: it.title, packCover: it.image || null, price: d.bundle ? d.perTitle : (num(it.price) != null ? num(it.price) / it.pack.length : d.perTitle) })) : [{ ...it, price: (d.bundle?.whole ? d.perTitle : d.bundle?.perItem) ?? (num(it.price) ?? (!d.canSplit && checkout && d.items.length === 1 ? checkout : null)) }];
+      const rows = it.pack ? it.pack.map(p => ({ ...p, packName: it.title, packCover: it.image || null, price: d.shares?.[it.title] != null ? Math.round(d.shares[it.title] / it.pack.length * 100) / 100 : d.bundle ? d.perTitle : (num(it.price) != null ? num(it.price) / it.pack.length : d.perTitle) })) : [{ ...it, price: (d.shares?.[it.title] ?? (d.bundle?.whole ? d.perTitle : d.bundle?.perItem)) ?? (num(it.price) ?? (!d.canSplit && checkout && d.items.length === 1 ? checkout : null)) }];
       for (const r of rows) {
         const year = r.year || r.imdb?.year || null;
         // "A Star Is Born (2018)" and "A Star Is Born" from 2018 are the same movie: one key, the year in the name dropped
@@ -941,6 +942,10 @@ function couponPrice(p) {
 const TAG_SVG = '<svg class="tagi" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M3 12.2V4a1 1 0 0 1 1-1h8.2a1 1 0 0 1 .7.3l8.1 8.1a1 1 0 0 1 0 1.4l-8.2 8.2a1 1 0 0 1-1.4 0L3.3 12.9a1 1 0 0 1-.3-.7z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="8" cy="8" r="1.8" fill="currentColor"/></svg>';
 const tagIcon = () => { const t = document.createElement('template'); t.innerHTML = TAG_SVG; return t.content.firstChild; };
 // one line for deal pages: "🏷️ With GOBBLE10 (10% off): $3.59 per title, if the deal is eligible"
+// Suggested shares for one-total deals (2 codes for $20), set by the r/fanflixco mods. Both buyers agree on the final price.
+const SPLIT_SHARES = {
+  '/c/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20': { 'The World of John Wick 5-Film Collection': 15, 'The Continental: Season 1': 5 },
+};
 function couponLine(per, label = 'per title') {
   const c = liveCoupon(); if (!c || per == null) return null;
   return h('p', { class: 'cline' }, tagIcon(), ' With ', h('a', { href: '#/coupons' }, h('b', null, c.code)), ` (${c.pct}% off): `, h('b', { class: 'gold' }, money(withCoupon(per, c))), ` ${label}, if the deal is eligible. `, h('span', { class: 'sub' }, 'Coupons are one-time use, so save it for your biggest order.'));
@@ -1229,6 +1234,10 @@ function viewDeal(slug, q) {
             h('dt', null, 'seen'), h('dd', null, `${fmtDate(d.firstSeen)} → ${d.live ? 'now' : fmtDate(d.lastSeen)}`),
             shots.length ? [h('dt', null, 'screens'), h('dd', null, ...shots.flatMap(([n, p], k) => [k ? ' · ' : '', h('a', { href: BASE + p }, n)]))] : null),
           d.live ? couponLine(d.perTitle, d.kind.key === 'packs' ? 'per movie' : 'per title') : null,
+          d.shares ? h('div', { class: 'card', style: 'margin-top:14px;padding:14px 18px' },
+            h('b', null, 'Suggested split'), h('span', { class: 'sub' }, ' · from the r/fanflixco mods, based on earlier split prices'),
+            h('ul', { style: 'margin:8px 0 6px 18px' }, d.items.map(it => d.shares[it.title] != null ? h('li', null, h('b', { class: 'gold' }, money(d.shares[it.title])), ` · ${it.title}` + (it.pack?.length ? ` (one code, ${it.pack.length} movies, ${money(d.shares[it.title] / it.pack.length)} a movie)` : ' (one code)')) : null)),
+            h('p', { class: 'sub', style: 'margin:0' }, 'Each code goes to one person. Both buyers agree on the final price.')) : null,
           h('div', { class: 'btns' },
             h('a', { class: d.live ? 'btn primary' : 'btn', href: d.url }, d.live ? 'open on FanFlix' : 'FanFlix page (ended)'),
             d.kind.key === 'split' ? h('a', { class: 'btn', href: splitsSearch(d) }, 'find the Splits thread') : null,
