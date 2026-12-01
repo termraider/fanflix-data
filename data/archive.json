@@ -118559,9 +118559,6 @@
         "year": 2023,
         "seasons": 1,
         "image": "https://img.fanflix.co/LG/eeac0b42fb10d1dd23288682b125c839c7a25120ecdd53eed3b5bfae797210cb",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt6486762",
           "rating": 7.1,
@@ -118591,7 +118588,10 @@
             "Albert Hughes",
             "Charlotte Brändström"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Power: The Complete Series (Seasons 1-6)",
