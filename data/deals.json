@@ -32,11 +32,21 @@
             "id": "tt34570050",
             "rating": 6.3,
             "votes": 94,
+            "cast": [
+              "Rhys Darby",
+              "Dean Norris",
+              "Edi Patterson",
+              "Judy Reyes",
+              "James Saito"
+            ],
             "genres": [
               "Comedy"
             ],
             "year": 2026,
-            "runtime": 82
+            "runtime": 82,
+            "directors": [
+              "Scott Gairdner"
+            ]
           }
         },
         {
@@ -343,11 +353,21 @@
             "id": "tt22029194",
             "rating": 3.7,
             "votes": 1938,
+            "cast": [
+              "Tanner Stine",
+              "Kaylee Kaneshiro",
+              "Tony Amendola",
+              "Ali Larter",
+              "Justin Long"
+            ],
             "genres": [
               "Horror"
             ],
             "year": 2024,
-            "runtime": 124
+            "runtime": 124,
+            "directors": [
+              "Gavin Wiesen"
+            ]
           }
         },
         {
@@ -418,12 +438,22 @@
             "id": "tt32001464",
             "rating": 3.8,
             "votes": 669,
+            "cast": [
+              "Moe Dunford",
+              "Charlotte Vega",
+              "Michael D. Xavier",
+              "Alix Villaret",
+              "Wanda Banda"
+            ],
             "genres": [
               "Action",
               "Thriller"
             ],
             "year": 2024,
-            "runtime": 91
+            "runtime": 91,
+            "directors": [
+              "James Bamford"
+            ]
           }
         },
         {
@@ -466,12 +496,22 @@
             "id": "tt21810682",
             "rating": 5.8,
             "votes": 9747,
+            "cast": [
+              "Jodie Comer",
+              "Joel Fry",
+              "Yves Rassou",
+              "Ramanique Ahluwalia",
+              "Neil Bell"
+            ],
             "genres": [
               "Drama",
               "Thriller"
             ],
             "year": 2023,
-            "runtime": 102
+            "runtime": 102,
+            "directors": [
+              "Mahalia Belo"
+            ]
           }
         },
         {
@@ -541,13 +581,24 @@
             "id": "tt14001894",
             "rating": 5.3,
             "votes": 9154,
+            "cast": [
+              "Owen Wilson",
+              "Michael Peña",
+              "Walker Scobell",
+              "Jesse Williams",
+              "Keith L. Williams"
+            ],
             "genres": [
               "Action",
               "Adventure",
               "Comedy"
             ],
             "year": 2022,
-            "runtime": 104
+            "runtime": 104,
+            "directors": [
+              "Henry Joost",
+              "Ariel Schulman"
+            ]
           }
         },
         {
@@ -560,13 +611,23 @@
             "id": "tt8883486",
             "rating": 5.9,
             "votes": 15412,
+            "cast": [
+              "Ben Foster",
+              "Sophie Lowe",
+              "Michael Caine",
+              "Til Schweiger",
+              "Matthew Goode"
+            ],
             "genres": [
               "Action",
               "Drama",
               "History"
             ],
             "year": 2022,
-            "runtime": 125
+            "runtime": 125,
+            "directors": [
+              "Petr Jákl"
+            ]
           }
         },
         {
@@ -638,11 +699,21 @@
             "id": "tt8145202",
             "rating": 5.2,
             "votes": 8095,
+            "cast": [
+              "Eli Brown",
+              "Madison Iseman",
+              "Marcus Scribner",
+              "Karan Brar",
+              "Tristan Lake Leabu"
+            ],
             "genres": [
               "Comedy"
             ],
             "year": 2020,
-            "runtime": 103
+            "runtime": 103,
+            "directors": [
+              "Michael Duggan"
+            ]
           }
         },
         {
@@ -656,12 +727,23 @@
             "id": "tt13187364",
             "rating": 7.5,
             "votes": 150,
+            "cast": [
+              "Joe Bonamassa",
+              "Kevin Shirley",
+              "Len Bonamassa",
+              "Debra Bonamassa",
+              "Bill Schechner"
+            ],
             "genres": [
               "Documentary",
               "Music"
             ],
             "year": 2020,
-            "runtime": 113
+            "runtime": 113,
+            "directors": [
+              "Philippe Klose",
+              "Kevin Shirley"
+            ]
           }
         },
         {
@@ -674,12 +756,22 @@
             "id": "tt9134216",
             "rating": 5.2,
             "votes": 18219,
+            "cast": [
+              "John Cena",
+              "Keegan-Michael Key",
+              "John Leguizamo",
+              "Tyler Mane",
+              "Brianna Hildebrand"
+            ],
             "genres": [
               "Comedy",
               "Family"
             ],
             "year": 2019,
-            "runtime": 96
+            "runtime": 96,
+            "directors": [
+              "Andy Fickman"
+            ]
           }
         },
         {
@@ -809,13 +901,23 @@
             "id": "tt5512872",
             "rating": 5.6,
             "votes": 4511,
+            "cast": [
+              "Matthew Espinosa",
+              "Sarah Jeffery",
+              "Allison Paige",
+              "Tava Smiley",
+              "Caitlin Keats"
+            ],
             "genres": [
               "Comedy",
               "Drama",
               "Romance"
             ],
             "year": 2016,
-            "runtime": 88
+            "runtime": 88,
+            "directors": [
+              "Joshua Caldwell"
+            ]
           }
         },
         {
@@ -855,13 +957,23 @@
             "id": "tt2436386",
             "rating": 6.4,
             "votes": 89892,
+            "cast": [
+              "Amy Landecker",
+              "Sofia Black-D'Elia",
+              "Virginia Gardner",
+              "Jonny Weston",
+              "Sam Lerner"
+            ],
             "genres": [
               "Drama",
               "Mystery",
               "Sci-Fi"
             ],
             "year": 2015,
-            "runtime": 106
+            "runtime": 106,
+            "directors": [
+              "Dean Israelite"
+            ]
           }
         },
         {
@@ -903,12 +1015,22 @@
             "id": "tt2103267",
             "rating": 6.2,
             "votes": 39234,
+            "cast": [
+              "Naomi Watts",
+              "Robin Wright",
+              "Xavier Samuel",
+              "James Frecheville",
+              "Ben Mendelsohn"
+            ],
             "genres": [
               "Drama",
               "Romance"
             ],
             "year": 2013,
-            "runtime": 112
+            "runtime": 112,
+            "directors": [
+              "Anne Fontaine"
+            ]
           }
         },
         {
@@ -980,12 +1102,22 @@
             "id": "tt1212436",
             "rating": 5.3,
             "votes": 55386,
+            "cast": [
+              "Jennifer Lopez",
+              "Alex O'Loughlin",
+              "Michaela Watkins",
+              "Eric Christian Olsen",
+              "Anthony Anderson"
+            ],
             "genres": [
               "Comedy",
               "Romance"
             ],
             "year": 2010,
-            "runtime": 104
+            "runtime": 104,
+            "directors": [
+              "Alan Poul"
+            ]
           }
         },
         {
@@ -999,13 +1131,23 @@
             "id": "tt1126618",
             "rating": 6.5,
             "votes": 88393,
+            "cast": [
+              "Rachel McAdams",
+              "Harrison Ford",
+              "Diane Keaton",
+              "Noah Bean",
+              "Jack Davidson"
+            ],
             "genres": [
               "Comedy",
               "Drama",
               "Romance"
             ],
             "year": 2010,
-            "runtime": 107
+            "runtime": 107,
+            "directors": [
+              "Roger Michell"
+            ]
           }
         },
         {
@@ -1076,12 +1218,22 @@
             "id": "tt0914798",
             "rating": 7.7,
             "votes": 280161,
+            "cast": [
+              "Asa Butterfield",
+              "David Thewlis",
+              "Rupert Friend",
+              "Zac Mattoon O'Brien",
+              "Domonkos Németh"
+            ],
             "genres": [
               "Drama",
               "War"
             ],
             "year": 2008,
-            "runtime": 94
+            "runtime": 94,
+            "directors": [
+              "Mark Herman"
+            ]
           }
         },
         {
@@ -1124,11 +1276,21 @@
             "id": "tt0827517",
             "rating": 7.3,
             "votes": 18694,
+            "cast": [
+              "Anders Danielsen Lie",
+              "Espen Klouman Høiner",
+              "Viktoria Winge",
+              "Odd-Magnus Williamson",
+              "Pål Stokka"
+            ],
             "genres": [
               "Drama"
             ],
             "year": 2006,
-            "runtime": 105
+            "runtime": 105,
+            "directors": [
+              "Joachim Trier"
+            ]
           }
         },
         {
@@ -1142,13 +1304,23 @@
             "id": "tt0811138",
             "rating": 3.8,
             "votes": 57357,
+            "cast": [
+              "Mike Myers",
+              "Jessica Alba",
+              "Romany Malco",
+              "Jessica Simpson",
+              "Ye"
+            ],
             "genres": [
               "Comedy",
               "Romance",
               "Sport"
             ],
             "year": 2008,
-            "runtime": 87
+            "runtime": 87,
+            "directors": [
+              "Marco Schnabel"
+            ]
           }
         },
         {
@@ -1190,12 +1362,22 @@
             "id": "tt0462200",
             "rating": 6.9,
             "votes": 69558,
+            "cast": [
+              "Christina Ricci",
+              "Samuel L. Jackson",
+              "Justin Timberlake",
+              "S. Epatha Merkerson",
+              "John Cothran"
+            ],
             "genres": [
               "Drama",
               "Music"
             ],
             "year": 2006,
-            "runtime": 116
+            "runtime": 116,
+            "directors": [
+              "Craig Brewer"
+            ]
           }
         },
         {
@@ -1209,12 +1391,23 @@
             "id": "tt0408839",
             "rating": 5.9,
             "votes": 103144,
+            "cast": [
+              "Ben Stiller",
+              "Michelle Monaghan",
+              "Malin Akerman",
+              "Jerry Stiller",
+              "Rob Corddry"
+            ],
             "genres": [
               "Comedy",
               "Romance"
             ],
             "year": 2007,
-            "runtime": 116
+            "runtime": 116,
+            "directors": [
+              "Bobby Farrelly",
+              "Peter Farrelly"
+            ]
           }
         },
         {
@@ -1459,13 +1652,23 @@
             "id": "tt0373908",
             "rating": 3.5,
             "votes": 7772,
+            "cast": [
+              "Cedric The Entertainer",
+              "Mike Epps",
+              "Gabrielle Union",
+              "Regina Hall",
+              "Eric Stoltz"
+            ],
             "genres": [
               "Comedy",
               "Family",
               "Romance"
             ],
             "year": 2005,
-            "runtime": 90
+            "runtime": 90,
+            "directors": [
+              "John Schultz"
+            ]
           }
         },
         {
@@ -1509,11 +1712,21 @@
             "id": "tt0301976",
             "rating": 6.9,
             "votes": 25537,
+            "cast": [
+              "Ryan Gosling",
+              "Don Cheadle",
+              "Kevin Spacey",
+              "Chris Klein",
+              "Jena Malone"
+            ],
             "genres": [
               "Drama"
             ],
             "year": 2003,
-            "runtime": 108
+            "runtime": 108,
+            "directors": [
+              "Matthew Ryan Hoge"
+            ]
           }
         },
         {
@@ -1556,13 +1769,23 @@
             "id": "tt0364751",
             "rating": 5.9,
             "votes": 55116,
+            "cast": [
+              "Matthew Lillard",
+              "Seth Green",
+              "Dax Shepard",
+              "Matthew Price",
+              "Andrew Hampton"
+            ],
             "genres": [
               "Adventure",
               "Comedy",
               "Mystery"
             ],
             "year": 2004,
-            "runtime": 95
+            "runtime": 95,
+            "directors": [
+              "Steven Brill"
+            ]
           }
         },
         {
@@ -1662,13 +1885,23 @@
             "id": "tt0300556",
             "rating": 5.7,
             "votes": 70190,
+            "cast": [
+              "Paul Walker",
+              "Gerard Butler",
+              "Billy Connolly",
+              "Frances O'Connor",
+              "David Thewlis"
+            ],
             "genres": [
               "Action",
               "Adventure",
               "Sci-Fi"
             ],
             "year": 2003,
-            "runtime": 116
+            "runtime": 116,
+            "directors": [
+              "Richard Donner"
+            ]
           }
         },
         {
@@ -1681,13 +1914,23 @@
             "id": "tt0267248",
             "rating": 4.8,
             "votes": 10537,
+            "cast": [
+              "Katie Holmes",
+              "Benjamin Bratt",
+              "Charlie Hunnam",
+              "Zooey Deschanel",
+              "Fred Ward"
+            ],
             "genres": [
               "Drama",
               "Mystery",
               "Romance"
             ],
             "year": 2002,
-            "runtime": 99
+            "runtime": 99,
+            "directors": [
+              "Stephen Gaghan"
+            ]
           }
         },
         {
@@ -1787,13 +2030,23 @@
             "id": "tt0286112",
             "rating": 7.3,
             "votes": 99545,
+            "cast": [
+              "Stephen Chow",
+              "Wei Zhao",
+              "Yat-Fei Wong",
+              "Man-Tat Ng",
+              "Yin Tse"
+            ],
             "genres": [
               "Action",
               "Comedy",
               "Fantasy"
             ],
             "year": 2001,
-            "runtime": 87
+            "runtime": 87,
+            "directors": [
+              "Stephen Chow"
+            ]
           }
         },
         {
@@ -1866,13 +2119,23 @@
             "id": "tt0182295",
             "rating": 5.9,
             "votes": 5147,
+            "cast": [
+              "Alessandro Nivola",
+              "Alicia Silverstone",
+              "Natascha McElhone",
+              "Kenneth Branagh",
+              "Carmen Ejogo"
+            ],
             "genres": [
               "Comedy",
               "Musical",
               "Romance"
             ],
             "year": 2000,
-            "runtime": 93
+            "runtime": 93,
+            "directors": [
+              "Kenneth Branagh"
+            ]
           }
         },
         {
@@ -1999,12 +2262,22 @@
             "id": "tt0124315",
             "rating": 7.4,
             "votes": 110674,
+            "cast": [
+              "Tobey Maguire",
+              "Charlize Theron",
+              "Michael Caine",
+              "Delroy Lindo",
+              "Paul Rudd"
+            ],
             "genres": [
               "Drama",
               "Romance"
             ],
             "year": 1999,
-            "runtime": 126
+            "runtime": 126,
+            "directors": [
+              "Lasse Hallström"
+            ]
           }
         },
         {
@@ -2105,13 +2378,23 @@
             "id": "tt0119791",
             "rating": 6.2,
             "votes": 23169,
+            "cast": [
+              "Ewan McGregor",
+              "Nick Nolte",
+              "Anais Evans",
+              "Erich Anderson",
+              "Josh Brolin"
+            ],
             "genres": [
               "Drama",
               "Horror",
               "Thriller"
             ],
             "year": 1997,
-            "runtime": 101
+            "runtime": 101,
+            "directors": [
+              "Ole Bornedal"
+            ]
           }
         },
         {
@@ -2124,13 +2407,23 @@
             "id": "tt0133751",
             "rating": 6.6,
             "votes": 151311,
+            "cast": [
+              "Jordana Brewster",
+              "Clea DuVall",
+              "Laura Harris",
+              "Josh Hartnett",
+              "Shawn Hatosy"
+            ],
             "genres": [
               "Horror",
               "Mystery",
               "Sci-Fi"
             ],
             "year": 1998,
-            "runtime": 104
+            "runtime": 104,
+            "directors": [
+              "Robert Rodriguez"
+            ]
           }
         },
         {
@@ -2258,12 +2551,22 @@
             "id": "tt0118691",
             "rating": 5.5,
             "votes": 10765,
+            "cast": [
+              "Fran Drescher",
+              "Timothy Dalton",
+              "Ian McNeice",
+              "Patrick Malahide",
+              "Lisa Jakub"
+            ],
             "genres": [
               "Comedy",
               "Romance"
             ],
             "year": 1997,
-            "runtime": 105
+            "runtime": 105,
+            "directors": [
+              "Ken Kwapis"
+            ]
           }
         },
         {
@@ -2335,13 +2638,23 @@
             "id": "tt0116260",
             "rating": 6.2,
             "votes": 22402,
+            "cast": [
+              "Sally Field",
+              "Kiefer Sutherland",
+              "Ed Harris",
+              "Olivia Burnette",
+              "Alexandra Kyle"
+            ],
             "genres": [
               "Crime",
               "Drama",
               "Thriller"
             ],
             "year": 1996,
-            "runtime": 101
+            "runtime": 101,
+            "directors": [
+              "John Schlesinger"
+            ]
           }
         },
         {
@@ -2354,12 +2667,23 @@
             "id": "tt0115678",
             "rating": 7.3,
             "votes": 25553,
+            "cast": [
+              "Tony Shalhoub",
+              "Stanley Tucci",
+              "Marc Anthony",
+              "Larry Block",
+              "Caroline Aaron"
+            ],
             "genres": [
               "Drama",
               "Romance"
             ],
             "year": 1996,
-            "runtime": 109
+            "runtime": 109,
+            "directors": [
+              "Campbell Scott",
+              "Stanley Tucci"
+            ]
           }
         },
         {
@@ -2402,11 +2726,21 @@
             "id": "tt0116059",
             "rating": 5.5,
             "votes": 4427,
+            "cast": [
+              "Greg Kinnear",
+              "Laurie Metcalf",
+              "Maria Pitillo",
+              "Tim Conway",
+              "Hector Elizondo"
+            ],
             "genres": [
               "Comedy"
             ],
             "year": 1996,
-            "runtime": 112
+            "runtime": 112,
+            "directors": [
+              "Garry Marshall"
+            ]
           }
         },
         {
@@ -2483,12 +2817,22 @@
             "id": "tt0110684",
             "rating": 7.3,
             "votes": 25214,
+            "cast": [
+              "Paul Newman",
+              "Bruce Willis",
+              "Jessica Tandy",
+              "Melanie Griffith",
+              "Dylan Walsh"
+            ],
             "genres": [
               "Comedy",
               "Drama"
             ],
             "year": 1994,
-            "runtime": 110
+            "runtime": 110,
+            "directors": [
+              "Robert Benton"
+            ]
           }
         },
         {
@@ -2557,13 +2901,23 @@
             "id": "tt0110027",
             "rating": 4.5,
             "votes": 23594,
+            "cast": [
+              "Christopher Lambert",
+              "Mario Van Peebles",
+              "Deborah Kara Unger",
+              "Mako",
+              "Raoul Max Trujillo"
+            ],
             "genres": [
               "Action",
               "Fantasy",
               "Romance"
             ],
             "year": 1994,
-            "runtime": 99
+            "runtime": 99,
+            "directors": [
+              "Andrew Morahan"
+            ]
           }
         },
         {
@@ -2576,12 +2930,22 @@
             "id": "tt0103994",
             "rating": 7.1,
             "votes": 20750,
+            "cast": [
+              "Marco Leonardi",
+              "Lumi Cavazos",
+              "Regina Torné",
+              "Mario Iván Martínez",
+              "Ada Carrasco"
+            ],
             "genres": [
               "Drama",
               "Romance"
             ],
             "year": 1991,
-            "runtime": 105
+            "runtime": 105,
+            "directors": [
+              "Alfonso Arau"
+            ]
           }
         },
         {
@@ -2744,13 +3108,23 @@
             "id": "tt0095875",
             "rating": 6.2,
             "votes": 1196,
+            "cast": [
+              "Arliss Howard",
+              "Suzy Amis",
+              "George Wendt",
+              "Diane Ladd",
+              "Seymour Cassel"
+            ],
             "genres": [
               "Comedy",
               "Mystery",
               "Romance"
             ],
             "year": 1988,
-            "runtime": 98
+            "runtime": 98,
+            "directors": [
+              "Martha Coolidge"
+            ]
           }
         },
         {
@@ -2849,12 +3223,22 @@
             "id": "tt0092210",
             "rating": 5.7,
             "votes": 1024,
+            "cast": [
+              "Michael O'Keefe",
+              "Paul Rodriguez",
+              "Denholm Elliott",
+              "Carole Shelley",
+              "Andy Bumatai"
+            ],
             "genres": [
               "Comedy",
               "Romance"
             ],
             "year": 1986,
-            "runtime": 88
+            "runtime": 88,
+            "directors": [
+              "John Byrum"
+            ]
           }
         },
         {
@@ -2930,11 +3314,21 @@
             "id": "tt0090098",
             "rating": 6.3,
             "votes": 20700,
+            "cast": [
+              "John Candy",
+              "Richard Crenna",
+              "Rip Torn",
+              "Karen Austin",
+              "Kerri Green"
+            ],
             "genres": [
               "Comedy"
             ],
             "year": 1985,
-            "runtime": 87
+            "runtime": 87,
+            "directors": [
+              "Carl Reiner"
+            ]
           }
         },
         {
@@ -3006,13 +3400,23 @@
             "id": "tt0086508",
             "rating": 6.3,
             "votes": 13915,
+            "cast": [
+              "Gene Hackman",
+              "Patrick Swayze",
+              "Robert Stack",
+              "Fred Ward",
+              "Reb Brown"
+            ],
             "genres": [
               "Action",
               "Drama",
               "Thriller"
             ],
             "year": 1983,
-            "runtime": 105
+            "runtime": 105,
+            "directors": [
+              "Ted Kotcheff"
+            ]
           }
         },
         {
@@ -3026,13 +3430,23 @@
             "id": "tt0083107",
             "rating": 5.8,
             "votes": 1908,
+            "cast": [
+              "Richard Pryor",
+              "Margot Kidder",
+              "Ray Sharkey",
+              "Ronny Cox",
+              "Lynne Moody"
+            ],
             "genres": [
               "Comedy",
               "Crime",
               "Drama"
             ],
             "year": 1982,
-            "runtime": 97
+            "runtime": 97,
+            "directors": [
+              "Michael Pressman"
+            ]
           }
         },
         {
@@ -3046,12 +3460,22 @@
             "id": "tt0082382",
             "rating": 6.4,
             "votes": 1777,
+            "cast": [
+              "Walter Matthau",
+              "Jill Clayburgh",
+              "Barnard Hughes",
+              "Jan Sterling",
+              "James Stephens"
+            ],
             "genres": [
               "Comedy",
               "Drama"
             ],
             "year": 1981,
-            "runtime": 98
+            "runtime": 98,
+            "directors": [
+              "Ronald Neame"
+            ]
           }
         },
         {
@@ -3123,12 +3547,22 @@
             "id": "tt0079948",
             "rating": 6.4,
             "votes": 3807,
+            "cast": [
+              "Burt Reynolds",
+              "Jill Clayburgh",
+              "Candice Bergen",
+              "Charles Durning",
+              "Frances Sternhagen"
+            ],
             "genres": [
               "Comedy",
               "Romance"
             ],
             "year": 1979,
-            "runtime": 105
+            "runtime": 105,
+            "directors": [
+              "Alan J. Pakula"
+            ]
           }
         },
         {
@@ -3256,13 +3690,23 @@
             "id": "tt0067589",
             "rating": 6.5,
             "votes": 3146,
+            "cast": [
+              "Walter Matthau",
+              "Maureen Stapleton",
+              "Barbara Harris",
+              "Lee Grant",
+              "Louise Sorel"
+            ],
             "genres": [
               "Comedy",
               "Drama",
               "Romance"
             ],
             "year": 1971,
-            "runtime": 114
+            "runtime": 114,
+            "directors": [
+              "Arthur Hiller"
+            ]
           }
         },
         {
@@ -3363,13 +3807,23 @@
             "id": "tt0065037",
             "rating": 6.7,
             "votes": 2630,
+            "cast": [
+              "Liza Minnelli",
+              "Wendell Burton",
+              "Tim McIntire",
+              "Anita Alberts",
+              "Eric Best"
+            ],
             "genres": [
               "Comedy",
               "Drama",
               "Romance"
             ],
             "year": 1969,
-            "runtime": 107
+            "runtime": 107,
+            "directors": [
+              "Alan J. Pakula"
+            ]
           }
         },
         {
@@ -3440,13 +3894,23 @@
             "id": "tt0062153",
             "rating": 6.8,
             "votes": 3803,
+            "cast": [
+              "James Coburn",
+              "Godfrey Cambridge",
+              "Severn Darden",
+              "Joan Delaney",
+              "Pat Harrington Jr."
+            ],
             "genres": [
               "Comedy",
               "Sci-Fi",
               "Thriller"
             ],
             "year": 1967,
-            "runtime": 103
+            "runtime": 103,
+            "directors": [
+              "Theodore J. Flicker"
+            ]
           }
         },
         {
@@ -3487,13 +3951,23 @@
             "id": "tt0059065",
             "rating": 5.9,
             "votes": 3542,
+            "cast": [
+              "Dana Andrews",
+              "Janette Scott",
+              "Kieron Moore",
+              "Alexander Knox",
+              "Peter Damon"
+            ],
             "genres": [
               "Action",
               "Drama",
               "Sci-Fi"
             ],
             "year": 1965,
-            "runtime": 96
+            "runtime": 96,
+            "directors": [
+              "Andrew Marton"
+            ]
           }
         },
         {
@@ -3507,12 +3981,22 @@
             "id": "tt0056575",
             "rating": 6.6,
             "votes": 11909,
+            "cast": [
+              "Cary Grant",
+              "Doris Day",
+              "Gig Young",
+              "Audrey Meadows",
+              "Alan Hewitt"
+            ],
             "genres": [
               "Comedy",
               "Romance"
             ],
             "year": 1962,
-            "runtime": 99
+            "runtime": 99,
+            "directors": [
+              "Delbert Mann"
+            ]
           }
         },
         {
@@ -3526,13 +4010,23 @@
             "id": "tt0051745",
             "rating": 6.6,
             "votes": 10644,
+            "cast": [
+              "Cary Grant",
+              "Sophia Loren",
+              "Martha Hyer",
+              "Harry Guardino",
+              "Eduardo Ciannelli"
+            ],
             "genres": [
               "Comedy",
               "Drama",
               "Family"
             ],
             "year": 1958,
-            "runtime": 110
+            "runtime": 110,
+            "directors": [
+              "Melville Shavelson"
+            ]
           }
         },
         {
@@ -3573,12 +4067,23 @@
             "id": "tt0049539",
             "rating": 6.3,
             "votes": 303,
+            "cast": [
+              "Willard Parker",
+              "Mara Corday",
+              "Barton MacLane",
+              "Tom Brown",
+              "Veda Ann Borg"
+            ],
             "genres": [
               "Drama",
               "Western"
             ],
             "year": 1956,
-            "runtime": 69
+            "runtime": 69,
+            "directors": [
+              "Eddie Dew",
+              "Paul Landres"
+            ]
           }
         },
         {
@@ -3622,13 +4127,23 @@
             "id": "tt0048563",
             "rating": 6.9,
             "votes": 5171,
+            "cast": [
+              "Anna Magnani",
+              "Burt Lancaster",
+              "Marisa Pavan",
+              "Ben Cooper",
+              "Virginia Grey"
+            ],
             "genres": [
               "Comedy",
               "Drama",
               "Romance"
             ],
             "year": 1955,
-            "runtime": 117
+            "runtime": 117,
+            "directors": [
+              "Daniel Mann"
+            ]
           }
         },
         {
@@ -3642,12 +4157,22 @@
             "id": "tt0047464",
             "rating": 6,
             "votes": 2642,
+            "cast": [
+              "Charlton Heston",
+              "Robert Young",
+              "Nicole Maurey",
+              "Thomas Mitchell",
+              "Glenda Farrell"
+            ],
             "genres": [
               "Action",
               "Adventure"
             ],
             "year": 1954,
-            "runtime": 100
+            "runtime": 100,
+            "directors": [
+              "Jerry Hopper"
+            ]
           }
         },
         {
@@ -3747,13 +4272,23 @@
             "id": "tt0037077",
             "rating": 7.5,
             "votes": 8545,
+            "cast": [
+              "Eddie Bracken",
+              "Betty Hutton",
+              "Diana Lynn",
+              "William Demarest",
+              "Porter Hall"
+            ],
             "genres": [
               "Comedy",
               "Romance",
               "War"
             ],
             "year": 1943,
-            "runtime": 98
+            "runtime": 98,
+            "directors": [
+              "Preston Sturges"
+            ]
           }
         },
         {
@@ -36094,7 +36629,8 @@
           "imdb": {
             "id": "tt6486762",
             "rating": 7.1,
-            "votes": 47858,
+            "votes": 47882,
+            "manual": true,
             "season": {
               "n": 1,
               "rating": 7.4,
