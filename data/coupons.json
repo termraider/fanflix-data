@@ -15,6 +15,14 @@
       "note" : "Still Working After November 15th Expiration Date",
       "pct" : 10,
       "until" : ""
+    },
+    {
+      "added" : "2026-12-01T16:21:22Z",
+      "code" : "PRESENTS10",
+      "headline" : "A little gift from FanFlix to you!",
+      "note" : "",
+      "pct" : 10,
+      "until" : "2026-12-13"
     }
   ]
 }

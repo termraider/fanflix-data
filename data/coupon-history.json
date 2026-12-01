@@ -1,6 +1,15 @@
 {
   "coupons": [
     {
+      "added": "2026-12-01T16:21:22Z",
+      "code": "PRESENTS10",
+      "headline": "A little gift from FanFlix to you!",
+      "note": "",
+      "pct": 10,
+      "until": "2026-12-13",
+      "firstAdded": "2026-12-01T16:21:22Z"
+    },
+    {
       "added": "2026-11-23T18:51:16Z",
       "code": "VETERANS10",
       "headline": "Happy Veteran's Day",
