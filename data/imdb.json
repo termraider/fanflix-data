@@ -20730,6 +20730,11 @@
    "votes": 12352,
    "checked": "2026-11-28"
   },
+  "tt0091080": {
+   "rating": 6,
+   "votes": 59895,
+   "checked": "2026-12-01"
+  },
   "tt0091637": {
    "rating": 5.7,
    "votes": 9530,
@@ -20784,6 +20789,11 @@
    "rating": 6.1,
    "votes": 14606,
    "checked": "2026-11-30"
+  },
+  "tt0104409": {
+   "rating": 5.5,
+   "votes": 39441,
+   "checked": "2026-12-01"
   },
   "tt0106004": {
    "rating": 8.2,
@@ -33313,6 +33323,19 @@
     "John Hughes"
    ]
   },
+  "tt0091080": {
+   "checked": "2026-12-01",
+   "names": [
+    "Thom Mathews",
+    "Jennifer Cooke",
+    "David Kagen",
+    "Kerry Noonan",
+    "Renée Jones"
+   ],
+   "dir": [
+    "Tom McLoughlin"
+   ]
+  },
   "tt0091129": {
    "checked": "2026-11-18",
    "names": [
@@ -35607,6 +35630,19 @@
    ],
    "dir": [
     "Rob Reiner"
+   ]
+  },
+  "tt0104409": {
+   "checked": "2026-12-01",
+   "names": [
+    "Terry Farrell",
+    "Doug Bradley",
+    "Kevin Bernhardt",
+    "Lawrence Mortorff",
+    "Ken Carpenter"
+   ],
+   "dir": [
+    "Anthony Hickox"
    ]
   },
   "tt0104549": {
@@ -74847,6 +74883,15 @@
    "y": 1986,
    "rt": 103
   },
+  "tt0091080": {
+   "checked": "2026-12-01",
+   "g": [
+    "Horror",
+    "Thriller"
+   ],
+   "y": 1986,
+   "rt": 86
+  },
   "tt0091129": {
    "checked": "2026-11-18",
    "g": [
@@ -76511,6 +76556,14 @@
    ],
    "y": 1992,
    "rt": 138
+  },
+  "tt0104409": {
+   "checked": "2026-12-01",
+   "g": [
+    "Horror"
+   ],
+   "y": 1992,
+   "rt": 93
   },
   "tt0104549": {
    "checked": "2026-11-18",

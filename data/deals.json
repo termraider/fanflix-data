@@ -2804,7 +2804,29 @@
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/5ef489dbfb6a34967f49693d5bf4e77e16bdaf66f5532c42491e5bf9e4ddfdc0",
-          "year": 1995
+          "year": 1995,
+          "imdb": {
+            "id": "tt0113253",
+            "rating": 4.6,
+            "votes": 48299,
+            "manual": true,
+            "cast": [
+              "Donald Pleasence",
+              "Paul Rudd",
+              "Marianne Hagan",
+              "Mitchell Ryan",
+              "Kim Darby"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 1995,
+            "runtime": 87,
+            "directors": [
+              "Joe Chappelle"
+            ]
+          }
         },
         {
           "title": "Nobody's Fool (1995)",
@@ -2982,7 +3004,28 @@
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/232011abd72dd99b0c3cc284fabcc80a819b0206863a90041fa190a3bad55a32",
-          "year": 1992
+          "year": 1992,
+          "imdb": {
+            "id": "tt0104409",
+            "rating": 5.5,
+            "votes": 39441,
+            "manual": true,
+            "cast": [
+              "Terry Farrell",
+              "Doug Bradley",
+              "Kevin Bernhardt",
+              "Lawrence Mortorff",
+              "Ken Carpenter"
+            ],
+            "genres": [
+              "Horror"
+            ],
+            "year": 1992,
+            "runtime": 93,
+            "directors": [
+              "Anthony Hickox"
+            ]
+          }
         },
         {
           "title": "Juice",
@@ -3246,7 +3289,29 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/f63550385b79cc74e788cd24b475cb77167aa62fb7780878fdaf80b7e958b452",
-          "year": 1986
+          "year": 1986,
+          "imdb": {
+            "id": "tt0091080",
+            "rating": 6,
+            "votes": 59895,
+            "manual": true,
+            "cast": [
+              "Thom Mathews",
+              "Jennifer Cooke",
+              "David Kagen",
+              "Kerry Noonan",
+              "Renée Jones"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 1986,
+            "runtime": 86,
+            "directors": [
+              "Tom McLoughlin"
+            ]
+          }
         },
         {
           "title": "Heartburn",
@@ -71549,7 +71614,28 @@
               "title": "Hellraiser 3: Hell on Earth",
               "resolution": "HD",
               "year": 1992,
-              "image": "https://img.fanflix.co/PARAMOUNT/232011abd72dd99b0c3cc284fabcc80a819b0206863a90041fa190a3bad55a32"
+              "image": "https://img.fanflix.co/PARAMOUNT/232011abd72dd99b0c3cc284fabcc80a819b0206863a90041fa190a3bad55a32",
+              "imdb": {
+                "id": "tt0104409",
+                "rating": 5.5,
+                "votes": 39441,
+                "manual": true,
+                "cast": [
+                  "Terry Farrell",
+                  "Doug Bradley",
+                  "Kevin Bernhardt",
+                  "Lawrence Mortorff",
+                  "Ken Carpenter"
+                ],
+                "genres": [
+                  "Horror"
+                ],
+                "year": 1992,
+                "runtime": 93,
+                "directors": [
+                  "Anthony Hickox"
+                ]
+              }
             },
             {
               "title": "Hellraiser 4: Bloodline",
