@@ -812,7 +812,7 @@ async function load() {
   const get = p => fetch(BASE + p, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
   const [archive, endsData, postedHidden, couponHist, couponNow] = await Promise.all([get('data/archive.json'), get('data/deal-ends.json'), get('data/posted-hidden.json'), get('data/coupon-history.json'), get('data/coupons.json')]);
   if (!archive) throw new Error('no data');
-  try { setCoupons(couponHist?.coupons?.length ? couponHist : couponNow); } catch {}
+  try { setCoupons(couponHist?.coupons?.length ? couponHist : couponNow, couponNow); } catch {}
   prepare(archive, endsData, postedHidden);
 }
 
@@ -910,13 +910,18 @@ function couponEnd(until) {
   let hr = +m[2]; const ap = (m[4] || '').toLowerCase(); if (ap === 'pm' && hr < 12) hr += 12; if (ap === 'am' && hr === 12) hr = 0;
   return `${m[1]} ${String(hr).padStart(2, '0')}:${m[3] || '00'}`;
 }
-function setCoupons(raw) {
+function setCoupons(raw, now) {
+  const current = new Set((now?.coupons || []).map(c => String(c?.code || '').toUpperCase()));
   COUPONS = (raw?.coupons || []).filter(c => c && c.code && c.pct > 0 && c.pct < 100).map(c => {
     const end = couponEnd(c.until), start = (c.firstAdded || c.added || '').slice(0, 10);
     return { code: String(c.code).toUpperCase(), pct: +c.pct, until: c.until, end, start, headline: c.headline || '', note: c.note || '', image: `images/coupons/${String(c.code).toUpperCase()}.png` };
+  }).map(c => {
+    // Saved with no end date: still in HQ -> not listed until it has one; removed in HQ -> ended, end date unknown (VETERANS10)
+    if (c.end || current.has(c.code)) return c;
+    return { ...c, end: (c.start || '0000-00-00') + ' 00:00', noEnd: true };
   }).filter(c => c.end).sort((a, b) => b.end.localeCompare(a.end));
 }
-const couponLive = c => c.end >= etNow();
+const couponLive = c => !c.noEnd && c.end >= etNow();
 const liveCoupons = () => COUPONS.filter(couponLive);
 const liveCoupon = () => liveCoupons().sort((a, b) => b.pct - a.pct)[0] || null;
 const withCoupon = (p, c) => p == null || !c ? null : Math.round(p * (100 - c.pct)) / 100;
@@ -972,7 +977,7 @@ function viewCoupons() {
       h('tbody', { class: 'cards' }, past.map(c => h('tr', { class: 'ended' },
         h('td', null, h('b', { class: 'ccode-sm' }, c.code), c.headline ? h('div', { class: 'sub' }, c.headline) : ''),
         h('td', { class: 'num', 'data-l': 'off' }, `${c.pct}%`),
-        h('td', { 'data-l': 'ran' }, `${c.start ? shortDate(c.start) : '?'} → ${shortDate(c.end.slice(0, 10))}`),
+        h('td', { 'data-l': 'ran' }, `${c.start ? shortDate(c.start) : '?'} → ${c.noEnd ? 'end date not known' : shortDate(c.end.slice(0, 10))}`),
         h('td', { 'data-l': 'note' }, c.note || h('span', { class: 'sub' }, '—')),
         h('td', null, h('span', { class: 'badge b-ended' }, 'ended'))))))) : h('p', { class: 'empty' }, 'None yet.'));
 }
