@@ -1293,14 +1293,16 @@ function viewTitles(q) {
       (st.max >= 20 || ((st.live ? t.liveLow : t.low) != null && (st.live ? t.liveLow : t.low) <= st.max + 0.001)) &&
       (!st.imdb || (t.imdb?.rating ?? 0) >= st.imdb) && hasGenre(t, st.g) &&
       (!terms.length || hayHas(t, terms)));
-    const S = { az: (a, b) => a.title.localeCompare(b.title), cheap: (a, b) => ((st.live ? a.liveLow : a.low) ?? 1e9) - ((st.live ? b.liveLow : b.low) ?? 1e9), rating: (a, b) => (b.imdb?.rating ?? 0) - (a.imdb?.rating ?? 0), deals: (a, b) => b.dealCount - a.dealCount || a.title.localeCompare(b.title) };
+    // newest: the day a title last showed up in a deal (a repeat counts as new), newest deal first
+    const added = t => t._added ??= t.hits.reduce((m, x) => x.deal.firstSeen > m ? x.deal.firstSeen : m, '');
+    const S = { recent: (a, b) => added(b).localeCompare(added(a)) || a.title.localeCompare(b.title), az: (a, b) => a.title.localeCompare(b.title), cheap: (a, b) => ((st.live ? a.liveLow : a.low) ?? 1e9) - ((st.live ? b.liveLow : b.low) ?? 1e9), rating: (a, b) => (b.imdb?.rating ?? 0) - (a.imdb?.rating ?? 0), deals: (a, b) => b.dealCount - a.dealCount || a.title.localeCompare(b.title) };
     list.sort(S[st.sort] || S.az);
     count.replaceChildren(`${list.length.toLocaleString()} title${list.length === 1 ? '' : 's'}`, ...(offN ? [' · ', h('span', { class: 'warnc' }, `${offN.toLocaleString()} only redeem at ${offSites()}, so they’re ${st.allsites ? 'shown' : 'hidden'}`), ' · ', h('button', { class: 'linkbtn', type: 'button', onclick: () => { st.allsites = !st.allsites; limit = PAGE; run(); } }, st.allsites ? 'hide them' : 'show them')] : []));
     const shown = list.slice(0, limit);
     results.replaceChildren(list.length ? h('div', { class: 'tablebox' }, h('table', null,
       h('thead', null, h('tr', null, h('th', { scope: 'col' }, 'title'), h('th', { scope: 'col' }, 'quality seen'), h('th', { scope: 'col', class: 'num' }, 'lowest ever'), h('th', { scope: 'col', class: 'num' }, 'deals'), h('th', { scope: 'col', class: 'num' }, 'IMDb'), h('th', { scope: 'col' }, 'now'), h('th', { scope: 'col' }, h('span', { class: 'sr' }, 'watch')))),
       h('tbody', { class: 'cards' }, shown.map(t => h('tr', { class: [OW.has(t.key) ? 'owned' : '', NI.has(t.key) ? 'nint' : ''].join(' ').trim() || null },
-        h('td', null, h('div', { class: 'tcell' }, t.image ? img(t.image, '', 'thumb') : null, h('div', null, h('a', { href: titleHref(t) }, t.title), yr(t.title, t.year)))),
+        h('td', null, h('div', { class: 'tcell' }, t.image ? img(t.image, '', 'thumb') : null, h('div', null, h('a', { href: titleHref(t) }, t.title), yr(t.title, t.year), st.sort === 'recent' ? h('div', { class: 'sub' }, `added ${shortDate(added(t))}${t.dealCount > 1 ? ' · seen before' : ''}`) : ''))),
         h('td', null, ['UHD', 'HD', 'SD'].filter(r => t.res.has(r)).map(resLabel).join(', ') || '—'),
         h('td', { class: 'num', 'data-l': 'lowest ever', style: 'color:var(--gold);font-weight:700' }, money(t.low)),
         h('td', { class: 'num', 'data-a': t.dealCount === 1 ? 'deal' : 'deals' }, t.dealCount),
@@ -1324,7 +1326,7 @@ function viewTitles(q) {
         h('label', null, h('input', { type: 'checkbox', checked: !!st.live, onchange: e => { st.live = e.target.checked ? '1' : ''; setQuery('titles', { ...st, max: st.max >= 20 ? '' : st.max, imdb: st.imdb || '', sort: st.sort === 'az' ? '' : st.sort }); viewTitles(new URLSearchParams(location.hash.split('?')[1] || '')); } }), 'in a live deal (use today\'s price)'))),
       selectFld('xg', 'genre', st.g, genreOpts(all, st.g), set('g')),
       selectFld('xo', 'my library', st.own, [['', 'show everything'], ['hide', 'hide what I own'], ['only', 'only what I own'], ['ni', 'only not interested']], set('own')),
-      selectFld('xs', 'sort', st.sort, [['az', 'A–Z'], ['cheap', 'lowest price'], ['rating', 'IMDb rating'], ['deals', 'most deals']], set('sort'))),
+      selectFld('xs', 'sort', st.sort, [['recent', 'newest added'], ['az', 'A–Z'], ['cheap', 'lowest price'], ['rating', 'IMDb rating'], ['deals', 'most deals']], set('sort'))),
     count, results);
   run();
   if (st.q) { const inp = document.getElementById('xq'); if (inp && !matchMedia('(max-width:700px)').matches) inp.focus(); }
