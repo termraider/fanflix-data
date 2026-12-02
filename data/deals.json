@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:03:08.411Z",
+  "updatedAt": "2026-12-02T08:08:08.465Z",
   "deals": [
     {
       "id": "/c/1mkus4rh04jez-flash-sale-hart-to-hart-movie-bundle-4-for-8",
@@ -32,7 +32,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/sphe/ca064a37-8110-4cfb-ab7b-b58efb861ec0-2x3.png",
           "priceFromBundle": true,
-          "year": 1994
+          "year": 1994,
+          "imdb": {
+            "id": "tt0109990",
+            "rating": 6.5,
+            "votes": 290,
+            "cast": [
+              "Robert Wagner",
+              "Stefanie Powers",
+              "Lionel Stander",
+              "David Rasche",
+              "James Shigeta"
+            ],
+            "genres": [
+              "Adventure",
+              "Crime",
+              "Mystery"
+            ],
+            "year": 1994,
+            "runtime": 90,
+            "directors": [
+              "Peter Roger Hunt"
+            ]
+          }
         },
         {
           "title": "Hart To Hart: Two Harts In Three-Quarter Time",
@@ -48,7 +70,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/sphe/e49c46f9-dcc1-43b8-95d2-36142392b282-2x3.png",
           "priceFromBundle": true,
-          "year": 1996
+          "year": 1996,
+          "imdb": {
+            "id": "tt0160356",
+            "rating": 6.4,
+            "votes": 306,
+            "cast": [
+              "Robert Wagner",
+              "Stefanie Powers",
+              "George Hamilton",
+              "Katja Riemann",
+              "Dwight Schultz"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Mystery"
+            ],
+            "year": 1996,
+            "runtime": 90,
+            "directors": [
+              "Tom Mankiewicz"
+            ]
+          }
         },
         {
           "title": "Hart to Hart: Harts In High Season",
@@ -56,7 +100,29 @@
           "resolution": "SD",
           "image": "https://img.fanflix.co/martwork/sphe/e9eb3951-ccb8-4725-b990-90330975adfc-2x3.png",
           "priceFromBundle": true,
-          "year": 1996
+          "year": 1996,
+          "imdb": {
+            "id": "tt0116495",
+            "rating": 6.6,
+            "votes": 268,
+            "cast": [
+              "Stefanie Powers",
+              "Robert Wagner",
+              "James Brolin",
+              "Ursula Karven",
+              "Scott McRae"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Mystery"
+            ],
+            "year": 1996,
+            "runtime": 91,
+            "directors": [
+              "Christian I. Nyby II"
+            ]
+          }
         }
       ]
     },
@@ -67,8 +133,8 @@
       "bannerFile": "images/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99--banner.png",
       "screenshot": "images/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99.png",
       "locationScreenshots": {
-        "Movies Anywhere": "images/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99--movies-anywhere.png",
-        "Fandango at Home": "images/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99--fandango-at-home.png"
+        "Fandango at Home": "images/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99--fandango-at-home.png",
+        "Movies Anywhere": "images/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99--movies-anywhere.png"
       },
       "bannerAlt": "Holiday Movie Sale - 3 or more starting at $4.99",
       "bundle": null,
@@ -81,8 +147,8 @@
       "canSplit": true,
       "checkoutPrice": "",
       "platforms": [
-        "Movies Anywhere",
-        "Fandango at Home"
+        "Fandango at Home",
+        "Movies Anywhere"
       ],
       "itemCount": 88,
       "items": [
@@ -94,7 +160,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2003
+          "year": 2003,
+          "imdb": {
+            "id": "tt0319343",
+            "rating": 7.1,
+            "votes": 351760,
+            "cast": [
+              "Will Ferrell",
+              "James Caan",
+              "Bob Newhart",
+              "Zooey Deschanel",
+              "Edward Asner"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2003,
+            "runtime": 97,
+            "directors": [
+              "Jon Favreau"
+            ]
+          }
         },
         {
           "title": "National Lampoon's Christmas Vacation",
@@ -104,7 +192,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1989
+          "year": 1989,
+          "imdb": {
+            "id": "tt0097958",
+            "rating": 7.5,
+            "votes": 251083,
+            "cast": [
+              "Chevy Chase",
+              "Beverly D'Angelo",
+              "Juliette Lewis",
+              "Johnny Galecki",
+              "John Randolph"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1989,
+            "runtime": 97,
+            "directors": [
+              "Jeremiah S. Chechik"
+            ]
+          }
         },
         {
           "title": "A Christmas Story",
@@ -114,7 +222,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1983
+          "year": 1983,
+          "imdb": {
+            "id": "tt0085334",
+            "rating": 7.9,
+            "votes": 181165,
+            "cast": [
+              "Peter Billingsley",
+              "Melinda Dillon",
+              "Darren McGavin",
+              "Scott Schwartz",
+              "Jean Shepherd"
+            ],
+            "genres": [
+              "Comedy",
+              "Family"
+            ],
+            "year": 1983,
+            "runtime": 93,
+            "directors": [
+              "Bob Clark"
+            ]
+          }
         },
         {
           "title": "The Polar Express",
@@ -124,7 +253,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0338348",
+            "rating": 6.6,
+            "votes": 276485,
+            "cast": [
+              "Tom Hanks",
+              "Chris Coppola",
+              "Michael Jeter",
+              "Leslie Zemeckis",
+              "Eddie Deezen"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Family"
+            ],
+            "year": 2004,
+            "runtime": 100,
+            "directors": [
+              "Robert Zemeckis"
+            ]
+          }
         },
         {
           "title": "How the Grinch Stole Christmas: The Ultimate Edition",
@@ -145,7 +296,28 @@
             "Movies Anywhere"
           ],
           "year": 1999,
-          "runtime": 94
+          "runtime": 94,
+          "imdb": {
+            "id": "tt0216621",
+            "rating": 7.4,
+            "votes": 12646,
+            "cast": [
+              "Patrick Stewart",
+              "Richard E. Grant",
+              "Joel Grey",
+              "Ian McNeice",
+              "Saskia Reeves"
+            ],
+            "genres": [
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 1999,
+            "runtime": 95,
+            "directors": [
+              "David Hugh Jones"
+            ]
+          }
         },
         {
           "title": "Christmas on the Square",
@@ -155,7 +327,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt10627548",
+            "rating": 5.2,
+            "votes": 3431,
+            "cast": [
+              "Dolly Parton",
+              "Jenifer Lewis",
+              "Josh Segarra",
+              "Jeanine Mason",
+              "Mary Lane Haskell"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Musical"
+            ],
+            "year": 2020,
+            "runtime": 98,
+            "directors": [
+              "Debbie Allen"
+            ]
+          }
         },
         {
           "title": "Double Trouble",
@@ -166,7 +360,28 @@
             "Movies Anywhere"
           ],
           "year": 2026,
-          "runtime": 89
+          "runtime": 89,
+          "imdb": {
+            "id": "tt35995947",
+            "rating": 4.6,
+            "votes": 156,
+            "cast": [
+              "Madeleine McGraw",
+              "Violet McGraw",
+              "Andrew Koji",
+              "Azizi Donnelly",
+              "Jack Griffo"
+            ],
+            "genres": [
+              "Action",
+              "Comedy"
+            ],
+            "year": 2026,
+            "runtime": 88,
+            "directors": [
+              "Shaun Paul Piccinino"
+            ]
+          }
         },
         {
           "title": "Urkel Saves Santa: The Movie!",
@@ -186,7 +401,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt22207152",
+            "rating": 6.1,
+            "votes": 1407,
+            "cast": [
+              "Violet McGraw",
+              "Santino Barnard",
+              "Lauren Lindsey Donzis",
+              "Leonardo Cecchi",
+              "Eddie Cibrian"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Family"
+            ],
+            "year": 2022,
+            "runtime": 87,
+            "directors": [
+              "Alex Ranarivelo"
+            ]
+          }
         },
         {
           "title": "A Hollywood Christmas",
@@ -196,7 +433,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt21950514",
+            "rating": 5.2,
+            "votes": 1819,
+            "cast": [
+              "Jessika Van",
+              "Josh Swickard",
+              "Anissa Borrego",
+              "Riley Dandy",
+              "Zak Steiner"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2022,
+            "runtime": 91,
+            "directors": [
+              "Alex Ranarivelo"
+            ]
+          }
         },
         {
           "title": "Dolly Parton's Mountain Magic Christmas",
@@ -206,7 +465,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt21933082",
+            "rating": 5.8,
+            "votes": 638,
+            "cast": [
+              "Dolly Parton",
+              "Tom Everett Scott",
+              "Angel Parker",
+              "Mary Lane Haskell",
+              "Ana Gasteyer"
+            ],
+            "genres": [
+              "Musical"
+            ],
+            "year": 2022,
+            "runtime": 85,
+            "directors": [
+              "Joe Lazarov"
+            ]
+          }
         },
         {
           "title": "Holiday Harmony",
@@ -216,7 +495,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt22814692",
+            "rating": 6.2,
+            "votes": 1697,
+            "cast": [
+              "Annelise Cepero",
+              "Jeremy Sumpter",
+              "Brooke Shields",
+              "Sophia Reid-Gantzert",
+              "Ryder Franco"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Music"
+            ],
+            "year": 2022,
+            "runtime": 110,
+            "directors": [
+              "Shaun Paul Piccinino"
+            ]
+          }
         },
         {
           "title": "A Waltons Thanksgiving",
@@ -226,7 +527,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt19896418",
+            "rating": 5.7,
+            "votes": 325,
+            "cast": [
+              "Richard Thomas",
+              "Bellamy Young",
+              "Teddy Sears",
+              "Jacinte Blankenship",
+              "Logan Shroyer"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 2022,
+            "runtime": 90,
+            "directors": [
+              "Joe Lazarov"
+            ]
+          }
         },
         {
           "title": "The Waltons: Homecoming (2021)",
@@ -236,7 +557,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt14825736",
+            "rating": 5.2,
+            "votes": 652,
+            "cast": [
+              "Logan Shroyer",
+              "Marcelle LeBlanc",
+              "Christian Finlayson",
+              "Tatum Matthews",
+              "Samuel Goergen"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 2021,
+            "runtime": 80,
+            "directors": [
+              "Lev L. Spiro"
+            ]
+          }
         },
         {
           "title": "8-Bit Christmas",
@@ -246,7 +587,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt11540284",
+            "rating": 6.7,
+            "votes": 25904,
+            "cast": [
+              "Winslow Fegley",
+              "Neil Patrick Harris",
+              "Steve Zahn",
+              "June Diane Raphael",
+              "Bellaluna Resnick"
+            ],
+            "genres": [
+              "Comedy",
+              "Family"
+            ],
+            "year": 2021,
+            "runtime": 97,
+            "directors": [
+              "Michael Dowse"
+            ]
+          }
         },
         {
           "title": "A Cinderella Story: Christmas Wish",
@@ -266,7 +628,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt6182908",
+            "rating": 6.6,
+            "votes": 46623,
+            "cast": [
+              "Channing Tatum",
+              "James Corden",
+              "Zendaya",
+              "Common",
+              "LeBron James"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2018,
+            "runtime": 96,
+            "directors": [
+              "Karey Kirkpatrick",
+              "Jason Reisig"
+            ]
+          }
         },
         {
           "title": "Dolly Parton's Christmas of Many Colors: Circle of Love",
@@ -276,7 +661,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt5713426",
+            "rating": 7.6,
+            "votes": 1192,
+            "cast": [
+              "Dolly Parton",
+              "Alyvia Alyn Lind",
+              "Gerald McRaney",
+              "Ricky Schroder",
+              "Jennifer Nettles"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "Family"
+            ],
+            "year": 2016,
+            "runtime": 85,
+            "directors": [
+              "Stephen Herek"
+            ]
+          }
         },
         {
           "title": "Pure Country: Pure Heart",
@@ -286,7 +693,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt6148766",
+            "rating": 6.2,
+            "votes": 325,
+            "cast": [
+              "Ronny Cox",
+              "Laura Bell Bundy",
+              "Willie Nelson",
+              "Amanda Detmer",
+              "Cozi Zuehlsdorff"
+            ],
+            "genres": [
+              "Drama",
+              "Music"
+            ],
+            "year": 2017,
+            "runtime": 84,
+            "directors": [
+              "Damon Santostefano"
+            ]
+          }
         },
         {
           "title": "A Christmas Story 2",
@@ -306,7 +734,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt17220704",
+            "rating": 6.7,
+            "votes": 22012,
+            "cast": [
+              "Peter Billingsley",
+              "Erinn Hayes",
+              "River Drosche",
+              "Julianna Layne",
+              "Julie Hagerty"
+            ],
+            "genres": [
+              "Comedy",
+              "Family"
+            ],
+            "year": 2022,
+            "runtime": 98,
+            "directors": [
+              "Clay Kaytis"
+            ]
+          }
         },
         {
           "title": "A Christmas Story Live!",
@@ -316,7 +765,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt6881890",
+            "rating": 4.8,
+            "votes": 1707,
+            "cast": [
+              "Maya Rudolph",
+              "Chris Diamantopoulos",
+              "Ana Gasteyer",
+              "Tyler Wladis",
+              "Ken Jeong"
+            ],
+            "genres": [
+              "Musical"
+            ],
+            "year": 2017,
+            "runtime": 133,
+            "directors": [
+              "Scott Ellis",
+              "Alex Rudzinski"
+            ]
+          }
         },
         {
           "title": "Joyful Noise",
@@ -326,7 +796,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt1710396",
+            "rating": 5.8,
+            "votes": 9476,
+            "cast": [
+              "Queen Latifah",
+              "Dolly Parton",
+              "Keke Palmer",
+              "Jeremy Jordan",
+              "Dexter Darden"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Music"
+            ],
+            "year": 2012,
+            "runtime": 118,
+            "directors": [
+              "Todd Graff"
+            ]
+          }
         },
         {
           "title": "New Year's Eve",
@@ -336,7 +828,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2011
+          "year": 2011,
+          "imdb": {
+            "id": "tt1598822",
+            "rating": 5.6,
+            "votes": 93439,
+            "cast": [
+              "Sarah Jessica Parker",
+              "Jessica Biel",
+              "Ashton Kutcher",
+              "Michelle Pfeiffer",
+              "Zac Efron"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2011,
+            "runtime": 118,
+            "directors": [
+              "Garry Marshall"
+            ]
+          }
         },
         {
           "title": "Four Christmases",
@@ -346,7 +859,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt0369436",
+            "rating": 5.8,
+            "votes": 89774,
+            "cast": [
+              "Reese Witherspoon",
+              "Vince Vaughn",
+              "Mary Steenburgen",
+              "Robert Duvall",
+              "Sissy Spacek"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2008,
+            "runtime": 88,
+            "directors": [
+              "Seth Gordon"
+            ]
+          }
         },
         {
           "title": "Fred Claus",
@@ -356,7 +891,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt0486583",
+            "rating": 5.7,
+            "votes": 51883,
+            "cast": [
+              "Vince Vaughn",
+              "Paul Giamatti",
+              "Elizabeth Banks",
+              "John Michael Higgins",
+              "Miranda Richardson"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2007,
+            "runtime": 116,
+            "directors": [
+              "David Dobkin"
+            ]
+          }
         },
         {
           "title": "A Dennis the Menace Christmas",
@@ -376,7 +933,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2006
+          "year": 2006,
+          "imdb": {
+            "id": "tt0762121",
+            "rating": 6.8,
+            "votes": 12331,
+            "cast": [
+              "Keisha Castle-Hughes",
+              "Shohreh Aghdashloo",
+              "Oscar Isaac",
+              "Hiam Abbass",
+              "Shaun Toub"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama",
+              "Family"
+            ],
+            "year": 2006,
+            "runtime": 101,
+            "directors": [
+              "Catherine Hardwicke"
+            ]
+          }
         },
         {
           "title": "Happy Feet",
@@ -386,7 +965,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2006
+          "year": 2006,
+          "imdb": {
+            "id": "tt0366548",
+            "rating": 6.4,
+            "votes": 217029,
+            "cast": [
+              "Elijah Wood",
+              "Brittany Murphy",
+              "Hugh Jackman",
+              "Robin Williams",
+              "Carlos Alazraqui"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2006,
+            "runtime": 108,
+            "directors": [
+              "George Miller",
+              "Warren Coleman"
+            ]
+          }
         },
         {
           "title": "Happy Feet Two",
@@ -396,7 +998,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2011
+          "year": 2011,
+          "imdb": {
+            "id": "tt1402488",
+            "rating": 5.8,
+            "votes": 51821,
+            "cast": [
+              "Elijah Wood",
+              "Robin Williams",
+              "P!nk",
+              "Carlos Alazraqui",
+              "Lombardo Boyar"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2011,
+            "runtime": 100,
+            "directors": [
+              "George Miller",
+              "Gary Eck"
+            ]
+          }
         },
         {
           "title": "Unaccompanied Minors",
@@ -406,7 +1031,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2006
+          "year": 2006,
+          "imdb": {
+            "id": "tt0488658",
+            "rating": 5.4,
+            "votes": 13237,
+            "cast": [
+              "Dyllan Christopher",
+              "Tyler James Williams",
+              "Gia Mantegna",
+              "Quinn Shephard",
+              "Lewis Black"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2006,
+            "runtime": 90,
+            "directors": [
+              "Paul Feig"
+            ]
+          }
         },
         {
           "title": "Just Friends",
@@ -416,7 +1063,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0433400",
+            "rating": 6.2,
+            "votes": 137421,
+            "cast": [
+              "Ryan Reynolds",
+              "Amy Smart",
+              "Anna Faris",
+              "Chris Klein",
+              "Christopher Rodriguez Marquette"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2005,
+            "runtime": 96,
+            "directors": [
+              "Roger Kumble"
+            ]
+          }
         },
         {
           "title": "Samantha: An American Girl Holiday",
@@ -426,7 +1094,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0412366",
+            "rating": 7.1,
+            "votes": 2487,
+            "cast": [
+              "AnnaSophia Robb",
+              "Jordan Bridges",
+              "Rebecca Mader",
+              "Kelsey Lewis",
+              "Kate Trotter"
+            ],
+            "genres": [
+              "Drama",
+              "Family"
+            ],
+            "year": 2004,
+            "runtime": 86,
+            "directors": [
+              "Nadia Tass"
+            ]
+          }
         },
         {
           "title": "Elf: Buddy’s Sing & Cheer Along Edition",
@@ -456,7 +1145,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2003
+          "year": 2003,
+          "imdb": {
+            "id": "tt0367623",
+            "rating": 2.7,
+            "votes": 4175,
+            "cast": [
+              "Kate Simmons",
+              "Jake Thomas",
+              "Randy Quaid",
+              "Fred Willard",
+              "Rodger Bumpass"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy"
+            ],
+            "year": 2003,
+            "runtime": 83,
+            "directors": [
+              "Nick Marck"
+            ]
+          }
         },
         {
           "title": "Friday After Next",
@@ -466,7 +1176,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2002
+          "year": 2002,
+          "imdb": {
+            "id": "tt0293815",
+            "rating": 5.8,
+            "votes": 33364,
+            "cast": [
+              "Ice Cube",
+              "Mike Epps",
+              "John Witherspoon",
+              "Don 'D.C.' Curry",
+              "Anna Maria Horsford"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2002,
+            "runtime": 85,
+            "directors": [
+              "Marcus Raboy"
+            ]
+          }
         },
         {
           "title": "Jack Frost",
@@ -476,7 +1207,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1998
+          "year": 1998,
+          "imdb": {
+            "id": "tt0141109",
+            "rating": 5.5,
+            "votes": 45311,
+            "cast": [
+              "Michael Keaton",
+              "Kelly Preston",
+              "Joseph Cross",
+              "Mark Addy",
+              "Andrew Lawrence"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Family"
+            ],
+            "year": 1998,
+            "runtime": 101,
+            "directors": [
+              "Troy Miller"
+            ]
+          }
         },
         {
           "title": "A Midwinter’s Tale",
@@ -487,7 +1240,27 @@
             "Movies Anywhere"
           ],
           "year": 1996,
-          "runtime": 98
+          "runtime": 98,
+          "imdb": {
+            "id": "tt0113403",
+            "rating": 7.2,
+            "votes": 2925,
+            "cast": [
+              "Michael Maloney",
+              "Richard Briers",
+              "Hetta Charnley",
+              "Joan Collins",
+              "Nicholas Farrell"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1995,
+            "runtime": 99,
+            "directors": [
+              "Kenneth Branagh"
+            ]
+          }
         },
         {
           "title": "To Grandmother's House We Go",
@@ -498,7 +1271,29 @@
             "Fandango at Home"
           ],
           "year": 1992,
-          "runtime": 89
+          "runtime": 89,
+          "imdb": {
+            "id": "tt0105606",
+            "rating": 5.8,
+            "votes": 3244,
+            "cast": [
+              "Ashley Olsen",
+              "Mary-Kate Olsen",
+              "Rhea Perlman",
+              "Cynthia Geary",
+              "J. Eddie Peck"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1992,
+            "runtime": 96,
+            "directors": [
+              "Jeff Franklin"
+            ]
+          }
         },
         {
           "title": "Angel Baby (1961)",
@@ -509,7 +1304,28 @@
             "Fandango at Home"
           ],
           "year": 1961,
-          "runtime": 98
+          "runtime": 98,
+          "imdb": {
+            "id": "tt0054628",
+            "rating": 6.2,
+            "votes": 586,
+            "cast": [
+              "George Hamilton",
+              "Mercedes McCambridge",
+              "Joan Blondell",
+              "Henry Jones",
+              "Burt Reynolds"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 1961,
+            "runtime": 97,
+            "directors": [
+              "Paul Wendkos",
+              "Hubert Cornfield"
+            ]
+          }
         },
         {
           "title": "Ben-Hur (1959)",
@@ -519,7 +1335,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1959
+          "year": 1959,
+          "imdb": {
+            "id": "tt0052618",
+            "rating": 8.1,
+            "votes": 274928,
+            "cast": [
+              "Charlton Heston",
+              "Jack Hawkins",
+              "Stephen Boyd",
+              "Haya Harareet",
+              "Hugh Griffith"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama"
+            ],
+            "year": 1959,
+            "runtime": 212,
+            "directors": [
+              "William Wyler"
+            ]
+          }
         },
         {
           "title": "All Mine to Give",
@@ -530,7 +1367,29 @@
             "Movies Anywhere"
           ],
           "year": 1957,
-          "runtime": 103
+          "runtime": 103,
+          "imdb": {
+            "id": "tt0050112",
+            "rating": 7.2,
+            "votes": 1792,
+            "cast": [
+              "Glynis Johns",
+              "Cameron Mitchell",
+              "Rex Thompson",
+              "Patty McCormack",
+              "Ernest Truex"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Romance"
+            ],
+            "year": 1957,
+            "runtime": 103,
+            "directors": [
+              "Allen Reisner"
+            ]
+          }
         },
         {
           "title": "Bundle of Joy",
@@ -551,7 +1410,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1954
+          "year": 1954,
+          "imdb": {
+            "id": "tt0047550",
+            "rating": 6.4,
+            "votes": 2447,
+            "cast": [
+              "Dick Powell",
+              "Debbie Reynolds",
+              "Anne Francis",
+              "Glenda Farrell",
+              "Alvy Moore"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 1954,
+            "runtime": 98,
+            "directors": [
+              "Frank Tashlin"
+            ]
+          }
         },
         {
           "title": "Holiday Affair (1949)",
@@ -561,7 +1442,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1949
+          "year": 1949,
+          "imdb": {
+            "id": "tt0041473",
+            "rating": 7.2,
+            "votes": 8203,
+            "cast": [
+              "Robert Mitchum",
+              "Janet Leigh",
+              "Wendell Corey",
+              "Gordon Gebert",
+              "Griff Barnett"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Family"
+            ],
+            "year": 1949,
+            "runtime": 87,
+            "directors": [
+              "Don Hartman"
+            ]
+          }
         },
         {
           "title": "Little Women (1949)",
@@ -571,7 +1474,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1949
+          "year": 1949,
+          "imdb": {
+            "id": "tt0041594",
+            "rating": 7.2,
+            "votes": 9105,
+            "cast": [
+              "June Allyson",
+              "Peter Lawford",
+              "Margaret O'Brien",
+              "Elizabeth Taylor",
+              "Janet Leigh"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Romance"
+            ],
+            "year": 1949,
+            "runtime": 122,
+            "directors": [
+              "Mervyn LeRoy"
+            ]
+          }
         },
         {
           "title": "3 Godfathers",
@@ -581,7 +1506,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1948
+          "year": 1948,
+          "imdb": {
+            "id": "tt0040064",
+            "rating": 7,
+            "votes": 11861,
+            "cast": [
+              "John Wayne",
+              "Pedro Armendáriz",
+              "Harry Carey Jr.",
+              "Ward Bond",
+              "Mae Marsh"
+            ],
+            "genres": [
+              "Drama",
+              "Western"
+            ],
+            "year": 1948,
+            "runtime": 106,
+            "directors": [
+              "John Ford"
+            ]
+          }
         },
         {
           "title": "The Bishop's Wife",
@@ -592,7 +1538,29 @@
             "Movies Anywhere"
           ],
           "year": 1948,
-          "runtime": 109
+          "runtime": 109,
+          "imdb": {
+            "id": "tt0039190",
+            "rating": 7.6,
+            "votes": 24238,
+            "cast": [
+              "Cary Grant",
+              "Loretta Young",
+              "David Niven",
+              "Monty Woolley",
+              "James Gleason"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 1947,
+            "runtime": 109,
+            "directors": [
+              "Henry Koster"
+            ]
+          }
         },
         {
           "title": "It Happened on 5th Avenue",
@@ -613,7 +1581,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1945
+          "year": 1945,
+          "imdb": {
+            "id": "tt0037595",
+            "rating": 7.3,
+            "votes": 14015,
+            "cast": [
+              "Barbara Stanwyck",
+              "Dennis Morgan",
+              "Sydney Greenstreet",
+              "Reginald Gardiner",
+              "S.Z. Sakall"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 1945,
+            "runtime": 101,
+            "directors": [
+              "Peter Godfrey"
+            ]
+          }
         },
         {
           "title": "Meet Me in St. Louis (1944)",
@@ -623,7 +1612,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1944
+          "year": 1944,
+          "imdb": {
+            "id": "tt0037059",
+            "rating": 7.5,
+            "votes": 31676,
+            "cast": [
+              "Judy Garland",
+              "Margaret O'Brien",
+              "Mary Astor",
+              "Lucille Bremer",
+              "Leon Ames"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Family"
+            ],
+            "year": 1944,
+            "runtime": 113,
+            "directors": [
+              "Vincente Minnelli"
+            ]
+          }
         },
         {
           "title": "Men of Boys Town (1941)",
@@ -633,7 +1644,27 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1941
+          "year": 1941,
+          "imdb": {
+            "id": "tt0033902",
+            "rating": 6.6,
+            "votes": 1349,
+            "cast": [
+              "Spencer Tracy",
+              "Mickey Rooney",
+              "Bobs Watson",
+              "Larry Nunn",
+              "Darryl Hickman"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 1941,
+            "runtime": 106,
+            "directors": [
+              "Norman Taurog"
+            ]
+          }
         },
         {
           "title": "The Shop Around The Corner",
@@ -643,7 +1674,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1940
+          "year": 1940,
+          "imdb": {
+            "id": "tt0033045",
+            "rating": 8,
+            "votes": 45325,
+            "cast": [
+              "Margaret Sullavan",
+              "James Stewart",
+              "Frank Morgan",
+              "Joseph Schildkraut",
+              "Sara Haden"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 1940,
+            "runtime": 99,
+            "directors": [
+              "Ernst Lubitsch"
+            ]
+          }
         },
         {
           "title": "It's a Wonderful World",
@@ -654,7 +1707,29 @@
             "Movies Anywhere"
           ],
           "year": 1939,
-          "runtime": 86
+          "runtime": 86,
+          "imdb": {
+            "id": "tt0031500",
+            "rating": 6.8,
+            "votes": 3789,
+            "cast": [
+              "Claudette Colbert",
+              "James Stewart",
+              "Guy Kibbee",
+              "Nat Pendleton",
+              "Frances Drake"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Mystery"
+            ],
+            "year": 1939,
+            "runtime": 86,
+            "directors": [
+              "W.S. Van Dyke"
+            ]
+          }
         },
         {
           "title": "A Christmas Carol",
@@ -664,7 +1739,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1938
+          "year": 1938,
+          "imdb": {
+            "id": "tt0029992",
+            "rating": 7.5,
+            "votes": 10191,
+            "cast": [
+              "Reginald Owen",
+              "Gene Lockhart",
+              "Kathleen Lockhart",
+              "Terry Kilburn",
+              "Barry MacKay"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 1938,
+            "runtime": 69,
+            "directors": [
+              "Edwin L. Marin"
+            ]
+          }
         },
         {
           "title": "Boys Town",
@@ -674,7 +1771,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1938
+          "year": 1938,
+          "imdb": {
+            "id": "tt0029942",
+            "rating": 7.2,
+            "votes": 7036,
+            "cast": [
+              "Spencer Tracy",
+              "Mickey Rooney",
+              "Henry Hull",
+              "Leslie Fenton",
+              "Gene Reynolds"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "Family"
+            ],
+            "year": 1938,
+            "runtime": 96,
+            "directors": [
+              "Norman Taurog"
+            ]
+          }
         },
         {
           "title": "The Life & Adventures of Santa Claus",
@@ -685,7 +1804,30 @@
             "Movies Anywhere"
           ],
           "year": 1985,
-          "runtime": 48
+          "runtime": 48,
+          "imdb": {
+            "id": "tt0089488",
+            "rating": 7.2,
+            "votes": 1734,
+            "cast": [
+              "Earl Hammond",
+              "Earle Hyman",
+              "Larry Kenney",
+              "Lynne Lipton",
+              "Bob McFadden"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Family"
+            ],
+            "year": 1985,
+            "runtime": 50,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "The Leprechaun's Christmas Gold",
@@ -707,7 +1849,30 @@
             "Movies Anywhere"
           ],
           "year": 1980,
-          "runtime": 49
+          "runtime": 49,
+          "imdb": {
+            "id": "tt0081340",
+            "rating": 6.3,
+            "votes": 958,
+            "cast": [
+              "Alan King",
+              "George S. Irving",
+              "Bob McFadden",
+              "Patricia Bright",
+              "Allen Swift"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1980,
+            "runtime": 49,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Jack Frost (1979)",
@@ -717,7 +1882,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1979
+          "year": 1979,
+          "imdb": {
+            "id": "tt0079357",
+            "rating": 6.8,
+            "votes": 5305,
+            "cast": [
+              "Buddy Hackett",
+              "Robert Morse",
+              "Paul Frees",
+              "Larry Storch",
+              "Dave Garroway"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1979,
+            "runtime": 48,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Rudolph and Frosty's Christmas In July",
@@ -727,7 +1915,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1979
+          "year": 1979,
+          "imdb": {
+            "id": "tt0079828",
+            "rating": 6.3,
+            "votes": 3074,
+            "cast": [
+              "Red Buttons",
+              "Ethel Merman",
+              "Mickey Rooney",
+              "Alan Sues",
+              "Jackie Vernon"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1979,
+            "runtime": 97,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "The Stingiest Man In Town",
@@ -738,7 +1949,30 @@
             "Movies Anywhere"
           ],
           "year": 1978,
-          "runtime": 50
+          "runtime": 50,
+          "imdb": {
+            "id": "tt0227562",
+            "rating": 6.4,
+            "votes": 724,
+            "cast": [
+              "Walter Matthau",
+              "Tom Bosley",
+              "Theodore Bikel",
+              "Robert Morse",
+              "Dennis Day"
+            ],
+            "genres": [
+              "Animation",
+              "Drama",
+              "Family"
+            ],
+            "year": 1978,
+            "runtime": 49,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Nestor, The Long Eared Christmas Donkey",
@@ -749,7 +1983,30 @@
             "Movies Anywhere"
           ],
           "year": 1977,
-          "runtime": 24
+          "runtime": 24,
+          "imdb": {
+            "id": "tt0076448",
+            "rating": 6.8,
+            "votes": 2769,
+            "cast": [
+              "Roger Miller",
+              "Brenda Vaccaro",
+              "Paul Frees",
+              "Don Messick",
+              "Linda Gary"
+            ],
+            "genres": [
+              "Animation",
+              "Drama",
+              "Family"
+            ],
+            "year": 1977,
+            "runtime": 30,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Frosty's Winter Wonderland",
@@ -759,7 +2016,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1976
+          "year": 1976,
+          "imdb": {
+            "id": "tt0134661",
+            "rating": 6.8,
+            "votes": 4089,
+            "cast": [
+              "Andy Griffith",
+              "Shelley Winters",
+              "Dennis Day",
+              "Paul Frees",
+              "Jackie Vernon"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1976,
+            "runtime": 25,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "The Little Drummer Boy: Book II",
@@ -780,7 +2060,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1975
+          "year": 1975,
+          "imdb": {
+            "id": "tt0073640",
+            "rating": 6.6,
+            "votes": 5134,
+            "cast": [
+              "Red Skelton",
+              "Frank Gorshin",
+              "Morey Amsterdam",
+              "Harold Peary",
+              "Paul Frees"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1976,
+            "runtime": 60,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "The Year Without a Santa Claus",
@@ -791,7 +2094,30 @@
             "Movies Anywhere"
           ],
           "year": 1974,
-          "runtime": 51
+          "runtime": 51,
+          "imdb": {
+            "id": "tt0072424",
+            "rating": 7.7,
+            "votes": 13756,
+            "cast": [
+              "Shirley Booth",
+              "Mickey Rooney",
+              "Dick Shawn",
+              "George S. Irving",
+              "Bob McFadden"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1974,
+            "runtime": 51,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Twas the Night Before Christmas",
@@ -801,7 +2127,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1974
+          "year": 1974,
+          "imdb": {
+            "id": "tt0208654",
+            "rating": 7.3,
+            "votes": 4393,
+            "cast": [
+              "Joel Grey",
+              "Tammy Grimes",
+              "John McGiver",
+              "George Gobel",
+              "Patricia Bright"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1974,
+            "runtime": 25,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "A Flintstone Christmas Collection",
@@ -821,7 +2170,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1994
+          "year": 1994,
+          "imdb": {
+            "id": "tt0193164",
+            "rating": 6.8,
+            "votes": 1907,
+            "cast": [
+              "Henry Corden",
+              "Jean Vander Pyl",
+              "Frank Welker",
+              "B.J. Ward",
+              "Russi Taylor"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1994,
+            "runtime": 69,
+            "directors": [
+              "Joanna Romersa"
+            ]
+          }
         },
         {
           "title": "The Smurfs Holiday Celebration",
@@ -882,7 +2253,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2006
+          "year": 2006,
+          "imdb": {
+            "id": "tt0896522",
+            "rating": 6.3,
+            "votes": 1743,
+            "manual": true,
+            "cast": [
+              "Joe Alaskey",
+              "Bob Bergen",
+              "Billy West",
+              "June Foray",
+              "Maurice LaMarche"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2006,
+            "runtime": 46,
+            "directors": [
+              "Charles Visser"
+            ]
+          }
         },
         {
           "title": "Scooby-Doo!: Winter Wonderdog",
@@ -912,7 +2306,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt0199161",
+            "rating": 7.1,
+            "votes": 1232,
+            "cast": [
+              "Daws Butler",
+              "Don Messick",
+              "Marilyn Schreffler",
+              "Hal Smith",
+              "John Stephenson"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1980,
+            "runtime": 98,
+            "directors": [
+              "Ray Patterson"
+            ]
+          }
         },
         {
           "title": "Yogi Bear's All Star Comedy Christmas Caper",
@@ -922,7 +2338,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1982
+          "year": 1982,
+          "imdb": {
+            "id": "tt1205608",
+            "rating": 6.6,
+            "votes": 362,
+            "cast": [
+              "Daws Butler",
+              "Mel Blanc",
+              "Henry Corden",
+              "Georgi Irene",
+              "Allan Melvin"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1982,
+            "runtime": 24,
+            "directors": [
+              "Steve Lumley"
+            ]
+          }
         },
         {
           "title": "The Original Christmas Specials Collection: Volume 2",
@@ -937,58 +2375,265 @@
               "title": "Frosty's Winter Wonderland",
               "resolution": "HD",
               "year": 1976,
-              "image": "https://img.fanflix.co/WB/76026b2e273ef361d6f57c1b38e6815104e3a93d66baa35cb8a9b4b374f1d516"
+              "image": "https://img.fanflix.co/WB/76026b2e273ef361d6f57c1b38e6815104e3a93d66baa35cb8a9b4b374f1d516",
+              "imdb": {
+                "id": "tt0134661",
+                "rating": 6.8,
+                "votes": 4089,
+                "cast": [
+                  "Andy Griffith",
+                  "Shelley Winters",
+                  "Dennis Day",
+                  "Paul Frees",
+                  "Jackie Vernon"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1976,
+                "runtime": 25,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Pinocchio's Christmas",
               "resolution": "HD",
               "year": 1980,
               "runtime": 49,
-              "image": "https://img.fanflix.co/martwork/062eabc63ce98b76ea6f6f084b3ea92c7c75d5c369666e142e9f25d0fc752a13"
+              "image": "https://img.fanflix.co/martwork/062eabc63ce98b76ea6f6f084b3ea92c7c75d5c369666e142e9f25d0fc752a13",
+              "imdb": {
+                "id": "tt0081340",
+                "rating": 6.3,
+                "votes": 958,
+                "cast": [
+                  "Alan King",
+                  "George S. Irving",
+                  "Bob McFadden",
+                  "Patricia Bright",
+                  "Allen Swift"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1980,
+                "runtime": 49,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "The Year Without a Santa Claus",
               "resolution": "HD",
               "year": 1974,
               "runtime": 51,
-              "image": "https://img.fanflix.co/WB/273ba936b5df5c2f20dfdf9f6d24768a46ab5a60316d9fc542cc0cdccde99427"
+              "image": "https://img.fanflix.co/WB/273ba936b5df5c2f20dfdf9f6d24768a46ab5a60316d9fc542cc0cdccde99427",
+              "imdb": {
+                "id": "tt0072424",
+                "rating": 7.7,
+                "votes": 13756,
+                "cast": [
+                  "Shirley Booth",
+                  "Mickey Rooney",
+                  "Dick Shawn",
+                  "George S. Irving",
+                  "Bob McFadden"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1974,
+                "runtime": 51,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Jack Frost (1979)",
               "resolution": "HD",
               "year": 1979,
-              "image": "https://img.fanflix.co/martwork/wb/cea0d3fd-df56-4c21-82d2-63f9fdc5a358-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/cea0d3fd-df56-4c21-82d2-63f9fdc5a358-2x3.png",
+              "imdb": {
+                "id": "tt0079357",
+                "rating": 6.8,
+                "votes": 5305,
+                "cast": [
+                  "Buddy Hackett",
+                  "Robert Morse",
+                  "Paul Frees",
+                  "Larry Storch",
+                  "Dave Garroway"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 1979,
+                "runtime": 48,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Rudolph's Shiny New Year",
               "resolution": "HD",
               "year": 1975,
-              "image": "https://img.fanflix.co/martwork/wb/7b123aa0-b0e4-4bb4-9175-826c2c0e1c44-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/7b123aa0-b0e4-4bb4-9175-826c2c0e1c44-2x3.png",
+              "imdb": {
+                "id": "tt0073640",
+                "rating": 6.6,
+                "votes": 5134,
+                "cast": [
+                  "Red Skelton",
+                  "Frank Gorshin",
+                  "Morey Amsterdam",
+                  "Harold Peary",
+                  "Paul Frees"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 1976,
+                "runtime": 60,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Rudolph and Frosty's Christmas In July",
               "resolution": "HD",
               "year": 1979,
-              "image": "https://img.fanflix.co/martwork/wb/bd366364-4111-4116-b9df-370daf4d885c-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/bd366364-4111-4116-b9df-370daf4d885c-2x3.png",
+              "imdb": {
+                "id": "tt0079828",
+                "rating": 6.3,
+                "votes": 3074,
+                "cast": [
+                  "Red Buttons",
+                  "Ethel Merman",
+                  "Mickey Rooney",
+                  "Alan Sues",
+                  "Jackie Vernon"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 1979,
+                "runtime": 97,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Twas the Night Before Christmas",
               "resolution": "HD",
               "year": 1974,
-              "image": "https://img.fanflix.co/martwork/015b9be2f6b2653d3d733db558082081c529444f608cc4af43d448c680d7f048"
+              "image": "https://img.fanflix.co/martwork/015b9be2f6b2653d3d733db558082081c529444f608cc4af43d448c680d7f048",
+              "imdb": {
+                "id": "tt0208654",
+                "rating": 7.3,
+                "votes": 4393,
+                "cast": [
+                  "Joel Grey",
+                  "Tammy Grimes",
+                  "John McGiver",
+                  "George Gobel",
+                  "Patricia Bright"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1974,
+                "runtime": 25,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "The Stingiest Man In Town",
               "resolution": "HD",
               "year": 1978,
               "runtime": 50,
-              "image": "https://img.fanflix.co/martwork/2f5e3fa0037d3e6040425853fc094d1d11e470f8f61473adfee018d1fbea2013"
+              "image": "https://img.fanflix.co/martwork/2f5e3fa0037d3e6040425853fc094d1d11e470f8f61473adfee018d1fbea2013",
+              "imdb": {
+                "id": "tt0227562",
+                "rating": 6.4,
+                "votes": 724,
+                "cast": [
+                  "Walter Matthau",
+                  "Tom Bosley",
+                  "Theodore Bikel",
+                  "Robert Morse",
+                  "Dennis Day"
+                ],
+                "genres": [
+                  "Animation",
+                  "Drama",
+                  "Family"
+                ],
+                "year": 1978,
+                "runtime": 49,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "The First Christmas: The Story of the First Christmas Snow",
               "resolution": "HD",
               "year": 1975,
-              "image": "https://img.fanflix.co/martwork/0478827af62b152fa002c943b971db17a7f8e93af1131a69ffa4614a139b45f7"
+              "image": "https://img.fanflix.co/martwork/0478827af62b152fa002c943b971db17a7f8e93af1131a69ffa4614a139b45f7",
+              "imdb": {
+                "id": "tt0073751",
+                "rating": 6.7,
+                "votes": 767,
+                "cast": [
+                  "Angela Lansbury",
+                  "Cyril Ritchard",
+                  "David Kelley",
+                  "Dina Lynn",
+                  "Greg Thomas"
+                ],
+                "genres": [
+                  "Animation",
+                  "Family",
+                  "Fantasy"
+                ],
+                "year": 1975,
+                "runtime": 22,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "The Little Drummer Boy: Book II",
@@ -1002,7 +2647,30 @@
               "resolution": "HD",
               "year": 1977,
               "runtime": 24,
-              "image": "https://img.fanflix.co/martwork/8d221e3cf57ab89403843852ec601308e609f0a0318b3643534f98fca889eecc"
+              "image": "https://img.fanflix.co/martwork/8d221e3cf57ab89403843852ec601308e609f0a0318b3643534f98fca889eecc",
+              "imdb": {
+                "id": "tt0076448",
+                "rating": 6.8,
+                "votes": 2769,
+                "cast": [
+                  "Roger Miller",
+                  "Brenda Vaccaro",
+                  "Paul Frees",
+                  "Don Messick",
+                  "Linda Gary"
+                ],
+                "genres": [
+                  "Animation",
+                  "Drama",
+                  "Family"
+                ],
+                "year": 1977,
+                "runtime": 30,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "The Leprechaun's Christmas Gold",
@@ -1016,7 +2684,30 @@
               "resolution": "HD",
               "year": 1985,
               "runtime": 48,
-              "image": "https://img.fanflix.co/martwork/05473b00aae1a24056a53453055baedd2701082efb33fe211ff2509385a96324"
+              "image": "https://img.fanflix.co/martwork/05473b00aae1a24056a53453055baedd2701082efb33fe211ff2509385a96324",
+              "imdb": {
+                "id": "tt0089488",
+                "rating": 7.2,
+                "votes": 1734,
+                "cast": [
+                  "Earl Hammond",
+                  "Earle Hyman",
+                  "Larry Kenney",
+                  "Lynne Lipton",
+                  "Bob McFadden"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Family"
+                ],
+                "year": 1985,
+                "runtime": 50,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             }
           ]
         },
@@ -1033,7 +2724,30 @@
               "title": "Looney Tunes: Bah Humduck!",
               "resolution": "HD",
               "year": 2006,
-              "image": "https://img.fanflix.co/martwork/wb/9f73d5e1-1bb2-43f8-9b7a-1dad2093ca61-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/9f73d5e1-1bb2-43f8-9b7a-1dad2093ca61-2x3.png",
+              "imdb": {
+                "id": "tt0896522",
+                "rating": 6.3,
+                "votes": 1743,
+                "manual": true,
+                "cast": [
+                  "Joe Alaskey",
+                  "Bob Bergen",
+                  "Billy West",
+                  "June Foray",
+                  "Maurice LaMarche"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 2006,
+                "runtime": 46,
+                "directors": [
+                  "Charles Visser"
+                ]
+              }
             },
             {
               "title": "Yogi Bear's All Star Comedy Christmas",
@@ -1068,13 +2782,57 @@
               "title": "Yogi's First Christmas",
               "resolution": "SD",
               "year": 2017,
-              "image": "https://img.fanflix.co/martwork/wb/1a9ca854-de35-49ab-bc9e-25d42e55ff49-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/1a9ca854-de35-49ab-bc9e-25d42e55ff49-2x3.png",
+              "imdb": {
+                "id": "tt0199161",
+                "rating": 7.1,
+                "votes": 1232,
+                "cast": [
+                  "Daws Butler",
+                  "Don Messick",
+                  "Marilyn Schreffler",
+                  "Hal Smith",
+                  "John Stephenson"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1980,
+                "runtime": 98,
+                "directors": [
+                  "Ray Patterson"
+                ]
+              }
             },
             {
               "title": "A Flintstones Christmas Carol",
               "resolution": "SD",
               "year": 1994,
-              "image": "https://img.fanflix.co/martwork/wb/94f8db11-29f6-4876-a03d-cc64493fb332-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/94f8db11-29f6-4876-a03d-cc64493fb332-2x3.png",
+              "imdb": {
+                "id": "tt0193164",
+                "rating": 6.8,
+                "votes": 1907,
+                "cast": [
+                  "Henry Corden",
+                  "Jean Vander Pyl",
+                  "Frank Welker",
+                  "B.J. Ward",
+                  "Russi Taylor"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1994,
+                "runtime": 69,
+                "directors": [
+                  "Joanna Romersa"
+                ]
+              }
             }
           ]
         },
@@ -1091,13 +2849,59 @@
               "title": "Rudolph's Shiny New Year",
               "resolution": "HD",
               "year": 1975,
-              "image": "https://img.fanflix.co/martwork/wb/7b123aa0-b0e4-4bb4-9175-826c2c0e1c44-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/7b123aa0-b0e4-4bb4-9175-826c2c0e1c44-2x3.png",
+              "imdb": {
+                "id": "tt0073640",
+                "rating": 6.6,
+                "votes": 5134,
+                "cast": [
+                  "Red Skelton",
+                  "Frank Gorshin",
+                  "Morey Amsterdam",
+                  "Harold Peary",
+                  "Paul Frees"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 1976,
+                "runtime": 60,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Frosty's Winter Wonderland",
               "resolution": "HD",
               "year": 1976,
-              "image": "https://img.fanflix.co/WB/76026b2e273ef361d6f57c1b38e6815104e3a93d66baa35cb8a9b4b374f1d516"
+              "image": "https://img.fanflix.co/WB/76026b2e273ef361d6f57c1b38e6815104e3a93d66baa35cb8a9b4b374f1d516",
+              "imdb": {
+                "id": "tt0134661",
+                "rating": 6.8,
+                "votes": 4089,
+                "cast": [
+                  "Andy Griffith",
+                  "Shelley Winters",
+                  "Dennis Day",
+                  "Paul Frees",
+                  "Jackie Vernon"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1976,
+                "runtime": 25,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Elf: Buddy's Musical Christmas",
@@ -1120,25 +2924,110 @@
               "title": "The Polar Express",
               "resolution": "UHD",
               "year": 2004,
-              "image": "https://img.fanflix.co/WB/8fab6c6c4b758b1cee304831fbcf7bc3414ce9cd3f52d42a02643f591e8f2933"
+              "image": "https://img.fanflix.co/WB/8fab6c6c4b758b1cee304831fbcf7bc3414ce9cd3f52d42a02643f591e8f2933",
+              "imdb": {
+                "id": "tt0338348",
+                "rating": 6.6,
+                "votes": 276485,
+                "cast": [
+                  "Tom Hanks",
+                  "Chris Coppola",
+                  "Michael Jeter",
+                  "Leslie Zemeckis",
+                  "Eddie Deezen"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Family"
+                ],
+                "year": 2004,
+                "runtime": 100,
+                "directors": [
+                  "Robert Zemeckis"
+                ]
+              }
             },
             {
               "title": "National Lampoon's Christmas Vacation",
               "resolution": "UHD",
               "year": 1989,
-              "image": "https://img.fanflix.co/WB/a96a6fe69eb5f61e821fb51a0f9f04f20dafe54a63bf9c7d76c06e72859397bb"
+              "image": "https://img.fanflix.co/WB/a96a6fe69eb5f61e821fb51a0f9f04f20dafe54a63bf9c7d76c06e72859397bb",
+              "imdb": {
+                "id": "tt0097958",
+                "rating": 7.5,
+                "votes": 251083,
+                "cast": [
+                  "Chevy Chase",
+                  "Beverly D'Angelo",
+                  "Juliette Lewis",
+                  "Johnny Galecki",
+                  "John Randolph"
+                ],
+                "genres": [
+                  "Comedy"
+                ],
+                "year": 1989,
+                "runtime": 97,
+                "directors": [
+                  "Jeremiah S. Chechik"
+                ]
+              }
             },
             {
               "title": "Elf",
               "resolution": "UHD",
               "year": 2003,
-              "image": "https://img.fanflix.co/WB/486efb3b237742918499e0c6ea202ab15990e47501370f615622abbd124b3e00"
+              "image": "https://img.fanflix.co/WB/486efb3b237742918499e0c6ea202ab15990e47501370f615622abbd124b3e00",
+              "imdb": {
+                "id": "tt0319343",
+                "rating": 7.1,
+                "votes": 351760,
+                "cast": [
+                  "Will Ferrell",
+                  "James Caan",
+                  "Bob Newhart",
+                  "Zooey Deschanel",
+                  "Edward Asner"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 2003,
+                "runtime": 97,
+                "directors": [
+                  "Jon Favreau"
+                ]
+              }
             },
             {
               "title": "A Christmas Story",
               "resolution": "UHD",
               "year": 1983,
-              "image": "https://img.fanflix.co/WB/5a56020855822fc9fd3b99ca5192417c4420e0043e55e05b639901d843e25ea6"
+              "image": "https://img.fanflix.co/WB/5a56020855822fc9fd3b99ca5192417c4420e0043e55e05b639901d843e25ea6",
+              "imdb": {
+                "id": "tt0085334",
+                "rating": 7.9,
+                "votes": 181165,
+                "cast": [
+                  "Peter Billingsley",
+                  "Melinda Dillon",
+                  "Darren McGavin",
+                  "Scott Schwartz",
+                  "Jean Shepherd"
+                ],
+                "genres": [
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1983,
+                "runtime": 93,
+                "directors": [
+                  "Bob Clark"
+                ]
+              }
             }
           ]
         },
@@ -1155,19 +3044,83 @@
               "title": "Harold & Kumar Go to White Castle",
               "resolution": "HD",
               "year": 2004,
-              "image": "https://img.fanflix.co/martwork/wb/29d97782-1254-4932-b8f5-18588a8c3f8b-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/29d97782-1254-4932-b8f5-18588a8c3f8b-2x3.png",
+              "imdb": {
+                "id": "tt0366551",
+                "rating": 7,
+                "votes": 217434,
+                "cast": [
+                  "John Cho",
+                  "Kal Penn",
+                  "Ethan Embry",
+                  "Rob Tinkler",
+                  "Fred Willard"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Comedy"
+                ],
+                "year": 2004,
+                "runtime": 88,
+                "directors": [
+                  "Danny Leiner"
+                ]
+              }
             },
             {
               "title": "Harold and Kumar Escape from Guantanamo Bay",
               "resolution": "HD",
               "year": 2008,
-              "image": "https://img.fanflix.co/martwork/wb/c1fe168c-a699-4492-851a-9c8c57716327-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/c1fe168c-a699-4492-851a-9c8c57716327-2x3.png",
+              "imdb": {
+                "id": "tt0481536",
+                "rating": 6.5,
+                "votes": 147217,
+                "cast": [
+                  "John Cho",
+                  "Kal Penn",
+                  "Neil Patrick Harris",
+                  "Rob Corddry",
+                  "Jack Conley"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Comedy"
+                ],
+                "year": 2008,
+                "runtime": 102,
+                "directors": [
+                  "Jon Hurwitz",
+                  "Hayden Schlossberg"
+                ]
+              }
             },
             {
               "title": "A Very Harold & Kumar Christmas",
               "resolution": "HD",
               "year": 2011,
-              "image": "https://img.fanflix.co/martwork/wb/ff711745-e182-4101-a3a1-368d6bf80cd9-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/ff711745-e182-4101-a3a1-368d6bf80cd9-2x3.png",
+              "imdb": {
+                "id": "tt1268799",
+                "rating": 6.2,
+                "votes": 75992,
+                "cast": [
+                  "Kal Penn",
+                  "John Cho",
+                  "Neil Patrick Harris",
+                  "Patton Oswalt",
+                  "Isabella Gielniak"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Comedy"
+                ],
+                "year": 2011,
+                "runtime": 90,
+                "directors": [
+                  "Todd Strauss-Schulson"
+                ]
+              }
             }
           ]
         }
