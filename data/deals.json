@@ -1,128 +1,175 @@
 {
-  "updatedAt": "2026-12-02T08:08:08.465Z",
+  "updatedAt": "2026-12-03T08:03:11.851Z",
   "deals": [
     {
-      "id": "/c/1mkus4rh04jez-flash-sale-hart-to-hart-movie-bundle-4-for-8",
-      "url": "https://fanflix.co/c/1mkus4rh04jez-flash-sale-hart-to-hart-movie-bundle-4-for-8",
-      "banner": "https://img.fanflix.co/T12Y/529d7b4d0d43932ffbe0b1e1befe42a1b32b25de6b4c054b4b6653e1b20e62ab",
-      "bannerFile": "images/1mkus4rh04jez-flash-sale-hart-to-hart-movie-bundle-4-for-8--banner.png",
-      "screenshot": "images/1mkus4rh04jez-flash-sale-hart-to-hart-movie-bundle-4-for-8.png",
+      "id": "/c/1mkut985eg3o1-december-tv-special-2-for-40",
+      "url": "https://fanflix.co/c/1mkut985eg3o1-december-tv-special-2-for-40",
+      "banner": "https://img.fanflix.co/T12Y/43ae517f11e502546ade4897a54ff0a3756a133c78f1a8491b489d0fcb14c541",
+      "bannerFile": "images/1mkut985eg3o1-december-tv-special-2-for-40--banner.png",
+      "screenshot": "images/1mkut985eg3o1-december-tv-special-2-for-40.png",
       "locationScreenshots": {},
-      "bannerAlt": "Hart to Hart Movie Bundle - 4 for $8 - 1 Day Flash Sale",
+      "bannerAlt": "December TV Special - 2 for $40",
       "bundle": {
-        "count": 4,
-        "price": 8,
-        "perItem": 2
+        "count": 2,
+        "price": 40,
+        "perItem": 20
       },
       "resolutions": {
-        "HD": 2,
-        "SD": 2
+        "SD": 6,
+        "HD": 12
       },
-      "title": "Flash Sale - Hart to Hart Movie Bundle - 4 for $8",
+      "title": "December TV Special - 2 for $40",
       "canSplit": true,
       "checkoutPrice": "",
       "platforms": [
-        "Movies Anywhere"
+        "Fandango at Home"
       ],
-      "itemCount": 4,
+      "itemCount": 18,
       "items": [
         {
-          "title": "Hart to Hart: Old Friends Never Die",
-          "price": "$2.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/sphe/ca064a37-8110-4cfb-ab7b-b58efb861ec0-2x3.png",
+          "title": "The Shield: The Complete Series",
+          "price": "$20.00",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/SPHE/7e472f92dca1e7709c0777d4734de9ddf03e7dd2c3b3d19015705dd5992fc357",
           "priceFromBundle": true,
-          "year": 1994,
-          "imdb": {
-            "id": "tt0109990",
-            "rating": 6.5,
-            "votes": 290,
-            "cast": [
-              "Robert Wagner",
-              "Stefanie Powers",
-              "Lionel Stander",
-              "David Rasche",
-              "James Shigeta"
-            ],
-            "genres": [
-              "Adventure",
-              "Crime",
-              "Mystery"
-            ],
-            "year": 1994,
-            "runtime": 90,
-            "directors": [
-              "Peter Roger Hunt"
-            ]
-          }
+          "year": 2018
         },
         {
-          "title": "Hart To Hart: Two Harts In Three-Quarter Time",
-          "price": "$2.00",
+          "title": "Rescue Me: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/e0a39a3539cfb158f6aeca87875af758b9f49f82cb685990a3a143819574327a",
+          "priceFromBundle": true,
+          "year": 2004
+        },
+        {
+          "title": "Bloodline: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/f802059431c03417c4fd9f3b08d02ca98ab42d8aefe2eae81f1fa146bfd5270d",
+          "priceFromBundle": true,
+          "year": 2015
+        },
+        {
+          "title": "The Client List: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/ef9473da7e97d5e2ce3e4faf2cfe1e314493feb66f5751eefc5d650530dcc87b",
+          "priceFromBundle": true,
+          "year": 2012
+        },
+        {
+          "title": "The Big C: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/2fd4cb368e34550abfa2d55ad769daf807651aaca92f99d16c20f9c31dea12a8",
+          "priceFromBundle": true,
+          "year": 2010
+        },
+        {
+          "title": "Black Monday: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/79f642704782af8d3b5c7041ce49e6ff16daceb7d3f8517a299224af56d68426",
+          "priceFromBundle": true,
+          "year": 2019
+        },
+        {
+          "title": "Masters of Sex: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/81586bc5f7bbe6da6b30e437b667070585b6c08ba9052aa6d674a83fff149a7e",
+          "priceFromBundle": true,
+          "year": 2013,
+          "runtime": 2815
+        },
+        {
+          "title": "Fantasy Island (2021): The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/63e74e7743f943c1b65c5367307e58720a42b1b44943aea4c1603a6303265c87",
+          "priceFromBundle": true,
+          "year": 2021
+        },
+        {
+          "title": "S.W.A.T. (2017): The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/ffdc9f253eb3f30e4c7d90b6d39d9c7f214c8a4ae001fa42c301f3ae3d609fb9",
+          "priceFromBundle": true,
+          "year": 2017
+        },
+        {
+          "title": "The Good Doctor: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/784a6caa391aa06fdfa7430726513af07e0515acdf0ca56c0b1b51d75b3d6c32",
+          "priceFromBundle": true,
+          "year": 2017
+        },
+        {
+          "title": "Franklin & Bash: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/0610b22c925426a23b0a708248263a93707da860c40776b732819b98bc20039f",
+          "priceFromBundle": true,
+          "year": 2011
+        },
+        {
+          "title": "Rules of Engagement (2007): The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/73393d9264fe2f4393c53410bfd72c25a8a6fa9b6d7767b622b313abe9de1e1f",
+          "priceFromBundle": true,
+          "year": 2007
+        },
+        {
+          "title": "Charlie's Angels (1976): The Complete Series",
+          "price": "$20.00",
           "resolution": "SD",
-          "image": "https://img.fanflix.co/martwork/sphe/b7aa94a7-740a-4dba-a336-8bae22687353-2x3.png",
+          "image": "https://img.fanflix.co/SPHE/918d1f9c07ac4fdeb5f3525ac1142b851a8c11329c45179ad6a6ba578f04368a",
+          "priceFromBundle": true,
+          "year": 1976
+        },
+        {
+          "title": "The Larry Sanders Show: The Complete Series",
+          "price": "$20.00",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/SPHE/3ddb67b379582a8be59733897ff32be3e0249c50dc6e280eabbefad7efa6264b",
+          "priceFromBundle": true,
+          "year": 1992
+        },
+        {
+          "title": "NewsRadio: The Complete Series (Bundle)",
+          "price": "$20.00",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/SPHE/e7108afffd39107a3ee65da6d7c7356b6463890da4cc86b1ad4dfafdce33cebe",
           "priceFromBundle": true,
           "year": 1995
         },
         {
-          "title": "Hart to Hart: Till Death Do Us Hart",
-          "price": "$2.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/sphe/e49c46f9-dcc1-43b8-95d2-36142392b282-2x3.png",
+          "title": "Dilbert: The Complete Series",
+          "price": "$20.00",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/SPHE/094a8061bab94cce33013bb7983b937257e8c54530747612c34576b39772be5c",
           "priceFromBundle": true,
-          "year": 1996,
-          "imdb": {
-            "id": "tt0160356",
-            "rating": 6.4,
-            "votes": 306,
-            "cast": [
-              "Robert Wagner",
-              "Stefanie Powers",
-              "George Hamilton",
-              "Katja Riemann",
-              "Dwight Schultz"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 1996,
-            "runtime": 90,
-            "directors": [
-              "Tom Mankiewicz"
-            ]
-          }
+          "year": 1999
         },
         {
-          "title": "Hart to Hart: Harts In High Season",
-          "price": "$2.00",
-          "resolution": "SD",
-          "image": "https://img.fanflix.co/martwork/sphe/e9eb3951-ccb8-4725-b990-90330975adfc-2x3.png",
+          "title": "The Spectacular Spider-Man: The Complete Series",
+          "price": "$20.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/f7c5568efd3069c730ee2549a8cd5456bded6553e5d016660c91b0e702a0455e",
           "priceFromBundle": true,
-          "year": 1996,
-          "imdb": {
-            "id": "tt0116495",
-            "rating": 6.6,
-            "votes": 268,
-            "cast": [
-              "Stefanie Powers",
-              "Robert Wagner",
-              "James Brolin",
-              "Ursula Karven",
-              "Scott McRae"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 1996,
-            "runtime": 91,
-            "directors": [
-              "Christian I. Nyby II"
-            ]
-          }
+          "year": 2008
+        },
+        {
+          "title": "The Real Ghostbusters: Volumes 1-10",
+          "price": "$20.00",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/SPHE/308370af0db8f6c9fe0c16c3b4d48de04d29706e5c81a1d933edbd50eac6ee32",
+          "priceFromBundle": true,
+          "year": 1986
         }
       ]
     },
