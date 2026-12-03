@@ -1,0 +1,31 @@
+{
+  "_about": "Which studio is behind a FanFlix deal. 'deals' = deal id -> studio (how we know). 'rules' = name matches for new deals. Anything else counts as FanFlix's own deal.",
+  "deals": {
+    "/c/1meyrja7dhpp5-reel-funny-business-2-or-more-for-4-99-each": { "studio": "Universal", "how": "banner: Digital Movie Deals presented by Universal" },
+    "/c/1mh3v8zq7m0qd-hits-harvest-2-or-more-starting-at-4-99": { "studio": "Universal", "how": "banner: Digital Movie Deals presented by Universal" },
+    "/c/1mienmx4ynpjy-4k-fill-up-3-for-9-99": { "studio": "Universal", "how": "banner: Digital Movie Deals presented by Universal" },
+    "/c/1mibta1gumnyg-theater-of-war-2-or-more-starting-at-4-99": { "studio": "Universal", "how": "banner: Digital Movie Deals presented by Universal" },
+    "/c/1mj0oudui2ge9-funny-fockers-2-or-more-starting-at-4-99": { "studio": "Universal", "how": "banner: Digital Movie Deals presented by Universal" },
+    "/c/1mkgnofzzhehq-movies-a-plenty-2-or-more-starting-at-4-99": { "studio": "Universal", "how": "banner: Digital Movie Deals presented by Universal" },
+    "/c/1mkn2toqs7ygn-family-time-2-or-more-starting-at-4-99": { "studio": "Universal", "how": "banner: Digital Movie Deals presented by Universal" },
+    "/c/1mhwvw0ns1cup-bundle-blowout-10-for-15-family": { "studio": "Warner Bros.", "how": "banner: WB logo" },
+    "/c/1mhx1fqmfes8l-bundle-blowout-10-for-15-comedy": { "studio": "Warner Bros.", "how": "banner: WB logo" },
+    "/c/1mhx1r47ltuag-bundle-blowout-10-for-15-action": { "studio": "Warner Bros.", "how": "banner: WB logo" },
+    "/c/1mhx8nost2nys-bundle-blowout-10-for-15-drama": { "studio": "Warner Bros.", "how": "banner: WB logo" },
+    "/c/1mhx8wi2nyqua-bundle-blowout-10-for-15-thriller": { "studio": "Warner Bros.", "how": "banner: WB logo" },
+    "/c/1mhx9cij17949-bundle-blowout-5-for-5": { "studio": "Warner Bros.", "how": "banner: WB logo" },
+    "/c/1mf2wowhwhor8-scoobtober-2026-5-for-15": { "studio": "Warner Bros.", "how": "all Warner titles (Scooby-Doo)" },
+    "/c/1lr5j6x5hknvh-space-jam-30th-looney-tunes-5-for-15": { "studio": "Warner Bros.", "how": "all Warner titles (Space Jam, Looney Tunes)" },
+    "/c/1mknd8duf4hc9-fanflix-space-jam-30th-looney-tunes-5-for-15": { "studio": "Warner Bros.", "how": "all Warner titles (Space Jam, Looney Tunes)" },
+    "/c/1mj4zqezd36wu-paramount-movie-deals-november-3-for-12": { "studio": "Paramount", "how": "deal name and banner" }
+  },
+  "rules": [
+    { "match": "paramount", "studio": "Paramount" },
+    { "match": "universal", "studio": "Universal" },
+    { "match": "bundle blowout", "studio": "Warner Bros." },
+    { "match": "looney tunes|scooby|space jam", "studio": "Warner Bros." },
+    { "match": "lionsgate", "studio": "Lionsgate" },
+    { "match": "sony pictures|columbia", "studio": "Sony" },
+    { "match": "disney|pixar|marvel", "studio": "Disney" }
+  ]
+}

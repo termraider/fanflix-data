@@ -58,6 +58,11 @@ nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding:14px 0}
 .cchip{flex:none;font-size:13px;font-weight:700;color:var(--bg,#000);background:var(--gold);border-radius:6px;padding:7px 10px;text-decoration:none;white-space:nowrap;letter-spacing:.03em}
 .cchip:hover{filter:brightness(1.08)}
 .tagi{vertical-align:-.15em;flex:none}
+.b-studio{background:#1d2a44;color:#a9c7ff;border:1px solid #2f4673}
+table.mini{width:100%;min-width:0;font-size:14px}
+table.mini th,table.mini td{padding:9px 6px}
+table.mini th:first-child,table.mini td:first-child{padding-left:0}
+table.mini th:last-child,table.mini td:last-child{padding-right:0}
 .bdgrid{display:grid;gap:2px}
 .bdgrid>div{display:grid;grid-template-columns:minmax(90px,130px) repeat(7,minmax(0,1fr));gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:15px;font-variant-numeric:tabular-nums}
 .bdgrid>div>span:not(:first-child){text-align:center}
@@ -474,6 +479,7 @@ tr.gone{opacity:.25;transition:opacity .25s}
   .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
   .bslots{grid-template-columns:1fr}
   .ccard{grid-template-columns:1fr}
+  table.mini{display:table;font-size:12px}table.mini thead{display:table-header-group}table.mini tbody{display:table-row-group}table.mini tr{display:table-row;border:0;padding:0;margin:0;background:none}table.mini th,table.mini td{display:table-cell;padding:8px 4px}
   .bdgrid>div{grid-template-columns:64px repeat(7,minmax(0,1fr));gap:3px;font-size:11px}
   .bdgrid .bdh{font-size:10px;letter-spacing:0}
   .bdgrid .cfull{display:none}.bdgrid .cround{display:inline}
@@ -810,9 +816,10 @@ function prepare(archive, endsData, postedHidden) {
 async function load() {
   if (window.__ARCHIVE__) return prepare(window.__ARCHIVE__, window.__ENDS__);
   const get = p => fetch(BASE + p, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
-  const [archive, endsData, postedHidden, couponHist, couponNow] = await Promise.all([get('data/archive.json'), get('data/deal-ends.json'), get('data/posted-hidden.json'), get('data/coupon-history.json'), get('data/coupons.json')]);
+  const [archive, endsData, postedHidden, couponHist, couponNow, studioData, exclData] = await Promise.all([get('data/archive.json'), get('data/deal-ends.json'), get('data/posted-hidden.json'), get('data/coupon-history.json'), get('data/coupons.json'), get('data/deal-studios.json'), get('data/coupon-exclusions.json')]);
   if (!archive) throw new Error('no data');
   try { setCoupons(couponHist?.coupons?.length ? couponHist : couponNow, couponNow); } catch {}
+  STUDIOS = studioData && typeof studioData === 'object' ? studioData : {}; EXCL = exclData?.exclusions && typeof exclData.exclusions === 'object' ? exclData.exclusions : {};
   prepare(archive, endsData, postedHidden);
 }
 
@@ -934,9 +941,19 @@ function copyBtn(code, cls = 'btn primary') {
     b.textContent = `✓ copied ${code}`; setTimeout(() => { b.textContent = `copy code ${code}`; }, 1800); } }, `copy code ${code}`);
   return b;
 }
+// studios: data/deal-studios.json (tags read off the banners + name rules); everything else is FanFlix's own deal
+let STUDIOS = {}, EXCL = {};
+function studioOf(d) {
+  const tag = STUDIOS.deals?.[d.id]?.studio; if (tag) return tag;
+  for (const r of STUDIOS.rules || []) { try { if (new RegExp(r.match, 'i').test(d.title)) return r.studio; } catch {} }
+  return 'FanFlix';
+}
+// the live coupon for a deal, unless people reported it doesn't work there (data/coupon-exclusions.json)
+const couponExcluded = (c, d) => !!(c && d && EXCL[c.code]?.[d.id] != null);
+const couponFor = d => { const c = liveCoupon(); return c && !couponExcluded(c, d) ? c : null; };
 // "$2.70 w/ coupon" under a price; hover (or tap on a phone) shows the code
-function couponPrice(p) {
-  const c = liveCoupon(); if (!c || p == null) return null;
+function couponPrice(p, d) {
+  const c = d ? couponFor(d) : liveCoupon(); if (!c || p == null) return null;
   const tip = `with coupon code ${c.code} (${c.pct}% off), if the deal is eligible`, txt = `${money(withCoupon(p, c))} w/ coupon`;
   // desktop: hovering swaps the text to the code; phones: tap to swap
   const el = h('button', { type: 'button', class: 'sub cprice', title: tip, 'aria-label': `${money(withCoupon(p, c))} ${tip}`, onclick: e => { e.stopPropagation(); el.classList.toggle('on'); } },
@@ -951,11 +968,18 @@ const tagIcon = () => { const t = document.createElement('template'); t.innerHTM
 const SPLIT_SHARES = {
   '/c/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20': { 'The World of John Wick 5-Film Collection': 15, 'The Continental: Season 1': 5 },
 };
-function couponLine(per, label = 'per title') {
-  const c = liveCoupon(); if (!c || per == null) return null;
+function couponLine(per, label = 'per title', d) {
+  const live = liveCoupon();
+  if (live && d && couponExcluded(live, d)) { const note = EXCL[live.code][d.id]; return h('p', { class: 'cline warnc' }, tagIcon(), ' ', h('a', { href: '#/coupons' }, h('b', null, live.code)), ` reportedly doesn’t work on this deal${note ? ` (${note})` : ''}.`); }
+  const c = live; if (!c || per == null) return null;
   return h('p', { class: 'cline' }, tagIcon(), ' With ', h('a', { href: '#/coupons' }, h('b', null, c.code)), ` (${c.pct}% off): `, h('b', { class: 'gold' }, money(withCoupon(per, c))), ` ${label}, if the deal is eligible. `, h('span', { class: 'sub' }, 'Coupons are one-time use, so save it for your biggest order.'));
 }
 
+// "Reported not working on: …" for a coupon
+function exclNote(c) {
+  const ids = Object.keys(EXCL[c.code] || {}); if (!ids.length) return '';
+  return h('p', { class: 'sub warnc', style: 'margin:0 0 6px' }, 'Reported not working on: ', ...ids.flatMap((id, i) => { const d = deals.find(x => x.id === id); return [i ? ', ' : '', d ? h('a', { href: dealHref(d) }, splitName(d)[0]) : id.replace(/^\/c\/[a-z0-9]+-/, '')]; }), '.');
+}
 function viewCoupons() {
   document.title = 'Coupons · SplitsBot';
   const live = COUPONS.filter(couponLive), past = COUPONS.filter(c => !couponLive(c));
@@ -965,6 +989,7 @@ function viewCoupons() {
       h('h2', { class: 'ccode' }, c.code), h('p', { class: 'big', style: 'margin:0 0 6px' }, `${c.pct}% off your FanFlix order`),
       c.headline ? h('p', { class: 'sub', style: 'margin:0 0 6px' }, c.headline) : '',
       h('p', { class: 'sub', style: 'margin:0 0 6px' }, `Ends ${endText(c)}.`), c.note ? h('p', { class: 'sub warn', style: 'margin:0 0 6px' }, c.note) : '',
+      exclNote(c),
       h('p', { class: 'sub', style: 'margin:0 0 14px' }, 'Coupons are one-time use, so save it for your biggest order. Deal pages show the price with the code.'),
       h('div', { class: 'btns', style: 'max-width:none' }, copyBtn(c.code), h('a', { class: 'btn', href: 'https://fanflix.co/' }, 'open FanFlix'))));
   app.replaceChildren(
@@ -978,7 +1003,7 @@ function viewCoupons() {
         h('td', null, h('b', { class: 'ccode-sm' }, c.code), c.headline ? h('div', { class: 'sub' }, c.headline) : ''),
         h('td', { class: 'num', 'data-l': 'off' }, `${c.pct}%`),
         h('td', { 'data-l': 'ran' }, `${c.start ? shortDate(c.start) : '?'} → ${c.noEnd ? 'end date not known' : shortDate(c.end.slice(0, 10))}`),
-        h('td', { 'data-l': 'note' }, c.note || h('span', { class: 'sub' }, '—')),
+        h('td', { 'data-l': 'note' }, c.note || (Object.keys(EXCL[c.code] || {}).length ? '' : h('span', { class: 'sub' }, '—')), exclNote(c)),
         h('td', null, h('span', { class: 'badge b-ended' }, 'ended'))))))) : h('p', { class: 'empty' }, 'None yet.'));
 }
 
@@ -1124,7 +1149,7 @@ function tile(d, hits) {
     d.live ? '' : h('span', { class: 'tbadge' }, 'ended · ' + shortDate(d.lastSeen)),
     img(BASE + d.bannerFile, '', 'timg'),
     h('div', { class: 'tb' },
-      h('div', { class: 'tk' + (isFlash(d) && d.live ? ' flash' : '') }, [isFlash(d) ? 'flash sale' : null, kindShort(d), plats(d)].filter(Boolean).join(' · ')),
+      h('div', { class: 'tk' + (isFlash(d) && d.live ? ' flash' : '') }, [isFlash(d) ? 'flash sale' : null, studioOf(d) !== 'FanFlix' ? studioOf(d) : null, kindShort(d), plats(d)].filter(Boolean).join(' · ')),
       h('div', { class: 'tn' }, splitName(d)[0]),
       h('div', { class: 'tp' }, h('b', null, d.bundle ? `${d.bundle.count}${d.bundle.whole ? " codes" : ""} for ${usd(d.bundle.price)}` : d.kind.key === 'nomin' ? `from ${money(d.perTitle)}` : money(num(d.checkoutPrice) ?? d.perTitle)),
         h('span', null, [d.bundle ? money(d.perTitle) + per : null, `${d.titleCount} title${d.titleCount === 1 ? '' : 's'}`].filter(Boolean).join(' · '))),
@@ -1209,7 +1234,7 @@ function viewDeal(slug, q) {
           r.platforms?.length ? h('div', { class: 'sub' + (canUseRow(r) ? '' : ' warn') }, platOnly(r) + (canUseRow(r) ? '' : ' · not on your sites')) : null,
           portList(r.key).length ? h('div', { class: 'sub warn' }, '⚠ ' + portText(r.key)) : null))),
       h('td', null, resLabel(r.resolution)),
-      h('td', { class: 'num', style: 'font-weight:700;color:var(--hi)' }, money(r.price), d.live && liveCoupon() && r.price != null ? couponPrice(r.price) : null),
+      h('td', { class: 'num', style: 'font-weight:700;color:var(--hi)' }, money(r.price), d.live && r.price != null ? couponPrice(r.price, d) : null),
       h('td', { class: 'num', 'data-l': 'IMDb' }, r.imdb?.rating ? r.imdb.rating.toFixed(1) : '—'),
       h('td', null, r.v.text ? h('span', { class: 'pill ' + r.v.cls }, r.v.text) : ''),
       h('td', { class: 'stc' }, h('div', { class: 'acts' }, niBtn(r.key, r.title, () => setTimeout(run, 250)), ownBtn(r.key, r.title, () => run()), starBtn(r.key, r.title))))));
@@ -1230,6 +1255,7 @@ function viewDeal(slug, q) {
             d.hidden ? h('span', { class: 'badge b-gold' }, '🤫 hidden deal · email only') : '',
             isFlash(d) ? h('span', { class: 'badge b-red' }, 'flash sale') : null,
             h('span', { class: 'badge b-line' }, kindShort(d)),
+            studioOf(d) !== 'FanFlix' ? h('span', { class: 'badge b-studio', title: STUDIOS.deals?.[d.id]?.how || 'from the deal name' }, studioOf(d)) : null,
             ...(d.platforms || []).map(p => h('span', { class: 'badge b-line' }, p))),
           h('h1', null, splitName(d)[0], h('br'), splitName(d)[1]),
           h('dl', { class: 'facts' },
@@ -1238,7 +1264,7 @@ function viewDeal(slug, q) {
             h('dt', null, 'titles'), h('dd', null, `${d.titleCount}` + (resText ? ` · ${resText}` : '')),
             h('dt', null, 'seen'), h('dd', null, `${fmtDate(d.firstSeen)} → ${d.live ? 'now' : fmtDate(d.lastSeen)}`),
             shots.length ? [h('dt', null, 'screens'), h('dd', null, ...shots.flatMap(([n, p], k) => [k ? ' · ' : '', h('a', { href: BASE + p }, n)]))] : null),
-          d.live ? couponLine(d.perTitle, d.kind.key === 'packs' ? 'per movie' : 'per title') : null,
+          d.live ? couponLine(d.perTitle, d.kind.key === 'packs' ? 'per movie' : 'per title', d) : null,
           d.shares ? h('div', { class: 'card', style: 'margin:14px 0 22px;padding:14px 18px' },
             h('b', null, 'Suggested split'), h('span', { class: 'sub' }, ' · from the r/fanflixco mods, based on earlier split prices'),
             h('ul', { style: 'margin:8px 0 6px 18px' }, d.items.map(it => d.shares[it.title] != null ? h('li', null, h('b', { class: 'gold' }, money(d.shares[it.title])), ` · ${it.title}` + (it.pack?.length ? ` (one code, ${it.pack.length} movies, ${money(d.shares[it.title] / it.pack.length)} a movie)` : ' (one code)')) : null)),
@@ -1761,6 +1787,17 @@ function viewData(q) {
   const bdPriced = bdRows.filter(x => x.avg != null), bdCheap = bdPriced.length ? Math.min(...bdPriced.map(x => x.avg)) : null;
   const bdScore = x => (x.n / (bdMostN || 1)) + (x.lows / (bdMostLows || 1)) + (x.avg != null && bdCheap ? bdCheap / x.avg : 0);
   const bdBest = bdMostN ? [...bdRows].sort((a, b) => bdScore(b) - bdScore(a))[0] : null;
+  // small tables that fit inside a half-width card
+  const mini = (heads, rows) => h('table', { class: 'mini' }, h('thead', null, h('tr', null, heads.map(x => h('th', { scope: 'col', class: x.startsWith('#') ? 'num' : null }, x.replace(/^#/, ''))))), h('tbody', null, rows));
+  // studios and coupons over the range
+  const stAgg = {};
+  for (const d of inWin) { const k = studioOf(d), a = (stAgg[k] ||= { n: 0, titles: 0, per: [], live: 0 }); a.n++; a.titles += d.titleCount || 0; if (d.perTitle != null) a.per.push(d.perTitle); if (d.live) a.live++; }
+  const studioRows = Object.entries(stAgg).map(([k, a]) => ({ k, ...a, avg: avgOf(a.per) })).sort((a, b) => (a.k === 'FanFlix') - (b.k === 'FanFlix') || b.n - a.n);
+  const cRows = COUPONS.filter(c => c.start && c.end.slice(0, 10) >= from).map(c => {
+    const s0 = c.start, e0 = c.end.slice(0, 10), during = inWin.filter(d => !(d.lastSeen < s0 || d.firstSeen > e0)), started = during.filter(d => d.firstSeen >= s0 && d.firstSeen <= e0 && d.firstSeen > FIRST);
+    return { c, s0, e0, during: during.length, started: started.length, avg: avgOf(started.map(d => d.perTitle).filter(x => x != null)), studio: started.filter(d => studioOf(d) !== 'FanFlix').length, excl: Object.keys(EXCL[c.code] || {}).length };
+  }).sort((a, b) => a.s0.localeCompare(b.s0));
+  const noCouponDays = days.filter(dd => dd > FIRST && !COUPONS.some(c => c.start && c.start <= dd && dd <= c.end.slice(0, 10))).length;
   const WDL = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday', Sat: 'Saturday', Sun: 'Sunday' };
   const starList = (role, list) => h('div', { class: 'rec' }, h('p', { class: 'sub' }, role === 'cast' ? 'actors' : 'directors'), list.length ? list.map(x => h('div', { class: 'rrow srow' }, h('a', { href: personHref(role, x.name) }, x.name), h('span', { class: 'srt' }, h('b', null, `${x.n} titles`), x.avg != null ? h('span', { class: 'sub' }, `avg ${money(x.avg)}`) : ''))) : h('p', { class: 'sub' }, 'nothing yet'));
   // per day
@@ -1853,6 +1890,13 @@ function viewData(q) {
           h('div', { role: 'row' }, h('span', { role: 'rowheader', class: 'sub' }, 'avg / title'), ...bdRows.map(x => h('span', { role: 'cell', class: x.avg != null && x.avg === bdCheap ? 'green' : '' }, x.avg != null ? [h('span', { class: 'cfull' }, money(x.avg)), h('span', { class: 'cround', 'aria-hidden': 'true' }, '$' + Math.round(x.avg))] : '—'))),
           h('div', { role: 'row' }, h('span', { role: 'rowheader', class: 'sub' }, 'new lows'), ...bdRows.map(x => h('span', { role: 'cell', class: x.lows && x.lows === bdMostLows ? 'green' : '' }, x.lows ? x.lows.toLocaleString() : '—')))),
         h('p', { class: 'sub key' }, 'by the weekday a deal first showed up · new lows = titles cheaper than any earlier deal · ', h('span', { class: 'green' }, 'green'), ' = best in its row', from === FIRST ? ' · the first scrape (Nov 8) is left out' : '')),
+      h('div', { class: 'cards2', style: 'margin:0' },
+        card('c-studio', 'deals --by-studio', 'Deals by studio',
+          mini(['studio', '#deals', '#titles', '#avg / title', '#live'], studioRows.map(x => h('tr', null, h('td', null, x.k === 'FanFlix' ? h('span', null, 'FanFlix', h('span', { class: 'sub' }, ' (its own deals)')) : h('span', { class: 'badge b-studio' }, x.k)), h('td', { class: 'num' }, x.n), h('td', { class: 'num' }, x.titles.toLocaleString()), h('td', { class: 'num' }, x.avg != null ? money(x.avg) : '—'), h('td', { class: 'num' }, x.live || '—')))),
+          h('p', { class: 'sub key' }, 'studio = the studio named on a deal’s banner or in its name; the rest are FanFlix’s own deals')),
+        card('c-cvd', 'coupons --vs-deals', 'Coupons vs deals',
+          cRows.length ? mini(['coupon', 'ran', '#live', '#new', '#avg new'], cRows.map(x => h('tr', null, h('td', null, h('a', { href: '#/coupons' }, h('b', null, x.c.code)), h('div', { class: 'sub' }, `${x.c.pct}% off${x.excl ? ` · not on ${x.excl} deal${x.excl === 1 ? '' : 's'}` : ''}`)), h('td', { style: 'white-space:nowrap' }, x.s0.slice(0, 7) === x.e0.slice(0, 7) ? `${shortDate(x.s0)}–${+x.e0.slice(8)}` : `${shortDate(x.s0)}–${shortDate(x.e0)}`), h('td', { class: 'num' }, x.during), h('td', { class: 'num' }, x.started, x.studio ? h('div', { class: 'sub' }, `${x.studio} studio`) : ''), h('td', { class: 'num' }, x.avg != null ? money(x.avg) : '—')))) : h('p', { class: 'sub' }, 'No coupons in this range.'),
+          h('p', { class: 'sub key' }, noCouponDays ? `${noCouponDays} day${noCouponDays === 1 ? '' : 's'} in this range had no coupon` : 'a coupon was live every day in this range', ' · avg new = average price per title of the deals that started during it'))),
       card('c-tl', `timeline --last ${days.length}d`, 'Timeline', gantt(tl, from, TODAY, true), h('p', { class: 'sub key' }, h('span', { style: 'color:var(--green)' }, '■'), ' live  ', h('span', { style: 'color:#3A5440' }, '■'), ' ended  ', h('span', { style: 'color:var(--accent)' }, '■'), ' flash sale · newest 12 deals · ', h('a', { href: '#/timeline' }, 'see every deal on ./timeline'))),
       card('c-r', 'records', 'Records', h('div', { class: 'recs' },
         rec('biggest price drops', drops.slice(0, 5).map(x => recRow(x.t, [h('s', { class: 'sub' }, money(x.hi)), ' ', h('b', { style: 'color:var(--gold)' }, money(x.lo)), ' ', h('span', { class: 'sub' }, resLabel(x.r))]))),
@@ -2532,15 +2576,15 @@ function viewCart(q) {
       picks.length ? h('button', { class: 'linkbtn', type: 'button', onclick: () => { st.t = []; render(); } }, 'empty the cart') : '');
     if (!picks.length) { right.replaceChildren(h('div', { class: 'card' }, h('p', { class: 'prompt' }, '$ cart --optimize'), h('h2', null, 'Cheapest way to buy everything'), h('p', { class: 'sub' }, 'Add titles from any deal. SplitsBot spreads them across live deals for the lowest total: which deal for which title, bundles, minimums, and the coupon on your biggest order.'))); return; }
     const r = plan(picks);
-    const c = liveCoupon(), big = r.orders[0];
+    const c0 = liveCoupon(), bigI = c0 ? r.orders.findIndex(o => !couponExcluded(c0, o.d)) : -1, c = bigI >= 0 ? c0 : null, big = c ? r.orders[bigI] : null;
     const saved = c && big ? big.cost - withCoupon(big.cost, c) : 0;
     const orderText = () => r.orders.map(o => `${splitName(o.d)[0]} (${o.d.url}) · ${money(o.cost)}\n` + o.items.map(it => `- ${it.t.title}${it.t.year ? ' (' + it.t.year + ')' : ''} · ${resLabel(it.res)} · ${money(it.price)}`).join('\n')).join('\n\n') + `\n\nTotal ${money(r.sum - saved)}${saved ? ` (with ${c.code} on the biggest order)` : ''}`;
     const copy = h('button', { class: 'btn', type: 'button', onclick: () => navigator.clipboard?.writeText(orderText()).then(() => { copy.textContent = 'copied'; setTimeout(() => copy.textContent = 'copy the plan', 1500); }, () => {}) }, 'copy the plan');
     right.replaceChildren(h('div', { class: 'card' }, h('p', { class: 'prompt' }, '$ cart --optimize'),
       h('div', { class: 'otop' }, h('h2', null, `${r.orders.length} order${r.orders.length === 1 ? '' : 's'}`), h('b', { class: 'ototal' }, money(r.sum - saved))),
       h('p', { class: 'sub', style: 'margin:0 0 12px' }, saved ? [`${money(r.sum)} − ${money(saved)} with `, h('b', null, c.code), ' on the biggest order (coupons are one-time use)'] : st.alone ? 'buying on your own: you pay for every slot' : 'splitting: you pay only for your titles, others fill the rest'),
-      r.orders.map((o, i) => h('div', { class: 'opt' + (i === 0 ? ' best' : '') },
-        h('div', { class: 'otop' }, h('div', null, c && i === 0 ? h('span', { class: 'badge b-gold', style: 'margin-right:8px' }, tagIcon(), ' ', c.code) : '', h('a', { href: dealHref(o.d) }, splitName(o.d)[0])), h('b', { class: 'ototal' }, money(c && i === 0 ? withCoupon(o.cost, c) : o.cost))),
+      r.orders.map((o, i) => h('div', { class: 'opt' + (i === (bigI >= 0 ? bigI : 0) ? ' best' : '') },
+        h('div', { class: 'otop' }, h('div', null, c && i === bigI ? h('span', { class: 'badge b-gold', style: 'margin-right:8px' }, tagIcon(), ' ', c.code) : '', h('a', { href: dealHref(o.d) }, splitName(o.d)[0])), h('b', { class: 'ototal' }, money(c && i === bigI ? withCoupon(o.cost, c) : o.cost))),
         h('div', { class: 'sub' }, `${o.items.length} title${o.items.length === 1 ? '' : 's'} · ${o.note}`),
         o.items.map(it => h('div', { class: 'rrow' }, h('a', { href: titleHref(it.t) }, it.t.title), h('span', null, h('span', { class: 'sub' }, resLabel(it.res) + (it.pack ? ' · in a pack ' : ' ')), money(it.price)))))),
       r.none.length ? h('p', { class: 'sub warn', style: 'margin-top:12px' }, `Not in any live deal you can use${st.k4 ? ' in 4K' : ''}: ${r.none.map(t => t.title).join(', ')}.`) : '',
