@@ -28,7 +28,30 @@
           "image": "https://img.fanflix.co/WB/c1e91ecaf1d69a4b310a8c86086b7e8c8b360077d4ef57329a9eb92978a21104",
           "seasons": 6,
           "priceFromCheckout": true,
-          "year": 2015
+          "year": 2015,
+          "imdb": {
+            "id": "tt4016454",
+            "rating": 6.2,
+            "votes": 136758,
+            "cast": [
+              "Melissa Benoist",
+              "Chyler Leigh",
+              "David Harewood",
+              "Katie McGrath",
+              "Mehcad Brooks"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama"
+            ],
+            "year": 2015,
+            "runtime": 43,
+            "directors": [
+              "Jesse Warn",
+              "Glen Winter"
+            ]
+          }
         }
       ]
     },
@@ -65,7 +88,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1998
+          "year": 1998,
+          "imdb": {
+            "id": "tt0159206",
+            "rating": 7.4,
+            "votes": 163965,
+            "cast": [
+              "Sarah Jessica Parker",
+              "Kim Cattrall",
+              "Kristin Davis",
+              "Cynthia Nixon",
+              "David Eigenberg"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 1998,
+            "runtime": 30,
+            "directors": [
+              "Michael Patrick King",
+              "Allen Coulter"
+            ]
+          }
         },
         {
           "title": "The O.C.: The Complete Series",
@@ -75,7 +121,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt0362359",
+            "rating": 7.6,
+            "votes": 106096,
+            "cast": [
+              "Mischa Barton",
+              "Adam Brody",
+              "Peter Gallagher",
+              "Kelly Rowan",
+              "Ben McKenzie"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2003,
+            "runtime": 44,
+            "directors": [
+              "Ian Toynton",
+              "Michael Lange"
+            ]
+          }
         },
         {
           "title": "2 Broke Girls: The Complete Series (Bundle)",
@@ -85,7 +154,28 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2011
+          "year": 2011,
+          "imdb": {
+            "id": "tt1845307",
+            "rating": 6.7,
+            "votes": 117307,
+            "cast": [
+              "Kat Dennings",
+              "Beth Behrs",
+              "Garrett Morris",
+              "Jonathan Kite",
+              "Matthew Moy"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2011,
+            "runtime": 22,
+            "directors": [
+              "Don Scardino",
+              "Fred Savage"
+            ]
+          }
         },
         {
           "title": "Mom: The Complete Series",
@@ -95,7 +185,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2660806",
+            "rating": 7.4,
+            "votes": 44892,
+            "cast": [
+              "Allison Janney",
+              "Anna Faris",
+              "Mimi Kennedy",
+              "Beth Hall",
+              "Jaime Pressly"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2013,
+            "runtime": 30,
+            "directors": [
+              "James Widdoes",
+              "Ted Wass"
+            ]
+          }
         },
         {
           "title": "The Vampire Diaries: The Complete Series",
@@ -106,7 +219,30 @@
             "Fandango at Home"
           ],
           "year": 2017,
-          "runtime": 7210
+          "runtime": 7210,
+          "imdb": {
+            "id": "tt1405406",
+            "rating": 7.7,
+            "votes": 392394,
+            "cast": [
+              "Nina Dobrev",
+              "Paul Wesley",
+              "Ian Somerhalder",
+              "Kat Graham",
+              "Candice King"
+            ],
+            "genres": [
+              "Drama",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 2009,
+            "runtime": 43,
+            "directors": [
+              "Chris Grismer",
+              "Joshua Butler"
+            ]
+          }
         },
         {
           "title": "The Originals: Seasons 1-5",
@@ -117,7 +253,42 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2632424",
+            "rating": 8.2,
+            "votes": 164146,
+            "season": {
+              "seasons": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "rating": 8.6,
+              "votes": 146209,
+              "episodes": 92
+            },
+            "cast": [
+              "Joseph Morgan",
+              "Daniel Gillies",
+              "Claire Holt",
+              "Phoebe Tonkin",
+              "Charles Michael Davis"
+            ],
+            "genres": [
+              "Drama",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 2013,
+            "runtime": 45,
+            "directors": [
+              "Matthew Hastings",
+              "Chris Grismer"
+            ]
+          }
         },
         {
           "title": "Gilmore Girls: The Complete Series Collection",
@@ -127,7 +298,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2000
+          "year": 2000,
+          "imdb": {
+            "id": "tt0238784",
+            "rating": 8.2,
+            "votes": 180399,
+            "cast": [
+              "Lauren Graham",
+              "Alexis Bledel",
+              "Melissa McCarthy",
+              "Scott Patterson",
+              "Yanic Truesdale"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2000,
+            "runtime": 45,
+            "directors": [
+              "Jamie Babbit",
+              "Amy Sherman-Palladino"
+            ]
+          }
         },
         {
           "title": "One Tree Hill: Complete Series",
@@ -137,7 +330,31 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt0368530",
+            "rating": 7.8,
+            "votes": 96973,
+            "manual": true,
+            "cast": [
+              "Chad Michael Murray",
+              "James Lafferty",
+              "Hilarie Burton Morgan",
+              "Bethany Joy Lenz",
+              "Sophia Bush"
+            ],
+            "genres": [
+              "Drama",
+              "Romance",
+              "Sport"
+            ],
+            "year": 2003,
+            "runtime": 60,
+            "directors": [
+              "Gregory Prange",
+              "Paul Johansson"
+            ]
+          }
         },
         {
           "title": "The Chilling Adventures of Sabrina: The Complete Series",
@@ -147,7 +364,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt7569592",
+            "rating": 7.4,
+            "votes": 121579,
+            "cast": [
+              "Kiernan Shipka",
+              "Ross Lynch",
+              "Lucy Davis",
+              "Chance Perdomo",
+              "Michelle Gomez"
+            ],
+            "genres": [
+              "Drama",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 2018,
+            "runtime": 60,
+            "directors": [
+              "Rob Seidenglanz",
+              "Alex Pillai"
+            ]
+          }
         },
         {
           "title": "Pretty Little Liars: The Complete Series",
@@ -157,7 +397,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt1578873",
+            "rating": 7.3,
+            "votes": 191357,
+            "cast": [
+              "Troian Bellisario",
+              "Ashley Benson",
+              "Lucy Hale",
+              "Shay Mitchell",
+              "Sasha Pieterse"
+            ],
+            "genres": [
+              "Drama",
+              "Mystery",
+              "Romance"
+            ],
+            "year": 2010,
+            "runtime": 44,
+            "directors": [
+              "Norman Buckley",
+              "Ron Lagomarsino"
+            ]
+          }
         },
         {
           "title": "Hacks Bundle: Seasons 1 & 2",
@@ -177,7 +440,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2056366",
+            "rating": 7,
+            "votes": 29948,
+            "cast": [
+              "AnnaSophia Robb",
+              "Austin Butler",
+              "Ellen Wong",
+              "Katie Findlay",
+              "Stefania LaVie Owen"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2013,
+            "runtime": 42,
+            "directors": [
+              "Amy Heckerling",
+              "Andy Wolk"
+            ]
+          }
         },
         {
           "title": "The Comeback: The Complete Series",
@@ -187,7 +473,28 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0434672",
+            "rating": 7.9,
+            "votes": 11579,
+            "cast": [
+              "Lisa Kudrow",
+              "Laura Silverman",
+              "Damian Young",
+              "Lance Barber",
+              "Robert Michael Morris"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2005,
+            "runtime": 30,
+            "directors": [
+              "Michael Patrick King",
+              "Michael Lehmann"
+            ]
+          }
         },
         {
           "title": "The Flight Attendant: Seasons 1-2 (Bundle)",
@@ -198,7 +505,39 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt7569576",
+            "rating": 7,
+            "votes": 68153,
+            "season": {
+              "seasons": [
+                1,
+                2
+              ],
+              "rating": 7.4,
+              "votes": 23786,
+              "episodes": 16
+            },
+            "cast": [
+              "Kaley Cuoco",
+              "Zosia Mamet",
+              "Griffin Matthews",
+              "Rosie Perez",
+              "Audrey Grace Marshall"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Mystery"
+            ],
+            "year": 2020,
+            "runtime": 45,
+            "directors": [
+              "Silver Tree",
+              "Susanna Fogel"
+            ]
+          }
         },
         {
           "title": "Girls: The Complete Series",
@@ -208,7 +547,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt1723816",
+            "rating": 7.4,
+            "votes": 84975,
+            "cast": [
+              "Lena Dunham",
+              "Allison Williams",
+              "Jemima Kirke",
+              "Adam Driver",
+              "Zosia Mamet"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2012,
+            "runtime": 30,
+            "directors": [
+              "Lena Dunham",
+              "Jesse Peretz"
+            ]
+          }
         },
         {
           "title": "Rizzoli & Isles: The Complete Series",
@@ -218,7 +579,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt1551632",
+            "rating": 7.7,
+            "votes": 43169,
+            "cast": [
+              "Angie Harmon",
+              "Sasha Alexander",
+              "Jordan Bridges",
+              "Bruce McGill",
+              "Lorraine Bracco"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Mystery"
+            ],
+            "year": 2010,
+            "runtime": 45,
+            "directors": [
+              "Mark Haber",
+              "Steve Robin"
+            ]
+          }
         },
         {
           "title": "Supergirl: The Complete Series (Seasons 1-6)",
@@ -229,7 +613,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2015
+          "year": 2015,
+          "imdb": {
+            "id": "tt4016454",
+            "rating": 6.2,
+            "votes": 136758,
+            "cast": [
+              "Melissa Benoist",
+              "Chyler Leigh",
+              "David Harewood",
+              "Katie McGrath",
+              "Mehcad Brooks"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama"
+            ],
+            "year": 2015,
+            "runtime": 43,
+            "directors": [
+              "Jesse Warn",
+              "Glen Winter"
+            ]
+          }
         },
         {
           "title": "Veronica Mars: The Series",
@@ -260,7 +667,29 @@
             "Movies Anywhere"
           ],
           "year": 2026,
-          "runtime": 130
+          "runtime": 130,
+          "imdb": {
+            "id": "tt32588798",
+            "rating": 5.9,
+            "votes": 21066,
+            "cast": [
+              "Sandra Bullock",
+              "Dianne Wiest",
+              "Stockard Channing",
+              "Amy Bowden",
+              "Aimée Cassettari"
+            ],
+            "genres": [
+              "Comedy",
+              "Fantasy",
+              "Romance"
+            ],
+            "year": 2026,
+            "runtime": 130,
+            "directors": [
+              "Susanne Bier"
+            ]
+          }
         },
         {
           "title": "Practical Magic",
@@ -270,7 +699,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1998
+          "year": 1998,
+          "imdb": {
+            "id": "tt0120791",
+            "rating": 6.4,
+            "votes": 131655,
+            "cast": [
+              "Sandra Bullock",
+              "Nicole Kidman",
+              "Stockard Channing",
+              "Dianne Wiest",
+              "Goran Visnjic"
+            ],
+            "genres": [
+              "Comedy",
+              "Fantasy",
+              "Romance"
+            ],
+            "year": 1998,
+            "runtime": 104,
+            "directors": [
+              "Griffin Dunne"
+            ]
+          }
         },
         {
           "title": "\"Wuthering Heights\"",
@@ -281,7 +732,28 @@
             "Movies Anywhere"
           ],
           "year": 2026,
-          "runtime": 136
+          "runtime": 136,
+          "imdb": {
+            "id": "tt32897959",
+            "rating": 6.1,
+            "votes": 98045,
+            "cast": [
+              "Margot Robbie",
+              "Jacob Elordi",
+              "Hong Chau",
+              "Shazad Latif",
+              "Alison Oliver"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 2026,
+            "runtime": 136,
+            "directors": [
+              "Emerald Fennell"
+            ]
+          }
         },
         {
           "title": "Barbie",
@@ -291,7 +763,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt1517268",
+            "rating": 6.8,
+            "votes": 712182,
+            "cast": [
+              "Margot Robbie",
+              "Ryan Gosling",
+              "Issa Rae",
+              "Kate McKinnon",
+              "Alexandra Shipp"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Fantasy"
+            ],
+            "year": 2023,
+            "runtime": 114,
+            "directors": [
+              "Greta Gerwig"
+            ]
+          }
         },
         {
           "title": "Sex and the City: The Movie",
@@ -301,7 +795,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt1000774",
+            "rating": 5.7,
+            "votes": 134714,
+            "manual": true,
+            "cast": [
+              "Sarah Jessica Parker",
+              "Kim Cattrall",
+              "Cynthia Nixon",
+              "Kristin Davis",
+              "Chris Noth"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2008,
+            "runtime": 145,
+            "directors": [
+              "Michael Patrick King"
+            ]
+          }
         },
         {
           "title": "Sex and the City 2",
@@ -311,7 +828,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt1261945",
+            "rating": 4.6,
+            "votes": 89608,
+            "cast": [
+              "Sarah Jessica Parker",
+              "Kim Cattrall",
+              "Kristin Davis",
+              "Cynthia Nixon",
+              "Minglie Chen"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2010,
+            "runtime": 146,
+            "directors": [
+              "Michael Patrick King"
+            ]
+          }
         },
         {
           "title": "Supergirl",
@@ -322,7 +861,29 @@
             "Movies Anywhere"
           ],
           "year": 2026,
-          "runtime": 108
+          "runtime": 108,
+          "imdb": {
+            "id": "tt8814476",
+            "rating": 5.8,
+            "votes": 125111,
+            "cast": [
+              "Milly Alcock",
+              "David Corenswet",
+              "Eve Ridley",
+              "Matthias Schoenaerts",
+              "Diarmaid Murtagh"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi"
+            ],
+            "year": 2026,
+            "runtime": 108,
+            "directors": [
+              "Craig Gillespie"
+            ]
+          }
         },
         {
           "title": "The Notebook",
@@ -332,7 +893,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0332280",
+            "rating": 7.8,
+            "votes": 708218,
+            "cast": [
+              "Gena Rowlands",
+              "James Garner",
+              "Rachel McAdams",
+              "Ryan Gosling",
+              "Joan Allen"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 2004,
+            "runtime": 123,
+            "directors": [
+              "Nick Cassavetes"
+            ]
+          }
         },
         {
           "title": "Wonder Woman",
@@ -342,7 +924,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt0451279",
+            "rating": 7.3,
+            "votes": 745649,
+            "cast": [
+              "Gal Gadot",
+              "Chris Pine",
+              "Robin Wright",
+              "Lucy Davis",
+              "Connie Nielsen"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "year": 2017,
+            "runtime": 141,
+            "directors": [
+              "Patty Jenkins"
+            ]
+          }
         },
         {
           "title": "Just Friends",
@@ -352,7 +956,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0433400",
+            "rating": 6.2,
+            "votes": 137541,
+            "cast": [
+              "Ryan Reynolds",
+              "Amy Smart",
+              "Anna Faris",
+              "Chris Klein",
+              "Christopher Rodriguez Marquette"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2005,
+            "runtime": 96,
+            "directors": [
+              "Roger Kumble"
+            ]
+          }
         },
         {
           "title": "Four Christmases",
@@ -362,7 +987,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt0369436",
+            "rating": 5.8,
+            "votes": 90124,
+            "cast": [
+              "Reese Witherspoon",
+              "Vince Vaughn",
+              "Mary Steenburgen",
+              "Robert Duvall",
+              "Sissy Spacek"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2008,
+            "runtime": 88,
+            "directors": [
+              "Seth Gordon"
+            ]
+          }
         },
         {
           "title": "Miss Congeniality",
@@ -372,7 +1019,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2000
+          "year": 2000,
+          "imdb": {
+            "id": "tt0212346",
+            "rating": 6.4,
+            "votes": 254509,
+            "cast": [
+              "Sandra Bullock",
+              "Michael Caine",
+              "Benjamin Bratt",
+              "Candice Bergen",
+              "William Shatner"
+            ],
+            "genres": [
+              "Action",
+              "Comedy",
+              "Crime"
+            ],
+            "year": 2000,
+            "runtime": 109,
+            "directors": [
+              "Donald Petrie"
+            ]
+          }
         },
         {
           "title": "He's Just Not That Into You",
@@ -382,7 +1051,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt1001508",
+            "rating": 6.4,
+            "votes": 199230,
+            "cast": [
+              "Ginnifer Goodwin",
+              "Jennifer Aniston",
+              "Jennifer Connelly",
+              "Morgan Lily",
+              "Trenton Rogers"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2009,
+            "runtime": 129,
+            "directors": [
+              "Ken Kwapis"
+            ]
+          }
         },
         {
           "title": "What a Girl Wants",
@@ -392,7 +1083,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2003
+          "year": 2003,
+          "imdb": {
+            "id": "tt0286788",
+            "rating": 5.9,
+            "votes": 72496,
+            "cast": [
+              "Amanda Bynes",
+              "Colin Firth",
+              "Kelly Preston",
+              "Soleil McGhee",
+              "Eileen Atkins"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Family"
+            ],
+            "year": 2003,
+            "runtime": 105,
+            "directors": [
+              "Dennie Gordon"
+            ]
+          }
         },
         {
           "title": "My Big Fat Greek Wedding",
@@ -402,7 +1115,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2002
+          "year": 2002,
+          "imdb": {
+            "id": "tt0259446",
+            "rating": 6.6,
+            "votes": 152926,
+            "cast": [
+              "Nia Vardalos",
+              "John Corbett",
+              "Michael Constantine",
+              "Christina Eleusiniotis",
+              "Kaylee Vieira"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2002,
+            "runtime": 95,
+            "directors": [
+              "Joel Zwick"
+            ]
+          }
         },
         {
           "title": "Drop Dead Gorgeous (1999)",
@@ -413,7 +1148,28 @@
             "Movies Anywhere"
           ],
           "year": 1999,
-          "runtime": 98
+          "runtime": 98,
+          "imdb": {
+            "id": "tt0157503",
+            "rating": 6.7,
+            "votes": 46330,
+            "cast": [
+              "Kirsten Dunst",
+              "Denise Richards",
+              "Ellen Barkin",
+              "Allison Janney",
+              "Kirstie Alley"
+            ],
+            "genres": [
+              "Comedy",
+              "Thriller"
+            ],
+            "year": 1999,
+            "runtime": 97,
+            "directors": [
+              "Michael Patrick Jann"
+            ]
+          }
         },
         {
           "title": "Crazy Rich Asians",
@@ -423,7 +1179,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt3104988",
+            "rating": 6.9,
+            "votes": 214111,
+            "cast": [
+              "Constance Wu",
+              "Henry Golding",
+              "Michelle Yeoh",
+              "Gemma Chan",
+              "Lisa Lu"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2018,
+            "runtime": 120,
+            "directors": [
+              "Jon M. Chu"
+            ]
+          }
         },
         {
           "title": "A Cinderella Story",
@@ -433,7 +1211,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0356470",
+            "rating": 6,
+            "votes": 105178,
+            "cast": [
+              "Hilary Duff",
+              "Chad Michael Murray",
+              "Jennifer Coolidge",
+              "Dan Byrd",
+              "Regina King"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Romance"
+            ],
+            "year": 2004,
+            "runtime": 95,
+            "directors": [
+              "Mark Rosman"
+            ]
+          }
         },
         {
           "title": "The Sisterhood of the Traveling Pants",
@@ -443,7 +1243,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0403508",
+            "rating": 6.5,
+            "votes": 67998,
+            "cast": [
+              "Amber Tamblyn",
+              "Alexis Bledel",
+              "America Ferrera",
+              "Blake Lively",
+              "Jenna Boyd"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2005,
+            "runtime": 119,
+            "directors": [
+              "Ken Kwapis"
+            ]
+          }
         },
         {
           "title": "How To Be Single",
@@ -453,7 +1275,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt1292566",
+            "rating": 6.1,
+            "votes": 100770,
+            "cast": [
+              "Dakota Johnson",
+              "Rebel Wilson",
+              "Leslie Mann",
+              "Alison Brie",
+              "Damon Wayans Jr."
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2016,
+            "runtime": 110,
+            "directors": [
+              "Christian Ditter"
+            ]
+          }
         },
         {
           "title": "The Great Gatsby",
@@ -463,7 +1307,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt1343092",
+            "rating": 7.2,
+            "votes": 653452,
+            "cast": [
+              "Leonardo DiCaprio",
+              "Carey Mulligan",
+              "Joel Edgerton",
+              "Tobey Maguire",
+              "Lisa Adam"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 2013,
+            "runtime": 143,
+            "directors": [
+              "Baz Luhrmann"
+            ]
+          }
         }
       ]
     },
@@ -493,7 +1358,29 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/eb534c506e2f0cb26bb59fe34a62968068f89f55c7d8a60c4a8b35912edb6fa4",
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt14088994",
+            "rating": 6.3,
+            "votes": 2062,
+            "cast": [
+              "GeffriMaya",
+              "Sylvester Powell",
+              "Cory Hardrict",
+              "Netta Walker",
+              "Kelly Jenrette"
+            ],
+            "genres": [
+              "Drama",
+              "Sport"
+            ],
+            "year": 2022,
+            "runtime": 42,
+            "directors": [
+              "Michael Schultz",
+              "David McWhirter"
+            ]
+          }
         },
         {
           "title": "Winning Time: Rise of the Lakers Dynasty: Complete Series",
@@ -507,14 +1394,56 @@
           "price": "$29.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/4ee33f8fd14c79677f60092c542182ea93867ec6343638ffcf315a3e60a25869",
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt10329042",
+            "rating": 7.1,
+            "votes": 7036,
+            "cast": [
+              "Simone Missick",
+              "Wilson Bethel",
+              "Jessica Camacho",
+              "J. Alex Brinson",
+              "Ruthie Ann Miles"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 2019,
+            "runtime": 44,
+            "directors": [
+              "Michael M. Robin",
+              "Paul McCrane"
+            ]
+          }
         },
         {
           "title": "Queen Sugar: The Complete Series",
           "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/3a3daa898c447aee65cfcde0c7e39a2b3631a6fd3e34fcd23031e58a99a21942",
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt4419214",
+            "rating": 7.8,
+            "votes": 6196,
+            "cast": [
+              "Rutina Wesley",
+              "Kofi Siriboe",
+              "Omar J. Dorsey",
+              "Nicholas L. Ashe",
+              "Tina Lifford"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 2016,
+            "runtime": 60,
+            "directors": [
+              "Kat Candler",
+              "DeMane Davis"
+            ]
+          }
         },
         {
           "title": "Dallas (2012): The Complete Series",
@@ -535,14 +1464,57 @@
           "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/8c526a5a822313c526cc4c0bfe303db53ab94b8c46d5ac8125c6b7c0eed13484",
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt1723816",
+            "rating": 7.4,
+            "votes": 84975,
+            "cast": [
+              "Lena Dunham",
+              "Allison Williams",
+              "Jemima Kirke",
+              "Adam Driver",
+              "Zosia Mamet"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2012,
+            "runtime": 30,
+            "directors": [
+              "Lena Dunham",
+              "Jesse Peretz"
+            ]
+          }
         },
         {
           "title": "My Brilliant Friend: The Complete Series",
           "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/12b2f7d103ef0c1428de836b011c7f67b63f386706a2ab3b258889fbd45d4f53",
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt7278862",
+            "rating": 8.6,
+            "votes": 23947,
+            "cast": [
+              "Alba Rohrwacher",
+              "Annarita Vitolo",
+              "Margherita Mazzucco",
+              "Gaia Girace",
+              "Luca Gallone"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 2018,
+            "runtime": 60,
+            "directors": [
+              "Saverio Costanzo",
+              "Laura Bispuri"
+            ]
+          }
         },
         {
           "title": "Perry Mason: The Complete Series",
@@ -556,7 +1528,28 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/7f4b0b758199b16d3836163c38b417704e6711fb8d441268761344960506684c",
-          "year": 2014
+          "year": 2014,
+          "imdb": {
+            "id": "tt2937900",
+            "rating": 8.4,
+            "votes": 58068,
+            "cast": [
+              "Clive Owen",
+              "André Holland",
+              "Jeremy Bobb",
+              "Juliet Rylance",
+              "Eve Hewson"
+            ],
+            "genres": [
+              "Drama",
+              "History"
+            ],
+            "year": 2014,
+            "runtime": 58,
+            "directors": [
+              "Steven Soderbergh"
+            ]
+          }
         },
         {
           "title": "Room 104: Seasons 1-4",
@@ -564,14 +1557,71 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/6768424a2f92deff06b216b3f0061f7de9af1848571e0a28686571ad6dc21789",
           "seasons": 4,
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt6064882",
+            "rating": 6.1,
+            "votes": 6680,
+            "season": {
+              "seasons": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "rating": 6.2,
+              "votes": 19822,
+              "episodes": 48
+            },
+            "cast": [
+              "Jennifer Lafleur",
+              "Jon Bass",
+              "Jenny Leonhardt",
+              "Kristina Harrison",
+              "Lily Gladstone"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 2017,
+            "runtime": 30,
+            "directors": [
+              "Patrick Brice",
+              "Ross Partridge"
+            ]
+          }
         },
         {
           "title": "The Carrie Diaries: The Complete Series",
           "price": "$14.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/36f92b2ddaf21d2f1e6c31afad9ca50193a746251c62cc2530e4a75a47fb724e",
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2056366",
+            "rating": 7,
+            "votes": 29948,
+            "cast": [
+              "AnnaSophia Robb",
+              "Austin Butler",
+              "Ellen Wong",
+              "Katie Findlay",
+              "Stefania LaVie Owen"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2013,
+            "runtime": 42,
+            "directors": [
+              "Amy Heckerling",
+              "Andy Wolk"
+            ]
+          }
         },
         {
           "title": "Search Party: Seasons 1-5 (Bundle)",
@@ -579,14 +1629,72 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/4bceafe557e55338e68427872a8092e5bceaf8180967761e14e2bdb0f3781fc8",
           "seasons": 5,
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt5460226",
+            "rating": 7.6,
+            "votes": 16064,
+            "season": {
+              "seasons": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "rating": 7.8,
+              "votes": 14201,
+              "episodes": 50
+            },
+            "cast": [
+              "Alia Shawkat",
+              "John Reynolds",
+              "John Early",
+              "Meredith Hagner",
+              "Clare McNulty"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2016,
+            "runtime": 24,
+            "directors": [
+              "Sarah-Violet Bliss",
+              "Charles Rogers"
+            ]
+          }
         },
         {
           "title": "The Deuce: The Complete Series",
           "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/92d6b3af56f5739de6b56b409907058de6b5477b35e32768c30715dc75df7b4f",
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt4998350",
+            "rating": 8,
+            "votes": 36420,
+            "cast": [
+              "James Franco",
+              "Maggie Gyllenhaal",
+              "Lawrence Gilliard Jr.",
+              "Margarita Levieva",
+              "Emily Meade"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Mystery"
+            ],
+            "year": 2017,
+            "runtime": 60,
+            "directors": [
+              "Alex Hall",
+              "James Franco"
+            ]
+          }
         },
         {
           "title": "Avenue 5: The Complete Series",
@@ -594,21 +1702,88 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/e321654c650bd5ddec4e7fc38d00dff6316035e72783a3352e54a81d3f34d1ef",
           "year": 2020,
-          "runtime": 323
+          "runtime": 323,
+          "imdb": {
+            "id": "tt10234362",
+            "rating": 6.7,
+            "votes": 25870,
+            "cast": [
+              "Hugh Laurie",
+              "Josh Gad",
+              "Zach Woods",
+              "Rebecca Front",
+              "Suzy Nakamura"
+            ],
+            "genres": [
+              "Comedy",
+              "Sci-Fi"
+            ],
+            "year": 2020,
+            "runtime": 30,
+            "directors": [
+              "Annie Griffin",
+              "David Schneider"
+            ]
+          }
         },
         {
           "title": "The Kominsky Method: The Complete Series",
           "price": "$14.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/b5175da7ceb0fd3e5f8e480915a1a5698890371f714b6799e861402882ad29b7",
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt7255502",
+            "rating": 8.2,
+            "votes": 47998,
+            "cast": [
+              "Michael Douglas",
+              "Sarah Baker",
+              "Graham Rogers",
+              "Melissa Tang",
+              "Casey Thomas Brown"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2018,
+            "runtime": 30,
+            "directors": [
+              "Andy Tennant",
+              "Beth McCarthy-Miller"
+            ]
+          }
         },
         {
           "title": "Trial & Error: The Complete Series",
           "price": "$14.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/375ffdb6530d8da0e6e62728af4331a97e2fb0a504a2e6b97da7ee6222cdd445",
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt5511512",
+            "rating": 7.9,
+            "votes": 7109,
+            "cast": [
+              "Nicholas D'Agosto",
+              "Jayma Mays",
+              "Steven Boyer",
+              "Sherri Shepherd",
+              "Krysta Rodriguez"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Mystery"
+            ],
+            "year": 2017,
+            "runtime": 22,
+            "directors": [
+              "Jeffrey Blitz",
+              "Matt Sohn"
+            ]
+          }
         },
         {
           "title": "Miracle Workers: Season 1",
@@ -616,21 +1791,95 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/ac16b62b09945082ef6140a790cb416175d116cc1e4db32fde044970ae61a4a1",
           "seasons": 1,
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt7529770",
+            "rating": 7.1,
+            "votes": 21767,
+            "season": {
+              "n": 1,
+              "rating": 7.2,
+              "votes": 5674,
+              "episodes": 7
+            },
+            "cast": [
+              "Daniel Radcliffe",
+              "Geraldine Viswanathan",
+              "Karan Soni",
+              "Jon Bass",
+              "Steve Buscemi"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 2019,
+            "runtime": 22,
+            "directors": [
+              "Dan Schimpf",
+              "Steve Buscemi"
+            ]
+          }
         },
         {
           "title": "Shrill: The Complete Series",
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/65719da44ccec5199f60e1c3f9dded8e22059d44350cecfbc28e7366b0125d0d",
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt8962130",
+            "rating": 7.4,
+            "votes": 10907,
+            "cast": [
+              "Aidy Bryant",
+              "Lolly Adefope",
+              "John Cameron Mitchell",
+              "Ian Owens",
+              "Scott Engdahl"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2019,
+            "runtime": 30,
+            "directors": [
+              "Andrew DeYoung",
+              "Shaka King"
+            ]
+          }
         },
         {
           "title": "Bored to Death: The Complete Series",
           "price": "$29.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/afc5a488584c0e534457cd4b56a03cf97bfa35ad956fb3c9f916d816dba4cec9",
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt1255913",
+            "rating": 7.8,
+            "votes": 36424,
+            "cast": [
+              "Jason Schwartzman",
+              "Zach Galifianakis",
+              "Ted Danson",
+              "Heather Burns",
+              "John Hodgman"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2009,
+            "runtime": 30,
+            "directors": [
+              "Michael Lehmann",
+              "Adam Bernstein"
+            ]
+          }
         },
         {
           "title": "The Big Bang Theory: Holiday Collection",
@@ -658,7 +1907,30 @@
           "price": "$39.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/9072c26cbe9e6d4cc1648352e7e5064718cb6bb2d0a082151ef1eba7e10df173",
-          "year": 1964
+          "year": 1964,
+          "imdb": {
+            "id": "tt0057765",
+            "rating": 7.7,
+            "votes": 7174,
+            "cast": [
+              "Robert Vaughn",
+              "David McCallum",
+              "Leo G. Carroll",
+              "John Herman Shaner",
+              "David Armstrong"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Crime"
+            ],
+            "year": 1964,
+            "runtime": 50,
+            "directors": [
+              "E. Darrell Hallenbeck",
+              "Joseph Sargent"
+            ]
+          }
         },
         {
           "title": "Hot Streets: Season 1",
@@ -666,7 +1938,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/f38bc353e6a471d6a374fd59e7a9bdd9de672d279966283ed3bc9e6ee4e39ab2",
           "seasons": 1,
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt7234598",
+            "rating": 6,
+            "votes": 438,
+            "cast": [
+              "Scott Chernoff",
+              "Justin Roiland",
+              "J.D. Ryznar",
+              "Brian Wysol",
+              "Chelsea Kane"
+            ],
+            "genres": [
+              "Action",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2016,
+            "runtime": 10,
+            "directors": [
+              "Pete Michels",
+              "Brian Wysol"
+            ]
+          }
         },
         {
           "title": "Black Dynamite: The Complete Series",
@@ -674,7 +1969,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/5752d1affaba152f66d5959f5cd178856eab571917e3fb9f710882b65167f317",
           "year": 2014,
-          "runtime": 440
+          "runtime": 440,
+          "imdb": {
+            "id": "tt1608383",
+            "rating": 8.1,
+            "votes": 5430,
+            "cast": [
+              "Michael Jai White",
+              "Byron Minns",
+              "Kym Whitley",
+              "Tommy Davidson",
+              "Carl Jones"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2011,
+            "runtime": 22,
+            "directors": [
+              "Lesean Thomas",
+              "Carl Jones"
+            ]
+          }
         },
         {
           "title": "Neon Joe: Werewolf Hunter: Season 1",
@@ -682,21 +2000,88 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/b8629f2360c68f136731e3c648bb589b445db00e7bfbc6ddbd3a2d2a968b13b3",
           "seasons": 1,
-          "year": 2015
+          "year": 2015,
+          "imdb": {
+            "id": "tt5176266",
+            "rating": 7.2,
+            "votes": 1056,
+            "cast": [
+              "Jon Glaser",
+              "Scott Adsit",
+              "Steve Cirbus",
+              "Steve Little",
+              "Stephanie March"
+            ],
+            "genres": [
+              "Comedy",
+              "Horror",
+              "Sci-Fi"
+            ],
+            "year": 2015,
+            "runtime": 22,
+            "directors": [
+              "John Lee",
+              "Ryan McFaul"
+            ]
+          }
         },
         {
           "title": "Mortal Kombat Legacy: The Complete Series",
           "price": "$9.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/ad088a9718e6477183e8fdf43435e1608270e574bfe4939e5f705d2367b7772e",
-          "year": 2011
+          "year": 2011,
+          "imdb": {
+            "id": "tt1842127",
+            "rating": 7.3,
+            "votes": 11084,
+            "cast": [
+              "Casper Van Dien",
+              "Ian Anthony Dale",
+              "Samantha Win",
+              "Kim Do Nguyen",
+              "Dan Southworth"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Crime"
+            ],
+            "year": 2011,
+            "runtime": 10,
+            "directors": [
+              "Kevin Tancharoen"
+            ]
+          }
         },
         {
           "title": "Krypto the Superdog: The Complete Series",
           "price": "$14.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/965ccf4ba30644a687cce4b0cd5bf73603cb5898465fe716be6276185344d104",
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0437018",
+            "rating": 5.8,
+            "votes": 1622,
+            "cast": [
+              "Sam Vincent",
+              "Brian Drummond",
+              "Scott McNeil",
+              "Alberto Ghisi",
+              "Ellen Kennedy"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2005,
+            "runtime": 30,
+            "directors": [
+              "Scott Jeralds"
+            ]
+          }
         },
         {
           "title": "Finding Jesus: Faith, Fact, Forgery: Season 1",
@@ -704,7 +2089,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/cc5008a8f083f8b3b22d717b3ae70e3f6b8eb8cec57a88b421b3e1ea974de8a5",
           "seasons": 1,
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt4459206",
+            "rating": 5.7,
+            "votes": 414,
+            "cast": [
+              "Adam Bond",
+              "Mark Goodacre",
+              "Mehdi Aissaoui",
+              "Candida R. Moss",
+              "Taha Mesbah"
+            ],
+            "genres": [
+              "Documentary"
+            ],
+            "year": 2015,
+            "runtime": 60,
+            "directors": [
+              "Dan Clifton",
+              "Carl Hindmarch"
+            ]
+          }
         },
         {
           "title": "Finding Jesus: Faith, Fact, Forgery: Season 2",
@@ -712,21 +2118,88 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/8d8cb53c686b6d9d9ec60b35f5193eb029d319cb44bc7bfd908dfa01b3208196",
           "seasons": 1,
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt4459206",
+            "rating": 5.7,
+            "votes": 414,
+            "cast": [
+              "Adam Bond",
+              "Mark Goodacre",
+              "Mehdi Aissaoui",
+              "Candida R. Moss",
+              "Taha Mesbah"
+            ],
+            "genres": [
+              "Documentary"
+            ],
+            "year": 2015,
+            "runtime": 60,
+            "directors": [
+              "Dan Clifton",
+              "Carl Hindmarch"
+            ]
+          }
         },
         {
           "title": "Craig of the Creek: The Complete Series",
           "price": "$49.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/e8107e7a31792b1b3931f1ef616da458330731565dab81ddfa862c995765da7e",
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt7713450",
+            "rating": 7.6,
+            "votes": 4777,
+            "cast": [
+              "Philip Solomon",
+              "Michael Croner",
+              "Noël Wells",
+              "Ben Levin",
+              "Phil LaMarr"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2017,
+            "runtime": 30,
+            "directors": [
+              "Eddy Houchins",
+              "Tiffany Ford"
+            ]
+          }
         },
         {
           "title": "Clarence: The Complete Series",
           "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/fb5154be55ff9dc42694f652173142247b780beb3413acf1f94d03d2b61960b5",
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt3061050",
+            "rating": 6.9,
+            "votes": 14818,
+            "cast": [
+              "Spencer Rothbell",
+              "Katie Crown",
+              "Tom Kenny",
+              "Sean Giambrone",
+              "Roger Craig Smith"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2013,
+            "runtime": 23,
+            "directors": [
+              "Niki Yang",
+              "David Ochs"
+            ]
+          }
         },
         {
           "title": "Powerpuff Girls (2016): The Complete Series",
@@ -740,7 +2213,30 @@
           "price": "$29.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/c324c9d2f10963c76c981179dc4338b1062f8bec9d1b3d6b17da9ca7503aafa2",
-          "year": 1997
+          "year": 1997,
+          "imdb": {
+            "id": "tt0118289",
+            "rating": 6.5,
+            "votes": 23553,
+            "cast": [
+              "Charlie Adler",
+              "Dee Bradley Baker",
+              "Candi Milo",
+              "Michael Dorn",
+              "Dan Castellaneta"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1997,
+            "runtime": 30,
+            "directors": [
+              "David Feiss",
+              "Robert Alvarez"
+            ]
+          }
         },
         {
           "title": "Ozzy & Drix: The Complete Series",
@@ -748,14 +2244,60 @@
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/691407fa90c7ab5cea0cde40d5d1764e706a977f7f0f4c9101931751ec315bc3",
           "year": 2002,
-          "runtime": 543
+          "runtime": 543,
+          "imdb": {
+            "id": "tt0306371",
+            "rating": 6.9,
+            "votes": 1709,
+            "cast": [
+              "Jeff Bennett",
+              "Phil LaMarr",
+              "Alanna Ubach",
+              "Justin Cowden",
+              "Tasia Valenza"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2002,
+            "runtime": 30,
+            "directors": [
+              "Del Barras",
+              "Dennis Woodyard"
+            ]
+          }
         },
         {
           "title": "Shaggy & Scooby-Doo Get A Clue!: The Complete Series",
           "price": "$14.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/7578ef9b95329c9c25ecf97fd5b6b86021993a8e01d6fefe3227c9365c0b7d30",
-          "year": 2006
+          "year": 2006,
+          "imdb": {
+            "id": "tt0850642",
+            "rating": 4.6,
+            "votes": 1376,
+            "cast": [
+              "Jim Meskimen",
+              "Jeff Bennett",
+              "Scott Menville",
+              "Frank Welker",
+              "Casey Kasem"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2006,
+            "runtime": 23,
+            "directors": [
+              "Jeff Allen",
+              "Charles Visser"
+            ]
+          }
         },
         {
           "title": "The Dukes: The Complete Series",
@@ -763,14 +2305,60 @@
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/51514d17e97d58c40f7bb5605879c8a76515075a4fe4ec8bdc3a42ee9c5a5c34",
           "year": 1983,
-          "runtime": 440
+          "runtime": 440,
+          "imdb": {
+            "id": "tt0085010",
+            "rating": 5.5,
+            "votes": 225,
+            "cast": [
+              "Catherine Bach",
+              "James Best",
+              "Sorrell Booke",
+              "Denver Pyle",
+              "Jack Angel"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 1983,
+            "runtime": 30,
+            "directors": [
+              "Oscar Dufau",
+              "Ray Patterson"
+            ]
+          }
         },
         {
           "title": "The Pirates of Dark Water: The Complete Series",
           "price": "$14.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/945c5acea69ab3ce7c4ede8611747180544b3f1b79e7a04e03681a1147f81a7f",
-          "year": 1991
+          "year": 1991,
+          "imdb": {
+            "id": "tt0101169",
+            "rating": 8.2,
+            "votes": 3272,
+            "cast": [
+              "Hector Elizondo",
+              "Frank Welker",
+              "George Newbern",
+              "Jodi Benson",
+              "Tim Curry"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 1991,
+            "runtime": 30,
+            "directors": [
+              "Don Lusk",
+              "Ray Patterson"
+            ]
+          }
         },
         {
           "title": "Batwheels: Seasons 1-2",
@@ -778,7 +2366,39 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/960a22756022d8c052382fb3daf3cd284012cc9e33a643b8079afafe8c91b417",
           "seasons": 2,
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt13292830",
+            "rating": 5.7,
+            "votes": 597,
+            "season": {
+              "seasons": [
+                1,
+                2
+              ],
+              "rating": 7.1,
+              "votes": 1325,
+              "episodes": 74
+            },
+            "cast": [
+              "Jacob Bertrand",
+              "Noah Kaye Bentley",
+              "Madigan Kacmar",
+              "Lilimar",
+              "Mick Wingert"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2022,
+            "runtime": 12,
+            "directors": [
+              "Antoine Charreyron",
+              "Michael G. Stern"
+            ]
+          }
         }
       ]
     },
@@ -1395,7 +3015,7 @@
           "imdb": {
             "id": "tt0319343",
             "rating": 7.1,
-            "votes": 351760,
+            "votes": 352717,
             "cast": [
               "Will Ferrell",
               "James Caan",
@@ -1562,7 +3182,7 @@
           "imdb": {
             "id": "tt10627548",
             "rating": 5.2,
-            "votes": 3431,
+            "votes": 3444,
             "cast": [
               "Dolly Parton",
               "Jenifer Lewis",
@@ -1700,7 +3320,7 @@
           "imdb": {
             "id": "tt21933082",
             "rating": 5.8,
-            "votes": 638,
+            "votes": 639,
             "cast": [
               "Dolly Parton",
               "Tom Everett Scott",
@@ -1896,7 +3516,7 @@
           "imdb": {
             "id": "tt5713426",
             "rating": 7.6,
-            "votes": 1192,
+            "votes": 1202,
             "cast": [
               "Dolly Parton",
               "Alyvia Alyn Lind",
@@ -2031,7 +3651,7 @@
           "imdb": {
             "id": "tt1710396",
             "rating": 5.8,
-            "votes": 9476,
+            "votes": 9477,
             "cast": [
               "Queen Latifah",
               "Dolly Parton",
@@ -2094,7 +3714,7 @@
           "imdb": {
             "id": "tt0369436",
             "rating": 5.8,
-            "votes": 89774,
+            "votes": 90124,
             "cast": [
               "Reese Witherspoon",
               "Vince Vaughn",
@@ -2200,7 +3820,7 @@
           "imdb": {
             "id": "tt0366548",
             "rating": 6.4,
-            "votes": 217029,
+            "votes": 217141,
             "cast": [
               "Elijah Wood",
               "Brittany Murphy",
@@ -2233,7 +3853,7 @@
           "imdb": {
             "id": "tt1402488",
             "rating": 5.8,
-            "votes": 51821,
+            "votes": 51848,
             "cast": [
               "Elijah Wood",
               "Robin Williams",
@@ -2298,7 +3918,7 @@
           "imdb": {
             "id": "tt0433400",
             "rating": 6.2,
-            "votes": 137421,
+            "votes": 137541,
             "cast": [
               "Ryan Reynolds",
               "Amy Smart",
@@ -2570,7 +4190,7 @@
           "imdb": {
             "id": "tt0052618",
             "rating": 8.1,
-            "votes": 274928,
+            "votes": 275043,
             "cast": [
               "Charlton Heston",
               "Jack Hawkins",
@@ -4213,7 +5833,7 @@
               "imdb": {
                 "id": "tt0319343",
                 "rating": 7.1,
-                "votes": 351760,
+                "votes": 352717,
                 "cast": [
                   "Will Ferrell",
                   "James Caan",
@@ -4415,7 +6035,7 @@
           "imdb": {
             "id": "tt29714073",
             "rating": 6.7,
-            "votes": 9334,
+            "votes": 9905,
             "cast": [
               "Eddie Waller",
               "Sean Gilder",
@@ -4532,7 +6152,7 @@
           "imdb": {
             "id": "tt0457510",
             "rating": 6,
-            "votes": 104588,
+            "votes": 104668,
             "cast": [
               "Jack Black",
               "Ana de la Reguera",
@@ -4737,7 +6357,7 @@
           "imdb": {
             "id": "tt23319892",
             "rating": 5.5,
-            "votes": 3772,
+            "votes": 3775,
             "cast": [
               "Zach Braff",
               "Evelyne Brochu",
@@ -4880,7 +6500,7 @@
           "imdb": {
             "id": "tt7720142",
             "rating": 4.8,
-            "votes": 4215,
+            "votes": 4222,
             "cast": [
               "Henry Golding",
               "Noomi Rapace",
@@ -4996,7 +6616,7 @@
           "imdb": {
             "id": "tt6654210",
             "rating": 5.5,
-            "votes": 72577,
+            "votes": 72625,
             "cast": [
               "Mark Wahlberg",
               "Chiwetel Ejiofor",
@@ -5227,7 +6847,7 @@
           "imdb": {
             "id": "tt1293847",
             "rating": 5.2,
-            "votes": 103088,
+            "votes": 103142,
             "cast": [
               "Vin Diesel",
               "Donnie Yen",
@@ -5342,7 +6962,7 @@
           "imdb": {
             "id": "tt1340138",
             "rating": 6.3,
-            "votes": 311452,
+            "votes": 311573,
             "cast": [
               "Arnold Schwarzenegger",
               "Jason Clarke",
@@ -5429,7 +7049,7 @@
           "imdb": {
             "id": "tt1650062",
             "rating": 7,
-            "votes": 385286,
+            "votes": 385404,
             "cast": [
               "Elle Fanning",
               "AJ Michalka",
@@ -5602,7 +7222,7 @@
           "imdb": {
             "id": "tt1059786",
             "rating": 6.6,
-            "votes": 203726,
+            "votes": 203794,
             "cast": [
               "Shia LaBeouf",
               "Michelle Monaghan",
@@ -5776,7 +7396,7 @@
           "imdb": {
             "id": "tt0787475",
             "rating": 6.7,
-            "votes": 100813,
+            "votes": 100850,
             "cast": [
               "Andy Samberg",
               "Isla Fisher",
@@ -5862,7 +7482,7 @@
           "imdb": {
             "id": "tt0414853",
             "rating": 5.7,
-            "votes": 39763,
+            "votes": 39793,
             "cast": [
               "Kevin James",
               "Courteney Cox",
@@ -5979,7 +7599,7 @@
           "imdb": {
             "id": "tt0355295",
             "rating": 5.9,
-            "votes": 133818,
+            "votes": 133875,
             "cast": [
               "Matt Damon",
               "Heath Ledger",
@@ -6096,7 +7716,7 @@
           "imdb": {
             "id": "tt0252028",
             "rating": 5.5,
-            "votes": 31275,
+            "votes": 31461,
             "cast": [
               "Ben Affleck",
               "Christina Applegate",
@@ -6183,7 +7803,7 @@
           "imdb": {
             "id": "tt0298814",
             "rating": 5.6,
-            "votes": 118055,
+            "votes": 118105,
             "cast": [
               "Aaron Eckhart",
               "Hilary Swank",
@@ -6299,7 +7919,7 @@
           "imdb": {
             "id": "tt0299658",
             "rating": 7.2,
-            "votes": 259690,
+            "votes": 259770,
             "cast": [
               "Renée Zellweger",
               "Catherine Zeta-Jones",
@@ -6328,7 +7948,7 @@
           "imdb": {
             "id": "tt0299658",
             "rating": 7.2,
-            "votes": 259690,
+            "votes": 259770,
             "cast": [
               "Renée Zellweger",
               "Catherine Zeta-Jones",
@@ -6445,7 +8065,7 @@
           "imdb": {
             "id": "tt0160797",
             "rating": 6.4,
-            "votes": 53367,
+            "votes": 53389,
             "cast": [
               "Tommy Lee Jones",
               "Samuel L. Jackson",
@@ -6504,7 +8124,7 @@
           "imdb": {
             "id": "tt0213847",
             "rating": 7.4,
-            "votes": 127024,
+            "votes": 127076,
             "cast": [
               "Monica Bellucci",
               "Giuseppe Sulfaro",
@@ -6562,7 +8182,7 @@
           "imdb": {
             "id": "tt0126886",
             "rating": 7.2,
-            "votes": 112753,
+            "votes": 112788,
             "cast": [
               "Matthew Broderick",
               "Reese Witherspoon",
@@ -6590,7 +8210,7 @@
           "imdb": {
             "id": "tt0160862",
             "rating": 6,
-            "votes": 115882,
+            "votes": 115961,
             "cast": [
               "Freddie Prinze Jr.",
               "Rachael Leigh Cook",
@@ -6646,7 +8266,7 @@
           "imdb": {
             "id": "tt0144214",
             "rating": 6.4,
-            "votes": 69564,
+            "votes": 69590,
             "cast": [
               "John Travolta",
               "Madeleine Stowe",
@@ -6792,7 +8412,7 @@
           "imdb": {
             "id": "tt0118607",
             "rating": 7.3,
-            "votes": 89171,
+            "votes": 89197,
             "cast": [
               "Djimon Hounsou",
               "Matthew McConaughey",
@@ -7052,7 +8672,7 @@
           "imdb": {
             "id": "tt0115736",
             "rating": 7.3,
-            "votes": 68922,
+            "votes": 68974,
             "cast": [
               "Jennifer Tilly",
               "Gina Gershon",
@@ -7109,7 +8729,7 @@
           "imdb": {
             "id": "tt0116225",
             "rating": 5.7,
-            "votes": 87493,
+            "votes": 87539,
             "cast": [
               "Kurt Russell",
               "Steve Buscemi",
@@ -7393,7 +9013,7 @@
           "imdb": {
             "id": "tt0104573",
             "rating": 7,
-            "votes": 34170,
+            "votes": 34197,
             "cast": [
               "Omar Epps",
               "Tupac Shakur",
@@ -7422,7 +9042,7 @@
           "imdb": {
             "id": "tt0105327",
             "rating": 6.9,
-            "votes": 30036,
+            "votes": 30050,
             "cast": [
               "Brendan Fraser",
               "Matt Damon",
@@ -8140,7 +9760,7 @@
           "imdb": {
             "id": "tt0065528",
             "rating": 7.1,
-            "votes": 27467,
+            "votes": 27476,
             "cast": [
               "Alan Arkin",
               "Martin Balsam",
@@ -8663,7 +10283,7 @@
           "imdb": {
             "id": "tt0041841",
             "rating": 7,
-            "votes": 12618,
+            "votes": 12624,
             "cast": [
               "John Wayne",
               "John Agar",
@@ -8750,7 +10370,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/24cf5aa5ddc74bd28195cfd2597491f191f2bf84604b10ca01bde03ba82765a2",
           "year": 2016,
-          "runtime": 5420
+          "runtime": 5420,
+          "imdb": {
+            "id": "tt5827228",
+            "rating": 7.1,
+            "votes": 24973,
+            "cast": [
+              "Michael Weatherly",
+              "Geneva Carr",
+              "Jaime Lee Kirchner",
+              "Chris Jackson",
+              "Freddy Rodríguez"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2016,
+            "runtime": 60,
+            "directors": [
+              "Dennis Smith",
+              "Dan Lerner"
+            ]
+          }
         },
         {
           "title": "CSI: NY The Complete Series",
@@ -8766,14 +10409,57 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/49b5b7a48a4c6fc89b9f56d54b185d4606a905432132f59be393340a2dc2e2a8",
           "year": 2011,
-          "runtime": 1231
+          "runtime": 1231,
+          "imdb": {
+            "id": "tt1582350",
+            "rating": 7.8,
+            "votes": 38078,
+            "cast": [
+              "Matt LeBlanc",
+              "Stephen Mangan",
+              "Tamsin Greig",
+              "John Pankow",
+              "Kathleen Rose Perkins"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2011,
+            "runtime": 30,
+            "directors": [
+              "Iain B. MacDonald",
+              "Jim Field Smith"
+            ]
+          }
         },
         {
           "title": "Jersey Shore: The Complete Series",
           "price": "$19.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/PARAMOUNT/edf66ef8af5514a381206c30df9e5c5b0c883536da523570e6a593142e4d3af3",
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt1563069",
+            "rating": 4,
+            "votes": 25451,
+            "cast": [
+              "Paul 'Pauly D' DelVecchio",
+              "Sammi 'Sweetheart' Giancola",
+              "Nicole Polizzi",
+              "Mike 'The Situation' Sorrentino",
+              "Jenni Farley"
+            ],
+            "genres": [
+              "Comedy",
+              "Reality-TV",
+              "Romance"
+            ],
+            "year": 2009,
+            "runtime": 40,
+            "directors": [
+              "Brad Kreisberg"
+            ]
+          }
         },
         {
           "title": "The Adventures of Paddington: Volumes 1-6 Bundle",
@@ -8794,21 +10480,90 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/97ca6e9468c43f8bd0777427412ade996ccb62a2581d43e7df417b604a4dd030",
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt2712516",
+            "rating": 6.1,
+            "votes": 10235,
+            "cast": [
+              "Kira Kosarin",
+              "Jack Griffo",
+              "Addison Riecke",
+              "Diego Velazquez",
+              "Chris Tallman"
+            ],
+            "genres": [
+              "Action",
+              "Comedy",
+              "Crime"
+            ],
+            "year": 2013,
+            "runtime": 23,
+            "directors": [
+              "Jonathan Judge",
+              "Trevor Kirschner"
+            ]
+          }
         },
         {
           "title": "The Tudors: The Complete Series",
           "price": "$24.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/9aa120473d6e660c6b48917e1d979f229ffd5646c1752d1c6971dd90a2d657f4",
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt0758790",
+            "rating": 8.1,
+            "votes": 89443,
+            "cast": [
+              "Jonathan Rhys Meyers",
+              "Henry Cavill",
+              "Anthony Brophy",
+              "James Frain",
+              "Sarah Bolger"
+            ],
+            "genres": [
+              "Drama",
+              "History",
+              "Romance"
+            ],
+            "year": 2007,
+            "runtime": 60,
+            "directors": [
+              "Ciaran Donnelly",
+              "Jeremy Podeswa"
+            ]
+          }
         },
         {
           "title": "United States of Tara: The Complete Series",
           "price": "$14.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/91e35e5f5f5d0caccb71217a00c5014d5cc7b3791fcd234528e2ca44ef75fb71",
-          "year": 2011
+          "year": 2011,
+          "imdb": {
+            "id": "tt1001482",
+            "rating": 8,
+            "votes": 26685,
+            "cast": [
+              "Toni Collette",
+              "John Corbett",
+              "Rosemarie DeWitt",
+              "Keir Gilchrist",
+              "Brie Larson"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2009,
+            "runtime": 30,
+            "directors": [
+              "Craig Zisk",
+              "Craig Gillespie"
+            ]
+          }
         }
       ]
     },
@@ -13874,7 +15629,7 @@
           "imdb": {
             "id": "tt3152592",
             "rating": 5.6,
-            "votes": 34036,
+            "votes": 34069,
             "cast": [
               "Will Forte",
               "Mark Wahlberg",
@@ -13907,7 +15662,7 @@
           "imdb": {
             "id": "tt0267913",
             "rating": 5.5,
-            "votes": 146489,
+            "votes": 146629,
             "manual": true,
             "cast": [
               "Matthew Lillard",
@@ -13941,7 +15696,7 @@
           "imdb": {
             "id": "tt0331632",
             "rating": 5.4,
-            "votes": 75873,
+            "votes": 75950,
             "cast": [
               "Freddie Prinze Jr.",
               "Sarah Michelle Gellar",
@@ -13975,7 +15730,7 @@
           "imdb": {
             "id": "tt12838958",
             "rating": 6.2,
-            "votes": 2695,
+            "votes": 2696,
             "manual": true,
             "cast": [
               "Frank Welker",
@@ -14010,7 +15765,7 @@
           "imdb": {
             "id": "tt3919322",
             "rating": 6.6,
-            "votes": 3238,
+            "votes": 3246,
             "manual": true,
             "cast": [
               "Frank Welker",
@@ -14045,7 +15800,7 @@
           "imdb": {
             "id": "tt0166792",
             "rating": 7.7,
-            "votes": 22898,
+            "votes": 22919,
             "manual": true,
             "cast": [
               "Scott Innes",
@@ -14079,7 +15834,7 @@
           "imdb": {
             "id": "tt10622136",
             "rating": 5.5,
-            "votes": 3224,
+            "votes": 3231,
             "manual": true,
             "cast": [
               "Frank Welker",
@@ -14115,7 +15870,7 @@
           "imdb": {
             "id": "tt0418141",
             "rating": 6.6,
-            "votes": 7375,
+            "votes": 7386,
             "manual": true,
             "cast": [
               "Frank Welker",
@@ -14150,7 +15905,7 @@
           "imdb": {
             "id": "tt0290057",
             "rating": 7.1,
-            "votes": 11986,
+            "votes": 11996,
             "manual": true,
             "cast": [
               "Scott Innes",
@@ -14185,7 +15940,7 @@
           "imdb": {
             "id": "tt0196931",
             "rating": 7.3,
-            "votes": 12047,
+            "votes": 12063,
             "manual": true,
             "cast": [
               "Scott Innes",
@@ -14220,7 +15975,7 @@
           "imdb": {
             "id": "tt0253658",
             "rating": 6.9,
-            "votes": 9571,
+            "votes": 9580,
             "manual": true,
             "cast": [
               "Scott Innes",
@@ -14254,7 +16009,7 @@
           "imdb": {
             "id": "tt0189072",
             "rating": 6.6,
-            "votes": 6125,
+            "votes": 6128,
             "cast": [
               "Don Messick",
               "Casey Kasem",
@@ -14287,7 +16042,7 @@
           "imdb": {
             "id": "tt0189071",
             "rating": 6.8,
-            "votes": 7288,
+            "votes": 7293,
             "cast": [
               "Remy Auberjonois",
               "Susan Blu",
@@ -14322,7 +16077,7 @@
           "imdb": {
             "id": "tt0189070",
             "rating": 6.9,
-            "votes": 6119,
+            "votes": 6125,
             "cast": [
               "Don Messick",
               "Casey Kasem",
@@ -14358,11 +16113,11 @@
           "imdb": {
             "id": "tt0074053",
             "rating": 7.7,
-            "votes": 4910,
+            "votes": 4924,
             "season": {
               "n": 1,
               "rating": 7.3,
-              "votes": 4319,
+              "votes": 4321,
               "episodes": 16
             },
             "cast": [
@@ -14400,11 +16155,11 @@
           "imdb": {
             "id": "tt0074053",
             "rating": 7.7,
-            "votes": 4910,
+            "votes": 4924,
             "season": {
               "n": 2,
               "rating": 7.6,
-              "votes": 1828,
+              "votes": 1829,
               "episodes": 8
             },
             "cast": [
@@ -14441,11 +16196,11 @@
           "imdb": {
             "id": "tt1660055",
             "rating": 8.2,
-            "votes": 23919,
+            "votes": 23957,
             "season": {
               "n": 1,
               "rating": 7.9,
-              "votes": 22299,
+              "votes": 22336,
               "episodes": 26
             },
             "cast": [
@@ -14482,11 +16237,11 @@
           "imdb": {
             "id": "tt1660055",
             "rating": 8.2,
-            "votes": 23919,
+            "votes": 23957,
             "season": {
               "n": 2,
               "rating": 8.2,
-              "votes": 17396,
+              "votes": 17415,
               "episodes": 26
             },
             "cast": [
@@ -14523,7 +16278,7 @@
           "imdb": {
             "id": "tt8456094",
             "rating": 7.3,
-            "votes": 2933,
+            "votes": 2937,
             "season": {
               "n": 1,
               "rating": 7.1,
@@ -14564,7 +16319,7 @@
           "imdb": {
             "id": "tt8456094",
             "rating": 7.3,
-            "votes": 2933,
+            "votes": 2937,
             "season": {
               "n": 2,
               "rating": 6.8,
@@ -14605,11 +16360,11 @@
           "imdb": {
             "id": "tt4215734",
             "rating": 6.7,
-            "votes": 3585,
+            "votes": 3588,
             "season": {
               "n": 1,
               "rating": 7.5,
-              "votes": 4220,
+              "votes": 4221,
               "episodes": 26
             },
             "cast": [
@@ -14646,11 +16401,11 @@
           "imdb": {
             "id": "tt4215734",
             "rating": 6.7,
-            "votes": 3585,
+            "votes": 3588,
             "season": {
               "n": 2,
               "rating": 7.6,
-              "votes": 3045,
+              "votes": 3048,
               "episodes": 26
             },
             "cast": [
@@ -14768,12 +16523,12 @@
           "year": 1985,
           "imdb": {
             "id": "tt0088628",
-            "rating": 7.2,
-            "votes": 3951,
+            "rating": 7.3,
+            "votes": 3956,
             "season": {
               "n": 1,
               "rating": 7.2,
-              "votes": 2496,
+              "votes": 2497,
               "episodes": 13
             },
             "cast": [
@@ -14811,11 +16566,11 @@
           "imdb": {
             "id": "tt0063950",
             "rating": 7.9,
-            "votes": 48895,
+            "votes": 48931,
             "season": {
               "n": 1,
               "rating": 7.9,
-              "votes": 15923,
+              "votes": 15943,
               "episodes": 17
             },
             "cast": [
@@ -14851,7 +16606,7 @@
           "imdb": {
             "id": "tt0306274",
             "rating": 7.4,
-            "votes": 13689,
+            "votes": 13702,
             "manual": true,
             "cast": [
               "Casey Kasem",
@@ -14888,7 +16643,7 @@
           "imdb": {
             "id": "tt0083475",
             "rating": 6.3,
-            "votes": 5176,
+            "votes": 5177,
             "manual": true,
             "season": {
               "n": 1,
@@ -14930,11 +16685,11 @@
           "imdb": {
             "id": "tt0094531",
             "rating": 6.8,
-            "votes": 6814,
+            "votes": 6820,
             "season": {
               "n": 1,
               "rating": 7.4,
-              "votes": 1590,
+              "votes": 1591,
               "episodes": 13
             },
             "cast": [
