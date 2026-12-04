@@ -40502,7 +40502,7 @@
     "title": "Scoobtober 2026 - 5 for $15",
     "url": "https://fanflix.co/c/1mf2wowhwhor8-scoobtober-2026-5-for-15",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-03",
+    "lastSeen": "2026-12-04",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -105187,7 +105187,6 @@
     "url": "https://fanflix.co/c/1mk1871aafk7h-cozy-classics-2-or-more-starting-at-3-99",
     "firstSeen": "2026-11-19",
     "lastSeen": "2026-12-03",
-    "live": true,
     "canSplit": true,
     "checkoutPrice": "",
     "platforms": [
@@ -156939,7 +156938,7 @@
     "title": "Build Your Collection - Only $3.99 ea",
     "url": "https://fanflix.co/c/1mkn0bt6xyfe4-build-your-collection-only-3-99-ea",
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-03",
+    "lastSeen": "2026-12-04",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -158564,7 +158563,7 @@
     "title": "Family Time - 2 or more starting at $4.99",
     "url": "https://fanflix.co/c/1mkn2toqs7ygn-family-time-2-or-more-starting-at-4-99",
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-12-03",
+    "lastSeen": "2026-12-04",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -162276,7 +162275,7 @@
     "title": "Deal Season Kickoff - Starting at $4.99",
     "url": "https://fanflix.co/c/1mkurgjdqgdss-deal-season-kickoff-starting-at-4-99",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-03",
+    "lastSeen": "2026-12-04",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -162289,7 +162288,8 @@
     "bundle": null,
     "resolutions": {
       "UHD": 66,
-      "HD": 85
+      "HD": 93,
+      "SD": 1
     },
     "items": [
       {
@@ -166656,6 +166656,72 @@
             "Roy William Neill"
           ]
         }
+      },
+      {
+        "title": "Bull: The Complete Series",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2016,
+        "runtime": 5420,
+        "image": "https://img.fanflix.co/PARAMOUNT/24cf5aa5ddc74bd28195cfd2597491f191f2bf84604b10ca01bde03ba82765a2"
+      },
+      {
+        "title": "CSI: NY The Complete Series",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2015,
+        "runtime": 8429,
+        "image": "https://img.fanflix.co/PARAMOUNT/6ecb2ab539a9f8ff234eb0b1948c60d989d79d1905c46cf8a598c92690ef541e"
+      },
+      {
+        "title": "Episodes: The Complete Series",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2011,
+        "runtime": 1231,
+        "image": "https://img.fanflix.co/PARAMOUNT/49b5b7a48a4c6fc89b9f56d54b185d4606a905432132f59be393340a2dc2e2a8"
+      },
+      {
+        "title": "Jersey Shore: The Complete Series",
+        "price": "$19.99",
+        "resolution": "SD",
+        "year": 2009,
+        "image": "https://img.fanflix.co/PARAMOUNT/edf66ef8af5514a381206c30df9e5c5b0c883536da523570e6a593142e4d3af3"
+      },
+      {
+        "title": "The Adventures of Paddington: Volumes 1-6 Bundle",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/PARAMOUNT/c366b0b374a14e3e167db3adc92d651bee6af4a05b95dc899fc5e4f0c7279484"
+      },
+      {
+        "title": "The Equalizer: The Complete Series",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2021,
+        "image": "https://img.fanflix.co/PARAMOUNT/4676cd4b526b35cc9c2744c38b5c9f48ab211b1245223cb01f569faa38a889db"
+      },
+      {
+        "title": "The Thundermans: The Complete Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/PARAMOUNT/97ca6e9468c43f8bd0777427412ade996ccb62a2581d43e7df417b604a4dd030"
+      },
+      {
+        "title": "The Tudors: The Complete Series",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2010,
+        "image": "https://img.fanflix.co/PARAMOUNT/9aa120473d6e660c6b48917e1d979f229ffd5646c1752d1c6971dd90a2d657f4"
+      },
+      {
+        "title": "United States of Tara: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2011,
+        "image": "https://img.fanflix.co/PARAMOUNT/91e35e5f5f5d0caccb71217a00c5014d5cc7b3791fcd234528e2ca44ef75fb71"
       }
     ]
   },
@@ -166782,7 +166848,7 @@
     "title": "Holiday Movie Sale - 3 or more starting at $4.99",
     "url": "https://fanflix.co/c/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99",
     "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-03",
+    "lastSeen": "2026-12-04",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -169781,7 +169847,7 @@
     "title": "December TV Special - 2 for $40",
     "url": "https://fanflix.co/c/1mkut985eg3o1-december-tv-special-2-for-40",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-03",
+    "lastSeen": "2026-12-04",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -170330,6 +170396,783 @@
             "Will Meugniot"
           ]
         }
+      }
+    ]
+  },
+  "/c/1mkv9e0k5i01a-flash-sale-supergirl-complete-series": {
+    "title": "SUPERGIRL: THE COMPLETE SERIES (SEASONS 1-6)",
+    "url": "https://fanflix.co/c/1mkv9e0k5i01a-flash-sale-supergirl-complete-series",
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04",
+    "live": true,
+    "canSplit": false,
+    "checkoutPrice": "$14.99",
+    "platforms": [
+      "Fandango at Home"
+    ],
+    "bannerFile": "images/1mkv9e0k5i01a-flash-sale-supergirl-complete-series--banner.png",
+    "screenshot": "images/1mkv9e0k5i01a-flash-sale-supergirl-complete-series.png",
+    "locationScreenshots": {},
+    "bundle": null,
+    "resolutions": {
+      "HD": 1
+    },
+    "items": [
+      {
+        "title": "Supergirl: The Complete Series (Seasons 1-6)",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2015,
+        "seasons": 6,
+        "image": "https://img.fanflix.co/WB/c1e91ecaf1d69a4b310a8c86086b7e8c8b360077d4ef57329a9eb92978a21104"
+      }
+    ]
+  },
+  "/c/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99": {
+    "title": "12 Days of Deals - Girls Night - Weekend Sale - 2 or more starting at $3.99",
+    "url": "https://fanflix.co/c/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99",
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04",
+    "live": true,
+    "canSplit": true,
+    "checkoutPrice": "",
+    "platforms": [
+      "Fandango at Home",
+      "Movies Anywhere"
+    ],
+    "bannerFile": "images/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99--banner.png",
+    "screenshot": "images/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99.png",
+    "locationScreenshots": {
+      "Fandango at Home": "images/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99--fandango-at-home.png",
+      "Movies Anywhere": "images/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99--movies-anywhere.png"
+    },
+    "bundle": null,
+    "resolutions": {
+      "HD": 31,
+      "UHD": 9
+    },
+    "items": [
+      {
+        "title": "Sex and the City: The Complete Series",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 1998,
+        "image": "https://img.fanflix.co/WB/1af12cbe011be4c4b51b0d330804920c686bc5449d4166c93f69aa4d985946ea",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "The O.C.: The Complete Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/WB/ee398a310e4946997e5db64d73790de9e6892c2b4435e3be7137d98030441a7e",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "2 Broke Girls: The Complete Series (Bundle)",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2011,
+        "image": "https://img.fanflix.co/WB/b925a2f42779cb01a8678af06d3aa97ba0afbb70115b00c363c26c2418ba9870",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Mom: The Complete Series",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2013,
+        "image": "https://img.fanflix.co/WB/6e29470c3f0f7d16145e69d53c2dad73b6cdd7d631602670c5b350e655057b31",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "The Vampire Diaries: The Complete Series",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2017,
+        "runtime": 7210,
+        "image": "https://img.fanflix.co/WB/a2afe3ea980b7d8a4da7f6241f5f817ecac892675d4b4f06a5aa566658b2e9f1",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "The Originals: Seasons 1-5",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2013,
+        "seasons": 5,
+        "image": "https://img.fanflix.co/WB/2ce85f2c24bc03852ab445841ab0afad76d15c03aed34a85fb29a5bffad7b79a",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Gilmore Girls: The Complete Series Collection",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2000,
+        "image": "https://img.fanflix.co/WB/a25e340eb2ff7517b4e026ba4d06c97547e64f90beac1989090f8f5e13ba4c17",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "One Tree Hill: Complete Series",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/WB/d8d93403fd16a805b7d0a73fde8b9027facb330b653f4187a45403cfd297b89d",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "The Chilling Adventures of Sabrina: The Complete Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/WB/f4aab509ccb3b1f68e3eba3135452c893147e329069cfc29acb89c6e7ecbe3b0",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Pretty Little Liars: The Complete Series",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2010,
+        "image": "https://img.fanflix.co/WB/29f272a595940def969183e782bfe1b40f3439c7806fdc1e17f2f82e239241cd",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Hacks Bundle: Seasons 1 & 2",
+        "price": "$12.99",
+        "resolution": "HD",
+        "year": 2022,
+        "image": "https://img.fanflix.co/WB/18fd9bba4aa068104ddd2af2487c801735346d1933fd2167c55e906a0e3efc39",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "The Carrie Diaries: The Complete Series",
+        "price": "$9.99",
+        "resolution": "HD",
+        "year": 2013,
+        "image": "https://img.fanflix.co/WB/36f92b2ddaf21d2f1e6c31afad9ca50193a746251c62cc2530e4a75a47fb724e",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "The Comeback: The Complete Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2005,
+        "image": "https://img.fanflix.co/WB/4f5bd1cf4a3579c96112b18bdc5177e68c07f7052e9c8d4592af9129b584bc38",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "The Flight Attendant: Seasons 1-2 (Bundle)",
+        "price": "$9.99",
+        "resolution": "HD",
+        "year": 2020,
+        "seasons": 2,
+        "image": "https://img.fanflix.co/WB/924cff6a644d20b3ceaf25b3090e82e14b8e1cc04196984ca65744f879295037",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Girls: The Complete Series",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2012,
+        "image": "https://img.fanflix.co/WB/8c526a5a822313c526cc4c0bfe303db53ab94b8c46d5ac8125c6b7c0eed13484",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Rizzoli & Isles: The Complete Series",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/WB/cb670a08a229c8b472f7dde04b5930cefe4fc5b7139c1527c96579164f0c6453",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Supergirl: The Complete Series (Seasons 1-6)",
+        "price": "$24.99",
+        "resolution": "HD",
+        "year": 2015,
+        "seasons": 6,
+        "image": "https://img.fanflix.co/WB/c1e91ecaf1d69a4b310a8c86086b7e8c8b360077d4ef57329a9eb92978a21104",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Veronica Mars: The Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2004,
+        "image": "https://img.fanflix.co/WB/62d6ceec936a83f37ea14612bc0171a338901f8235e3734b1ba58f5d1241b2b2",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Big Little Lies Bundle: Seasons 1 & 2",
+        "price": "$12.99",
+        "resolution": "HD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/WB/afdd9af942e60bbb9f84ad7f8868dccf31b73f34c89d227a27b44f4c45169f09",
+        "platforms": [
+          "Fandango at Home"
+        ]
+      },
+      {
+        "title": "Practical Magic 2",
+        "price": "$9.99",
+        "resolution": "UHD",
+        "year": 2026,
+        "runtime": 130,
+        "image": "https://img.fanflix.co/WB/e7bd0dd9fa968a63b4e30dc4936932ab9077f1e6b84145c8b527e3f023575b54",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Practical Magic",
+        "price": "$3.99",
+        "resolution": "UHD",
+        "year": 1998,
+        "image": "https://img.fanflix.co/WB/fd267f78146fe9edb521c446918cfd384e1c5d9c838538299d695975e1609e2e",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "\"Wuthering Heights\"",
+        "price": "$4.99",
+        "resolution": "UHD",
+        "year": 2026,
+        "runtime": 136,
+        "image": "https://img.fanflix.co/WB/1c8e64ebe93ca7d6366c611a40d9ed95aff334109126446f9c49fc08a6378d67",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Barbie",
+        "price": "$4.99",
+        "resolution": "UHD",
+        "year": 2023,
+        "image": "https://img.fanflix.co/WB/9d93d83ab8620ec8c981ef2857525b613563f702092a37aa8ce41db74dee4403",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Sex and the City: The Movie",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 2008,
+        "image": "https://img.fanflix.co/martwork/wb/67440e60-ccc3-4985-9e92-464f7d3e778d-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Sex and the City 2",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 2010,
+        "image": "https://img.fanflix.co/martwork/wb/50a2a142-9881-4974-981c-b1e06d170e8c-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Supergirl",
+        "price": "$7.99",
+        "resolution": "UHD",
+        "year": 2026,
+        "runtime": 108,
+        "image": "https://img.fanflix.co/WB/2847ba7884d0423e2057d1158f3cb531da8bff693b9bf8b5cd7b251e19fbae1b",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "The Notebook",
+        "price": "$4.99",
+        "resolution": "HD",
+        "year": 2004,
+        "image": "https://img.fanflix.co/martwork/wb/b0cf1ba3-0535-41e1-8713-fad6f87e245d-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Wonder Woman",
+        "price": "$3.99",
+        "resolution": "UHD",
+        "year": 2017,
+        "image": "https://img.fanflix.co/WB/21788f4b5e71f1c643c47a74914b052e24634c5e3979250352c7bc83a54106e8",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Just Friends",
+        "price": "$4.99",
+        "resolution": "HD",
+        "year": 2005,
+        "image": "https://img.fanflix.co/martwork/wb/7afc9615-67fa-4c6f-a39d-964eec3f8708-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Four Christmases",
+        "price": "$4.99",
+        "resolution": "HD",
+        "year": 2008,
+        "image": "https://img.fanflix.co/martwork/wb/f10b2570-77c5-47a7-9be2-e5d09468047e-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Miss Congeniality",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 2000,
+        "image": "https://img.fanflix.co/martwork/wb/f385bc81-c0a8-4f08-8949-f336d466181a-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "He's Just Not That Into You",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 2009,
+        "image": "https://img.fanflix.co/martwork/wb/3da8bc2c-90af-471d-b02a-0b73b317674d-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "What a Girl Wants",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 2003,
+        "image": "https://img.fanflix.co/martwork/wb/ee4f523c-e304-485f-9b23-ae0b6f2e23f9-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "My Big Fat Greek Wedding",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 2002,
+        "image": "https://img.fanflix.co/WB/dbd621a3eb90d7e0ff5791dd8641f626a7c5c5a3585c5a55d9d75bfc8aa30d79",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Drop Dead Gorgeous (1999)",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 1999,
+        "runtime": 98,
+        "image": "https://img.fanflix.co/WB/195757709f832b631f96220c8d4a9758bb009f69ebbd3c1d2b53a6aff04decb1",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "Crazy Rich Asians",
+        "price": "$3.99",
+        "resolution": "UHD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/martwork/wb/42f2be9c-acc5-4296-b22a-58161933e21e-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "A Cinderella Story",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 2004,
+        "image": "https://img.fanflix.co/martwork/wb/1d908ffe-1d4d-4cfb-a2cb-3ceca0442ece-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "The Sisterhood of the Traveling Pants",
+        "price": "$3.99",
+        "resolution": "HD",
+        "year": 2005,
+        "image": "https://img.fanflix.co/martwork/wb/45805063-dad3-4dc3-80b9-4678b72b883d-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "How To Be Single",
+        "price": "$3.99",
+        "resolution": "UHD",
+        "year": 2016,
+        "image": "https://img.fanflix.co/martwork/wb/c3ada73c-e68f-4c7e-9f7b-3d6919369dd9-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      },
+      {
+        "title": "The Great Gatsby",
+        "price": "$3.99",
+        "resolution": "UHD",
+        "year": 2013,
+        "image": "https://img.fanflix.co/martwork/wb/a1674116-8d41-4bbe-886e-d37b7781a848-2x3.png",
+        "platforms": [
+          "Movies Anywhere"
+        ]
+      }
+    ]
+  },
+  "/c/1mkqqy32zmm9w-wintertime-tv": {
+    "title": "Wintertime TV",
+    "url": "https://fanflix.co/c/1mkqqy32zmm9w-wintertime-tv",
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04",
+    "live": true,
+    "canSplit": true,
+    "checkoutPrice": "",
+    "platforms": [
+      "Fandango at Home"
+    ],
+    "bannerFile": "images/1mkqqy32zmm9w-wintertime-tv--banner.png",
+    "screenshot": "images/1mkqqy32zmm9w-wintertime-tv.png",
+    "locationScreenshots": {},
+    "bundle": null,
+    "resolutions": {
+      "HD": 35,
+      "SD": 5
+    },
+    "items": [
+      {
+        "title": "All American: Homecoming: The Complete Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2022,
+        "image": "https://img.fanflix.co/WB/eb534c506e2f0cb26bb59fe34a62968068f89f55c7d8a60c4a8b35912edb6fa4"
+      },
+      {
+        "title": "Winning Time: Rise of the Lakers Dynasty: Complete Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2022,
+        "image": "https://img.fanflix.co/WB/65171f0638a76460dbf1842287cce3068119ad0e86b7a51d2bce3981aa444a7d"
+      },
+      {
+        "title": "All Rise: The Complete Series",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/WB/4ee33f8fd14c79677f60092c542182ea93867ec6343638ffcf315a3e60a25869"
+      },
+      {
+        "title": "Queen Sugar: The Complete Series",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2016,
+        "image": "https://img.fanflix.co/WB/3a3daa898c447aee65cfcde0c7e39a2b3631a6fd3e34fcd23031e58a99a21942"
+      },
+      {
+        "title": "Dallas (2012): The Complete Series",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2012,
+        "image": "https://img.fanflix.co/WB/46a8d2107f75e0b60152e0b489239aaf4f9a1c02228f7ed872a6abc99a2837df"
+      },
+      {
+        "title": "Looking: Complete Series + Movie (Bundle)",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2016,
+        "image": "https://img.fanflix.co/WB/70f8aa84f9b49179073e26f568723e616706cb0d59574445e61819f063a3c7e5"
+      },
+      {
+        "title": "Girls: The Complete Series",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2012,
+        "image": "https://img.fanflix.co/WB/8c526a5a822313c526cc4c0bfe303db53ab94b8c46d5ac8125c6b7c0eed13484"
+      },
+      {
+        "title": "My Brilliant Friend: The Complete Series",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/WB/12b2f7d103ef0c1428de836b011c7f67b63f386706a2ab3b258889fbd45d4f53"
+      },
+      {
+        "title": "Perry Mason: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2020,
+        "image": "https://img.fanflix.co/WB/b9894d69c061e72e6651e40346e9c76a6b236255ae632b9f104e0d6c1467081a"
+      },
+      {
+        "title": "The Knick: The Complete Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2014,
+        "image": "https://img.fanflix.co/WB/7f4b0b758199b16d3836163c38b417704e6711fb8d441268761344960506684c"
+      },
+      {
+        "title": "Room 104: Seasons 1-4",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2017,
+        "seasons": 4,
+        "image": "https://img.fanflix.co/WB/6768424a2f92deff06b216b3f0061f7de9af1848571e0a28686571ad6dc21789"
+      },
+      {
+        "title": "The Carrie Diaries: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2013,
+        "image": "https://img.fanflix.co/WB/36f92b2ddaf21d2f1e6c31afad9ca50193a746251c62cc2530e4a75a47fb724e"
+      },
+      {
+        "title": "Search Party: Seasons 1-5 (Bundle)",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2016,
+        "seasons": 5,
+        "image": "https://img.fanflix.co/WB/4bceafe557e55338e68427872a8092e5bceaf8180967761e14e2bdb0f3781fc8"
+      },
+      {
+        "title": "The Deuce: The Complete Series",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2017,
+        "image": "https://img.fanflix.co/WB/92d6b3af56f5739de6b56b409907058de6b5477b35e32768c30715dc75df7b4f"
+      },
+      {
+        "title": "Avenue 5: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2020,
+        "runtime": 323,
+        "image": "https://img.fanflix.co/WB/e321654c650bd5ddec4e7fc38d00dff6316035e72783a3352e54a81d3f34d1ef"
+      },
+      {
+        "title": "The Kominsky Method: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/WB/b5175da7ceb0fd3e5f8e480915a1a5698890371f714b6799e861402882ad29b7"
+      },
+      {
+        "title": "Trial & Error: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2017,
+        "image": "https://img.fanflix.co/WB/375ffdb6530d8da0e6e62728af4331a97e2fb0a504a2e6b97da7ee6222cdd445"
+      },
+      {
+        "title": "Miracle Workers: Season 1",
+        "price": "$9.99",
+        "resolution": "HD",
+        "year": 2019,
+        "seasons": 1,
+        "image": "https://img.fanflix.co/WB/ac16b62b09945082ef6140a790cb416175d116cc1e4db32fde044970ae61a4a1"
+      },
+      {
+        "title": "Shrill: The Complete Series",
+        "price": "$19.99",
+        "resolution": "HD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/WB/65719da44ccec5199f60e1c3f9dded8e22059d44350cecfbc28e7366b0125d0d"
+      },
+      {
+        "title": "Bored to Death: The Complete Series",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2009,
+        "image": "https://img.fanflix.co/WB/afc5a488584c0e534457cd4b56a03cf97bfa35ad956fb3c9f916d816dba4cec9"
+      },
+      {
+        "title": "The Big Bang Theory: Holiday Collection",
+        "price": "$9.99",
+        "resolution": "HD",
+        "year": 2017,
+        "image": "https://img.fanflix.co/WB/1e88ccef74006213017be638b7c131164fa989ad2801d5631ad5fffe987071e9"
+      },
+      {
+        "title": "The New Adventures of Old Christine: Complete Series",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2006,
+        "image": "https://img.fanflix.co/WB/6501ff2be4c05f56aebc2ab804b8305d19ac62afb0c16d1498c864df3e7a9459"
+      },
+      {
+        "title": "Night Court (2023): The Complete Series",
+        "price": "$29.99",
+        "resolution": "HD",
+        "year": 2023,
+        "image": "https://img.fanflix.co/WB/402cf87b82e32814418275bb01166151fea546e8942b70a69423e11946c6d4cf"
+      },
+      {
+        "title": "The Man from U.N.C.L.E.: The Complete Series",
+        "price": "$39.99",
+        "resolution": "SD",
+        "year": 1964,
+        "image": "https://img.fanflix.co/WB/9072c26cbe9e6d4cc1648352e7e5064718cb6bb2d0a082151ef1eba7e10df173"
+      },
+      {
+        "title": "Hot Streets: Season 1",
+        "price": "$9.99",
+        "resolution": "HD",
+        "year": 2018,
+        "seasons": 1,
+        "image": "https://img.fanflix.co/WB/f38bc353e6a471d6a374fd59e7a9bdd9de672d279966283ed3bc9e6ee4e39ab2"
+      },
+      {
+        "title": "Black Dynamite: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2014,
+        "runtime": 440,
+        "image": "https://img.fanflix.co/WB/5752d1affaba152f66d5959f5cd178856eab571917e3fb9f710882b65167f317"
+      },
+      {
+        "title": "Neon Joe: Werewolf Hunter: Season 1",
+        "price": "$4.99",
+        "resolution": "HD",
+        "year": 2015,
+        "seasons": 1,
+        "image": "https://img.fanflix.co/WB/b8629f2360c68f136731e3c648bb589b445db00e7bfbc6ddbd3a2d2a968b13b3"
+      },
+      {
+        "title": "Mortal Kombat Legacy: The Complete Series",
+        "price": "$9.99",
+        "resolution": "HD",
+        "year": 2011,
+        "image": "https://img.fanflix.co/WB/ad088a9718e6477183e8fdf43435e1608270e574bfe4939e5f705d2367b7772e"
+      },
+      {
+        "title": "Krypto the Superdog: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2005,
+        "image": "https://img.fanflix.co/WB/965ccf4ba30644a687cce4b0cd5bf73603cb5898465fe716be6276185344d104"
+      },
+      {
+        "title": "Finding Jesus: Faith, Fact, Forgery: Season 1",
+        "price": "$4.99",
+        "resolution": "HD",
+        "year": 2019,
+        "seasons": 1,
+        "image": "https://img.fanflix.co/WB/cc5008a8f083f8b3b22d717b3ae70e3f6b8eb8cec57a88b421b3e1ea974de8a5"
+      },
+      {
+        "title": "Finding Jesus: Faith, Fact, Forgery: Season 2",
+        "price": "$4.99",
+        "resolution": "HD",
+        "year": 2019,
+        "seasons": 1,
+        "image": "https://img.fanflix.co/WB/8d8cb53c686b6d9d9ec60b35f5193eb029d319cb44bc7bfd908dfa01b3208196"
+      },
+      {
+        "title": "Craig of the Creek: The Complete Series",
+        "price": "$49.99",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/WB/e8107e7a31792b1b3931f1ef616da458330731565dab81ddfa862c995765da7e"
+      },
+      {
+        "title": "Clarence: The Complete Series",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/WB/fb5154be55ff9dc42694f652173142247b780beb3413acf1f94d03d2b61960b5"
+      },
+      {
+        "title": "Powerpuff Girls (2016): The Complete Series",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2016,
+        "image": "https://img.fanflix.co/WB/2ce08d61699f26d138511ec5088730f38c14f59791aa323a944df7a3bec0aafb"
+      },
+      {
+        "title": "Cow and Chicken: The Complete Series",
+        "price": "$29.99",
+        "resolution": "SD",
+        "year": 1997,
+        "image": "https://img.fanflix.co/WB/c324c9d2f10963c76c981179dc4338b1062f8bec9d1b3d6b17da9ca7503aafa2"
+      },
+      {
+        "title": "Ozzy & Drix: The Complete Series",
+        "price": "$14.99",
+        "resolution": "SD",
+        "year": 2002,
+        "runtime": 543,
+        "image": "https://img.fanflix.co/WB/691407fa90c7ab5cea0cde40d5d1764e706a977f7f0f4c9101931751ec315bc3"
+      },
+      {
+        "title": "Shaggy & Scooby-Doo Get A Clue!: The Complete Series",
+        "price": "$14.99",
+        "resolution": "HD",
+        "year": 2006,
+        "image": "https://img.fanflix.co/WB/7578ef9b95329c9c25ecf97fd5b6b86021993a8e01d6fefe3227c9365c0b7d30"
+      },
+      {
+        "title": "The Dukes: The Complete Series",
+        "price": "$9.99",
+        "resolution": "SD",
+        "year": 1983,
+        "runtime": 440,
+        "image": "https://img.fanflix.co/WB/51514d17e97d58c40f7bb5605879c8a76515075a4fe4ec8bdc3a42ee9c5a5c34"
+      },
+      {
+        "title": "The Pirates of Dark Water: The Complete Series",
+        "price": "$14.99",
+        "resolution": "SD",
+        "year": 1991,
+        "image": "https://img.fanflix.co/WB/945c5acea69ab3ce7c4ede8611747180544b3f1b79e7a04e03681a1147f81a7f"
+      },
+      {
+        "title": "Batwheels: Seasons 1-2",
+        "price": "$39.99",
+        "resolution": "HD",
+        "year": 2022,
+        "seasons": 2,
+        "image": "https://img.fanflix.co/WB/960a22756022d8c052382fb3daf3cd284012cc9e33a643b8079afafe8c91b417"
       }
     ]
   }
