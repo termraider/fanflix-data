@@ -3136,7 +3136,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1966
+          "year": 1966,
+          "imdb": {
+            "id": "tt0060345",
+            "rating": 8.3,
+            "votes": 67207,
+            "manual": true,
+            "cast": [
+              "Boris Karloff",
+              "June Foray",
+              "Dal McKennon"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1966,
+            "runtime": 26,
+            "directors": [
+              "Chuck Jones",
+              "Ben Washam"
+            ]
+          }
         },
         {
           "title": "TNT's A Christmas Carol",
@@ -3242,7 +3264,31 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt15352526",
+            "rating": 5.6,
+            "votes": 167,
+            "manual": true,
+            "cast": [
+              "Jaleel White",
+              "Joel Kim Booster",
+              "Nicole Byer",
+              "Tiana Camacho",
+              "Arturo Castro"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2023,
+            "runtime": 86,
+            "directors": [
+              "Jojo Ramos Patrick",
+              "Richard Pose"
+            ]
+          }
         },
         {
           "title": "A Christmas Mystery",
@@ -3469,7 +3515,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt10326928",
+            "rating": 5.3,
+            "votes": 8444,
+            "manual": true,
+            "cast": [
+              "Laura Marano",
+              "Gregg Sulkin",
+              "Isabella Gomez",
+              "Johannah Newmarch",
+              "Lillian Doucet-Roche"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2019,
+            "runtime": 85,
+            "directors": [
+              "Michelle Johnston"
+            ]
+          }
         },
         {
           "title": "Smallfoot",
@@ -3575,7 +3644,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt2281069",
+            "rating": 3.6,
+            "votes": 3275,
+            "manual": true,
+            "cast": [
+              "Daniel Stern",
+              "Braeden Lemasters",
+              "Stacey Travis",
+              "Valin Shinyei",
+              "Gerard Plunkett"
+            ],
+            "genres": [
+              "Comedy",
+              "Family"
+            ],
+            "year": 2012,
+            "runtime": 85,
+            "directors": [
+              "Brian Levant"
+            ]
+          }
         },
         {
           "title": "A Christmas Story Christmas",
@@ -3774,7 +3865,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt0918511",
+            "rating": 4.7,
+            "votes": 2394,
+            "manual": true,
+            "cast": [
+              "Maxwell Perry Cotton",
+              "Robert Wagner",
+              "Louise Fletcher",
+              "Isaac Durnford",
+              "George Newbern"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2007,
+            "runtime": 83,
+            "directors": [
+              "Ron Oliver"
+            ]
+          }
         },
         {
           "title": "The Nativity Story",
@@ -3976,7 +4090,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2003
+          "year": 2003,
+          "imdb": {
+            "id": "tt0319343",
+            "rating": 7.1,
+            "votes": 352717,
+            "manual": true,
+            "cast": [
+              "Will Ferrell",
+              "James Caan",
+              "Bob Newhart",
+              "Zooey Deschanel",
+              "Edward Asner"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2003,
+            "runtime": 97,
+            "directors": [
+              "Jon Favreau"
+            ]
+          }
         },
         {
           "title": "Elf: Buddy's Musical Christmas",
@@ -3986,7 +4123,31 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2014
+          "year": 2014,
+          "imdb": {
+            "id": "tt4147830",
+            "rating": 5.4,
+            "votes": 1382,
+            "manual": true,
+            "cast": [
+              "Jim Parsons",
+              "Mark Hamill",
+              "Rachael MacFarlane",
+              "Max Charles",
+              "Kate Micucci"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2014,
+            "runtime": 43,
+            "directors": [
+              "Mark Caballero",
+              "Seamus Walsh"
+            ]
+          }
         },
         {
           "title": "National Lampoon's Christmas Vacation 2: Cousin Eddie's Island Adventure",
@@ -4422,7 +4583,30 @@
             "Movies Anywhere"
           ],
           "year": 1947,
-          "runtime": 113
+          "runtime": 113,
+          "imdb": {
+            "id": "tt0039502",
+            "rating": 7.6,
+            "votes": 7847,
+            "manual": true,
+            "cast": [
+              "Don DeFore",
+              "Ann Harding",
+              "Charles Ruggles",
+              "Victor Moore",
+              "Gale Storm"
+            ],
+            "genres": [
+              "Comedy",
+              "Music",
+              "Romance"
+            ],
+            "year": 1947,
+            "runtime": 116,
+            "directors": [
+              "Roy Del Ruth"
+            ]
+          }
         },
         {
           "title": "Christmas in Connecticut",
@@ -4689,7 +4873,31 @@
             "Movies Anywhere"
           ],
           "year": 1981,
-          "runtime": 25
+          "runtime": 25,
+          "imdb": {
+            "id": "tt0223634",
+            "rating": 6.2,
+            "votes": 955,
+            "manual": true,
+            "cast": [
+              "Art Carney",
+              "Peggy Cass",
+              "Bob McFadden",
+              "Ken Jennings",
+              "Gerry Matthews"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1981,
+            "runtime": 25,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Pinocchio's Christmas",
@@ -4901,7 +5109,31 @@
             "Movies Anywhere"
           ],
           "year": 1976,
-          "runtime": 24
+          "runtime": 24,
+          "imdb": {
+            "id": "tt0074805",
+            "rating": 6.5,
+            "votes": 1015,
+            "manual": true,
+            "cast": [
+              "Greer Garson",
+              "Zero Mostel",
+              "David Jay",
+              "Bob McFadden",
+              "Ray Owens"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Drama"
+            ],
+            "year": 1976,
+            "runtime": 30,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Rudolph's Shiny New Year",
@@ -5053,7 +5285,31 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt0081933",
+            "rating": 7.2,
+            "votes": 24121,
+            "manual": true,
+            "cast": [
+              "Don Messick",
+              "Danny Goldman",
+              "Lucille Bliss",
+              "Michael Bell",
+              "Frank Welker"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1981,
+            "runtime": 30,
+            "directors": [
+              "Ray Patterson",
+              "Carl Urbano"
+            ]
+          }
         },
         {
           "title": "Tom and Jerry: A Nutcracker Tale Special Edition",
@@ -5063,7 +5319,31 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt1114698",
+            "rating": 6.4,
+            "votes": 2632,
+            "manual": true,
+            "cast": [
+              "Chantal Strand",
+              "Ian James Corlett",
+              "Kathleen Barr",
+              "Tara Strong",
+              "Garry Chalk"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2007,
+            "runtime": 47,
+            "directors": [
+              "Spike Brandt",
+              "Tony Cervone"
+            ]
+          }
         },
         {
           "title": "Tom and Jerry: Paws for a Holiday",
@@ -5073,7 +5353,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt6066786",
+            "rating": 7.4,
+            "votes": 82,
+            "manual": true,
+            "cast": [
+              "Kathleen Barr",
+              "Garry Chalk",
+              "Ian James Corlett",
+              "Chantal Strand"
+            ],
+            "genres": [
+              "Animation"
+            ],
+            "year": 2003,
+            "runtime": 46,
+            "directors": [
+              "Joseph Barbera"
+            ]
+          }
         },
         {
           "title": "Tom and Jerry: Willy Wonka and the Chocolate Factory",
@@ -5083,7 +5383,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt6803390",
+            "rating": 5.1,
+            "votes": 1854,
+            "manual": true,
+            "cast": [
+              "JP Karliak",
+              "Jess Harnell",
+              "Lincoln Melcher",
+              "Mick Wingert",
+              "Lori Alan"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2017,
+            "runtime": 79,
+            "directors": [
+              "Spike Brandt"
+            ]
+          }
         },
         {
           "title": "A Looney Tunes Thanksgiving",
@@ -5094,7 +5417,28 @@
             "Fandango at Home"
           ],
           "year": 1979,
-          "runtime": 48
+          "runtime": 48,
+          "imdb": {
+            "id": "tt0155570",
+            "rating": 6.1,
+            "votes": 157,
+            "manual": true,
+            "cast": [
+              "Mel Blanc",
+              "June Foray"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1979,
+            "runtime": 30,
+            "directors": [
+              "David Detiege",
+              "Friz Freleng"
+            ]
+          }
         },
         {
           "title": "Looney Tunes: Bah Humduck!",
@@ -5137,7 +5481,28 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt5896802",
+            "rating": 6.4,
+            "votes": 211,
+            "manual": true,
+            "cast": [
+              "Frank Welker",
+              "Casey Kasem",
+              "Heather North",
+              "Nicole Jaffe",
+              "John Stephenson"
+            ],
+            "genres": [
+              "Animation"
+            ],
+            "year": 2002,
+            "runtime": 75,
+            "directors": [
+              "Joseph Barbera"
+            ]
+          }
         },
         {
           "title": "Chill Out, Scooby-Doo!",
@@ -5147,7 +5512,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt1097636",
+            "rating": 6.5,
+            "votes": 4688,
+            "manual": true,
+            "cast": [
+              "Frank Welker",
+              "Casey Kasem",
+              "Mindy Cohn",
+              "Grey DeLisle",
+              "René Auberjonois"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2007,
+            "runtime": 72,
+            "directors": [
+              "Joe Sichta"
+            ]
+          }
         },
         {
           "title": "Yogi's First Christmas",
@@ -5491,7 +5879,31 @@
               "resolution": "HD",
               "year": 1976,
               "runtime": 24,
-              "image": "https://img.fanflix.co/martwork/9fb717e01b66b5307d9dc8da35f2c476f223a547496659230c44f303684d1290"
+              "image": "https://img.fanflix.co/martwork/9fb717e01b66b5307d9dc8da35f2c476f223a547496659230c44f303684d1290",
+              "imdb": {
+                "id": "tt0074805",
+                "rating": 6.5,
+                "votes": 1015,
+                "manual": true,
+                "cast": [
+                  "Greer Garson",
+                  "Zero Mostel",
+                  "David Jay",
+                  "Bob McFadden",
+                  "Ray Owens"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Drama"
+                ],
+                "year": 1976,
+                "runtime": 30,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Nestor, The Long Eared Christmas Donkey",
@@ -5528,7 +5940,31 @@
               "resolution": "HD",
               "year": 1981,
               "runtime": 25,
-              "image": "https://img.fanflix.co/martwork/e36fcdd97a14e0702ade116c13100bbff1f420713149ab3b195366d196187c4d"
+              "image": "https://img.fanflix.co/martwork/e36fcdd97a14e0702ade116c13100bbff1f420713149ab3b195366d196187c4d",
+              "imdb": {
+                "id": "tt0223634",
+                "rating": 6.2,
+                "votes": 955,
+                "manual": true,
+                "cast": [
+                  "Art Carney",
+                  "Peggy Cass",
+                  "Bob McFadden",
+                  "Ken Jennings",
+                  "Gerry Matthews"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 1981,
+                "runtime": 25,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "The Life & Adventures of Santa Claus",
@@ -5610,7 +6046,31 @@
               "title": "Tom and Jerry: A Nutcracker Tale Special Edition",
               "resolution": "HD",
               "year": 2020,
-              "image": "https://img.fanflix.co/martwork/39e1e259dfb9a7fc1e2c6b5185315c4f8b0388f882f2d55785a062b923ebf443"
+              "image": "https://img.fanflix.co/martwork/39e1e259dfb9a7fc1e2c6b5185315c4f8b0388f882f2d55785a062b923ebf443",
+              "imdb": {
+                "id": "tt1114698",
+                "rating": 6.4,
+                "votes": 2632,
+                "manual": true,
+                "cast": [
+                  "Chantal Strand",
+                  "Ian James Corlett",
+                  "Kathleen Barr",
+                  "Tara Strong",
+                  "Garry Chalk"
+                ],
+                "genres": [
+                  "Action",
+                  "Adventure",
+                  "Animation"
+                ],
+                "year": 2007,
+                "runtime": 47,
+                "directors": [
+                  "Spike Brandt",
+                  "Tony Cervone"
+                ]
+              }
             }
           ]
         },
@@ -5627,7 +6087,27 @@
               "title": "Tom and Jerry: Paws for a Holiday",
               "resolution": "SD",
               "year": 2017,
-              "image": "https://img.fanflix.co/martwork/a994cc79dd1bafea087cd1df94c1f288735e78d61af995a0f5bd6e2cba1a9deb"
+              "image": "https://img.fanflix.co/martwork/a994cc79dd1bafea087cd1df94c1f288735e78d61af995a0f5bd6e2cba1a9deb",
+              "imdb": {
+                "id": "tt6066786",
+                "rating": 7.4,
+                "votes": 82,
+                "manual": true,
+                "cast": [
+                  "Kathleen Barr",
+                  "Garry Chalk",
+                  "Ian James Corlett",
+                  "Chantal Strand"
+                ],
+                "genres": [
+                  "Animation"
+                ],
+                "year": 2003,
+                "runtime": 46,
+                "directors": [
+                  "Joseph Barbera"
+                ]
+              }
             },
             {
               "title": "Yogi's First Christmas",
@@ -5758,7 +6238,31 @@
               "title": "Elf: Buddy's Musical Christmas",
               "resolution": "HD",
               "year": 2014,
-              "image": "https://img.fanflix.co/martwork/wb/176a4f18-8a26-49cf-a5ee-68f0de9926a0-2x3.png"
+              "image": "https://img.fanflix.co/martwork/wb/176a4f18-8a26-49cf-a5ee-68f0de9926a0-2x3.png",
+              "imdb": {
+                "id": "tt4147830",
+                "rating": 5.4,
+                "votes": 1382,
+                "manual": true,
+                "cast": [
+                  "Jim Parsons",
+                  "Mark Hamill",
+                  "Rachael MacFarlane",
+                  "Max Charles",
+                  "Kate Micucci"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 2014,
+                "runtime": 43,
+                "directors": [
+                  "Mark Caballero",
+                  "Seamus Walsh"
+                ]
+              }
             }
           ]
         },
