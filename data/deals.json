@@ -32,7 +32,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/931457fcf95c0fbf8f1904751f5f28fe74ec338016392fa62548952ac793268e",
           "priceFromBundle": true,
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt11358390",
+            "rating": 6.4,
+            "votes": 122678,
+            "cast": [
+              "Nicholas Hoult",
+              "Nicolas Cage",
+              "Awkwafina",
+              "Ben Schwartz",
+              "Shohreh Aghdashloo"
+            ],
+            "genres": [
+              "Action",
+              "Comedy",
+              "Fantasy"
+            ],
+            "year": 2023,
+            "runtime": 93,
+            "directors": [
+              "Chris McKay"
+            ]
+          }
         },
         {
           "title": "Cocaine Bear",
@@ -40,7 +62,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/21cbdb8b77ca2357cdfd4a9d3bb434f656899d0b20528fc9e44322cd25edf69d",
           "priceFromBundle": true,
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt14209916",
+            "rating": 5.9,
+            "votes": 130005,
+            "cast": [
+              "Keri Russell",
+              "Alden Ehrenreich",
+              "O'Shea Jackson Jr.",
+              "Ray Liotta",
+              "Isiah Whitlock Jr."
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Thriller"
+            ],
+            "year": 2023,
+            "runtime": 95,
+            "directors": [
+              "Elizabeth Banks"
+            ]
+          }
         },
         {
           "title": "Get Out",
@@ -48,7 +92,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/1406b595-0ac4-4bd7-90c4-65113b6b157a-2x3.png",
           "priceFromBundle": true,
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt5052448",
+            "rating": 7.8,
+            "votes": 848388,
+            "cast": [
+              "Daniel Kaluuya",
+              "Allison Williams",
+              "Bradley Whitford",
+              "Catherine Keener",
+              "Caleb Landry Jones"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2017,
+            "runtime": 104,
+            "directors": [
+              "Jordan Peele"
+            ]
+          }
         },
         {
           "title": "Drag Me to Hell (Unrated)",
@@ -56,7 +122,27 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/a3f93594-69b7-4bef-91a4-695b41cad768-2x3.png",
           "priceFromBundle": true,
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt1127180",
+            "rating": 6.6,
+            "votes": 234634,
+            "cast": [
+              "Alison Lohman",
+              "Justin Long",
+              "Ruth Livier",
+              "Lorna Raver",
+              "Dileep Rao"
+            ],
+            "genres": [
+              "Horror"
+            ],
+            "year": 2009,
+            "runtime": 99,
+            "directors": [
+              "Sam Raimi"
+            ]
+          }
         },
         {
           "title": "Drag Me to Hell",
@@ -64,7 +150,27 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/6bb13e3e-5878-44f6-95f4-47a4ffc9a628-2x3.png",
           "priceFromBundle": true,
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt1127180",
+            "rating": 6.6,
+            "votes": 234634,
+            "cast": [
+              "Alison Lohman",
+              "Justin Long",
+              "Ruth Livier",
+              "Lorna Raver",
+              "Dileep Rao"
+            ],
+            "genres": [
+              "Horror"
+            ],
+            "year": 2009,
+            "runtime": 99,
+            "directors": [
+              "Sam Raimi"
+            ]
+          }
         },
         {
           "title": "Us",
@@ -72,7 +178,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/cc5783aa7c033900ffeea594a461541bb00ce14442cee5039bf7244491a90b75",
           "priceFromBundle": true,
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt6857112",
+            "rating": 6.8,
+            "votes": 404304,
+            "cast": [
+              "Lupita Nyong'o",
+              "Winston Duke",
+              "Elisabeth Moss",
+              "Tim Heidecker",
+              "Shahadi Wright Joseph"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2019,
+            "runtime": 116,
+            "directors": [
+              "Jordan Peele"
+            ]
+          }
         },
         {
           "title": "Cult of Chucky (Unrated)",
@@ -80,7 +208,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/def9ff2d-4edd-4a40-b5c2-4ad2fa28103d-2x3.png",
           "priceFromBundle": true,
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt3280262",
+            "rating": 5.3,
+            "votes": 35450,
+            "cast": [
+              "Allison Dawn Doiron",
+              "Alex Vincent",
+              "Brad Dourif",
+              "Fiona Dourif",
+              "Dan De Jaeger"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 2017,
+            "runtime": 91,
+            "directors": [
+              "Don Mancini"
+            ]
+          }
         },
         {
           "title": "Cult of Chucky",
@@ -88,7 +237,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/5eecdf15-40e2-4b5b-90b6-13c5d42c6a66-2x3.png",
           "priceFromBundle": true,
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt3280262",
+            "rating": 5.3,
+            "votes": 35450,
+            "cast": [
+              "Allison Dawn Doiron",
+              "Alex Vincent",
+              "Brad Dourif",
+              "Fiona Dourif",
+              "Dan De Jaeger"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 2017,
+            "runtime": 91,
+            "directors": [
+              "Don Mancini"
+            ]
+          }
         },
         {
           "title": "Lisa Frankenstein",
@@ -96,7 +266,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/8405d5e84bde1710ec748b06fe40bed69fa46d8fe7a2098f4c841d8030bed06c",
           "priceFromBundle": true,
-          "year": 2024
+          "year": 2024,
+          "imdb": {
+            "id": "tt21188080",
+            "rating": 6.1,
+            "votes": 33988,
+            "cast": [
+              "Kathryn Newton",
+              "Liza Soberano",
+              "Jenna Davis",
+              "Trina LaFargue",
+              "Paola Andino"
+            ],
+            "genres": [
+              "Comedy",
+              "Horror",
+              "Romance"
+            ],
+            "year": 2024,
+            "runtime": 101,
+            "directors": [
+              "Zelda Williams"
+            ]
+          }
         },
         {
           "title": "Halloween Ends",
@@ -104,7 +296,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/ba24fda0ab9dab9d49ff773cc6eae847c1f50a46679180b838661c87d8437503",
           "priceFromBundle": true,
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt10665342",
+            "rating": 5,
+            "votes": 86072,
+            "cast": [
+              "Jamie Lee Curtis",
+              "Andi Matichak",
+              "James Jude Courtney",
+              "Rohan Campbell",
+              "Will Patton"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2022,
+            "runtime": 111,
+            "directors": [
+              "David Gordon Green"
+            ]
+          }
         },
         {
           "title": "Werewolves",
@@ -112,7 +326,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/34b05aeef5a645b31997ac8bfe840c3de0bf3776029ae311615577e265c2f9b2",
           "priceFromBundle": true,
-          "year": 2024
+          "year": 2024,
+          "imdb": {
+            "id": "tt15041836",
+            "rating": 4.4,
+            "votes": 10629,
+            "cast": [
+              "Frank Grillo",
+              "Katrina Law",
+              "Ilfenesh Hadera",
+              "James Michael Cummings",
+              "Lou Diamond Phillips"
+            ],
+            "genres": [
+              "Action",
+              "Horror",
+              "Sci-Fi"
+            ],
+            "year": 2024,
+            "runtime": 93,
+            "directors": [
+              "Steven C. Miller"
+            ]
+          }
         },
         {
           "title": "Monkey Man",
@@ -120,7 +356,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/171b9d6f3cadaf59b0ce1bc2ac7260d84a84c670d4b096a57ef91c87e39fe71c",
           "priceFromBundle": true,
-          "year": 2024
+          "year": 2024,
+          "imdb": {
+            "id": "tt9214772",
+            "rating": 6.8,
+            "votes": 102318,
+            "cast": [
+              "Dev Patel",
+              "Sharlto Copley",
+              "Pitobash",
+              "Jatin Malik",
+              "Sikandar Kher"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Thriller"
+            ],
+            "year": 2024,
+            "runtime": 121,
+            "directors": [
+              "Dev Patel"
+            ]
+          }
         },
         {
           "title": "Night Swim",
@@ -128,7 +386,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/e4cc7735d223d3ff615c33235438a2c6b384f7fdb1a69e3e01d5e769b2ad9961",
           "priceFromBundle": true,
-          "year": 2024
+          "year": 2024,
+          "imdb": {
+            "id": "tt9682428",
+            "rating": 4.7,
+            "votes": 33421,
+            "cast": [
+              "Wyatt Russell",
+              "Kerry Condon",
+              "Amélie Hoeferle",
+              "Gavin Warren",
+              "Jodi Long"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2024,
+            "runtime": 98,
+            "directors": [
+              "Bryce McGuire"
+            ]
+          }
         },
         {
           "title": "Knock at the Cabin",
@@ -136,7 +416,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/81d6ee637ddd47aabf20f42f61cd03574bec9f2f1ac4cce74f6a53dbaf838376",
           "priceFromBundle": true,
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt8272064",
+            "rating": 6.1,
+            "votes": 145158,
+            "cast": [
+              "Dave Bautista",
+              "Jonathan Groff",
+              "Ben Aldridge",
+              "Nikki Amuka-Bird",
+              "Rupert Grint"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2023,
+            "runtime": 100,
+            "directors": [
+              "M. Night Shyamalan"
+            ]
+          }
         },
         {
           "title": "Nope",
@@ -144,7 +446,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/8c3f956fbc758a1633c8f6dc508b60a6f50b828531feed1132e5768800503afb",
           "priceFromBundle": true,
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt10954984",
+            "rating": 6.8,
+            "votes": 326778,
+            "cast": [
+              "Daniel Kaluuya",
+              "Keke Palmer",
+              "Brandon Perea",
+              "Michael Wincott",
+              "Steven Yeun"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Sci-Fi"
+            ],
+            "year": 2022,
+            "runtime": 130,
+            "directors": [
+              "Jordan Peele"
+            ]
+          }
         },
         {
           "title": "Firestarter (2022)",
@@ -152,7 +476,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/3a1d6644969225e69e11564e047a54d75eda4efd66e71e6bc26e65e22ded336f",
           "priceFromBundle": true,
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt1798632",
+            "rating": 4.6,
+            "votes": 26096,
+            "cast": [
+              "Zac Efron",
+              "Ryan Kiera Armstrong",
+              "Sydney Lemmon",
+              "Michael Greyeyes",
+              "Gloria Reuben"
+            ],
+            "genres": [
+              "Drama",
+              "Horror",
+              "Sci-Fi"
+            ],
+            "year": 2022,
+            "runtime": 94,
+            "directors": [
+              "Keith Thomas"
+            ]
+          }
         },
         {
           "title": "Studio 666",
@@ -160,7 +506,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/7dd6a407ecd0dce006a9d3e280734cdba7a29d285781413088ed5dce1b98dbd3",
           "priceFromBundle": true,
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt15374070",
+            "rating": 5.6,
+            "votes": 17338,
+            "cast": [
+              "Dave Grohl",
+              "Nate Mendel",
+              "Pat Smear",
+              "Taylor Hawkins",
+              "Rami Jaffee"
+            ],
+            "genres": [
+              "Comedy",
+              "Horror",
+              "Music"
+            ],
+            "year": 2022,
+            "runtime": 106,
+            "directors": [
+              "BJ McDonnell"
+            ]
+          }
         },
         {
           "title": "Old",
@@ -168,7 +536,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/a7315795fbd993df45f1aaace089318151a35aa4f9e074fdd9566a9e073a63cf",
           "priceFromBundle": true,
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt10954652",
+            "rating": 5.8,
+            "votes": 188896,
+            "cast": [
+              "Gael García Bernal",
+              "Vicky Krieps",
+              "Rufus Sewell",
+              "Alex Wolff",
+              "Thomasin McKenzie"
+            ],
+            "genres": [
+              "Drama",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2021,
+            "runtime": 108,
+            "directors": [
+              "M. Night Shyamalan"
+            ]
+          }
         },
         {
           "title": "The Hunt",
@@ -176,7 +566,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/92c9d9ea57357f5e8d94dc2475164acd07105e1aac3909a5e92e5f1b55795e30",
           "priceFromBundle": true,
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt8244784",
+            "rating": 6.6,
+            "votes": 160463,
+            "cast": [
+              "Betty Gilpin",
+              "Hilary Swank",
+              "Ike Barinholtz",
+              "Wayne Duvall",
+              "Ethan Suplee"
+            ],
+            "genres": [
+              "Action",
+              "Horror",
+              "Thriller"
+            ],
+            "year": 2020,
+            "runtime": 90,
+            "directors": [
+              "Craig Zobel"
+            ]
+          }
         },
         {
           "title": "Don't Let Go",
@@ -184,7 +596,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/6b6c236f-095e-4326-92d4-f568a552e4e1-2x3.png",
           "priceFromBundle": true,
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt6803212",
+            "rating": 6.4,
+            "votes": 15851,
+            "cast": [
+              "David Oyelowo",
+              "Storm Reid",
+              "Mykelti Williamson",
+              "Alfred Molina",
+              "Brian Tyree Henry"
+            ],
+            "genres": [
+              "Drama",
+              "Horror",
+              "Mystery"
+            ],
+            "year": 2019,
+            "runtime": 103,
+            "directors": [
+              "Jacob Estes"
+            ]
+          }
         },
         {
           "title": "Sweetheart",
@@ -192,7 +626,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/65d25bbb-3547-4d0e-95fc-8afb333de5cf-2x3.png",
           "priceFromBundle": true,
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt6560164",
+            "rating": 5.8,
+            "votes": 11549,
+            "cast": [
+              "Kiersey Clemons",
+              "Emory Cohen",
+              "Hanna Mangan Lawrence",
+              "Andrew Crawford",
+              "Benedict Samuel"
+            ],
+            "genres": [
+              "Adventure",
+              "Horror",
+              "Sci-Fi"
+            ],
+            "year": 2019,
+            "runtime": 82,
+            "directors": [
+              "J.D. Dillard"
+            ]
+          }
         },
         {
           "title": "Happy Death Day 2U",
@@ -200,7 +656,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/94d74653d8e80622ad67f9621c942fe2febaf06716ad74c4e102d4dd83d21203",
           "priceFromBundle": true,
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt8155288",
+            "rating": 6.2,
+            "votes": 98776,
+            "cast": [
+              "Jessica Rothe",
+              "Israel Broussard",
+              "Phi Vu",
+              "Suraj Sharma",
+              "Sarah Yarkin"
+            ],
+            "genres": [
+              "Comedy",
+              "Horror",
+              "Mystery"
+            ],
+            "year": 2019,
+            "runtime": 100,
+            "directors": [
+              "Christopher Landon"
+            ]
+          }
         },
         {
           "title": "Halloween (2018)",
@@ -208,7 +686,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/298a37ef-624e-401b-9d77-644baffe82d4-2x3.png",
           "priceFromBundle": true,
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt1502407",
+            "rating": 6.5,
+            "votes": 192321,
+            "cast": [
+              "Jamie Lee Curtis",
+              "Judy Greer",
+              "Andi Matichak",
+              "James Jude Courtney",
+              "Nick Castle"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Horror"
+            ],
+            "year": 2018,
+            "runtime": 106,
+            "directors": [
+              "David Gordon Green"
+            ]
+          }
         },
         {
           "title": "Halloween Kills (Extended Cut)",
@@ -216,7 +716,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/15ea5247a287693a0707af883c9ed406367c20a086879627973cf496adbb718f",
           "priceFromBundle": true,
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt10665338",
+            "rating": 5.5,
+            "votes": 111943,
+            "cast": [
+              "Jamie Lee Curtis",
+              "Judy Greer",
+              "Andi Matichak",
+              "James Jude Courtney",
+              "Nick Castle"
+            ],
+            "genres": [
+              "Action",
+              "Drama",
+              "Horror"
+            ],
+            "year": 2021,
+            "runtime": 105,
+            "directors": [
+              "David Gordon Green"
+            ]
+          }
         },
         {
           "title": "Tales From the Hood 2",
@@ -232,7 +754,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/8d42a804-84ad-4c5b-a4cc-035bf897fc0c-2x3.png",
           "priceFromBundle": true,
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt6772950",
+            "rating": 5.3,
+            "votes": 76530,
+            "cast": [
+              "Lucy Hale",
+              "Tyler Posey",
+              "Violett Beane",
+              "Hayden Szeto",
+              "Sophia Ali"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2018,
+            "runtime": 100,
+            "directors": [
+              "Jeff Wadlow"
+            ]
+          }
         },
         {
           "title": "Blumhouse's Truth or Dare",
@@ -240,7 +784,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/9a7d58a3-73ee-4092-bc7f-ce74882cb136-2x3.png",
           "priceFromBundle": true,
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt6772950",
+            "rating": 5.3,
+            "votes": 76530,
+            "cast": [
+              "Lucy Hale",
+              "Tyler Posey",
+              "Violett Beane",
+              "Hayden Szeto",
+              "Sophia Ali"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2018,
+            "runtime": 100,
+            "directors": [
+              "Jeff Wadlow"
+            ]
+          }
         },
         {
           "title": "The Mummy (2017)",
@@ -248,7 +814,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/a9d5f7d8-1a45-4365-afc7-65a9d176ff5b-2x3.png",
           "priceFromBundle": true,
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt2345759",
+            "rating": 5.4,
+            "votes": 227122,
+            "cast": [
+              "Tom Cruise",
+              "Sofia Boutella",
+              "Annabelle Wallis",
+              "Russell Crowe",
+              "Jake Johnson"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "year": 2017,
+            "runtime": 110,
+            "directors": [
+              "Alex Kurtzman"
+            ]
+          }
         },
         {
           "title": "The Wolfman (Unrated Director's Cut)",
@@ -256,7 +844,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/032ef8e9-5729-4811-8811-192cabd0fb33-2x3.png",
           "priceFromBundle": true,
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt0780653",
+            "rating": 5.9,
+            "votes": 119985,
+            "cast": [
+              "Benicio Del Toro",
+              "Anthony Hopkins",
+              "Emily Blunt",
+              "Simon Merrells",
+              "Gemma Whelan"
+            ],
+            "genres": [
+              "Drama",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 2010,
+            "runtime": 103,
+            "directors": [
+              "Joe Johnston"
+            ]
+          }
         },
         {
           "title": "The Wolfman (2010)",
@@ -264,7 +874,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/8045e572-8648-4f42-936a-769ed38a20c4-2x3.png",
           "priceFromBundle": true,
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt0780653",
+            "rating": 5.9,
+            "votes": 119985,
+            "cast": [
+              "Benicio Del Toro",
+              "Anthony Hopkins",
+              "Emily Blunt",
+              "Simon Merrells",
+              "Gemma Whelan"
+            ],
+            "genres": [
+              "Drama",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 2010,
+            "runtime": 103,
+            "directors": [
+              "Joe Johnston"
+            ]
+          }
         },
         {
           "title": "The Last House on the Left (Unrated)",
@@ -272,7 +904,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/bfea096d-4894-43f7-a4ec-4e6ad88d7a6b-2x3.png",
           "priceFromBundle": true,
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt0844708",
+            "rating": 6.5,
+            "votes": 110241,
+            "cast": [
+              "Garret Dillahunt",
+              "Monica Potter",
+              "Tony Goldwyn",
+              "Michael Bowen",
+              "Josh Coxx"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 2009,
+            "runtime": 113,
+            "directors": [
+              "Dennis Iliadis"
+            ]
+          }
         },
         {
           "title": "The Last House on the Left",
@@ -280,7 +933,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/a8783d1e-cb55-410c-af24-5f88a13fbcb7-2x3.png",
           "priceFromBundle": true,
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt0844708",
+            "rating": 6.5,
+            "votes": 110241,
+            "cast": [
+              "Garret Dillahunt",
+              "Monica Potter",
+              "Tony Goldwyn",
+              "Michael Bowen",
+              "Josh Coxx"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 2009,
+            "runtime": 113,
+            "directors": [
+              "Dennis Iliadis"
+            ]
+          }
         },
         {
           "title": "The Strangers (Unrated)",
@@ -288,7 +962,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/c4151103-9123-4365-9a0b-9515c29e329f-2x3.png",
           "priceFromBundle": true,
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt0482606",
+            "rating": 6.1,
+            "votes": 160503,
+            "cast": [
+              "Scott Speedman",
+              "Liv Tyler",
+              "Gemma Ward",
+              "Alex Fisher",
+              "Peter Clayton-Luce"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2008,
+            "runtime": 86,
+            "directors": [
+              "Bryan Bertino"
+            ]
+          }
         },
         {
           "title": "The Strangers",
@@ -296,7 +992,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/2b1e126f-fcb2-4241-b645-08c4c7286692-2x3.png",
           "priceFromBundle": true,
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt0482606",
+            "rating": 6.1,
+            "votes": 160503,
+            "cast": [
+              "Scott Speedman",
+              "Liv Tyler",
+              "Gemma Ward",
+              "Alex Fisher",
+              "Peter Clayton-Luce"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2008,
+            "runtime": 86,
+            "directors": [
+              "Bryan Bertino"
+            ]
+          }
         },
         {
           "title": "Dead Silence (Unrated)",
@@ -304,7 +1022,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/a32272fe-1d01-4bcb-93b0-0f98063159b5-2x3.png",
           "priceFromBundle": true,
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt0455760",
+            "rating": 6.2,
+            "votes": 110604,
+            "cast": [
+              "Ryan Kwanten",
+              "Amber Valletta",
+              "Donnie Wahlberg",
+              "Michael Fairman",
+              "Joan Heney"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2007,
+            "runtime": 89,
+            "directors": [
+              "James Wan"
+            ]
+          }
         },
         {
           "title": "Dead Silence",
@@ -312,7 +1052,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/1444fb90-3168-4ff8-9e69-4e8b1b82b60f-2x3.png",
           "priceFromBundle": true,
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt0455760",
+            "rating": 6.2,
+            "votes": 110604,
+            "cast": [
+              "Ryan Kwanten",
+              "Amber Valletta",
+              "Donnie Wahlberg",
+              "Michael Fairman",
+              "Joan Heney"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2007,
+            "runtime": 89,
+            "directors": [
+              "James Wan"
+            ]
+          }
         },
         {
           "title": "The Hitcher (2007)",
@@ -321,7 +1083,28 @@
           "image": "https://img.fanflix.co/martwork/universal/d2436cef-beec-4b94-aac4-0617ec6ef391-2x3.png",
           "priceFromBundle": true,
           "year": 2007,
-          "runtime": 83
+          "runtime": 83,
+          "imdb": {
+            "id": "tt0455960",
+            "rating": 5.6,
+            "votes": 48305,
+            "cast": [
+              "Sean Bean",
+              "Sophia Bush",
+              "Zachary Knighton",
+              "Neal McDonough",
+              "Kyle Davis"
+            ],
+            "genres": [
+              "Crime",
+              "Thriller"
+            ],
+            "year": 2007,
+            "runtime": 84,
+            "directors": [
+              "Dave Meyers"
+            ]
+          }
         },
         {
           "title": "George A. Romero's Land of the Dead (Unrated)",
@@ -345,7 +1128,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/47bba19f-2444-45f4-af0c-b119a33dfee3-2x3.png",
           "priceFromBundle": true,
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0363547",
+            "rating": 7.2,
+            "votes": 292602,
+            "cast": [
+              "Sarah Polley",
+              "Ving Rhames",
+              "Mekhi Phifer",
+              "Jake Weber",
+              "Ty Burrell"
+            ],
+            "genres": [
+              "Action",
+              "Horror"
+            ],
+            "year": 2004,
+            "runtime": 101,
+            "directors": [
+              "Zack Snyder"
+            ]
+          }
         },
         {
           "title": "Dawn of the Dead",
@@ -353,7 +1157,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/2b7ca3bd-00b5-409f-becc-22a454f9c766-2x3.png",
           "priceFromBundle": true,
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0363547",
+            "rating": 7.2,
+            "votes": 292602,
+            "cast": [
+              "Sarah Polley",
+              "Ving Rhames",
+              "Mekhi Phifer",
+              "Jake Weber",
+              "Ty Burrell"
+            ],
+            "genres": [
+              "Action",
+              "Horror"
+            ],
+            "year": 2004,
+            "runtime": 101,
+            "directors": [
+              "Zack Snyder"
+            ]
+          }
         },
         {
           "title": "Psycho (1998)",
@@ -361,7 +1186,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/5b4b0633-6d26-49c7-9f7a-2ee74b2ebc50-2x3.png",
           "priceFromBundle": true,
-          "year": 1998
+          "year": 1998,
+          "imdb": {
+            "id": "tt0155975",
+            "rating": 4.6,
+            "votes": 53521,
+            "cast": [
+              "Vince Vaughn",
+              "Anne Heche",
+              "Julianne Moore",
+              "Viggo Mortensen",
+              "William H. Macy"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 1998,
+            "runtime": 105,
+            "directors": [
+              "Gus Van Sant"
+            ]
+          }
         },
         {
           "title": "Tales From the Crypt Presents: Bordello of Blood",
@@ -385,7 +1232,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/1da74293-be7a-436a-b5a4-5b0be26cd013-2x3.png",
           "priceFromBundle": true,
-          "year": 1990
+          "year": 1990,
+          "imdb": {
+            "id": "tt0099253",
+            "rating": 6,
+            "votes": 66733,
+            "cast": [
+              "Alex Vincent",
+              "Jenny Agutter",
+              "Gerrit Graham",
+              "Christine Elise",
+              "Brad Dourif"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 1990,
+            "runtime": 84,
+            "directors": [
+              "John Lafia"
+            ]
+          }
         },
         {
           "title": "Child's Play 3",
@@ -393,7 +1261,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/225e5f2d-0285-42bd-af94-19e235ccaf8e-2x3.png",
           "priceFromBundle": true,
-          "year": 1991
+          "year": 1991,
+          "imdb": {
+            "id": "tt0103956",
+            "rating": 5.2,
+            "votes": 53176,
+            "cast": [
+              "Justin Whalin",
+              "Perrey Reeves",
+              "Jeremy Sylvers",
+              "Travis Fine",
+              "Dean Jacobson"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 1991,
+            "runtime": 90,
+            "directors": [
+              "Jack Bender"
+            ]
+          }
         },
         {
           "title": "Bride of Chucky",
@@ -401,7 +1290,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/c29014ed-6ae6-44de-99c3-aac64f6cf395-2x3.png",
           "priceFromBundle": true,
-          "year": 1998
+          "year": 1998,
+          "imdb": {
+            "id": "tt0144120",
+            "rating": 5.7,
+            "votes": 72428,
+            "cast": [
+              "Jennifer Tilly",
+              "Brad Dourif",
+              "Katherine Heigl",
+              "Nick Stabile",
+              "Alexis Arquette"
+            ],
+            "genres": [
+              "Comedy",
+              "Horror",
+              "Thriller"
+            ],
+            "year": 1998,
+            "runtime": 89,
+            "directors": [
+              "Ronny Yu"
+            ]
+          }
         },
         {
           "title": "Seed of Chucky",
@@ -409,7 +1320,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/db7495df-400a-4331-b979-cf0ed8390f2d-2x3.png",
           "priceFromBundle": true,
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0387575",
+            "rating": 4.9,
+            "votes": 54870,
+            "cast": [
+              "Jennifer Tilly",
+              "Brad Dourif",
+              "John Waters",
+              "Billy Boyd",
+              "Redman"
+            ],
+            "genres": [
+              "Comedy",
+              "Horror",
+              "Thriller"
+            ],
+            "year": 2004,
+            "runtime": 87,
+            "directors": [
+              "Don Mancini"
+            ]
+          }
         },
         {
           "title": "Curse of Chucky",
@@ -417,7 +1350,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/de8232b0-1d71-4559-9b5b-0468ccf39550-2x3.png",
           "priceFromBundle": true,
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2230358",
+            "rating": 5.6,
+            "votes": 49200,
+            "cast": [
+              "Chantal Quesnelle",
+              "Fiona Dourif",
+              "Jordan Gavaris",
+              "Danielle Bisutti",
+              "A Martinez"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 2013,
+            "runtime": 97,
+            "directors": [
+              "Don Mancini"
+            ]
+          }
         },
         {
           "title": "Tremors",
@@ -425,7 +1379,28 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/ddadd1b2-6d12-4cb7-9e82-c2b55e30a2f4-2x3.png",
           "priceFromBundle": true,
-          "year": 1990
+          "year": 1990,
+          "imdb": {
+            "id": "tt0100814",
+            "rating": 7.2,
+            "votes": 170505,
+            "cast": [
+              "Kevin Bacon",
+              "Fred Ward",
+              "Finn Carter",
+              "Michael Gross",
+              "Reba McEntire"
+            ],
+            "genres": [
+              "Comedy",
+              "Horror"
+            ],
+            "year": 1990,
+            "runtime": 96,
+            "directors": [
+              "Ron Underwood"
+            ]
+          }
         },
         {
           "title": "Phantasm II",
@@ -433,7 +1408,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/80d5f9c8-cd70-4d3e-a7c7-610d3ddc2890-2x3.png",
           "priceFromBundle": true,
-          "year": 1988
+          "year": 1988,
+          "imdb": {
+            "id": "tt0095863",
+            "rating": 6.4,
+            "votes": 18492,
+            "cast": [
+              "James Le Gros",
+              "Reggie Bannister",
+              "Angus Scrimm",
+              "Paula Irvine",
+              "Samantha Phillips"
+            ],
+            "genres": [
+              "Fantasy",
+              "Horror",
+              "Sci-Fi"
+            ],
+            "year": 1988,
+            "runtime": 97,
+            "directors": [
+              "Don Coscarelli"
+            ]
+          }
         },
         {
           "title": "Psycho II",
@@ -442,7 +1439,29 @@
           "image": "https://img.fanflix.co/martwork/universal/465e8187-b032-4445-9def-b0b2970b5a06-2x3.png",
           "priceFromBundle": true,
           "year": 1983,
-          "runtime": 112
+          "runtime": 112,
+          "imdb": {
+            "id": "tt0086154",
+            "rating": 6.6,
+            "votes": 36504,
+            "cast": [
+              "Anthony Perkins",
+              "Vera Miles",
+              "Meg Tilly",
+              "Robert Loggia",
+              "Dennis Franz"
+            ],
+            "genres": [
+              "Crime",
+              "Horror",
+              "Mystery"
+            ],
+            "year": 1983,
+            "runtime": 113,
+            "directors": [
+              "Richard Franklin"
+            ]
+          }
         },
         {
           "title": "The Sentinel",
@@ -450,7 +1469,27 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/ee23c3e3-81cc-484a-96c5-ee108bf2839d-2x3.png",
           "priceFromBundle": true,
-          "year": 1977
+          "year": 1977,
+          "imdb": {
+            "id": "tt0076683",
+            "rating": 6.3,
+            "votes": 14206,
+            "cast": [
+              "Cristina Raines",
+              "Ava Gardner",
+              "Chris Sarandon",
+              "Martin Balsam",
+              "John Carradine"
+            ],
+            "genres": [
+              "Horror"
+            ],
+            "year": 1977,
+            "runtime": 92,
+            "directors": [
+              "Michael Winner"
+            ]
+          }
         },
         {
           "title": "The Car",
@@ -458,7 +1497,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/3839df79-5808-49d1-90f9-d61200d48c68-2x3.png",
           "priceFromBundle": true,
-          "year": 1977
+          "year": 1977,
+          "imdb": {
+            "id": "tt0075809",
+            "rating": 6.2,
+            "votes": 13380,
+            "cast": [
+              "James Brolin",
+              "Kathleen Lloyd",
+              "John Marley",
+              "R.G. Armstrong",
+              "John Rubinstein"
+            ],
+            "genres": [
+              "Action",
+              "Horror",
+              "Mystery"
+            ],
+            "year": 1977,
+            "runtime": 96,
+            "directors": [
+              "Elliot Silverstein"
+            ]
+          }
         }
       ]
     },
