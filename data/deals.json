@@ -746,7 +746,31 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/f1a12ad5-5db9-454c-8e08-f8bccf5382b0-2x3.png",
           "priceFromBundle": true,
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt8403680",
+            "rating": 4.4,
+            "votes": 2688,
+            "manual": true,
+            "cast": [
+              "Keith David",
+              "Bryan Batt",
+              "Lou Beatty Jr.",
+              "Alexandria DeBerry",
+              "Bill Martin Williams"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2018,
+            "runtime": 111,
+            "directors": [
+              "Rusty Cundieff",
+              "Darin Scott"
+            ]
+          }
         },
         {
           "title": "Blumhouse's Truth Or Dare (Unrated)",
@@ -1112,7 +1136,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/195ceef2-0a9b-4031-81fd-96a510d906ca-2x3.png",
           "priceFromBundle": true,
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0418819",
+            "rating": 6.2,
+            "votes": 106391,
+            "manual": true,
+            "cast": [
+              "John Leguizamo",
+              "Asia Argento",
+              "Simon Baker",
+              "Dennis Hopper",
+              "Robert Joy"
+            ],
+            "genres": [
+              "Horror",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "year": 2005,
+            "runtime": 93,
+            "directors": [
+              "George A. Romero"
+            ]
+          }
         },
         {
           "title": "George A. Romero's Land of the Dead",
@@ -1120,7 +1167,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/f1c487a5-dab4-4f59-8096-8647e22bdf12-2x3.png",
           "priceFromBundle": true,
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0418819",
+            "rating": 6.2,
+            "votes": 106391,
+            "manual": true,
+            "cast": [
+              "John Leguizamo",
+              "Asia Argento",
+              "Simon Baker",
+              "Dennis Hopper",
+              "Robert Joy"
+            ],
+            "genres": [
+              "Horror",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "year": 2005,
+            "runtime": 93,
+            "directors": [
+              "George A. Romero"
+            ]
+          }
         },
         {
           "title": "Dawn of the Dead (Unrated Director's Cut)",
@@ -1216,7 +1286,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/5823d35b-098b-4fcf-8e37-5df30a05c87a-2x3.png",
           "priceFromBundle": true,
-          "year": 1996
+          "year": 1996,
+          "imdb": {
+            "id": "tt0117826",
+            "rating": 5.4,
+            "votes": 17392,
+            "manual": true,
+            "cast": [
+              "Dennis Miller",
+              "Erika Eleniak",
+              "Angie Everhart",
+              "John Kassir",
+              "Corey Feldman"
+            ],
+            "genres": [
+              "Comedy",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 1996,
+            "runtime": 87,
+            "directors": [
+              "Gilbert Adler"
+            ]
+          }
         },
         {
           "title": "Tales From the Crypt Presents: Demon Knight",
@@ -1224,7 +1317,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/6dfb032b-5733-4e53-9a2a-111c38e30326-2x3.png",
           "priceFromBundle": true,
-          "year": 1995
+          "year": 1995,
+          "imdb": {
+            "id": "tt0114608",
+            "rating": 6.7,
+            "votes": 29685,
+            "manual": true,
+            "cast": [
+              "Billy Zane",
+              "William Sadler",
+              "Jada Pinkett Smith",
+              "Brenda Bakke",
+              "CCH Pounder"
+            ],
+            "genres": [
+              "Action",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 1995,
+            "runtime": 92,
+            "directors": [
+              "Ernest Dickerson"
+            ]
+          }
         },
         {
           "title": "Child's Play 2",
@@ -2114,7 +2230,31 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0412253",
+            "rating": 8.3,
+            "votes": 84628,
+            "manual": true,
+            "cast": [
+              "Kristen Bell",
+              "Jason Dohring",
+              "Enrico Colantoni",
+              "Percy Daggs III",
+              "Francis Capra"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Mystery"
+            ],
+            "year": 2004,
+            "runtime": 45,
+            "directors": [
+              "John T. Kretchmer",
+              "Nick Marck"
+            ]
+          }
         },
         {
           "title": "Big Little Lies Bundle: Seasons 1 & 2",
@@ -2855,7 +2995,31 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/65171f0638a76460dbf1842287cce3068119ad0e86b7a51d2bce3981aa444a7d",
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt10244600",
+            "rating": 8.3,
+            "votes": 33024,
+            "manual": true,
+            "cast": [
+              "John C. Reilly",
+              "Quincy Isaiah",
+              "Jason Clarke",
+              "Gaby Hoffmann",
+              "Hadley Robinson"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "Sport"
+            ],
+            "year": 2022,
+            "runtime": 60,
+            "directors": [
+              "Salli Richardson-Whitfield",
+              "Tanya Hamilton"
+            ]
+          }
         },
         {
           "title": "All Rise: The Complete Series",
@@ -2918,7 +3082,30 @@
           "price": "$29.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/46a8d2107f75e0b60152e0b489239aaf4f9a1c02228f7ed872a6abc99a2837df",
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt1723760",
+            "rating": 7.2,
+            "votes": 11183,
+            "manual": true,
+            "cast": [
+              "Josh Henderson",
+              "Jesse Metcalfe",
+              "Jordana Brewster",
+              "Julie Gonzalo",
+              "Brenda Strong"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 2012,
+            "runtime": 42,
+            "directors": [
+              "Steve Robin",
+              "Michael M. Robin"
+            ]
+          }
         },
         {
           "title": "Looking: Complete Series + Movie (Bundle)",
@@ -2989,7 +3176,31 @@
           "price": "$14.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/b9894d69c061e72e6651e40346e9c76a6b236255ae632b9f104e0d6c1467081a",
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt2077823",
+            "rating": 7.6,
+            "votes": 32153,
+            "manual": true,
+            "cast": [
+              "Matthew Rhys",
+              "Juliet Rylance",
+              "Chris Chalk",
+              "Shea Whigham",
+              "Eric Lange"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "History"
+            ],
+            "year": 2020,
+            "runtime": 60,
+            "directors": [
+              "Timothy Van Patten",
+              "Deniz Gamze Ergüven"
+            ]
+          }
         },
         {
           "title": "The Knick: The Complete Series",
@@ -3361,14 +3572,57 @@
           "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/6501ff2be4c05f56aebc2ab804b8305d19ac62afb0c16d1498c864df3e7a9459",
-          "year": 2006
+          "year": 2006,
+          "imdb": {
+            "id": "tt0462128",
+            "rating": 7.2,
+            "votes": 15337,
+            "manual": true,
+            "cast": [
+              "Julia Louis-Dreyfus",
+              "Clark Gregg",
+              "Hamish Linklater",
+              "Trevor Gagnon",
+              "Emily Rutherfurd"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2006,
+            "runtime": 22,
+            "directors": [
+              "Andy Ackerman"
+            ]
+          }
         },
         {
           "title": "Night Court (2023): The Complete Series",
           "price": "$29.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/402cf87b82e32814418275bb01166151fea546e8942b70a69423e11946c6d4cf",
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt13798316",
+            "rating": 5.8,
+            "votes": 6508,
+            "manual": true,
+            "cast": [
+              "Melissa Rauch",
+              "Lacretta",
+              "John Larroquette",
+              "India de Beaufort",
+              "Nyambi Nyambi"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2023,
+            "runtime": 22,
+            "directors": [
+              "Anthony Rich",
+              "Pamela Fryman"
+            ]
+          }
         },
         {
           "title": "The Man from U.N.C.L.E.: The Complete Series",
@@ -3674,7 +3928,31 @@
           "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/2ce08d61699f26d138511ec5088730f38c14f59791aa323a944df7a3bec0aafb",
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt4718304",
+            "rating": 3.8,
+            "votes": 6169,
+            "manual": true,
+            "cast": [
+              "Amanda Leighton",
+              "Natalie Palamides",
+              "Kristen Li",
+              "Tom Kane",
+              "Tom Kenny"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2016,
+            "runtime": 60,
+            "directors": [
+              "Nick Jennings",
+              "Bob Boyle"
+            ]
+          }
         },
         {
           "title": "Cow and Chicken: The Complete Series",
@@ -12373,7 +12651,31 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/6ecb2ab539a9f8ff234eb0b1948c60d989d79d1905c46cf8a598c92690ef541e",
           "year": 2015,
-          "runtime": 8429
+          "runtime": 8429,
+          "imdb": {
+            "id": "tt0395843",
+            "rating": 7,
+            "votes": 52229,
+            "manual": true,
+            "cast": [
+              "Gary Sinise",
+              "Carmine Giovinazzo",
+              "Hill Harper",
+              "Eddie Cahill",
+              "Anna Belknap"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2004,
+            "runtime": 43,
+            "directors": [
+              "Rob Bailey",
+              "Alex Zakrzewski"
+            ]
+          }
         },
         {
           "title": "Episodes: The Complete Series",
@@ -12445,7 +12747,31 @@
           "price": "$29.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/4676cd4b526b35cc9c2744c38b5c9f48ab211b1245223cb01f569faa38a889db",
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt11242246",
+            "rating": 5.6,
+            "votes": 20753,
+            "manual": true,
+            "cast": [
+              "Queen Latifah",
+              "Tory Kittles",
+              "Adam Goldberg",
+              "Liza Lapira",
+              "Laya DeLeon Hayes"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2021,
+            "runtime": 43,
+            "directors": [
+              "Solvan Naim",
+              "Randy Zisk"
+            ]
+          }
         },
         {
           "title": "The Thundermans: The Complete Series",
