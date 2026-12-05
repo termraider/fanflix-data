@@ -40502,7 +40502,7 @@
     "title": "Scoobtober 2026 - 5 for $15",
     "url": "https://fanflix.co/c/1mf2wowhwhor8-scoobtober-2026-5-for-15",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-05",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -156938,7 +156938,7 @@
     "title": "Build Your Collection - Only $3.99 ea",
     "url": "https://fanflix.co/c/1mkn0bt6xyfe4-build-your-collection-only-3-99-ea",
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-05",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -158563,7 +158563,7 @@
     "title": "Family Time - 2 or more starting at $4.99",
     "url": "https://fanflix.co/c/1mkn2toqs7ygn-family-time-2-or-more-starting-at-4-99",
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-05",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -162275,7 +162275,7 @@
     "title": "Deal Season Kickoff - Starting at $4.99",
     "url": "https://fanflix.co/c/1mkurgjdqgdss-deal-season-kickoff-starting-at-4-99",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-05",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -167006,7 +167006,7 @@
     "title": "Holiday Movie Sale - 3 or more starting at $4.99",
     "url": "https://fanflix.co/c/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99",
     "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-05",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -170509,7 +170509,7 @@
     "title": "December TV Special - 2 for $40",
     "url": "https://fanflix.co/c/1mkut985eg3o1-december-tv-special-2-for-40",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-05",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -171066,7 +171066,6 @@
     "url": "https://fanflix.co/c/1mkv9e0k5i01a-flash-sale-supergirl-complete-series",
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04",
-    "live": true,
     "canSplit": false,
     "checkoutPrice": "$14.99",
     "platforms": [
@@ -171117,7 +171116,7 @@
     "title": "12 Days of Deals - Girls Night - Weekend Sale - 2 or more starting at $3.99",
     "url": "https://fanflix.co/c/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-05",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -172393,7 +172392,7 @@
     "title": "Wintertime TV",
     "url": "https://fanflix.co/c/1mkqqy32zmm9w-wintertime-tv",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-05",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -173455,6 +173454,412 @@
             "Michael G. Stern"
           ]
         }
+      }
+    ]
+  },
+  "/c/1ml9ogdalh2bn-slay-the-holidays-3-for-9-99": {
+    "title": "Slay the Holidays - 3 for $9.99",
+    "url": "https://fanflix.co/c/1ml9ogdalh2bn-slay-the-holidays-3-for-9-99",
+    "firstSeen": "2026-12-05",
+    "lastSeen": "2026-12-05",
+    "live": true,
+    "canSplit": true,
+    "checkoutPrice": "",
+    "platforms": [
+      "Movies Anywhere"
+    ],
+    "bannerFile": "images/1ml9ogdalh2bn-slay-the-holidays-3-for-9-99--banner.png",
+    "screenshot": "images/1ml9ogdalh2bn-slay-the-holidays-3-for-9-99.png",
+    "locationScreenshots": {},
+    "bundle": {
+      "count": 3,
+      "price": 9.99,
+      "perItem": 3.33
+    },
+    "resolutions": {
+      "UHD": 23,
+      "HD": 31
+    },
+    "items": [
+      {
+        "title": "Renfield",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2023,
+        "image": "https://img.fanflix.co/UNIVERSAL/931457fcf95c0fbf8f1904751f5f28fe74ec338016392fa62548952ac793268e"
+      },
+      {
+        "title": "Cocaine Bear",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2023,
+        "image": "https://img.fanflix.co/UNIVERSAL/21cbdb8b77ca2357cdfd4a9d3bb434f656899d0b20528fc9e44322cd25edf69d"
+      },
+      {
+        "title": "Get Out",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2017,
+        "image": "https://img.fanflix.co/martwork/universal/1406b595-0ac4-4bd7-90c4-65113b6b157a-2x3.png"
+      },
+      {
+        "title": "Drag Me to Hell (Unrated)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2009,
+        "image": "https://img.fanflix.co/martwork/universal/a3f93594-69b7-4bef-91a4-695b41cad768-2x3.png"
+      },
+      {
+        "title": "Drag Me to Hell",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2009,
+        "image": "https://img.fanflix.co/martwork/universal/6bb13e3e-5878-44f6-95f4-47a4ffc9a628-2x3.png"
+      },
+      {
+        "title": "Us",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/UNIVERSAL/cc5783aa7c033900ffeea594a461541bb00ce14442cee5039bf7244491a90b75"
+      },
+      {
+        "title": "Cult of Chucky (Unrated)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2017,
+        "image": "https://img.fanflix.co/martwork/universal/def9ff2d-4edd-4a40-b5c2-4ad2fa28103d-2x3.png"
+      },
+      {
+        "title": "Cult of Chucky",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2017,
+        "image": "https://img.fanflix.co/martwork/universal/5eecdf15-40e2-4b5b-90b6-13c5d42c6a66-2x3.png"
+      },
+      {
+        "title": "Lisa Frankenstein",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2024,
+        "image": "https://img.fanflix.co/UNIVERSAL/8405d5e84bde1710ec748b06fe40bed69fa46d8fe7a2098f4c841d8030bed06c"
+      },
+      {
+        "title": "Halloween Ends",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2022,
+        "image": "https://img.fanflix.co/UNIVERSAL/ba24fda0ab9dab9d49ff773cc6eae847c1f50a46679180b838661c87d8437503"
+      },
+      {
+        "title": "Werewolves",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2024,
+        "image": "https://img.fanflix.co/martwork/34b05aeef5a645b31997ac8bfe840c3de0bf3776029ae311615577e265c2f9b2"
+      },
+      {
+        "title": "Monkey Man",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2024,
+        "image": "https://img.fanflix.co/UNIVERSAL/171b9d6f3cadaf59b0ce1bc2ac7260d84a84c670d4b096a57ef91c87e39fe71c"
+      },
+      {
+        "title": "Night Swim",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2024,
+        "image": "https://img.fanflix.co/UNIVERSAL/e4cc7735d223d3ff615c33235438a2c6b384f7fdb1a69e3e01d5e769b2ad9961"
+      },
+      {
+        "title": "Knock at the Cabin",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2023,
+        "image": "https://img.fanflix.co/UNIVERSAL/81d6ee637ddd47aabf20f42f61cd03574bec9f2f1ac4cce74f6a53dbaf838376"
+      },
+      {
+        "title": "Nope",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2022,
+        "image": "https://img.fanflix.co/UNIVERSAL/8c3f956fbc758a1633c8f6dc508b60a6f50b828531feed1132e5768800503afb"
+      },
+      {
+        "title": "Firestarter (2022)",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2022,
+        "image": "https://img.fanflix.co/UNIVERSAL/3a1d6644969225e69e11564e047a54d75eda4efd66e71e6bc26e65e22ded336f"
+      },
+      {
+        "title": "Studio 666",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2022,
+        "image": "https://img.fanflix.co/martwork/7dd6a407ecd0dce006a9d3e280734cdba7a29d285781413088ed5dce1b98dbd3"
+      },
+      {
+        "title": "Old",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2021,
+        "image": "https://img.fanflix.co/UNIVERSAL/a7315795fbd993df45f1aaace089318151a35aa4f9e074fdd9566a9e073a63cf"
+      },
+      {
+        "title": "The Hunt",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2020,
+        "image": "https://img.fanflix.co/UNIVERSAL/92c9d9ea57357f5e8d94dc2475164acd07105e1aac3909a5e92e5f1b55795e30"
+      },
+      {
+        "title": "Don't Let Go",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/martwork/universal/6b6c236f-095e-4326-92d4-f568a552e4e1-2x3.png"
+      },
+      {
+        "title": "Sweetheart",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/martwork/universal/65d25bbb-3547-4d0e-95fc-8afb333de5cf-2x3.png"
+      },
+      {
+        "title": "Happy Death Day 2U",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2019,
+        "image": "https://img.fanflix.co/UNIVERSAL/94d74653d8e80622ad67f9621c942fe2febaf06716ad74c4e102d4dd83d21203"
+      },
+      {
+        "title": "Halloween (2018)",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/martwork/universal/298a37ef-624e-401b-9d77-644baffe82d4-2x3.png"
+      },
+      {
+        "title": "Halloween Kills (Extended Cut)",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2021,
+        "image": "https://img.fanflix.co/UNIVERSAL/15ea5247a287693a0707af883c9ed406367c20a086879627973cf496adbb718f"
+      },
+      {
+        "title": "Tales From the Hood 2",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/martwork/universal/f1a12ad5-5db9-454c-8e08-f8bccf5382b0-2x3.png"
+      },
+      {
+        "title": "Blumhouse's Truth Or Dare (Unrated)",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/martwork/universal/8d42a804-84ad-4c5b-a4cc-035bf897fc0c-2x3.png"
+      },
+      {
+        "title": "Blumhouse's Truth or Dare",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2018,
+        "image": "https://img.fanflix.co/martwork/universal/9a7d58a3-73ee-4092-bc7f-ce74882cb136-2x3.png"
+      },
+      {
+        "title": "The Mummy (2017)",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2017,
+        "image": "https://img.fanflix.co/martwork/universal/a9d5f7d8-1a45-4365-afc7-65a9d176ff5b-2x3.png"
+      },
+      {
+        "title": "The Wolfman (Unrated Director's Cut)",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2010,
+        "image": "https://img.fanflix.co/martwork/universal/032ef8e9-5729-4811-8811-192cabd0fb33-2x3.png"
+      },
+      {
+        "title": "The Wolfman (2010)",
+        "price": "$3.33",
+        "resolution": "UHD",
+        "year": 2010,
+        "image": "https://img.fanflix.co/martwork/universal/8045e572-8648-4f42-936a-769ed38a20c4-2x3.png"
+      },
+      {
+        "title": "The Last House on the Left (Unrated)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2009,
+        "image": "https://img.fanflix.co/martwork/universal/bfea096d-4894-43f7-a4ec-4e6ad88d7a6b-2x3.png"
+      },
+      {
+        "title": "The Last House on the Left",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2009,
+        "image": "https://img.fanflix.co/martwork/universal/a8783d1e-cb55-410c-af24-5f88a13fbcb7-2x3.png"
+      },
+      {
+        "title": "The Strangers (Unrated)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2008,
+        "image": "https://img.fanflix.co/martwork/universal/c4151103-9123-4365-9a0b-9515c29e329f-2x3.png"
+      },
+      {
+        "title": "The Strangers",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2008,
+        "image": "https://img.fanflix.co/martwork/universal/2b1e126f-fcb2-4241-b645-08c4c7286692-2x3.png"
+      },
+      {
+        "title": "Dead Silence (Unrated)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2007,
+        "image": "https://img.fanflix.co/martwork/universal/a32272fe-1d01-4bcb-93b0-0f98063159b5-2x3.png"
+      },
+      {
+        "title": "Dead Silence",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2007,
+        "image": "https://img.fanflix.co/martwork/universal/1444fb90-3168-4ff8-9e69-4e8b1b82b60f-2x3.png"
+      },
+      {
+        "title": "The Hitcher (2007)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2007,
+        "runtime": 83,
+        "image": "https://img.fanflix.co/martwork/universal/d2436cef-beec-4b94-aac4-0617ec6ef391-2x3.png"
+      },
+      {
+        "title": "George A. Romero's Land of the Dead (Unrated)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2005,
+        "image": "https://img.fanflix.co/martwork/universal/195ceef2-0a9b-4031-81fd-96a510d906ca-2x3.png"
+      },
+      {
+        "title": "George A. Romero's Land of the Dead",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2005,
+        "image": "https://img.fanflix.co/martwork/universal/f1c487a5-dab4-4f59-8096-8647e22bdf12-2x3.png"
+      },
+      {
+        "title": "Dawn of the Dead (Unrated Director's Cut)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2004,
+        "image": "https://img.fanflix.co/martwork/universal/47bba19f-2444-45f4-af0c-b119a33dfee3-2x3.png"
+      },
+      {
+        "title": "Dawn of the Dead",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2004,
+        "image": "https://img.fanflix.co/martwork/universal/2b7ca3bd-00b5-409f-becc-22a454f9c766-2x3.png"
+      },
+      {
+        "title": "Psycho (1998)",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1998,
+        "image": "https://img.fanflix.co/martwork/universal/5b4b0633-6d26-49c7-9f7a-2ee74b2ebc50-2x3.png"
+      },
+      {
+        "title": "Tales From the Crypt Presents: Bordello of Blood",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1996,
+        "image": "https://img.fanflix.co/martwork/universal/5823d35b-098b-4fcf-8e37-5df30a05c87a-2x3.png"
+      },
+      {
+        "title": "Tales From the Crypt Presents: Demon Knight",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1995,
+        "image": "https://img.fanflix.co/martwork/universal/6dfb032b-5733-4e53-9a2a-111c38e30326-2x3.png"
+      },
+      {
+        "title": "Child's Play 2",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1990,
+        "image": "https://img.fanflix.co/martwork/universal/1da74293-be7a-436a-b5a4-5b0be26cd013-2x3.png"
+      },
+      {
+        "title": "Child's Play 3",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1991,
+        "image": "https://img.fanflix.co/martwork/universal/225e5f2d-0285-42bd-af94-19e235ccaf8e-2x3.png"
+      },
+      {
+        "title": "Bride of Chucky",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1998,
+        "image": "https://img.fanflix.co/martwork/universal/c29014ed-6ae6-44de-99c3-aac64f6cf395-2x3.png"
+      },
+      {
+        "title": "Seed of Chucky",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2004,
+        "image": "https://img.fanflix.co/martwork/universal/db7495df-400a-4331-b979-cf0ed8390f2d-2x3.png"
+      },
+      {
+        "title": "Curse of Chucky",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 2013,
+        "image": "https://img.fanflix.co/martwork/universal/de8232b0-1d71-4559-9b5b-0468ccf39550-2x3.png"
+      },
+      {
+        "title": "Tremors",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1990,
+        "image": "https://img.fanflix.co/martwork/universal/ddadd1b2-6d12-4cb7-9e82-c2b55e30a2f4-2x3.png"
+      },
+      {
+        "title": "Phantasm II",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1988,
+        "image": "https://img.fanflix.co/martwork/universal/80d5f9c8-cd70-4d3e-a7c7-610d3ddc2890-2x3.png"
+      },
+      {
+        "title": "Psycho II",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1983,
+        "runtime": 112,
+        "image": "https://img.fanflix.co/martwork/universal/465e8187-b032-4445-9def-b0b2970b5a06-2x3.png"
+      },
+      {
+        "title": "The Sentinel",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1977,
+        "image": "https://img.fanflix.co/martwork/universal/ee23c3e3-81cc-484a-96c5-ee108bf2839d-2x3.png"
+      },
+      {
+        "title": "The Car",
+        "price": "$3.33",
+        "resolution": "HD",
+        "year": 1977,
+        "image": "https://img.fanflix.co/martwork/universal/3839df79-5808-49d1-90f9-d61200d48c68-2x3.png"
       }
     ]
   }
