@@ -171748,9 +171748,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/WB/62d6ceec936a83f37ea14612bc0171a338901f8235e3734b1ba58f5d1241b2b2",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0412253",
           "rating": 8.3,
@@ -171774,7 +171771,10 @@
             "John T. Kretchmer",
             "Nick Marck"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Big Little Lies Bundle: Seasons 1 & 2",
