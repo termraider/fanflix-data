@@ -175280,7 +175280,46 @@
         "resolution": "HD",
         "year": 2013,
         "seasons": 9,
-        "image": "https://img.fanflix.co/WB/9c08dbb10e9341e4636953c75e8d724edf9b9effca1e08a0914535c42b4d6e50"
+        "image": "https://img.fanflix.co/WB/9c08dbb10e9341e4636953c75e8d724edf9b9effca1e08a0914535c42b4d6e50",
+        "imdb": {
+          "id": "tt2861424",
+          "rating": 9,
+          "votes": 719720,
+          "season": {
+            "seasons": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rating": 8.3,
+            "votes": 1440186,
+            "episodes": 91
+          },
+          "cast": [
+            "Chris Parnell",
+            "Spencer Grammer",
+            "Sarah Chalke",
+            "Justin Roiland",
+            "Kari Wahlgren"
+          ],
+          "genres": [
+            "Adventure",
+            "Animation",
+            "Comedy"
+          ],
+          "year": 2013,
+          "runtime": 23,
+          "directors": [
+            "Wes Archer",
+            "Jacob Hair"
+          ]
+        }
       },
       {
         "title": "President Curtis: Season 1",
@@ -175288,7 +175327,36 @@
         "resolution": "HD",
         "year": 2026,
         "seasons": 1,
-        "image": "https://img.fanflix.co/WB/2aa50f620a18b0f19a286dbbd8f91a62095033fd04937fe0b39056bc021bdd5a"
+        "image": "https://img.fanflix.co/WB/2aa50f620a18b0f19a286dbbd8f91a62095033fd04937fe0b39056bc021bdd5a",
+        "imdb": {
+          "id": "tt37692332",
+          "rating": 7.2,
+          "votes": 4535,
+          "season": {
+            "n": 1,
+            "rating": 7.1,
+            "votes": 7164,
+            "episodes": 10
+          },
+          "cast": [
+            "Keith David",
+            "Stephanie Beatriz",
+            "Jim Rash",
+            "Alanna Ubach",
+            "Nick Reczynski"
+          ],
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Sci-Fi"
+          ],
+          "year": 2026,
+          "runtime": 30,
+          "directors": [
+            "Fill Marc Sagadraca",
+            "Erik Kling"
+          ]
+        }
       }
     ]
   }
