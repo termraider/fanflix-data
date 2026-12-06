@@ -40502,7 +40502,7 @@
     "title": "Scoobtober 2026 - 5 for $15",
     "url": "https://fanflix.co/c/1mf2wowhwhor8-scoobtober-2026-5-for-15",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -156938,7 +156938,7 @@
     "title": "Build Your Collection - Only $3.99 ea",
     "url": "https://fanflix.co/c/1mkn0bt6xyfe4-build-your-collection-only-3-99-ea",
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -158563,7 +158563,7 @@
     "title": "Family Time - 2 or more starting at $4.99",
     "url": "https://fanflix.co/c/1mkn2toqs7ygn-family-time-2-or-more-starting-at-4-99",
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -162275,7 +162275,7 @@
     "title": "Deal Season Kickoff - Starting at $4.99",
     "url": "https://fanflix.co/c/1mkurgjdqgdss-deal-season-kickoff-starting-at-4-99",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -167054,7 +167054,7 @@
     "title": "Holiday Movie Sale - 3 or more starting at $4.99",
     "url": "https://fanflix.co/c/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99",
     "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -170557,7 +170557,7 @@
     "title": "December TV Special - 2 for $40",
     "url": "https://fanflix.co/c/1mkut985eg3o1-december-tv-special-2-for-40",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -171164,7 +171164,7 @@
     "title": "12 Days of Deals - Girls Night - Weekend Sale - 2 or more starting at $3.99",
     "url": "https://fanflix.co/c/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -172464,7 +172464,7 @@
     "title": "Wintertime TV",
     "url": "https://fanflix.co/c/1mkqqy32zmm9w-wintertime-tv",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -173671,7 +173671,7 @@
     "title": "Slay the Holidays - 3 for $9.99",
     "url": "https://fanflix.co/c/1ml9ogdalh2bn-slay-the-holidays-3-for-9-99",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-06",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -175247,6 +175247,48 @@
             "Elliot Silverstein"
           ]
         }
+      }
+    ]
+  },
+  "/c/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50": {
+    "title": "12 Days of Deals - Rick and Morty: Season 1-9 and President Curtis: Season 1 - $50",
+    "url": "https://fanflix.co/c/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50",
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06",
+    "live": true,
+    "canSplit": true,
+    "checkoutPrice": "",
+    "platforms": [
+      "Fandango at Home"
+    ],
+    "bannerFile": "images/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50--banner.png",
+    "screenshot": "images/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50.png",
+    "locationScreenshots": {},
+    "bundle": {
+      "count": 2,
+      "price": 50,
+      "perItem": 25,
+      "whole": true
+    },
+    "resolutions": {
+      "HD": 2
+    },
+    "items": [
+      {
+        "title": "Rick and Morty: Seasons 1-9",
+        "price": "",
+        "resolution": "HD",
+        "year": 2013,
+        "seasons": 9,
+        "image": "https://img.fanflix.co/WB/9c08dbb10e9341e4636953c75e8d724edf9b9effca1e08a0914535c42b4d6e50"
+      },
+      {
+        "title": "President Curtis: Season 1",
+        "price": "",
+        "resolution": "HD",
+        "year": 2026,
+        "seasons": 1,
+        "image": "https://img.fanflix.co/WB/2aa50f620a18b0f19a286dbbd8f91a62095033fd04937fe0b39056bc021bdd5a"
       }
     ]
   }

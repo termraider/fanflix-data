@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-05T08:03:19.612Z",
+  "updatedAt": "2026-12-06T08:03:20.255Z",
   "deals": [
+    {
+      "id": "/c/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50",
+      "url": "https://fanflix.co/c/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50",
+      "banner": "https://img.fanflix.co/T12Y/46963e8d254932c48231b96fb59da2262ed4520dd3b28c0c43bc9e06ea3bbb08",
+      "bannerFile": "images/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50--banner.png",
+      "screenshot": "images/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50.png",
+      "locationScreenshots": {},
+      "bannerAlt": "Rick and Morty: Seasons 1-9 + President Curtis Season 1 for $50 ",
+      "bundle": {
+        "count": 2,
+        "price": 50,
+        "perItem": 25,
+        "whole": true
+      },
+      "resolutions": {
+        "HD": 2
+      },
+      "title": "12 Days of Deals - Rick and Morty: Season 1-9 and President Curtis: Season 1 - $50",
+      "canSplit": true,
+      "checkoutPrice": "",
+      "platforms": [
+        "Fandango at Home"
+      ],
+      "itemCount": 2,
+      "items": [
+        {
+          "title": "Rick and Morty: Seasons 1-9",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/WB/9c08dbb10e9341e4636953c75e8d724edf9b9effca1e08a0914535c42b4d6e50",
+          "seasons": 9,
+          "year": 2013
+        },
+        {
+          "title": "President Curtis: Season 1",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/WB/2aa50f620a18b0f19a286dbbd8f91a62095033fd04937fe0b39056bc021bdd5a",
+          "seasons": 1,
+          "year": 2026
+        }
+      ]
+    },
     {
       "id": "/c/1ml9ogdalh2bn-slay-the-holidays-3-for-9-99",
       "url": "https://fanflix.co/c/1ml9ogdalh2bn-slay-the-holidays-3-for-9-99",
