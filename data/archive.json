@@ -172019,9 +172019,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/b0cf1ba3-0535-41e1-8713-fad6f87e245d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0332280",
           "rating": 7.8,
@@ -172042,7 +172039,10 @@
           "directors": [
             "Nick Cassavetes"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Wonder Woman",
