@@ -27,7 +27,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/d6656cd96457d247b5369cddc253f9ba086ed2f912b443ab067e89d19db05854",
           "priceFromCheckout": true,
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt1553656",
+            "rating": 6.5,
+            "votes": 120263,
+            "cast": [
+              "Mike Vogel",
+              "Rachelle Lefevre",
+              "Alexander Koch",
+              "Colin Ford",
+              "Mackenzie Lintz"
+            ],
+            "genres": [
+              "Drama",
+              "Mystery",
+              "Sci-Fi"
+            ],
+            "year": 2013,
+            "runtime": 43,
+            "directors": [
+              "Jack Bender",
+              "Peter Leto"
+            ]
+          }
         }
       ]
     },
@@ -73,7 +96,29 @@
           "price": "$9.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/f91985c52041ac365f595206bbe2b0f7cbed578b6121089792a9c7c69adfea0c",
-          "year": 1964
+          "year": 1964,
+          "imdb": {
+            "id": "tt0058536",
+            "rating": 8,
+            "votes": 43211,
+            "cast": [
+              "Billie Mae Richards",
+              "Burl Ives",
+              "Larry D. Mann",
+              "Paul Soles",
+              "Stan Francis"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1964,
+            "runtime": 47,
+            "directors": [
+              "Larry Roemer"
+            ]
+          }
         },
         {
           "title": "The Night Before Christmas in Wonderland",
@@ -81,7 +126,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/9011c81372edd98ee7c1a7c78dc941c77918de60457d33c0164a4f432be2a280",
           "year": 2024,
-          "runtime": 80
+          "runtime": 80,
+          "imdb": {
+            "id": "tt32919749",
+            "rating": 6.3,
+            "votes": 754,
+            "cast": [
+              "Gerard Butler",
+              "Emilia Clarke",
+              "Simone Ashley",
+              "Mae Muller",
+              "Mawaan Rizwan"
+            ],
+            "genres": [
+              "Animation",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2024,
+            "runtime": 80,
+            "directors": [
+              "Peter Baynton"
+            ]
+          }
         },
         {
           "title": "Genie (2023)",
@@ -89,56 +156,228 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/0c034c5e7bbbf1b4769fb3f5d0b067f00fa82b33c0fa12785cad3822f301adc5",
           "year": 2023,
-          "runtime": 92
+          "runtime": 92,
+          "imdb": {
+            "id": "tt24429218",
+            "rating": 5.9,
+            "votes": 13512,
+            "cast": [
+              "Melissa McCarthy",
+              "Paapa Essiedu",
+              "Denée Benton",
+              "Jordyn McIntosh",
+              "Alan Cumming"
+            ],
+            "genres": [
+              "Comedy",
+              "Fantasy"
+            ],
+            "year": 2023,
+            "runtime": 93,
+            "directors": [
+              "Sam Boyd"
+            ]
+          }
         },
         {
           "title": "The Holdovers",
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/129f207e28109827ef46b7833d2693ec7db2ed702c6a2a12704ef05abc12143e",
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt14849194",
+            "rating": 7.9,
+            "votes": 277842,
+            "cast": [
+              "Paul Giamatti",
+              "Da'Vine Joy Randolph",
+              "Dominic Sessa",
+              "Carrie Preston",
+              "Brady Hepner"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2023,
+            "runtime": 133,
+            "directors": [
+              "Alexander Payne"
+            ]
+          }
         },
         {
           "title": "Spoiler Alert",
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/3cbd48531b5b6f71036f2fea4aaae9020714e42eb689d27c62569115cd37034b",
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt7775720",
+            "rating": 7.4,
+            "votes": 10103,
+            "cast": [
+              "Jim Parsons",
+              "Ben Aldridge",
+              "Josh Pais",
+              "Allegra Heart",
+              "Jeffery Self"
+            ],
+            "genres": [
+              "Biography",
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2022,
+            "runtime": 112,
+            "directors": [
+              "Michael Showalter"
+            ]
+          }
         },
         {
           "title": "I Heard The Bells",
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/864dfcfba0f000c8e477c74c898abc10029792039c852865913b27b6d14e18a3",
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt21084334",
+            "rating": 6.6,
+            "votes": 1457,
+            "cast": [
+              "Stephen Atherholt",
+              "Rachel Day Hughes",
+              "Jonathan Blair",
+              "Zach Meeker",
+              "Ava Munn"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "Family"
+            ],
+            "year": 2022,
+            "runtime": 110,
+            "directors": [
+              "Joshua Enck"
+            ]
+          }
         },
         {
           "title": "Prancer: A Christmas Tale",
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/8a2e2f52c76873d8f1666e2f73b879ab4cee39ab9af8ab560b17b631501b78ea",
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt14668196",
+            "rating": 6.1,
+            "votes": 778,
+            "cast": [
+              "James Cromwell",
+              "Darcey Ewart",
+              "Sarah-Jane Potts",
+              "Aaron McCusker",
+              "Joseph Millson"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2022,
+            "runtime": 102,
+            "directors": [
+              "Phil Hawkins"
+            ]
+          }
         },
         {
           "title": "My Adventures with Santa",
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/0190bf19-abf7-491f-bb69-2ab5a06b4e51-2x3.png",
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt11023738",
+            "rating": 4.4,
+            "votes": 342,
+            "cast": [
+              "Denise Richards",
+              "Patrick Muldoon",
+              "Jamie Luner",
+              "Barbara Eden",
+              "Rhys Olivia Cote"
+            ],
+            "genres": [
+              "Family"
+            ],
+            "year": 2019,
+            "runtime": 92,
+            "directors": [
+              "Brian Skiba"
+            ]
+          }
         },
         {
           "title": "Last Christmas",
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/ecdfcb73-ed1f-4809-85d5-d2046d39a01c-2x3.png",
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt8623904",
+            "rating": 6.5,
+            "votes": 108490,
+            "cast": [
+              "Madison Ingoldsby",
+              "Emma Thompson",
+              "Boris Isakovic",
+              "Lucy Miller",
+              "Emilia Clarke"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 2019,
+            "runtime": 103,
+            "directors": [
+              "Paul Feig"
+            ]
+          }
         },
         {
           "title": "Black Christmas",
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/be210cf5-9218-4d09-a25f-a32c07583a1b-2x3.png",
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt10481868",
+            "rating": 3.5,
+            "votes": 22167,
+            "cast": [
+              "Imogen Poots",
+              "Aleyse Shannon",
+              "Lily Donoghue",
+              "Brittany O'Grady",
+              "Caleb Joshua Eberhardt"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 2019,
+            "runtime": 92,
+            "directors": [
+              "Sophia Takal"
+            ]
+          }
         },
         {
           "title": "VeggieTales: The Little Drummer Boy",
@@ -146,7 +385,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/f198ccb8837a2ba80c6e2187750b56011fabbe81249d6573f9160b0c92de15e8",
           "year": 2018,
-          "runtime": 44
+          "runtime": 44,
+          "imdb": {
+            "id": "tt13912120",
+            "rating": 5.5,
+            "votes": 41,
+            "manual": true,
+            "cast": [
+              "Phil Vischer",
+              "Lisa Vischer",
+              "Anthony Field",
+              "Emma Watkins",
+              "Keri Pagetta"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2012,
+            "runtime": 54,
+            "directors": [
+              "Brian Roberts"
+            ]
+          }
         },
         {
           "title": "VeggieTales: The Star of Christmas",
@@ -154,7 +416,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/cdf1e9c35d3ed882c55f54d667bd46281420cb674be6c5699eeb0eb9cd6f72ba",
           "year": 2018,
-          "runtime": 48
+          "runtime": 48,
+          "imdb": {
+            "id": "tt0399837",
+            "rating": 7,
+            "votes": 510,
+            "manual": true,
+            "cast": [
+              "Dan Anderson",
+              "Matthew Hodge",
+              "Tim Hodge",
+              "Mike Nawrocki",
+              "Jim Poole"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2002,
+            "runtime": 47,
+            "directors": [
+              "Tim Hodge"
+            ]
+          }
         },
         {
           "title": "How Murray Saved Christmas",
@@ -168,7 +453,29 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/77192cca-95ec-4749-bf2a-db49034f7405-2x3.png",
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt6225520",
+            "rating": 7.1,
+            "votes": 22527,
+            "cast": [
+              "Dan Stevens",
+              "Mark Schrier",
+              "Patrick Joseph Byrnes",
+              "Miriam Margolyes",
+              "Morfydd Clark"
+            ],
+            "genres": [
+              "Biography",
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2017,
+            "runtime": 104,
+            "directors": [
+              "Bharat Nalluri"
+            ]
+          }
         },
         {
           "title": "Santa Stole Our Dog!",
@@ -189,14 +496,58 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/a401d2de-bbf0-49cc-b1b0-fc9549eaefcc-2x3.png",
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt4649416",
+            "rating": 6.2,
+            "votes": 9532,
+            "cast": [
+              "Kimberly Elise",
+              "Omar Epps",
+              "Danny Glover",
+              "Mo'Nique",
+              "Gabrielle Union"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2016,
+            "runtime": 111,
+            "directors": [
+              "David E. Talbert"
+            ]
+          }
         },
         {
           "title": "Krampus",
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/8b3995ca-c005-4303-8e8e-f87a23edd4c7-2x3.png",
-          "year": 2015
+          "year": 2015,
+          "imdb": {
+            "id": "tt3850590",
+            "rating": 6.2,
+            "votes": 96699,
+            "cast": [
+              "Adam Scott",
+              "Toni Collette",
+              "David Koechner",
+              "Allison Tolman",
+              "Emjay Anthony"
+            ],
+            "genres": [
+              "Comedy",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 2015,
+            "runtime": 98,
+            "directors": [
+              "Michael Dougherty"
+            ]
+          }
         },
         {
           "title": "Scoot and Kassie's Christmas Adventure",
@@ -210,14 +561,59 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/2c58e304-b4ab-491f-8850-da25f729256d-2x3.png",
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2083355",
+            "rating": 6.6,
+            "votes": 18082,
+            "cast": [
+              "Monica Calhoun",
+              "Morris Chestnut",
+              "Melissa De Sousa",
+              "Taye Diggs",
+              "Regina Hall"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2013,
+            "runtime": 123,
+            "directors": [
+              "Malcolm D. Lee"
+            ]
+          }
         },
         {
           "title": "Beethoven's Christmas Adventure",
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/e1cff418-03a9-40c9-9978-46eeca29e6ba-2x3.png",
-          "year": 2011
+          "year": 2011,
+          "imdb": {
+            "id": "tt1855134",
+            "rating": 4.4,
+            "votes": 1990,
+            "manual": true,
+            "cast": [
+              "John Cleese",
+              "Munro Chambers",
+              "Kim Rhodes",
+              "Jan Skene",
+              "Candace Smith"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2011,
+            "runtime": 90,
+            "directors": [
+              "John Putch"
+            ]
+          }
         },
         {
           "title": "Barbie: A Perfect Christmas",
@@ -231,7 +627,29 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/e77805bc-68ac-45ed-bc9b-fe9a6927dbb4-2x3.png",
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt0329737",
+            "rating": 6.2,
+            "votes": 5490,
+            "cast": [
+              "Steve Whitmire",
+              "Dave Goelz",
+              "Bill Barretta",
+              "Eric Jacobson",
+              "David Arquette"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2002,
+            "runtime": 100,
+            "directors": [
+              "Kirk R. Thatcher"
+            ]
+          }
         },
         {
           "title": "Barbie in The Nutcracker",
@@ -245,7 +663,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/3bf763bd-f10f-4ff8-96f3-70f730ef3ff8-2x3.png",
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt1570964",
+            "rating": 6.4,
+            "votes": 872,
+            "cast": [
+              "Frank Welker",
+              "Jeff Bennett",
+              "Rino Romano",
+              "Jim Cummings",
+              "Elizabeth Daily"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Family"
+            ],
+            "year": 2009,
+            "runtime": 58,
+            "directors": [
+              "Jeff McGrath",
+              "Scott Heming"
+            ]
+          }
         },
         {
           "title": "Barbie in A Christmas Carol",
@@ -259,7 +700,29 @@
           "price": "$4.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/martwork/universal/83e66470-271e-4949-855f-c85fccf32dae-2x3.png",
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt0117109",
+            "rating": 4.9,
+            "votes": 841,
+            "cast": [
+              "Sam McMurray",
+              "Ann Magnuson",
+              "Bug Hall",
+              "Sandy Baron",
+              "Mary Woronov"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Horror"
+            ],
+            "year": 1996,
+            "runtime": 91,
+            "directors": [
+              "Ian Emes"
+            ]
+          }
         },
         {
           "title": "The Legend of Frosty the Snowman",
@@ -281,14 +744,58 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/6796f526-dcd7-4e11-bb1e-0c3a822c597f-2x3.png",
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0380728",
+            "rating": 5.8,
+            "votes": 1090,
+            "cast": [
+              "Tony Danza",
+              "Lea Thompson",
+              "Angela Goethals",
+              "Betty White",
+              "David Parker"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2003,
+            "runtime": 89,
+            "directors": [
+              "Gregg Champion"
+            ]
+          }
         },
         {
           "title": "Love Actually",
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/dabc12c3-6aa7-48d9-b26c-b4dce69a1cd2-2x3.png",
-          "year": 2003
+          "year": 2003,
+          "imdb": {
+            "id": "tt0314331",
+            "rating": 7.5,
+            "votes": 588596,
+            "cast": [
+              "Hugh Grant",
+              "Martine McCutcheon",
+              "Liam Neeson",
+              "Laura Linney",
+              "Bill Nighy"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2003,
+            "runtime": 135,
+            "directors": [
+              "Richard Curtis"
+            ]
+          }
         },
         {
           "title": "Prancer Returns",
@@ -303,7 +810,29 @@
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/0c7d0408c5ad6814aca557c2332af8aa37b13c77d71d51fef86dcecfa3484bc6",
-          "year": 2000
+          "year": 2000,
+          "imdb": {
+            "id": "tt0218967",
+            "rating": 6.9,
+            "votes": 133086,
+            "cast": [
+              "Nicolas Cage",
+              "Téa Leoni",
+              "Don Cheadle",
+              "Jeremy Piven",
+              "Saul Rubinek"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 2000,
+            "runtime": 125,
+            "directors": [
+              "Brett Ratner"
+            ]
+          }
         },
         {
           "title": "Casper's Haunted Christmas",
@@ -318,7 +847,30 @@
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/f1cca0f13bc636f10a2bc5864e80920399dae91a0ee924644531227567d8bf6c",
-          "year": 1970
+          "year": 1970,
+          "imdb": {
+            "id": "tt0066327",
+            "rating": 7.7,
+            "votes": 20576,
+            "cast": [
+              "Fred Astaire",
+              "Mickey Rooney",
+              "Keenan Wynn",
+              "Paul Frees",
+              "Joan Gardner"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1970,
+            "runtime": 48,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Frosty the Snowman",
@@ -332,21 +884,88 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/550af0bd422f108f764c7795b9c41c093ee36115350a1e5f609848fdab2ecd48",
-          "year": 1968
+          "year": 1968,
+          "imdb": {
+            "id": "tt0063230",
+            "rating": 6.9,
+            "votes": 7457,
+            "cast": [
+              "José Ferrer",
+              "Wiener Sängerknaben",
+              "Paul Frees",
+              "June Foray",
+              "Ted Eccles"
+            ],
+            "genres": [
+              "Animation",
+              "Drama",
+              "Family"
+            ],
+            "year": 1968,
+            "runtime": 25,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "Mr. Magoo's Christmas Carol",
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/e69f9a9a152f55d8880119c5d6a304a9da1f87ae29c07cf16182088565e56d96",
-          "year": 1962
+          "year": 1962,
+          "imdb": {
+            "id": "tt0225394",
+            "rating": 5.9,
+            "votes": 553,
+            "cast": [
+              "Vincent Price",
+              "Taylor Holmes",
+              "Patrick Whyte",
+              "Robert Clarke",
+              "Earl Lee"
+            ],
+            "genres": [
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 1949,
+            "runtime": 25,
+            "directors": [
+              "Arthur Pierson"
+            ]
+          }
         },
         {
           "title": "Holiday Inn",
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/642bb6c8-bb36-4a49-814f-3637b63ac2fd-2x3.png",
-          "year": 1942
+          "year": 1942,
+          "imdb": {
+            "id": "tt0034862",
+            "rating": 7.3,
+            "votes": 19863,
+            "cast": [
+              "Bing Crosby",
+              "Fred Astaire",
+              "Marjorie Reynolds",
+              "Virginia Dale",
+              "Walter Abel"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Music"
+            ],
+            "year": 1942,
+            "runtime": 100,
+            "directors": [
+              "Mark Sandrich",
+              "Robert Allen"
+            ]
+          }
         },
         {
           "title": "Christmas in July",
@@ -354,7 +973,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/5c269fed5336a8a20c0199dac906e1de5815c85fd785928bbb2fb6deaa6408e9",
           "year": 1940,
-          "runtime": 67
+          "runtime": 67,
+          "imdb": {
+            "id": "tt0032338",
+            "rating": 7.3,
+            "votes": 4867,
+            "cast": [
+              "Dick Powell",
+              "Ellen Drew",
+              "Raymond Walburn",
+              "Alexander Carr",
+              "William Demarest"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 1940,
+            "runtime": 67,
+            "directors": [
+              "Preston Sturges"
+            ]
+          }
         },
         {
           "title": "The Original Christmas Specials Collection (UHD, HD)",
@@ -366,7 +1007,30 @@
               "title": "Santa Claus Is Comin' to Town",
               "resolution": "UHD",
               "year": 1970,
-              "image": "https://img.fanflix.co/martwork/f1cca0f13bc636f10a2bc5864e80920399dae91a0ee924644531227567d8bf6c"
+              "image": "https://img.fanflix.co/martwork/f1cca0f13bc636f10a2bc5864e80920399dae91a0ee924644531227567d8bf6c",
+              "imdb": {
+                "id": "tt0066327",
+                "rating": 7.7,
+                "votes": 20576,
+                "cast": [
+                  "Fred Astaire",
+                  "Mickey Rooney",
+                  "Keenan Wynn",
+                  "Paul Frees",
+                  "Joan Gardner"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 1970,
+                "runtime": 48,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Frosty the Snowman",
@@ -378,13 +1042,58 @@
               "title": "Rudolph the Red-Nosed Reindeer",
               "resolution": "UHD",
               "year": 1964,
-              "image": "https://img.fanflix.co/martwork/f91985c52041ac365f595206bbe2b0f7cbed578b6121089792a9c7c69adfea0c"
+              "image": "https://img.fanflix.co/martwork/f91985c52041ac365f595206bbe2b0f7cbed578b6121089792a9c7c69adfea0c",
+              "imdb": {
+                "id": "tt0058536",
+                "rating": 8,
+                "votes": 43211,
+                "cast": [
+                  "Billie Mae Richards",
+                  "Burl Ives",
+                  "Larry D. Mann",
+                  "Paul Soles",
+                  "Stan Francis"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 1964,
+                "runtime": 47,
+                "directors": [
+                  "Larry Roemer"
+                ]
+              }
             },
             {
               "title": "The Little Drummer Boy",
               "resolution": "UHD",
               "year": 1968,
-              "image": "https://img.fanflix.co/martwork/550af0bd422f108f764c7795b9c41c093ee36115350a1e5f609848fdab2ecd48"
+              "image": "https://img.fanflix.co/martwork/550af0bd422f108f764c7795b9c41c093ee36115350a1e5f609848fdab2ecd48",
+              "imdb": {
+                "id": "tt0063230",
+                "rating": 6.9,
+                "votes": 7457,
+                "cast": [
+                  "José Ferrer",
+                  "Wiener Sängerknaben",
+                  "Paul Frees",
+                  "June Foray",
+                  "Ted Eccles"
+                ],
+                "genres": [
+                  "Animation",
+                  "Drama",
+                  "Family"
+                ],
+                "year": 1968,
+                "runtime": 25,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             }
           ]
         },
@@ -3026,7 +3735,7 @@
           "imdb": {
             "id": "tt0332280",
             "rating": 7.8,
-            "votes": 708218,
+            "votes": 708759,
             "cast": [
               "Gena Rowlands",
               "James Garner",
@@ -8670,7 +9379,7 @@
               "imdb": {
                 "id": "tt0366551",
                 "rating": 7,
-                "votes": 217434,
+                "votes": 217539,
                 "cast": [
                   "John Cho",
                   "Kal Penn",
@@ -8865,7 +9574,7 @@
           "imdb": {
             "id": "tt0181689",
             "rating": 7.6,
-            "votes": 630873,
+            "votes": 631275,
             "cast": [
               "Tom Cruise",
               "Colin Farrell",
@@ -8894,7 +9603,7 @@
           "imdb": {
             "id": "tt0079116",
             "rating": 7.5,
-            "votes": 167861,
+            "votes": 167950,
             "cast": [
               "Clint Eastwood",
               "Patrick McGoohan",
@@ -9157,7 +9866,7 @@
           "imdb": {
             "id": "tt19864802",
             "rating": 6.6,
-            "votes": 61588,
+            "votes": 61659,
             "cast": [
               "Liam Hemsworth",
               "Russell Crowe",
@@ -9531,7 +10240,7 @@
           "imdb": {
             "id": "tt8364368",
             "rating": 6.1,
-            "votes": 105442,
+            "votes": 105537,
             "cast": [
               "Kaya Scodelario",
               "Barry Pepper",
@@ -10340,7 +11049,7 @@
           "imdb": {
             "id": "tt0402022",
             "rating": 5.4,
-            "votes": 138344,
+            "votes": 138373,
             "manual": true,
             "cast": [
               "Charlize Theron",
@@ -10545,7 +11254,7 @@
           "imdb": {
             "id": "tt0269347",
             "rating": 6.1,
-            "votes": 55986,
+            "votes": 56022,
             "cast": [
               "Tommy Lee Jones",
               "Benicio Del Toro",
@@ -10806,7 +11515,7 @@
           "imdb": {
             "id": "tt0227445",
             "rating": 6.8,
-            "votes": 146402,
+            "votes": 146491,
             "cast": [
               "Robert De Niro",
               "Edward Norton",
@@ -11326,7 +12035,7 @@
           "imdb": {
             "id": "tt0119874",
             "rating": 6,
-            "votes": 67114,
+            "votes": 67139,
             "cast": [
               "George Clooney",
               "Nicole Kidman",
@@ -11927,7 +12636,7 @@
           "imdb": {
             "id": "tt0092644",
             "rating": 6.6,
-            "votes": 149107,
+            "votes": 149192,
             "cast": [
               "Eddie Murphy",
               "Judge Reinhold",
@@ -12098,7 +12807,7 @@
           "imdb": {
             "id": "tt0088979",
             "rating": 6.3,
-            "votes": 15706,
+            "votes": 15717,
             "cast": [
               "Mary Beth Hurt",
               "Michael McKean",
@@ -12416,7 +13125,7 @@
           "imdb": {
             "id": "tt0074751",
             "rating": 6,
-            "votes": 39108,
+            "votes": 39154,
             "cast": [
               "Jeff Bridges",
               "Charles Grodin",
@@ -12589,7 +13298,7 @@
           "imdb": {
             "id": "tt0064505",
             "rating": 7.2,
-            "votes": 55325,
+            "votes": 55777,
             "cast": [
               "Michael Caine",
               "Noël Coward",
@@ -12649,7 +13358,7 @@
           "imdb": {
             "id": "tt0062861",
             "rating": 6.5,
-            "votes": 8269,
+            "votes": 8276,
             "cast": [
               "John Phillip Law",
               "Marisa Mell",
@@ -12909,7 +13618,7 @@
           "imdb": {
             "id": "tt0047985",
             "rating": 7.5,
-            "votes": 12032,
+            "votes": 12043,
             "cast": [
               "Humphrey Bogart",
               "Fredric March",
@@ -12997,7 +13706,7 @@
           "imdb": {
             "id": "tt0046303",
             "rating": 7.6,
-            "votes": 48574,
+            "votes": 48605,
             "cast": [
               "Alan Ladd",
               "Jean Arthur",
@@ -16917,7 +17626,7 @@
           "imdb": {
             "id": "tt0079116",
             "rating": 7.5,
-            "votes": 167861,
+            "votes": 167950,
             "cast": [
               "Clint Eastwood",
               "Patrick McGoohan",
@@ -17003,7 +17712,7 @@
           "imdb": {
             "id": "tt0071402",
             "rating": 6.9,
-            "votes": 49165,
+            "votes": 49204,
             "cast": [
               "Charles Bronson",
               "Hope Lange",
@@ -17032,7 +17741,7 @@
           "imdb": {
             "id": "tt0071877",
             "rating": 7.2,
-            "votes": 75957,
+            "votes": 76006,
             "cast": [
               "Albert Finney",
               "Lauren Bacall",
@@ -17062,7 +17771,7 @@
           "imdb": {
             "id": "tt0062861",
             "rating": 6.5,
-            "votes": 8269,
+            "votes": 8276,
             "cast": [
               "John Phillip Law",
               "Marisa Mell",
@@ -17091,7 +17800,7 @@
           "imdb": {
             "id": "tt0346336",
             "rating": 8.4,
-            "votes": 29170,
+            "votes": 29196,
             "cast": [
               "Luigi Lo Cascio",
               "Alessio Boni",
@@ -17119,7 +17828,7 @@
           "imdb": {
             "id": "tt0326977",
             "rating": 7.4,
-            "votes": 18232,
+            "votes": 18238,
             "cast": [
               "Aitana Sánchez-Gijón",
               "Dino Abbrescia",
@@ -17149,7 +17858,7 @@
           "imdb": {
             "id": "tt0243862",
             "rating": 7,
-            "votes": 14554,
+            "votes": 14555,
             "cast": [
               "Anders W. Berthelsen",
               "Ann Eleonora Jørgensen",
@@ -17179,7 +17888,7 @@
           "imdb": {
             "id": "tt0118849",
             "rating": 8.2,
-            "votes": 92058,
+            "votes": 92133,
             "cast": [
               "Reza Naji",
               "Amir Farrokh Hashemian",
@@ -17237,7 +17946,7 @@
           "imdb": {
             "id": "tt0107233",
             "rating": 7.1,
-            "votes": 924,
+            "votes": 925,
             "cast": [
               "Miguel Ferrer",
               "Carmen Miranda",
@@ -17294,7 +18003,7 @@
           "imdb": {
             "id": "tt0080388",
             "rating": 7.3,
-            "votes": 20185,
+            "votes": 20202,
             "cast": [
               "Burt Lancaster",
               "Susan Sarandon",
@@ -17351,7 +18060,7 @@
           "imdb": {
             "id": "tt0082970",
             "rating": 7.3,
-            "votes": 11768,
+            "votes": 11777,
             "cast": [
               "James Cagney",
               "Elizabeth McGovern",
@@ -17406,7 +18115,7 @@
           "imdb": {
             "id": "tt0078757",
             "rating": 5.3,
-            "votes": 404,
+            "votes": 405,
             "cast": [
               "Keith Carradine",
               "Monica Vitti",
@@ -17464,7 +18173,7 @@
           "imdb": {
             "id": "tt0076211",
             "rating": 6.5,
-            "votes": 1807,
+            "votes": 1808,
             "cast": [
               "George C. Scott",
               "David Hemmings",
@@ -17492,7 +18201,7 @@
           "imdb": {
             "id": "tt0076327",
             "rating": 6.7,
-            "votes": 10194,
+            "votes": 10204,
             "cast": [
               "Diane Keaton",
               "Richard Gere",
@@ -17519,7 +18228,7 @@
           "imdb": {
             "id": "tt0074798",
             "rating": 6.6,
-            "votes": 2203,
+            "votes": 2207,
             "cast": [
               "Sam Elliott",
               "Anne Archer",
@@ -17547,7 +18256,7 @@
           "imdb": {
             "id": "tt0072848",
             "rating": 6.9,
-            "votes": 7154,
+            "votes": 7159,
             "cast": [
               "Donald Sutherland",
               "Karen Black",
@@ -17576,7 +18285,7 @@
           "imdb": {
             "id": "tt0071385",
             "rating": 6.2,
-            "votes": 2360,
+            "votes": 2364,
             "cast": [
               "Cybill Shepherd",
               "Barry Brown",
@@ -17606,7 +18315,7 @@
           "imdb": {
             "id": "tt0071721",
             "rating": 5.3,
-            "votes": 2042,
+            "votes": 2043,
             "cast": [
               "Lee Marvin",
               "Richard Burton",
@@ -17636,7 +18345,7 @@
           "imdb": {
             "id": "tt0069765",
             "rating": 6.7,
-            "votes": 6942,
+            "votes": 6949,
             "cast": [
               "Michael Moriarty",
               "Robert De Niro",
@@ -17664,7 +18373,7 @@
           "imdb": {
             "id": "tt0070488",
             "rating": 6.6,
-            "votes": 638,
+            "votes": 639,
             "cast": [
               "Peter Sellers",
               "Donna Mullane",
@@ -17691,7 +18400,7 @@
           "imdb": {
             "id": "tt0065922",
             "rating": 6.1,
-            "votes": 2400,
+            "votes": 2404,
             "cast": [
               "Charlton Heston",
               "Jason Robards",
@@ -17748,7 +18457,7 @@
           "imdb": {
             "id": "tt0066090",
             "rating": 6.9,
-            "votes": 4955,
+            "votes": 4965,
             "cast": [
               "Sean Connery",
               "Richard Harris",
@@ -17804,8 +18513,8 @@
           "year": 1968,
           "imdb": {
             "id": "tt0063518",
-            "rating": 7.5,
-            "votes": 38061,
+            "rating": 7.6,
+            "votes": 38082,
             "cast": [
               "Leonard Whiting",
               "Olivia Hussey",
@@ -17833,7 +18542,7 @@
           "imdb": {
             "id": "tt0060736",
             "rating": 7.3,
-            "votes": 6416,
+            "votes": 6418,
             "cast": [
               "Cornel Wilde",
               "Gert van den Bergh",
@@ -17863,7 +18572,7 @@
           "imdb": {
             "id": "tt0059252",
             "rating": 5.5,
-            "votes": 1287,
+            "votes": 1288,
             "cast": [
               "Carroll Baker",
               "Red Buttons",
@@ -17893,7 +18602,7 @@
           "imdb": {
             "id": "tt0059575",
             "rating": 7.6,
-            "votes": 11926,
+            "votes": 11933,
             "cast": [
               "Rod Steiger",
               "Geraldine Fitzgerald",
@@ -18006,7 +18715,7 @@
           "imdb": {
             "id": "tt0056315",
             "rating": 6.3,
-            "votes": 2408,
+            "votes": 2413,
             "cast": [
               "Barbara Steele",
               "Robert Flemyng",
@@ -18033,7 +18742,7 @@
           "imdb": {
             "id": "tt0052993",
             "rating": 7.3,
-            "votes": 10029,
+            "votes": 10038,
             "cast": [
               "Kirk Douglas",
               "Anthony Quinn",
@@ -18147,7 +18856,7 @@
           "imdb": {
             "id": "tt0047985",
             "rating": 7.5,
-            "votes": 12032,
+            "votes": 12043,
             "cast": [
               "Humphrey Bogart",
               "Fredric March",
@@ -18176,7 +18885,7 @@
           "imdb": {
             "id": "tt0046303",
             "rating": 7.6,
-            "votes": 48574,
+            "votes": 48605,
             "cast": [
               "Alan Ladd",
               "Jean Arthur",
@@ -18204,7 +18913,7 @@
           "imdb": {
             "id": "tt0042727",
             "rating": 7.1,
-            "votes": 5710,
+            "votes": 5712,
             "cast": [
               "Marlon Brando",
               "Teresa Wright",
@@ -18232,7 +18941,7 @@
           "imdb": {
             "id": "tt0042490",
             "rating": 7.2,
-            "votes": 4452,
+            "votes": 4458,
             "cast": [
               "Barbara Stanwyck",
               "Wendell Corey",
@@ -18260,7 +18969,7 @@
           "imdb": {
             "id": "tt0034027",
             "rating": 7.2,
-            "votes": 2060,
+            "votes": 2061,
             "cast": [
               "Leslie Howard",
               "Francis L. Sullivan",
