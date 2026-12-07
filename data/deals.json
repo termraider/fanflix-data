@@ -1,6 +1,416 @@
 {
-  "updatedAt": "2026-12-06T08:03:20.255Z",
+  "updatedAt": "2026-12-07T08:03:13.598Z",
   "deals": [
+    {
+      "id": "/c/1mlypugunnynu-flash-sale-under-the-dome-complete-series",
+      "url": "https://fanflix.co/c/1mlypugunnynu-flash-sale-under-the-dome-complete-series",
+      "banner": "https://img.fanflix.co/T12Y/090b62b95ce2103d4d4797b600917f7edb5568f3a2f7f4215c29eee664d64c94",
+      "bannerFile": "images/1mlypugunnynu-flash-sale-under-the-dome-complete-series--banner.png",
+      "screenshot": "images/1mlypugunnynu-flash-sale-under-the-dome-complete-series.png",
+      "locationScreenshots": {},
+      "bannerAlt": "Under the Dome: Complete Series - $12.99 - 1 Day Flash Sale",
+      "bundle": null,
+      "resolutions": {
+        "HD": 1
+      },
+      "title": "UNDER THE DOME: THE COMPLETE SERIES",
+      "canSplit": false,
+      "checkoutPrice": "$12.99",
+      "platforms": [
+        "Fandango at Home"
+      ],
+      "itemCount": 1,
+      "items": [
+        {
+          "title": "Under the Dome: The Complete Series",
+          "price": "$12.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/d6656cd96457d247b5369cddc253f9ba086ed2f912b443ab067e89d19db05854",
+          "priceFromCheckout": true,
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "/c/1mkv51lmqtlpx-holiday-movie-extravaganza-2-or-more-starting-at-4-99",
+      "url": "https://fanflix.co/c/1mkv51lmqtlpx-holiday-movie-extravaganza-2-or-more-starting-at-4-99",
+      "banner": "https://img.fanflix.co/T12Y/81a6d184bbc1a841849492a3bee6e8bdd7c80bca89698f8e1e9fdf9b2796cf26",
+      "bannerFile": "images/1mkv51lmqtlpx-holiday-movie-extravaganza-2-or-more-starting-at-4-99--banner.png",
+      "screenshot": "images/1mkv51lmqtlpx-holiday-movie-extravaganza-2-or-more-starting-at-4-99.png",
+      "locationScreenshots": {},
+      "bannerAlt": "Holiday Movie Extravaganza - 2 or more starting at $4.99 ea",
+      "bundle": null,
+      "resolutions": {
+        "UHD": 16,
+        "HD": 24,
+        "SD": 4
+      },
+      "title": "Holiday Movie Extravaganza - 2 or more starting at $4.99",
+      "canSplit": true,
+      "checkoutPrice": "",
+      "platforms": [
+        "Movies Anywhere"
+      ],
+      "itemCount": 44,
+      "items": [
+        {
+          "title": "Illumination Presents: Dr. Seuss' The Grinch",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/UNIVERSAL/6556cf1769d49a6878273f7879d2fcd0aa61816c797ba1420e6c874326f23cd6",
+          "year": 2018
+        },
+        {
+          "title": "Dr. Seuss' How The Grinch Stole Christmas",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/universal/4dd5fdaf-e29d-4f0d-9e5d-98b560a98f7d-2x3.png",
+          "year": 2000,
+          "runtime": 104
+        },
+        {
+          "title": "Rudolph the Red-Nosed Reindeer",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/f91985c52041ac365f595206bbe2b0f7cbed578b6121089792a9c7c69adfea0c",
+          "year": 1964
+        },
+        {
+          "title": "The Night Before Christmas in Wonderland",
+          "price": "$7.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/9011c81372edd98ee7c1a7c78dc941c77918de60457d33c0164a4f432be2a280",
+          "year": 2024,
+          "runtime": 80
+        },
+        {
+          "title": "Genie (2023)",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/0c034c5e7bbbf1b4769fb3f5d0b067f00fa82b33c0fa12785cad3822f301adc5",
+          "year": 2023,
+          "runtime": 92
+        },
+        {
+          "title": "The Holdovers",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/UNIVERSAL/129f207e28109827ef46b7833d2693ec7db2ed702c6a2a12704ef05abc12143e",
+          "year": 2023
+        },
+        {
+          "title": "Spoiler Alert",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/UNIVERSAL/3cbd48531b5b6f71036f2fea4aaae9020714e42eb689d27c62569115cd37034b",
+          "year": 2022
+        },
+        {
+          "title": "I Heard The Bells",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/864dfcfba0f000c8e477c74c898abc10029792039c852865913b27b6d14e18a3",
+          "year": 2022
+        },
+        {
+          "title": "Prancer: A Christmas Tale",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/8a2e2f52c76873d8f1666e2f73b879ab4cee39ab9af8ab560b17b631501b78ea",
+          "year": 2022
+        },
+        {
+          "title": "My Adventures with Santa",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/0190bf19-abf7-491f-bb69-2ab5a06b4e51-2x3.png",
+          "year": 2019
+        },
+        {
+          "title": "Last Christmas",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/universal/ecdfcb73-ed1f-4809-85d5-d2046d39a01c-2x3.png",
+          "year": 2019
+        },
+        {
+          "title": "Black Christmas",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/universal/be210cf5-9218-4d09-a25f-a32c07583a1b-2x3.png",
+          "year": 2019
+        },
+        {
+          "title": "VeggieTales: The Little Drummer Boy",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/f198ccb8837a2ba80c6e2187750b56011fabbe81249d6573f9160b0c92de15e8",
+          "year": 2018,
+          "runtime": 44
+        },
+        {
+          "title": "VeggieTales: The Star of Christmas",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/cdf1e9c35d3ed882c55f54d667bd46281420cb674be6c5699eeb0eb9cd6f72ba",
+          "year": 2018,
+          "runtime": 48
+        },
+        {
+          "title": "How Murray Saved Christmas",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/7298de4e39569992fff3014c4f9bde9a33f0b759a41e17c13dcd27477f5ca227",
+          "year": 2017
+        },
+        {
+          "title": "The Man Who Invented Christmas",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/77192cca-95ec-4749-bf2a-db49034f7405-2x3.png",
+          "year": 2017
+        },
+        {
+          "title": "Santa Stole Our Dog!",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/d78d6935-afaf-4fa8-938d-897334a2a82e-2x3.png",
+          "year": 2017
+        },
+        {
+          "title": "Mariah Carey's All I Want For Christmas Is You",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/44640b22-2f25-45b0-a90d-1afa05d48651-2x3.png",
+          "year": 2017
+        },
+        {
+          "title": "Almost Christmas",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/a401d2de-bbf0-49cc-b1b0-fc9549eaefcc-2x3.png",
+          "year": 2016
+        },
+        {
+          "title": "Krampus",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/8b3995ca-c005-4303-8e8e-f87a23edd4c7-2x3.png",
+          "year": 2015
+        },
+        {
+          "title": "Scoot and Kassie's Christmas Adventure",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/dfe6b8a0-8a7e-47e4-9bef-64d92fc64591-2x3.png",
+          "year": 2013
+        },
+        {
+          "title": "The Best Man Holiday",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/2c58e304-b4ab-491f-8850-da25f729256d-2x3.png",
+          "year": 2013
+        },
+        {
+          "title": "Beethoven's Christmas Adventure",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/e1cff418-03a9-40c9-9978-46eeca29e6ba-2x3.png",
+          "year": 2011
+        },
+        {
+          "title": "Barbie: A Perfect Christmas",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/7e7fa9d5-0bb8-4c51-8cba-2eb7f71a1f10-2x3.png",
+          "year": 2011
+        },
+        {
+          "title": "It's a Very Merry Muppet Christmas Movie",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/e77805bc-68ac-45ed-bc9b-fe9a6927dbb4-2x3.png",
+          "year": 2010
+        },
+        {
+          "title": "Barbie in The Nutcracker",
+          "price": "$4.99",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/martwork/universal/6d53c480-3500-41ba-8a76-792a63e0c0c3-2x3.png",
+          "year": 2010
+        },
+        {
+          "title": "Curious George: A Very Monkey Christmas",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/3bf763bd-f10f-4ff8-96f3-70f730ef3ff8-2x3.png",
+          "year": 2009
+        },
+        {
+          "title": "Barbie in A Christmas Carol",
+          "price": "$4.99",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/martwork/universal/9ab714ed-ef7e-4582-989c-157e1b6e9bbf-2x3.png",
+          "year": 2008
+        },
+        {
+          "title": "The Munsters' Scary Little Christmas",
+          "price": "$4.99",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/martwork/universal/83e66470-271e-4949-855f-c85fccf32dae-2x3.png",
+          "year": 2007
+        },
+        {
+          "title": "The Legend of Frosty the Snowman",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/0f58db603e682114d08e079446a26f2112f78f692ba164ccbbd1a66dfad29f71",
+          "year": 2005
+        },
+        {
+          "title": "Felix the Cat Saves Christmas",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/5d94af48c76a78937f8f73a68b308a7a88db7684f36d2d8d2c6885f7fc413d69",
+          "year": 2004,
+          "runtime": 73
+        },
+        {
+          "title": "Stealing Christmas",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/6796f526-dcd7-4e11-bb1e-0c3a822c597f-2x3.png",
+          "year": 2004
+        },
+        {
+          "title": "Love Actually",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/universal/dabc12c3-6aa7-48d9-b26c-b4dce69a1cd2-2x3.png",
+          "year": 2003
+        },
+        {
+          "title": "Prancer Returns",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/d26f1124b6a30a05a42bb82c4c0a30ceb4a11954c8d15f1fdbb2328871c57b30",
+          "year": 2001,
+          "runtime": 90
+        },
+        {
+          "title": "The Family Man",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/UNIVERSAL/0c7d0408c5ad6814aca557c2332af8aa37b13c77d71d51fef86dcecfa3484bc6",
+          "year": 2000
+        },
+        {
+          "title": "Casper's Haunted Christmas",
+          "price": "$4.99",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/martwork/9571c6249ab537c2349ca04b485ac46dfb8ced52b580249aac1abc255905ab08",
+          "year": 1999,
+          "runtime": 80
+        },
+        {
+          "title": "Santa Claus Is Comin' to Town",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/f1cca0f13bc636f10a2bc5864e80920399dae91a0ee924644531227567d8bf6c",
+          "year": 1970
+        },
+        {
+          "title": "Frosty the Snowman",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/20d509ec42d879ea6bab9d9568bbaa30f121a970f8ea25af378bd23f709f80fa",
+          "year": 1969
+        },
+        {
+          "title": "The Little Drummer Boy",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/550af0bd422f108f764c7795b9c41c093ee36115350a1e5f609848fdab2ecd48",
+          "year": 1968
+        },
+        {
+          "title": "Mr. Magoo's Christmas Carol",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/e69f9a9a152f55d8880119c5d6a304a9da1f87ae29c07cf16182088565e56d96",
+          "year": 1962
+        },
+        {
+          "title": "Holiday Inn",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/universal/642bb6c8-bb36-4a49-814f-3637b63ac2fd-2x3.png",
+          "year": 1942
+        },
+        {
+          "title": "Christmas in July",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/5c269fed5336a8a20c0199dac906e1de5815c85fd785928bbb2fb6deaa6408e9",
+          "year": 1940,
+          "runtime": 67
+        },
+        {
+          "title": "The Original Christmas Specials Collection (UHD, HD)",
+          "price": "$24.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/UNIVERSAL/09be6bc03592a80439a73cf15e61543ee6a5a4553330b2a0319e9811b2f4970f",
+          "pack": [
+            {
+              "title": "Santa Claus Is Comin' to Town",
+              "resolution": "UHD",
+              "year": 1970,
+              "image": "https://img.fanflix.co/martwork/f1cca0f13bc636f10a2bc5864e80920399dae91a0ee924644531227567d8bf6c"
+            },
+            {
+              "title": "Frosty the Snowman",
+              "resolution": "UHD",
+              "year": 1969,
+              "image": "https://img.fanflix.co/martwork/20d509ec42d879ea6bab9d9568bbaa30f121a970f8ea25af378bd23f709f80fa"
+            },
+            {
+              "title": "Rudolph the Red-Nosed Reindeer",
+              "resolution": "UHD",
+              "year": 1964,
+              "image": "https://img.fanflix.co/martwork/f91985c52041ac365f595206bbe2b0f7cbed578b6121089792a9c7c69adfea0c"
+            },
+            {
+              "title": "The Little Drummer Boy",
+              "resolution": "UHD",
+              "year": 1968,
+              "image": "https://img.fanflix.co/martwork/550af0bd422f108f764c7795b9c41c093ee36115350a1e5f609848fdab2ecd48"
+            }
+          ]
+        },
+        {
+          "title": "The Grinch Double Feature",
+          "price": "$12.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/UNIVERSAL/ac79c8558055de127ffee01c4d4a19bd5de3990e25912195c8603ff247ea6c0a",
+          "pack": [
+            {
+              "title": "Illumination Presents: Dr. Seuss' The Grinch",
+              "resolution": "UHD",
+              "year": 2018,
+              "image": "https://img.fanflix.co/UNIVERSAL/6556cf1769d49a6878273f7879d2fcd0aa61816c797ba1420e6c874326f23cd6"
+            },
+            {
+              "title": "Dr. Seuss' How The Grinch Stole Christmas",
+              "resolution": "UHD",
+              "year": 2000,
+              "runtime": 104,
+              "image": "https://img.fanflix.co/martwork/universal/4dd5fdaf-e29d-4f0d-9e5d-98b560a98f7d-2x3.png"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "/c/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50",
       "url": "https://fanflix.co/c/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50",
