@@ -768,16 +768,17 @@ function prepare(archive, endsData, postedHidden) {
     d.shares = SPLIT_SHARES[id] || null;
     const checkout = num(d.checkoutPrice);
     // One total for the whole set (World of Wick: 2 codes for $20 = 6 titles): average per title, not per code
-    if (d.bundle?.whole) d.perTitle = Math.round(d.bundle.price / d.titleCount * 100) / 100;
+    if (d.bundle?.featured) { d.feat = featuredShares(d.bundle); d.perTitle = d.feat.othLo; d.priceMax = d.feat.mainHi; }
+    else if (d.bundle?.whole) d.perTitle = Math.round(d.bundle.price / d.titleCount * 100) / 100;
     else if (d.bundle?.perItem) d.perTitle = d.kind.key === 'packs' ? d.bundle.price / (d.items[0]?.pack?.length || d.bundle.count) : d.bundle.perItem;
     else if (!d.canSplit && checkout) d.perTitle = checkout / (d.items.length || 1);
     else { const ps = d.items.map(i => num(i.price)).filter(n => n != null); d.perTitle = ps.length ? Math.min(...ps) : null; d.priceMax = ps.length ? Math.max(...ps) : null; }
-    d.priceText = d.bundle?.whole ? `${d.bundle.count} codes for ${money(d.bundle.price)} · ${d.titleCount} titles` : d.bundle ? `${d.bundle.count} for ${money(d.bundle.price)}` : (!d.canSplit && checkout ? `${money(checkout)} for ${d.items.length > 1 ? d.items.length + ' titles' : 'the set'}` : (d.priceMax && d.priceMax !== d.perTitle ? `${money(d.perTitle)}–${money(d.priceMax)} each` : `${money(d.perTitle)} each`));
+    d.priceText = d.feat ? `any ${d.bundle.count} for ${money(d.bundle.price)}` : d.bundle?.whole ? `${d.bundle.count} codes for ${money(d.bundle.price)} · ${d.titleCount} titles` : d.bundle ? `${d.bundle.count} for ${money(d.bundle.price)}` : (!d.canSplit && checkout ? `${money(checkout)} for ${d.items.length > 1 ? d.items.length + ' titles' : 'the set'}` : (d.priceMax && d.priceMax !== d.perTitle ? `${money(d.perTitle)}–${money(d.priceMax)} each` : `${money(d.perTitle)} each`));
     d.searchText = norm(d.title);
     d.res = new Set();
     // per-title rows
     for (const it of d.items) {
-      const rows = it.pack ? it.pack.map(p => ({ ...p, packName: it.title, packCover: it.image || null, price: d.shares?.[it.title] != null ? Math.round(d.shares[it.title] / it.pack.length * 100) / 100 : d.bundle ? d.perTitle : (num(it.price) != null ? num(it.price) / it.pack.length : d.perTitle) })) : [{ ...it, price: (d.shares?.[it.title] ?? (d.bundle?.whole ? d.perTitle : d.bundle?.perItem)) ?? (num(it.price) ?? (!d.canSplit && checkout && d.items.length === 1 ? checkout : null)) }];
+      const rows = it.pack ? it.pack.map(p => ({ ...p, packName: it.title, packCover: it.image || null, price: d.shares?.[it.title] != null ? Math.round(d.shares[it.title] / it.pack.length * 100) / 100 : d.bundle ? d.perTitle : (num(it.price) != null ? num(it.price) / it.pack.length : d.perTitle) })) : [{ ...it, price: d.feat ? (it.title === d.feat.name || norm(it.title) === norm(d.feat.name) ? (d.feat.mainLo + d.feat.mainHi) / 2 : (d.feat.othLo + d.feat.othHi) / 2) : (d.shares?.[it.title] ?? (d.bundle?.whole ? d.perTitle : d.bundle?.perItem)) ?? (num(it.price) ?? (!d.canSplit && checkout && d.items.length === 1 ? checkout : null)) }];
       for (const r of rows) {
         const year = r.year || r.imdb?.year || null;
         // "A Star Is Born (2018)" and "A Star Is Born" from 2018 are the same movie: one key, the year in the name dropped
@@ -884,7 +885,7 @@ function splitName(d) {
   // "Looney Tunes 5 for $15" (no dash): keep the name, don't repeat "5 for $15" under it
   const m2 = n.match(/^(.*?)\s+(\d+\s+for\s+\$[\d.]+)\s*$/i);
   if (m2) return [m2[1], m2[2]];
-  return [n, d.bundle ? `${d.bundle.count}${d.bundle.whole ? " codes" : ""} for ${usd(d.bundle.price)}` : d.priceText];
+  return [n, d.bundle ? `${d.bundle.featured ? "any " : ""}${d.bundle.count}${d.bundle.whole ? " codes" : ""} for ${usd(d.bundle.price)}` : d.priceText];
 }
 
 // verdict of each title row vs. the same title + quality in other deals
@@ -968,6 +969,13 @@ const tagIcon = () => { const t = document.createElement('template'); t.innerHTM
 const SPLIT_SHARES = {
   '/c/1mkgwp4o99q2w-flash-sale-world-of-wick-superbundle-20': { 'The World of John Wick 5-Film Collection': 15, 'The Continental: Season 1': 5 },
 };
+// "Clayface + 2 More for $30" (bundle.featured): any 3 titles for $30. The named title is usually a new release, so
+// suggest it at 1/2 to 2/3 of the price and share the rest across the others (Steven, Dec 8: $15–$20 + $5–$7.50 each)
+function featuredShares(b) {
+  const half = x => Math.round(x * 2) / 2, others = Math.max(1, b.count - 1);
+  const mainLo = half(b.price / 2), mainHi = half(b.price * 2 / 3);
+  return { name: b.featured, mainLo, mainHi, othLo: Math.round((b.price - mainHi) / others * 100) / 100, othHi: Math.round((b.price - mainLo) / others * 100) / 100, others };
+}
 function couponLine(per, label = 'per title', d) {
   const live = liveCoupon();
   if (live && d && couponExcluded(live, d)) { const note = EXCL[live.code][d.id]; return h('p', { class: 'cline warnc' }, tagIcon(), ' ', h('a', { href: '#/coupons' }, h('b', null, live.code)), ` reportedly doesn’t work on this deal${note ? ` (${note})` : ''}.`); }
@@ -1151,7 +1159,7 @@ function tile(d, hits) {
     h('div', { class: 'tb' },
       h('div', { class: 'tk' + (isFlash(d) && d.live ? ' flash' : '') }, [isFlash(d) ? 'flash sale' : null, studioOf(d) !== 'FanFlix' ? studioOf(d) : null, kindShort(d), plats(d)].filter(Boolean).join(' · ')),
       h('div', { class: 'tn' }, splitName(d)[0]),
-      h('div', { class: 'tp' }, h('b', null, d.bundle ? `${d.bundle.count}${d.bundle.whole ? " codes" : ""} for ${usd(d.bundle.price)}` : d.kind.key === 'nomin' ? `from ${money(d.perTitle)}` : money(num(d.checkoutPrice) ?? d.perTitle)),
+      h('div', { class: 'tp' }, h('b', null, d.bundle ? `${d.bundle.featured ? "any " : ""}${d.bundle.count}${d.bundle.whole ? " codes" : ""} for ${usd(d.bundle.price)}` : d.kind.key === 'nomin' ? `from ${money(d.perTitle)}` : money(num(d.checkoutPrice) ?? d.perTitle)),
         h('span', null, [d.bundle ? money(d.perTitle) + per : null, `${d.titleCount} title${d.titleCount === 1 ? '' : 's'}`].filter(Boolean).join(' · '))),
       (() => { if (!RP.on() || !canUse(d)) return null; const rows = dealRows(d), ok = rows.filter(canUseRow).length; return ok < rows.length ? h('div', { class: 'fit' }, h('b', null, ok), ` of ${rows.length} redeem at ${RP.list().map(p => PLAT_SHORT[p] || p).join(' or ')}`) : null; })(),
       hits ? h('div', { class: 'hit' }, 'includes ', h('b', null, hits[0].title), hits.length > 1 ? ` +${hits.length - 1}` : '') : null));
@@ -1265,6 +1273,12 @@ function viewDeal(slug, q) {
             h('dt', null, 'seen'), h('dd', null, `${fmtDate(d.firstSeen)} → ${d.live ? 'now' : fmtDate(d.lastSeen)}`),
             shots.length ? [h('dt', null, 'screens'), h('dd', null, ...shots.flatMap(([n, p], k) => [k ? ' · ' : '', h('a', { href: BASE + p }, n)]))] : null),
           d.live ? couponLine(d.perTitle, d.kind.key === 'packs' ? 'per movie' : 'per title', d) : null,
+          d.feat ? h('div', { class: 'card', style: 'margin:14px 0 22px;padding:14px 18px' },
+            h('b', null, 'Suggested split'), h('span', { class: 'sub' }, ` · any ${d.bundle.count} titles for ${money(d.bundle.price)}, ${d.feat.name} isn’t required`),
+            h('ul', { style: 'margin:8px 0 6px 18px' },
+              h('li', null, h('b', { class: 'gold' }, `${money(d.feat.mainLo)}–${money(d.feat.mainHi)}`), ` · ${d.feat.name} (the new release)`),
+              h('li', null, h('b', { class: 'gold' }, `${money(d.feat.othLo)}–${money(d.feat.othHi)}`), ` · each of the other ${d.feat.others}`)),
+            h('p', { class: 'sub', style: 'margin:0' }, `Without ${d.feat.name}, ${money(d.bundle.perItem)} each. Everyone in the split agrees on the final prices.`)) : null,
           d.shares ? h('div', { class: 'card', style: 'margin:14px 0 22px;padding:14px 18px' },
             h('b', null, 'Suggested split'), h('span', { class: 'sub' }, ' · from the r/fanflixco mods, based on earlier split prices'),
             h('ul', { style: 'margin:8px 0 6px 18px' }, d.items.map(it => d.shares[it.title] != null ? h('li', null, h('b', { class: 'gold' }, money(d.shares[it.title])), ` · ${it.title}` + (it.pack?.length ? ` (one code, ${it.pack.length} movies, ${money(d.shares[it.title] / it.pack.length)} a movie)` : ' (one code)')) : null)),

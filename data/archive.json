@@ -176489,7 +176489,8 @@
     "bundle": {
       "count": 3,
       "price": 30,
-      "perItem": 10
+      "perItem": 10,
+      "featured": "Clayface"
     },
     "resolutions": {
       "UHD": 16,
@@ -176498,7 +176499,7 @@
     "items": [
       {
         "title": "Clayface",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2026,
         "runtime": 108,
@@ -176524,12 +176525,11 @@
           "directors": [
             "James Watkins"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "The Batman (2022)",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2022,
         "image": "https://img.fanflix.co/WB/aa263590b84db3d2ecd94af4473aeff45c1a11da7f886345a2983941a1aa0fe9",
@@ -176554,12 +176554,11 @@
           "directors": [
             "Matt Reeves"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Joker",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2019,
         "image": "https://img.fanflix.co/wb/c/1fa9cuv6d08da/6000120912_Joker_V_DD_KA_TT_2000x3000_2x3_300dpi_Poster_master-rev-1.jpg",
@@ -176583,28 +176582,25 @@
           "directors": [
             "Todd Phillips"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Batman: The Long Halloween Deluxe Edition",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2022,
-        "image": "https://img.fanflix.co/martwork/f726244acaee217ee1411888473c1b1e3769c89a0aa3f0ffdc732a556f8a9c47",
-        "priceFromBundle": true
+        "image": "https://img.fanflix.co/martwork/f726244acaee217ee1411888473c1b1e3769c89a0aa3f0ffdc732a556f8a9c47"
       },
       {
         "title": "Batman: Hush",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2019,
-        "image": "https://img.fanflix.co/martwork/wb/d8372bab-a7c0-47fb-bfa4-836021b771ba-2x3.png",
-        "priceFromBundle": true
+        "image": "https://img.fanflix.co/martwork/wb/d8372bab-a7c0-47fb-bfa4-836021b771ba-2x3.png"
       },
       {
         "title": "Batman: The Killing Joke",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/57a02fca-a568-4c22-85e8-1065c6d72d6e-2x3.png",
@@ -176629,12 +176625,11 @@
           "directors": [
             "Sam Liu"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Final Destination Bloodlines",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2025,
         "runtime": 109,
@@ -176660,12 +176655,11 @@
             "Zach Lipovsky",
             "Adam B. Stein"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "IT",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/martwork/wb/1e5698e6-05a0-422b-9d85-fc612757d5cd-2x3.png",
@@ -176688,12 +176682,11 @@
           "directors": [
             "Andy Muschietti"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Spawn",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/c05e96cb-83f7-469a-b5d3-01c138827566-2x3.png",
@@ -176718,12 +176711,11 @@
           "directors": [
             "Mark A.Z. Dippé"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "The Shining",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 1980,
         "image": "https://img.fanflix.co/martwork/wb/53c1ecbd-53f2-4a3d-8f8c-296de0660109-2x3.png",
@@ -176747,12 +176739,11 @@
           "directors": [
             "Stanley Kubrick"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "The Lost Boys",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 1987,
         "image": "https://img.fanflix.co/WB/2e8262eb9239b6fcd21cb6cbb3642e9586fc36744e79613d45493afbf938e126",
@@ -176776,12 +176767,11 @@
           "directors": [
             "Joel Schumacher"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Soylent Green",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 1973,
         "image": "https://img.fanflix.co/martwork/wb/9f504efc-c990-4555-8307-9513bec9cfff-2x3.png",
@@ -176806,12 +176796,11 @@
           "directors": [
             "Richard Fleischer"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Contagion",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2011,
         "image": "https://img.fanflix.co/WB/d3cae975ed8bf5e371b32f84666f81b342d53d93cb9a36aaba6bcdf5369423ac",
@@ -176835,12 +176824,11 @@
           "directors": [
             "Steven Soderbergh"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "The Invasion",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 2007,
         "image": "https://img.fanflix.co/martwork/wb/38604cda-f915-4fba-b6bb-f2c32be94a9f-2x3.png",
@@ -176864,12 +176852,11 @@
           "directors": [
             "Oliver Hirschbiegel"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Seven",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 1995,
         "image": "https://img.fanflix.co/WB/a6bca5a4e225ecd52171b3c9ff58124830d3f7b82ae12526b3d9938216103a50",
@@ -176894,12 +176881,11 @@
           "directors": [
             "David Fincher"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Insomnia",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/martwork/wb/4821d5b5-96c3-4877-a6da-193a28b242f0-2x3.png",
@@ -176924,12 +176910,11 @@
           "directors": [
             "Christopher Nolan"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Fallen",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 1998,
         "image": "https://img.fanflix.co/martwork/wb/471b60f5-7d00-4228-a043-e261e6bf94ff-2x3.png",
@@ -176954,12 +176939,11 @@
           "directors": [
             "Gregory Hoblit"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Malignant",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/WB/2ed7a9e39532071360e0c23a72c718eba10441b77bffaed61be2e1685d2efa02",
@@ -176984,12 +176968,11 @@
           "directors": [
             "James Wan"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Trap",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2024,
         "runtime": 105,
@@ -177015,12 +176998,11 @@
           "directors": [
             "M. Night Shyamalan"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "The Little Things",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/martwork/fe45184dfa5da2235429f231209a8e7dd7a037f1d2e84e8799960cded6851815",
@@ -177045,12 +177027,11 @@
           "directors": [
             "John Lee Hancock"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Prisoners",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/855d740e-f40c-4b96-8d30-3ab6cd780640-2x3.png",
@@ -177075,12 +177056,11 @@
           "directors": [
             "Denis Villeneuve"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Fracture",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 2007,
         "image": "https://img.fanflix.co/martwork/wb/1f7b8367-2bfe-4ace-a506-2bd494210bbd-2x3.png",
@@ -177105,12 +177085,11 @@
           "directors": [
             "Gregory Hoblit"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Devil's Advocate",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/f628b4c7-755f-4c5c-8837-166f2103b7c7-2x3.png",
@@ -177135,12 +177114,11 @@
           "directors": [
             "Taylor Hackford"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "The Departed",
-        "price": "$10.00",
+        "price": "",
         "resolution": "UHD",
         "year": 2006,
         "image": "https://img.fanflix.co/WB/01ce4d9240ad41cb0a7ecda6a86c61229b0c604231e2806212bd332ac08980e3",
@@ -177165,12 +177143,11 @@
           "directors": [
             "Martin Scorsese"
           ]
-        },
-        "priceFromBundle": true
+        }
       },
       {
         "title": "Taking Lives (Rated)",
-        "price": "$10.00",
+        "price": "",
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/e37e8ce3-bea2-4e53-ab3b-884da54954bd-2x3.png",
@@ -177195,8 +177172,7 @@
           "directors": [
             "D.J. Caruso"
           ]
-        },
-        "priceFromBundle": true
+        }
       }
     ]
   },
