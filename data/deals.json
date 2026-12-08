@@ -1,56 +1,992 @@
 {
-  "updatedAt": "2026-12-07T08:03:13.598Z",
+  "updatedAt": "2026-12-08T08:03:18.667Z",
   "deals": [
     {
-      "id": "/c/1mlypugunnynu-flash-sale-under-the-dome-complete-series",
-      "url": "https://fanflix.co/c/1mlypugunnynu-flash-sale-under-the-dome-complete-series",
-      "banner": "https://img.fanflix.co/T12Y/090b62b95ce2103d4d4797b600917f7edb5568f3a2f7f4215c29eee664d64c94",
-      "bannerFile": "images/1mlypugunnynu-flash-sale-under-the-dome-complete-series--banner.png",
-      "screenshot": "images/1mlypugunnynu-flash-sale-under-the-dome-complete-series.png",
+      "id": "/c/1mkqvc27m98sg-clayface-2-more-for-30",
+      "url": "https://fanflix.co/c/1mkqvc27m98sg-clayface-2-more-for-30",
+      "banner": "https://img.fanflix.co/T12Y/d1fa54a6be0c2fb8eb4df79b312b43da8afc75427ac694e5f31bd5b50f35a5b8",
+      "bannerFile": "images/1mkqvc27m98sg-clayface-2-more-for-30--banner.png",
+      "screenshot": "images/1mkqvc27m98sg-clayface-2-more-for-30.png",
       "locationScreenshots": {},
-      "bannerAlt": "Under the Dome: Complete Series - $12.99 - 1 Day Flash Sale",
+      "bannerAlt": "Clayface + 2 More for $30",
+      "bundle": {
+        "count": 25,
+        "price": 30,
+        "perItem": 1.2,
+        "whole": true
+      },
+      "resolutions": {
+        "UHD": 16,
+        "HD": 9
+      },
+      "title": "Clayface + 2 More for $30",
+      "canSplit": true,
+      "checkoutPrice": "",
+      "platforms": [
+        "Movies Anywhere"
+      ],
+      "itemCount": 25,
+      "items": [
+        {
+          "title": "Clayface",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/44fd6d14f386e9ae4fa91b06600581e5ed3251f20b2852d6ff4966069b91c997",
+          "year": 2026,
+          "runtime": 108
+        },
+        {
+          "title": "The Batman (2022)",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/aa263590b84db3d2ecd94af4473aeff45c1a11da7f886345a2983941a1aa0fe9",
+          "year": 2022
+        },
+        {
+          "title": "Joker",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/wb/c/1fa9cuv6d08da/6000120912_Joker_V_DD_KA_TT_2000x3000_2x3_300dpi_Poster_master-rev-1.jpg",
+          "year": 2019
+        },
+        {
+          "title": "Batman: The Long Halloween Deluxe Edition",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/f726244acaee217ee1411888473c1b1e3769c89a0aa3f0ffdc732a556f8a9c47",
+          "year": 2022
+        },
+        {
+          "title": "Batman: Hush",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/wb/d8372bab-a7c0-47fb-bfa4-836021b771ba-2x3.png",
+          "year": 2019
+        },
+        {
+          "title": "Batman: The Killing Joke",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/wb/57a02fca-a568-4c22-85e8-1065c6d72d6e-2x3.png",
+          "year": 2016
+        },
+        {
+          "title": "Final Destination Bloodlines",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/a345472581b5f435cb8b846c4e8c82ef46f9030b3e6c30c5c302ebe5aeff2589",
+          "year": 2025,
+          "runtime": 109
+        },
+        {
+          "title": "IT",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/wb/1e5698e6-05a0-422b-9d85-fc612757d5cd-2x3.png",
+          "year": 2017
+        },
+        {
+          "title": "Spawn",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/c05e96cb-83f7-469a-b5d3-01c138827566-2x3.png",
+          "year": 1997
+        },
+        {
+          "title": "The Shining",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/wb/53c1ecbd-53f2-4a3d-8f8c-296de0660109-2x3.png",
+          "year": 1980
+        },
+        {
+          "title": "The Lost Boys",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/2e8262eb9239b6fcd21cb6cbb3642e9586fc36744e79613d45493afbf938e126",
+          "year": 1987
+        },
+        {
+          "title": "Soylent Green",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/9f504efc-c990-4555-8307-9513bec9cfff-2x3.png",
+          "year": 1973
+        },
+        {
+          "title": "Contagion",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/d3cae975ed8bf5e371b32f84666f81b342d53d93cb9a36aaba6bcdf5369423ac",
+          "year": 2011
+        },
+        {
+          "title": "The Invasion",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/38604cda-f915-4fba-b6bb-f2c32be94a9f-2x3.png",
+          "year": 2007
+        },
+        {
+          "title": "Seven",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/a6bca5a4e225ecd52171b3c9ff58124830d3f7b82ae12526b3d9938216103a50",
+          "year": 1995
+        },
+        {
+          "title": "Insomnia",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/4821d5b5-96c3-4877-a6da-193a28b242f0-2x3.png",
+          "year": 2002
+        },
+        {
+          "title": "Fallen",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/471b60f5-7d00-4228-a043-e261e6bf94ff-2x3.png",
+          "year": 1998
+        },
+        {
+          "title": "Malignant",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/2ed7a9e39532071360e0c23a72c718eba10441b77bffaed61be2e1685d2efa02",
+          "year": 2021
+        },
+        {
+          "title": "Trap",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/c5345f0fb82e4b1a03ff7a8071656bcd0884e3ec267e4462f8127e0194d1e10a",
+          "year": 2024,
+          "runtime": 105
+        },
+        {
+          "title": "The Little Things",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/fe45184dfa5da2235429f231209a8e7dd7a037f1d2e84e8799960cded6851815",
+          "year": 2021
+        },
+        {
+          "title": "Prisoners",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/855d740e-f40c-4b96-8d30-3ab6cd780640-2x3.png",
+          "year": 2013
+        },
+        {
+          "title": "Fracture",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/1f7b8367-2bfe-4ace-a506-2bd494210bbd-2x3.png",
+          "year": 2007
+        },
+        {
+          "title": "Devil's Advocate",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/f628b4c7-755f-4c5c-8837-166f2103b7c7-2x3.png",
+          "year": 1997
+        },
+        {
+          "title": "The Departed",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/01ce4d9240ad41cb0a7ecda6a86c61229b0c604231e2806212bd332ac08980e3",
+          "year": 2006
+        },
+        {
+          "title": "Taking Lives (Rated)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/e37e8ce3-bea2-4e53-ab3b-884da54954bd-2x3.png",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "/c/1mm6ird48kg1z-festival-of-tv-deals",
+      "url": "https://fanflix.co/c/1mm6ird48kg1z-festival-of-tv-deals",
+      "banner": "https://img.fanflix.co/T12Y/c419ceafcf6e915badf23617f33521eed6b1b5cb6625f5321064bc05e3dd082f",
+      "bannerFile": "images/1mm6ird48kg1z-festival-of-tv-deals--banner.png",
+      "screenshot": "images/1mm6ird48kg1z-festival-of-tv-deals.png",
+      "locationScreenshots": {},
+      "bannerAlt": "Festival of TV Deals",
       "bundle": null,
       "resolutions": {
-        "HD": 1
+        "UHD": 16,
+        "HD": 23,
+        "SD": 2
       },
-      "title": "UNDER THE DOME: THE COMPLETE SERIES",
-      "canSplit": false,
-      "checkoutPrice": "$12.99",
+      "title": "Festival of TV Deals",
+      "canSplit": true,
+      "checkoutPrice": "",
       "platforms": [
         "Fandango at Home"
       ],
-      "itemCount": 1,
+      "itemCount": 41,
       "items": [
         {
+          "title": "Star Trek: Starfleet Academy: Season 1",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/350f774894ed9cf38973a6f0444e5c1470d5d3925e4eb79c31cc2852af6dc300",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "Central Intelligence: The Agency: Season 1",
+          "price": "$6.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/f5f189c680c98706f4b706b5688397d0d65c336b6d7d40e81301d32ecea29f0b",
+          "seasons": 1,
+          "year": 2024
+        },
+        {
+          "title": "Central Intelligence: The Agency: Season 2",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/11980f4dbcc1964cb38a87b731255ba0398d3d21b7c41ab25ebbc5b690e45eac",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "Girl Taken: Season 1",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/fa7d9bad97b7a206b238c212a073de805d7e88f94cfd93a27b8438a4526d4437",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "Sistas: Season 10",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/085c7e75bcd915d3750c4812fb6a475f4f96293b74a4d43c6e0992779219421b",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "Yellowstone: Season 1",
+          "price": "$6.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/34a707cb400658ff38bd49eeeec10a3b62f4cb5eb410d33499283398de77a4db",
+          "seasons": 1,
+          "year": 2018
+        },
+        {
+          "title": "1923: Season 1",
+          "price": "$6.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/1101d22956636539b2006ca888a49ee0130df5a5aeebfc02a67bece30ef51f8f",
+          "seasons": 1,
+          "year": 2022,
+          "runtime": 468
+        },
+        {
+          "title": "1923: Season 2",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/6dd8f40bd3b5bfadc24c5d774d764f001bb7b610d784e4fe42ecf33c43b2bf1f",
+          "seasons": 1,
+          "year": 2025,
+          "runtime": 444
+        },
+        {
+          "title": "1883: Season 1",
+          "price": "$6.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/c66268f43d165681bea343d2eeee5cfaa551846b46bd5454436c72113c809a0b",
+          "seasons": 1,
+          "year": 2021
+        },
+        {
+          "title": "Marshals: Season 1",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/74364bfd897cd1d7fd751fdbf38366291e6c1ab39aab2a851d550fcd699fd578",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "Landman: Season 2",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/c4bd6fc6c63e49136ecd805ed1eba8c1943724ae87773da3d8302e048d45cb21",
+          "seasons": 1,
+          "year": 2025
+        },
+        {
+          "title": "Dutton Ranch: Season 1",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/498882d060b3e46ec8b943bc9260f8ee4ffa0a8332ec4d00c2d6557b3938eda6",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "The Madison: Season 1",
+          "price": "$7.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/c73121a5e505b453a6f0e341446c14f6fe3f62a48823a9ee9d0e231d43960e86",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "Boston Blue: Season 1",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/6847062a6317ceaf19a6872cd04dee5dc362f73801a0337f933260fa245ca0e7",
+          "seasons": 1,
+          "year": 2025,
+          "runtime": 385
+        },
+        {
+          "title": "School Spirits: Seasons 1-3 (Bundle)",
+          "price": "$19.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/603943e32cab138eaa016593b6ebedc04ac839d1e4be52c83429201ea0d2a28f",
+          "seasons": 3,
+          "year": 2023
+        },
+        {
+          "title": "George & Tammy: Season 1",
+          "price": "$6.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/9e2a496c5466c43e77bd87ec37d6b305173e582c007f52c01ce32af2fbc0ca67",
+          "seasons": 1,
+          "year": 2023,
+          "runtime": 311
+        },
+        {
+          "title": "Grease: Rise of the Pink Ladies: Season 1",
+          "price": "$9.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/8f915d7760fb65eca7d91d07ea4942e0ad2d454ed38109c6b08dbdc96d291b76",
+          "seasons": 1,
+          "year": 2023
+        },
+        {
+          "title": "SkyMed: Season 4",
+          "price": "$9.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/ba79b0c8c916355c824fb6140fcf2d38bbd22e7bc36e40a65ae0db2e85f158ee",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "Younger: The Complete Series",
+          "price": "$19.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/acf4c3400aeac145abb0b079842f0e917325c1b11505d8a932f900512eb536ff",
+          "year": 2021,
+          "runtime": 1962
+        },
+        {
+          "title": "The Great: The Complete Series",
+          "price": "$14.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/a629a3910d8309d660bcb5bfc20a25e6956f4f7edd861c85c6e9b8d68450be60",
+          "year": 2020
+        },
+        {
+          "title": "Zoo: The Complete Series",
+          "price": "$24.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/b7cf030d530ab74ed6db3ba740607ac64d848d8be366cd962d4049a55e5ad057",
+          "year": 2015
+        },
+        {
           "title": "Under the Dome: The Complete Series",
-          "price": "$12.99",
+          "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/d6656cd96457d247b5369cddc253f9ba086ed2f912b443ab067e89d19db05854",
-          "priceFromCheckout": true,
+          "year": 2013
+        },
+        {
+          "title": "Hit the Floor: The Complete Series",
+          "price": "$19.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/80f8b8a6752486cef6f1ec813e385a9e834fe2843ba77fa6bd5ff8c8ab7cef6d",
           "year": 2013,
-          "imdb": {
-            "id": "tt1553656",
-            "rating": 6.5,
-            "votes": 120263,
-            "cast": [
-              "Mike Vogel",
-              "Rachelle Lefevre",
-              "Alexander Koch",
-              "Colin Ford",
-              "Mackenzie Lintz"
-            ],
-            "genres": [
-              "Drama",
-              "Mystery",
-              "Sci-Fi"
-            ],
-            "year": 2013,
-            "runtime": 43,
-            "directors": [
-              "Jack Bender",
-              "Peter Leto"
-            ]
-          }
+          "runtime": 1796
+        },
+        {
+          "title": "Blue Bloods: Season 1",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/214d18f55a5a3b56bb65f0e74f9b124aa8fb4ac7233317d3cc7696d8fe10d4e4",
+          "seasons": 1,
+          "year": 2010
+        },
+        {
+          "title": "The L Word: The Complete Series",
+          "price": "$29.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/95a1d237795817bae8377d04d4538c99a4fae7bd17333fa2e54baa5c1bb052fc",
+          "year": 2009
+        },
+        {
+          "title": "The L Word: Generation Q: The Complete Series",
+          "price": "$9.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/3df6a72ee0ef68f05efbe21d01a91da5b8891a0a7ca5520e7685713018adfc49",
+          "year": 2019
+        },
+        {
+          "title": "Californication: The Complete Series",
+          "price": "$34.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/67ad6d7c072518e0b8107468f1056f3f059828427cf12afb098fb806bff3a8bf",
+          "year": 2007
+        },
+        {
+          "title": "The Hills: The Complete Series",
+          "price": "$24.99",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/PARAMOUNT/f8b4dd84c4f7839066dc9acfc0fb18d1654d40e9445524c52e262e33f2a75f02",
+          "year": 2006,
+          "runtime": 2114
+        },
+        {
+          "title": "7th Heaven: The Complete Series",
+          "price": "$39.99",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/PARAMOUNT/4ef9c8a76d194101df3275eac5ccb32d71de0aabc517c419c89a0631a221b4d5",
+          "year": 1996
+        },
+        {
+          "title": "Hot in Cleveland: The Complete Series",
+          "price": "$74.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/e92fff7fdadcbf6caf8db921d5ceee46bd7f4115c5e6eaa04fc33c5cc5142ea1",
+          "year": 2010
+        },
+        {
+          "title": "Key and Peele: The Complete Series",
+          "price": "$19.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/d3e4a7fc1e6321ffd2b29499f78e30c3439ae1097e79b2a1292f3100b12224da",
+          "year": 2015
+        },
+        {
+          "title": "Drunk History: The Complete Series",
+          "price": "$19.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/6a240819a5c952c9f84f79b8c2e3b952db0bbb4319e4bd880cb5c39aa20542cc",
+          "year": 2013
+        },
+        {
+          "title": "Among Us: Season 1",
+          "price": "$9.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/0deaaf102fdd914115a581e6aa330a0f753bd21ecbda377a82dbe0b42d109736",
+          "seasons": 1,
+          "year": 2026
+        },
+        {
+          "title": "Knuckles: Season 1",
+          "price": "$6.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/PARAMOUNT/b8d5213eee129b4b48934206c5f86a4ffa837078615f72b36a23fb3b7eb32de6",
+          "seasons": 1,
+          "year": 2024,
+          "runtime": 172
+        },
+        {
+          "title": "Are You Afraid of the Dark? (2019): Complete Series",
+          "price": "$9.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/354bd345cb3f936193d07e72546013cfd2435bb0ffd6a477c19e6a5d1935edb3",
+          "year": 2019
+        },
+        {
+          "title": "Avatar: The Last Airbender + The Legend of Korra The Complete Series Bundle",
+          "price": "$49.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/5c52b2f36d9a77261dab8a420109cbf9586de57801b2332831b65e11e00c1dfd",
+          "year": 2022,
+          "runtime": 2975
+        },
+        {
+          "title": "Transformers: EarthSpark: Seasons 1-3 (Bundle)",
+          "price": "$19.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/b8c1d976e37831da33784f9fe03e619040b386aaa01eed76309fababa40e2e55",
+          "seasons": 3,
+          "year": 2023
+        },
+        {
+          "title": "Big Time Rush: The Complete Series",
+          "price": "$19.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/10ef00b94141053e98a680db68a3e57f03d65d186039fa26374b5edef0677cd5",
+          "year": 2018
+        },
+        {
+          "title": "Big Time Movie",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/50fba4833e709985269177afdee308c95e0982c7b59e2d0e75362a2d5cdf7546",
+          "year": 2012
+        },
+        {
+          "title": "Monster High: The Movie",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/7205024d2489d2252daad94acf102cdbe03f118a860cefda6436c96f651332af",
+          "year": 2022
+        },
+        {
+          "title": "PAW Patrol: Volume 24",
+          "price": "$9.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/PARAMOUNT/f98d9d4ab84661e4ea59492fa7fcbfcc95d63a889df21196f9e6c1c2535b4f31",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "id": "/c/1ml9p4ayzjuyt-december-deals-2-or-more-starting-at-4-99",
+      "url": "https://fanflix.co/c/1ml9p4ayzjuyt-december-deals-2-or-more-starting-at-4-99",
+      "banner": "https://img.fanflix.co/T12Y/59efa3451d6a332a83f0e1907624c99d49cd55e4d475bfd7bf337232611848db",
+      "bannerFile": "images/1ml9p4ayzjuyt-december-deals-2-or-more-starting-at-4-99--banner.png",
+      "screenshot": "images/1ml9p4ayzjuyt-december-deals-2-or-more-starting-at-4-99.png",
+      "locationScreenshots": {},
+      "bannerAlt": "December Deals - 2 or more starting at $4.99",
+      "bundle": null,
+      "resolutions": {
+        "UHD": 6,
+        "HD": 31,
+        "SD": 1
+      },
+      "title": "December Deals - 2 or more starting at $4.99",
+      "canSplit": true,
+      "checkoutPrice": "",
+      "platforms": [
+        "Movies Anywhere"
+      ],
+      "itemCount": 38,
+      "items": [
+        {
+          "title": "The Fix (2026)",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/5cdbdcb9c3b63e9e6a3ab1c55f51fe13fa48340f801f007945e313d19e280800",
+          "year": 2026,
+          "runtime": 141
+        },
+        {
+          "title": "They Live",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/universal/a34f77b9-3fa3-4a59-8982-ec980c500cba-2x3.png",
+          "year": 1988
+        },
+        {
+          "title": "Carlito's Way",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/universal/26385f62-3d0c-4a7f-ac02-853955d9f3e4-2x3.png",
+          "year": 1993
+        },
+        {
+          "title": "Girls Trip",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/42363f3a-d442-4513-a940-9763347fe3bf-2x3.png",
+          "year": 2017
+        },
+        {
+          "title": "Meet Joe Black",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/8c9840da-c990-480f-996b-799276ede7f5-2x3.png",
+          "year": 1998
+        },
+        {
+          "title": "Greta",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/universal/b5771740-551f-44e7-a4bb-cb1ea75c0cd8-2x3.png",
+          "year": 2019
+        },
+        {
+          "title": "The Boy",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/b5e4c243-7517-4960-a4d3-a0a64b627abc-2x3.png",
+          "year": 2015
+        },
+        {
+          "title": "Repo Men",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/ea8acc2b-6518-4128-83c5-3ef52d3197be-2x3.png",
+          "year": 2010
+        },
+        {
+          "title": "Repo Men (Unrated)",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/2c07d29f-1402-4db5-805b-bf9cd7edba66-2x3.png",
+          "year": 2010
+        },
+        {
+          "title": "Leatherheads",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/8b41c388-1e8d-4a7d-9647-8936d0d1ee8c-2x3.png",
+          "year": 2008
+        },
+        {
+          "title": "Eastern Promises",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/f0ff859e-0f8b-4fbe-b07a-c98693ecc6ca-2x3.png",
+          "year": 2007
+        },
+        {
+          "title": "Balls of Fury",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/17773a64-1be8-4cae-911a-1c1ffffc0a45-2x3.png",
+          "year": 2007
+        },
+        {
+          "title": "Blue Crush",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/6d2f7abd-c796-4f7c-8059-7a8007a7c506-2x3.png",
+          "year": 2002
+        },
+        {
+          "title": "Bionic Ever After?",
+          "price": "$4.99",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/martwork/1dc7158f5ac9e1b0d5fe90439e2b6cc10508c7c592ac2cefc6cdc011e221588f",
+          "year": 1999,
+          "runtime": 86
+        },
+        {
+          "title": "EDtv",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/01b7fbe5-857a-467d-bd13-0fb6ba71a323-2x3.png",
+          "year": 1999
+        },
+        {
+          "title": "For Love of the Game",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/f1fe2e75-2971-425b-a490-ab55e9f48c69-2x3.png",
+          "year": 1999
+        },
+        {
+          "title": "The Bone Collector",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/70b28a0c-ebaa-4177-8935-ec5a2981f68a-2x3.png",
+          "year": 1999
+        },
+        {
+          "title": "Primary Colors",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/891d921d-1d24-4890-8b24-57a9e35fda0e-2x3.png",
+          "year": 1998,
+          "runtime": 143
+        },
+        {
+          "title": "The River Wild",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/d319aa2b-05b2-4d97-9a5a-986023234641-2x3.png",
+          "year": 1994
+        },
+        {
+          "title": "Matinee",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/88ab080b-4541-4c30-a1c9-856849d1e8c4-2x3.png",
+          "year": 1993
+        },
+        {
+          "title": "CANDYMAN (1992)",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/909a6bd4-93bd-4517-884b-91ca244e3938-2x3.png",
+          "year": 1992
+        },
+        {
+          "title": "Mr. Baseball",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/a3f118dc-fc98-49fc-aad1-b7c70f1d3a0d-2x3.png",
+          "year": 1992
+        },
+        {
+          "title": "Death Becomes Her",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/468d8464-e242-42eb-b2f5-68a3534f6e74-2x3.png",
+          "year": 1992
+        },
+        {
+          "title": "The People Under the Stairs",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/825946ef-f72e-4b13-998c-ab1319a3f34e-2x3.png",
+          "year": 1991
+        },
+        {
+          "title": "Fletch Lives",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/6e43527b-a4cd-4229-a290-0cefc05631e0-2x3.png",
+          "year": 1989
+        },
+        {
+          "title": "Sea of Love",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/20dcde3e-50ab-447b-aa47-ef2cef6b74c6-2x3.png",
+          "year": 1989
+        },
+        {
+          "title": "Prince of Darkness",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/6607e343-6893-4b58-a6ad-2ad9141a9ab0-2x3.png",
+          "year": 1987
+        },
+        {
+          "title": "Fletch",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/04534043-33e1-4cd7-b032-0e488a1c917a-2x3.png",
+          "year": 1985
+        },
+        {
+          "title": "Cat People",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/8557b7fe-cb2c-4fee-bb5b-3ad1a4e397f5-2x3.png",
+          "year": 1982
+        },
+        {
+          "title": "Halloween III: Season of the Witch",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/acb63dc7-bce4-45e3-a23c-c8294dacec5a-2x3.png",
+          "year": 1982
+        },
+        {
+          "title": "Halloween II",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/86326d43-d441-4ce4-ab97-8c92822ff893-2x3.png",
+          "year": 1981
+        },
+        {
+          "title": "Coogan's Bluff",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/universal/ec7d5f2b-5f98-4705-bd78-d3d32ecc6d35-2x3.png",
+          "year": 1968
+        },
+        {
+          "title": "Bend of the River",
+          "price": "$4.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/be573bbff476d9dc6d39ab3c9ec880182cd6f5ed5bfafe25bfdde6fe72cafe5e",
+          "year": 1952,
+          "runtime": 91
+        },
+        {
+          "title": "Action Essentials 6-Pack (HD, UHD)",
+          "price": "$24.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/UNIVERSAL/4b9320c22f3ee02be526d2b0ff03bc24cf136195d862e609c11165d1b66a3971",
+          "pack": [
+            {
+              "title": "Midnight Run",
+              "resolution": "HD",
+              "year": 1988,
+              "image": "https://img.fanflix.co/martwork/universal/b9be3526-1745-4a91-89c7-c29dff6eb797-2x3.png"
+            },
+            {
+              "title": "BACKDRAFT",
+              "resolution": "HD",
+              "year": 1991,
+              "image": "https://img.fanflix.co/martwork/universal/f1720e7f-a6ec-4e23-b3b9-188780eaae98-2x3.png"
+            },
+            {
+              "title": "Hard Target",
+              "resolution": "HD",
+              "year": 1993,
+              "image": "https://img.fanflix.co/martwork/universal/1b931ea3-9fdf-400c-8bec-7140b63564a6-2x3.png"
+            },
+            {
+              "title": "Daylight",
+              "resolution": "HD",
+              "year": 1996,
+              "image": "https://img.fanflix.co/martwork/universal/a1d6196a-9de1-4fac-9e6c-45df17bcdf2d-2x3.png"
+            },
+            {
+              "title": "Contraband",
+              "resolution": "HD",
+              "year": 2012,
+              "image": "https://img.fanflix.co/martwork/universal/8c16af13-2c64-4d73-a26f-d9c394194e62-2x3.png"
+            },
+            {
+              "title": "Safe House",
+              "resolution": "HD",
+              "year": 2012,
+              "image": "https://img.fanflix.co/martwork/universal/11059277-a18d-4da0-812f-11a468c4c002-2x3.png"
+            }
+          ]
+        },
+        {
+          "title": "Riddick Collection",
+          "price": "$9.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/UNIVERSAL/d260c36a594998f2d9727c029d3975a47ea6d0f55f51f1120c2fe230aeb19c34",
+          "pack": [
+            {
+              "title": "Pitch Black - Unrated Director's Cut",
+              "resolution": "HD",
+              "year": 2000,
+              "image": "https://img.fanflix.co/martwork/universal/93b403a5-f6fe-49de-95d5-ee58df11074f-2x3.png"
+            },
+            {
+              "title": "The Chronicles of Riddick - Unrated Director's Cut",
+              "resolution": "HD",
+              "year": 2004,
+              "image": "https://img.fanflix.co/martwork/universal/8e4c505d-cd25-4d09-9329-71fcea969c65-2x3.png"
+            },
+            {
+              "title": "Riddick - Unrated Director's Cut",
+              "resolution": "HD",
+              "year": 2013,
+              "image": "https://img.fanflix.co/martwork/universal/c1c3bee7-9532-4e7a-bbae-92d0f26e33dc-2x3.png"
+            }
+          ]
+        },
+        {
+          "title": "Steven Spielberg 7-Movie Director's Collection (UHD, HD)",
+          "price": "$29.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/UNIVERSAL/09495695b1d4659ad24d3c2ba9f952b97707f16532253dbb470e683da8a998b0",
+          "pack": [
+            {
+              "title": "The Sugarland Express",
+              "resolution": "UHD",
+              "year": 1974,
+              "image": "https://img.fanflix.co/UNIVERSAL/f4184613df0cce03bd17764516860468e141d919f32da1475d5db47dff43ba38"
+            },
+            {
+              "title": "Jurassic Park",
+              "resolution": "UHD",
+              "year": 1993,
+              "image": "https://img.fanflix.co/martwork/universal/c2a8c580-d510-44f0-a494-3add9339d1eb-2x3.png"
+            },
+            {
+              "title": "The Lost World: Jurassic Park",
+              "resolution": "UHD",
+              "year": 1997,
+              "image": "https://img.fanflix.co/martwork/universal/a203a4f4-2c3b-4cb8-9d05-aa257f62d589-2x3.png"
+            },
+            {
+              "title": "Duel",
+              "resolution": "UHD",
+              "year": 1971,
+              "image": "https://img.fanflix.co/martwork/universal/4226748e-95c9-47ab-9df0-bdabd0609c8a-2x3.png"
+            },
+            {
+              "title": "E.T. The Extra-Terrestrial",
+              "resolution": "UHD",
+              "year": 1982,
+              "image": "https://img.fanflix.co/martwork/universal/2cc86c67-ceec-4883-b165-23fc0dc2be35-2x3.png"
+            },
+            {
+              "title": "Jaws",
+              "resolution": "UHD",
+              "year": 1975,
+              "image": "https://img.fanflix.co/martwork/universal/72a77a59-afe4-4af3-93b9-3536b171e258-2x3.png"
+            },
+            {
+              "title": "Always",
+              "resolution": "UHD",
+              "year": 1989,
+              "image": "https://img.fanflix.co/martwork/universal/c631393e-207a-4483-9fa6-a21b8770ede3-2x3.png"
+            }
+          ]
+        },
+        {
+          "title": "The Almighty Comedy Collection",
+          "price": "$9.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/UNIVERSAL/e4221bb5b5db4fdfeada5f20a2f6685a0a1f36a2aa3527bce83cb2552bfac6d0",
+          "pack": [
+            {
+              "title": "Bruce Almighty",
+              "resolution": "UHD",
+              "year": 2003,
+              "image": "https://img.fanflix.co/martwork/universal/290428c6-d631-488a-82b3-51f401b584aa-2x3.png"
+            },
+            {
+              "title": "Evan Almighty",
+              "resolution": "UHD",
+              "year": 2007,
+              "runtime": 95,
+              "image": "https://img.fanflix.co/martwork/universal/e428a339-defa-4d2b-b675-cae4c2f30321-2x3.png"
+            }
+          ]
+        },
+        {
+          "title": "The Coen Brothers 5 Film Comedy Collection (HD, UHD)",
+          "price": "$21.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/UNIVERSAL/8291e5d47c3aa948047057c05e03f9b66551db0b806951f7d376672e18db0756",
+          "pack": [
+            {
+              "title": "Hail, Caesar!",
+              "resolution": "HD",
+              "year": 2016,
+              "runtime": 106,
+              "image": "https://img.fanflix.co/martwork/universal/c3d0d0cd-a979-41b9-9166-1149e510a4e8-2x3.png"
+            },
+            {
+              "title": "The Big Lebowski",
+              "resolution": "HD",
+              "year": 1998,
+              "image": "https://img.fanflix.co/martwork/universal/d46ce53f-6fcb-4dea-a283-876cf8c37e14-2x3.png"
+            },
+            {
+              "title": "A Serious Man",
+              "resolution": "HD",
+              "year": 2009,
+              "runtime": 105,
+              "image": "https://img.fanflix.co/martwork/universal/2231374e-1e74-4811-8bbd-81a350ea3a27-2x3.png"
+            },
+            {
+              "title": "Burn After Reading",
+              "resolution": "HD",
+              "year": 2008,
+              "image": "https://img.fanflix.co/martwork/universal/2f4cb133-6912-40b2-86d7-ed20f2fd3339-2x3.png"
+            },
+            {
+              "title": "Intolerable Cruelty",
+              "resolution": "HD",
+              "year": 2003,
+              "runtime": 99,
+              "image": "https://img.fanflix.co/martwork/universal/4b700c7b-3cb7-4c90-8782-57a11c93108a-2x3.png"
+            }
+          ]
         }
       ]
     },
@@ -1117,117 +2053,6 @@
               "image": "https://img.fanflix.co/martwork/universal/4dd5fdaf-e29d-4f0d-9e5d-98b560a98f7d-2x3.png"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "/c/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50",
-      "url": "https://fanflix.co/c/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50",
-      "banner": "https://img.fanflix.co/T12Y/46963e8d254932c48231b96fb59da2262ed4520dd3b28c0c43bc9e06ea3bbb08",
-      "bannerFile": "images/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50--banner.png",
-      "screenshot": "images/1ml9ye0usokz0-12-days-of-deals-rick-and-morty-season-1-9-and-president-curtis-season-1-50.png",
-      "locationScreenshots": {},
-      "bannerAlt": "Rick and Morty: Seasons 1-9 + President Curtis Season 1 for $50 ",
-      "bundle": {
-        "count": 2,
-        "price": 50,
-        "perItem": 25,
-        "whole": true
-      },
-      "resolutions": {
-        "HD": 2
-      },
-      "title": "12 Days of Deals - Rick and Morty: Season 1-9 and President Curtis: Season 1 - $50",
-      "canSplit": true,
-      "checkoutPrice": "",
-      "platforms": [
-        "Fandango at Home"
-      ],
-      "itemCount": 2,
-      "items": [
-        {
-          "title": "Rick and Morty: Seasons 1-9",
-          "price": "",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/9c08dbb10e9341e4636953c75e8d724edf9b9effca1e08a0914535c42b4d6e50",
-          "seasons": 9,
-          "year": 2013,
-          "imdb": {
-            "id": "tt2861424",
-            "rating": 9,
-            "votes": 719720,
-            "season": {
-              "seasons": [
-                1,
-                2,
-                3,
-                4,
-                5,
-                6,
-                7,
-                8,
-                9
-              ],
-              "rating": 8.3,
-              "votes": 1440186,
-              "episodes": 91
-            },
-            "cast": [
-              "Chris Parnell",
-              "Spencer Grammer",
-              "Sarah Chalke",
-              "Justin Roiland",
-              "Kari Wahlgren"
-            ],
-            "genres": [
-              "Adventure",
-              "Animation",
-              "Comedy"
-            ],
-            "year": 2013,
-            "runtime": 23,
-            "directors": [
-              "Wes Archer",
-              "Jacob Hair"
-            ]
-          }
-        },
-        {
-          "title": "President Curtis: Season 1",
-          "price": "",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/2aa50f620a18b0f19a286dbbd8f91a62095033fd04937fe0b39056bc021bdd5a",
-          "seasons": 1,
-          "year": 2026,
-          "imdb": {
-            "id": "tt37692332",
-            "rating": 7.2,
-            "votes": 4535,
-            "season": {
-              "n": 1,
-              "rating": 7.1,
-              "votes": 7164,
-              "episodes": 10
-            },
-            "cast": [
-              "Keith David",
-              "Stephanie Beatriz",
-              "Jim Rash",
-              "Alanna Ubach",
-              "Nick Reczynski"
-            ],
-            "genres": [
-              "Animation",
-              "Comedy",
-              "Sci-Fi"
-            ],
-            "year": 2026,
-            "runtime": 30,
-            "directors": [
-              "Fill Marc Sagadraca",
-              "Erik Kling"
-            ]
-          }
         }
       ]
     },
@@ -2870,1307 +3695,6 @@
       ]
     },
     {
-      "id": "/c/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99",
-      "url": "https://fanflix.co/c/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99",
-      "banner": "https://img.fanflix.co/T12Y/3b3c5e1010ce17513b869a1efca6d0a0c21e182e011c66f44830e8fa18df973c",
-      "bannerFile": "images/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99--banner.png",
-      "screenshot": "images/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99.png",
-      "locationScreenshots": {
-        "Fandango at Home": "images/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99--fandango-at-home.png",
-        "Movies Anywhere": "images/1ml96qspocdmf-12-days-of-deals-girls-night-weekend-sale-2-or-more-starting-at-3-99--movies-anywhere.png"
-      },
-      "bannerAlt": "Weekend Sale - Girls Night - 2 or more starting at $3.99 ea",
-      "bundle": null,
-      "resolutions": {
-        "HD": 31,
-        "UHD": 9
-      },
-      "title": "12 Days of Deals - Girls Night - Weekend Sale - 2 or more starting at $3.99",
-      "canSplit": true,
-      "checkoutPrice": "",
-      "platforms": [
-        "Fandango at Home",
-        "Movies Anywhere"
-      ],
-      "itemCount": 40,
-      "items": [
-        {
-          "title": "Sex and the City: The Complete Series",
-          "price": "$24.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/1af12cbe011be4c4b51b0d330804920c686bc5449d4166c93f69aa4d985946ea",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 1998,
-          "imdb": {
-            "id": "tt0159206",
-            "rating": 7.4,
-            "votes": 163965,
-            "cast": [
-              "Sarah Jessica Parker",
-              "Kim Cattrall",
-              "Kristin Davis",
-              "Cynthia Nixon",
-              "David Eigenberg"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 1998,
-            "runtime": 30,
-            "directors": [
-              "Michael Patrick King",
-              "Allen Coulter"
-            ]
-          }
-        },
-        {
-          "title": "The O.C.: The Complete Series",
-          "price": "$19.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/ee398a310e4946997e5db64d73790de9e6892c2b4435e3be7137d98030441a7e",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2018,
-          "imdb": {
-            "id": "tt0362359",
-            "rating": 7.6,
-            "votes": 106096,
-            "cast": [
-              "Mischa Barton",
-              "Adam Brody",
-              "Peter Gallagher",
-              "Kelly Rowan",
-              "Ben McKenzie"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2003,
-            "runtime": 44,
-            "directors": [
-              "Ian Toynton",
-              "Michael Lange"
-            ]
-          }
-        },
-        {
-          "title": "2 Broke Girls: The Complete Series (Bundle)",
-          "price": "$24.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/b925a2f42779cb01a8678af06d3aa97ba0afbb70115b00c363c26c2418ba9870",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2011,
-          "imdb": {
-            "id": "tt1845307",
-            "rating": 6.7,
-            "votes": 117307,
-            "cast": [
-              "Kat Dennings",
-              "Beth Behrs",
-              "Garrett Morris",
-              "Jonathan Kite",
-              "Matthew Moy"
-            ],
-            "genres": [
-              "Comedy"
-            ],
-            "year": 2011,
-            "runtime": 22,
-            "directors": [
-              "Don Scardino",
-              "Fred Savage"
-            ]
-          }
-        },
-        {
-          "title": "Mom: The Complete Series",
-          "price": "$24.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/6e29470c3f0f7d16145e69d53c2dad73b6cdd7d631602670c5b350e655057b31",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2013,
-          "imdb": {
-            "id": "tt2660806",
-            "rating": 7.4,
-            "votes": 44892,
-            "cast": [
-              "Allison Janney",
-              "Anna Faris",
-              "Mimi Kennedy",
-              "Beth Hall",
-              "Jaime Pressly"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2013,
-            "runtime": 30,
-            "directors": [
-              "James Widdoes",
-              "Ted Wass"
-            ]
-          }
-        },
-        {
-          "title": "The Vampire Diaries: The Complete Series",
-          "price": "$29.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/a2afe3ea980b7d8a4da7f6241f5f817ecac892675d4b4f06a5aa566658b2e9f1",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2017,
-          "runtime": 7210,
-          "imdb": {
-            "id": "tt1405406",
-            "rating": 7.7,
-            "votes": 392394,
-            "cast": [
-              "Nina Dobrev",
-              "Paul Wesley",
-              "Ian Somerhalder",
-              "Kat Graham",
-              "Candice King"
-            ],
-            "genres": [
-              "Drama",
-              "Fantasy",
-              "Horror"
-            ],
-            "year": 2009,
-            "runtime": 43,
-            "directors": [
-              "Chris Grismer",
-              "Joshua Butler"
-            ]
-          }
-        },
-        {
-          "title": "The Originals: Seasons 1-5",
-          "price": "$24.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/2ce85f2c24bc03852ab445841ab0afad76d15c03aed34a85fb29a5bffad7b79a",
-          "seasons": 5,
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2013,
-          "imdb": {
-            "id": "tt2632424",
-            "rating": 8.2,
-            "votes": 164146,
-            "season": {
-              "seasons": [
-                1,
-                2,
-                3,
-                4,
-                5
-              ],
-              "rating": 8.6,
-              "votes": 146209,
-              "episodes": 92
-            },
-            "cast": [
-              "Joseph Morgan",
-              "Daniel Gillies",
-              "Claire Holt",
-              "Phoebe Tonkin",
-              "Charles Michael Davis"
-            ],
-            "genres": [
-              "Drama",
-              "Fantasy",
-              "Horror"
-            ],
-            "year": 2013,
-            "runtime": 45,
-            "directors": [
-              "Matthew Hastings",
-              "Chris Grismer"
-            ]
-          }
-        },
-        {
-          "title": "Gilmore Girls: The Complete Series Collection",
-          "price": "$29.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/a25e340eb2ff7517b4e026ba4d06c97547e64f90beac1989090f8f5e13ba4c17",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2000,
-          "imdb": {
-            "id": "tt0238784",
-            "rating": 8.2,
-            "votes": 180399,
-            "cast": [
-              "Lauren Graham",
-              "Alexis Bledel",
-              "Melissa McCarthy",
-              "Scott Patterson",
-              "Yanic Truesdale"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama"
-            ],
-            "year": 2000,
-            "runtime": 45,
-            "directors": [
-              "Jamie Babbit",
-              "Amy Sherman-Palladino"
-            ]
-          }
-        },
-        {
-          "title": "One Tree Hill: Complete Series",
-          "price": "$24.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/d8d93403fd16a805b7d0a73fde8b9027facb330b653f4187a45403cfd297b89d",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2018,
-          "imdb": {
-            "id": "tt0368530",
-            "rating": 7.8,
-            "votes": 96973,
-            "manual": true,
-            "cast": [
-              "Chad Michael Murray",
-              "James Lafferty",
-              "Hilarie Burton Morgan",
-              "Bethany Joy Lenz",
-              "Sophia Bush"
-            ],
-            "genres": [
-              "Drama",
-              "Romance",
-              "Sport"
-            ],
-            "year": 2003,
-            "runtime": 60,
-            "directors": [
-              "Gregory Prange",
-              "Paul Johansson"
-            ]
-          }
-        },
-        {
-          "title": "The Chilling Adventures of Sabrina: The Complete Series",
-          "price": "$19.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/f4aab509ccb3b1f68e3eba3135452c893147e329069cfc29acb89c6e7ecbe3b0",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2018,
-          "imdb": {
-            "id": "tt7569592",
-            "rating": 7.4,
-            "votes": 121579,
-            "cast": [
-              "Kiernan Shipka",
-              "Ross Lynch",
-              "Lucy Davis",
-              "Chance Perdomo",
-              "Michelle Gomez"
-            ],
-            "genres": [
-              "Drama",
-              "Fantasy",
-              "Horror"
-            ],
-            "year": 2018,
-            "runtime": 60,
-            "directors": [
-              "Rob Seidenglanz",
-              "Alex Pillai"
-            ]
-          }
-        },
-        {
-          "title": "Pretty Little Liars: The Complete Series",
-          "price": "$29.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/29f272a595940def969183e782bfe1b40f3439c7806fdc1e17f2f82e239241cd",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2010,
-          "imdb": {
-            "id": "tt1578873",
-            "rating": 7.3,
-            "votes": 191357,
-            "cast": [
-              "Troian Bellisario",
-              "Ashley Benson",
-              "Lucy Hale",
-              "Shay Mitchell",
-              "Sasha Pieterse"
-            ],
-            "genres": [
-              "Drama",
-              "Mystery",
-              "Romance"
-            ],
-            "year": 2010,
-            "runtime": 44,
-            "directors": [
-              "Norman Buckley",
-              "Ron Lagomarsino"
-            ]
-          }
-        },
-        {
-          "title": "Hacks Bundle: Seasons 1 & 2",
-          "price": "$12.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/18fd9bba4aa068104ddd2af2487c801735346d1933fd2167c55e906a0e3efc39",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2022
-        },
-        {
-          "title": "The Carrie Diaries: The Complete Series",
-          "price": "$9.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/36f92b2ddaf21d2f1e6c31afad9ca50193a746251c62cc2530e4a75a47fb724e",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2013,
-          "imdb": {
-            "id": "tt2056366",
-            "rating": 7,
-            "votes": 29948,
-            "cast": [
-              "AnnaSophia Robb",
-              "Austin Butler",
-              "Ellen Wong",
-              "Katie Findlay",
-              "Stefania LaVie Owen"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2013,
-            "runtime": 42,
-            "directors": [
-              "Amy Heckerling",
-              "Andy Wolk"
-            ]
-          }
-        },
-        {
-          "title": "The Comeback: The Complete Series",
-          "price": "$19.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/4f5bd1cf4a3579c96112b18bdc5177e68c07f7052e9c8d4592af9129b584bc38",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2005,
-          "imdb": {
-            "id": "tt0434672",
-            "rating": 7.9,
-            "votes": 11579,
-            "cast": [
-              "Lisa Kudrow",
-              "Laura Silverman",
-              "Damian Young",
-              "Lance Barber",
-              "Robert Michael Morris"
-            ],
-            "genres": [
-              "Comedy"
-            ],
-            "year": 2005,
-            "runtime": 30,
-            "directors": [
-              "Michael Patrick King",
-              "Michael Lehmann"
-            ]
-          }
-        },
-        {
-          "title": "The Flight Attendant: Seasons 1-2 (Bundle)",
-          "price": "$9.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/924cff6a644d20b3ceaf25b3090e82e14b8e1cc04196984ca65744f879295037",
-          "seasons": 2,
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2020,
-          "imdb": {
-            "id": "tt7569576",
-            "rating": 7,
-            "votes": 68153,
-            "season": {
-              "seasons": [
-                1,
-                2
-              ],
-              "rating": 7.4,
-              "votes": 23786,
-              "episodes": 16
-            },
-            "cast": [
-              "Kaley Cuoco",
-              "Zosia Mamet",
-              "Griffin Matthews",
-              "Rosie Perez",
-              "Audrey Grace Marshall"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 2020,
-            "runtime": 45,
-            "directors": [
-              "Silver Tree",
-              "Susanna Fogel"
-            ]
-          }
-        },
-        {
-          "title": "Girls: The Complete Series",
-          "price": "$24.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/8c526a5a822313c526cc4c0bfe303db53ab94b8c46d5ac8125c6b7c0eed13484",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2012,
-          "imdb": {
-            "id": "tt1723816",
-            "rating": 7.4,
-            "votes": 84975,
-            "cast": [
-              "Lena Dunham",
-              "Allison Williams",
-              "Jemima Kirke",
-              "Adam Driver",
-              "Zosia Mamet"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama"
-            ],
-            "year": 2012,
-            "runtime": 30,
-            "directors": [
-              "Lena Dunham",
-              "Jesse Peretz"
-            ]
-          }
-        },
-        {
-          "title": "Rizzoli & Isles: The Complete Series",
-          "price": "$24.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/cb670a08a229c8b472f7dde04b5930cefe4fc5b7139c1527c96579164f0c6453",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2019,
-          "imdb": {
-            "id": "tt1551632",
-            "rating": 7.7,
-            "votes": 43169,
-            "cast": [
-              "Angie Harmon",
-              "Sasha Alexander",
-              "Jordan Bridges",
-              "Bruce McGill",
-              "Lorraine Bracco"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 2010,
-            "runtime": 45,
-            "directors": [
-              "Mark Haber",
-              "Steve Robin"
-            ]
-          }
-        },
-        {
-          "title": "Supergirl: The Complete Series (Seasons 1-6)",
-          "price": "$24.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/c1e91ecaf1d69a4b310a8c86086b7e8c8b360077d4ef57329a9eb92978a21104",
-          "seasons": 6,
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2015,
-          "imdb": {
-            "id": "tt4016454",
-            "rating": 6.2,
-            "votes": 136758,
-            "cast": [
-              "Melissa Benoist",
-              "Chyler Leigh",
-              "David Harewood",
-              "Katie McGrath",
-              "Mehcad Brooks"
-            ],
-            "genres": [
-              "Action",
-              "Adventure",
-              "Drama"
-            ],
-            "year": 2015,
-            "runtime": 43,
-            "directors": [
-              "Jesse Warn",
-              "Glen Winter"
-            ]
-          }
-        },
-        {
-          "title": "Veronica Mars: The Series",
-          "price": "$19.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/62d6ceec936a83f37ea14612bc0171a338901f8235e3734b1ba58f5d1241b2b2",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2004,
-          "imdb": {
-            "id": "tt0412253",
-            "rating": 8.3,
-            "votes": 84628,
-            "manual": true,
-            "cast": [
-              "Kristen Bell",
-              "Jason Dohring",
-              "Enrico Colantoni",
-              "Percy Daggs III",
-              "Francis Capra"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 2004,
-            "runtime": 45,
-            "directors": [
-              "John T. Kretchmer",
-              "Nick Marck"
-            ]
-          }
-        },
-        {
-          "title": "Big Little Lies Bundle: Seasons 1 & 2",
-          "price": "$12.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/afdd9af942e60bbb9f84ad7f8868dccf31b73f34c89d227a27b44f4c45169f09",
-          "platforms": [
-            "Fandango at Home"
-          ],
-          "year": 2019
-        },
-        {
-          "title": "Practical Magic 2",
-          "price": "$9.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/WB/e7bd0dd9fa968a63b4e30dc4936932ab9077f1e6b84145c8b527e3f023575b54",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2026,
-          "runtime": 130,
-          "imdb": {
-            "id": "tt32588798",
-            "rating": 5.9,
-            "votes": 21066,
-            "cast": [
-              "Sandra Bullock",
-              "Dianne Wiest",
-              "Stockard Channing",
-              "Amy Bowden",
-              "Aimée Cassettari"
-            ],
-            "genres": [
-              "Comedy",
-              "Fantasy",
-              "Romance"
-            ],
-            "year": 2026,
-            "runtime": 130,
-            "directors": [
-              "Susanne Bier"
-            ]
-          }
-        },
-        {
-          "title": "Practical Magic",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/WB/fd267f78146fe9edb521c446918cfd384e1c5d9c838538299d695975e1609e2e",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 1998,
-          "imdb": {
-            "id": "tt0120791",
-            "rating": 6.4,
-            "votes": 131655,
-            "cast": [
-              "Sandra Bullock",
-              "Nicole Kidman",
-              "Stockard Channing",
-              "Dianne Wiest",
-              "Goran Visnjic"
-            ],
-            "genres": [
-              "Comedy",
-              "Fantasy",
-              "Romance"
-            ],
-            "year": 1998,
-            "runtime": 104,
-            "directors": [
-              "Griffin Dunne"
-            ]
-          }
-        },
-        {
-          "title": "\"Wuthering Heights\"",
-          "price": "$4.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/WB/1c8e64ebe93ca7d6366c611a40d9ed95aff334109126446f9c49fc08a6378d67",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2026,
-          "runtime": 136,
-          "imdb": {
-            "id": "tt32897959",
-            "rating": 6.1,
-            "votes": 98045,
-            "cast": [
-              "Margot Robbie",
-              "Jacob Elordi",
-              "Hong Chau",
-              "Shazad Latif",
-              "Alison Oliver"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 2026,
-            "runtime": 136,
-            "directors": [
-              "Emerald Fennell"
-            ]
-          }
-        },
-        {
-          "title": "Barbie",
-          "price": "$4.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/WB/9d93d83ab8620ec8c981ef2857525b613563f702092a37aa8ce41db74dee4403",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2023,
-          "imdb": {
-            "id": "tt1517268",
-            "rating": 6.8,
-            "votes": 712182,
-            "cast": [
-              "Margot Robbie",
-              "Ryan Gosling",
-              "Issa Rae",
-              "Kate McKinnon",
-              "Alexandra Shipp"
-            ],
-            "genres": [
-              "Adventure",
-              "Comedy",
-              "Fantasy"
-            ],
-            "year": 2023,
-            "runtime": 114,
-            "directors": [
-              "Greta Gerwig"
-            ]
-          }
-        },
-        {
-          "title": "Sex and the City: The Movie",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/67440e60-ccc3-4985-9e92-464f7d3e778d-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2008,
-          "imdb": {
-            "id": "tt1000774",
-            "rating": 5.7,
-            "votes": 134714,
-            "manual": true,
-            "cast": [
-              "Sarah Jessica Parker",
-              "Kim Cattrall",
-              "Cynthia Nixon",
-              "Kristin Davis",
-              "Chris Noth"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2008,
-            "runtime": 145,
-            "directors": [
-              "Michael Patrick King"
-            ]
-          }
-        },
-        {
-          "title": "Sex and the City 2",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/50a2a142-9881-4974-981c-b1e06d170e8c-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2010,
-          "imdb": {
-            "id": "tt1261945",
-            "rating": 4.6,
-            "votes": 89608,
-            "cast": [
-              "Sarah Jessica Parker",
-              "Kim Cattrall",
-              "Kristin Davis",
-              "Cynthia Nixon",
-              "Minglie Chen"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2010,
-            "runtime": 146,
-            "directors": [
-              "Michael Patrick King"
-            ]
-          }
-        },
-        {
-          "title": "Supergirl",
-          "price": "$7.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/WB/2847ba7884d0423e2057d1158f3cb531da8bff693b9bf8b5cd7b251e19fbae1b",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2026,
-          "runtime": 108,
-          "imdb": {
-            "id": "tt8814476",
-            "rating": 5.8,
-            "votes": 125111,
-            "cast": [
-              "Milly Alcock",
-              "David Corenswet",
-              "Eve Ridley",
-              "Matthias Schoenaerts",
-              "Diarmaid Murtagh"
-            ],
-            "genres": [
-              "Action",
-              "Adventure",
-              "Sci-Fi"
-            ],
-            "year": 2026,
-            "runtime": 108,
-            "directors": [
-              "Craig Gillespie"
-            ]
-          }
-        },
-        {
-          "title": "The Notebook",
-          "price": "$4.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/b0cf1ba3-0535-41e1-8713-fad6f87e245d-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2004,
-          "imdb": {
-            "id": "tt0332280",
-            "rating": 7.8,
-            "votes": 708759,
-            "cast": [
-              "Gena Rowlands",
-              "James Garner",
-              "Rachel McAdams",
-              "Ryan Gosling",
-              "Joan Allen"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 2004,
-            "runtime": 123,
-            "directors": [
-              "Nick Cassavetes"
-            ]
-          }
-        },
-        {
-          "title": "Wonder Woman",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/WB/21788f4b5e71f1c643c47a74914b052e24634c5e3979250352c7bc83a54106e8",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2017,
-          "imdb": {
-            "id": "tt0451279",
-            "rating": 7.3,
-            "votes": 745649,
-            "cast": [
-              "Gal Gadot",
-              "Chris Pine",
-              "Robin Wright",
-              "Lucy Davis",
-              "Connie Nielsen"
-            ],
-            "genres": [
-              "Action",
-              "Adventure",
-              "Fantasy"
-            ],
-            "year": 2017,
-            "runtime": 141,
-            "directors": [
-              "Patty Jenkins"
-            ]
-          }
-        },
-        {
-          "title": "Just Friends",
-          "price": "$4.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/7afc9615-67fa-4c6f-a39d-964eec3f8708-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2005,
-          "imdb": {
-            "id": "tt0433400",
-            "rating": 6.2,
-            "votes": 137541,
-            "cast": [
-              "Ryan Reynolds",
-              "Amy Smart",
-              "Anna Faris",
-              "Chris Klein",
-              "Christopher Rodriguez Marquette"
-            ],
-            "genres": [
-              "Comedy",
-              "Romance"
-            ],
-            "year": 2005,
-            "runtime": 96,
-            "directors": [
-              "Roger Kumble"
-            ]
-          }
-        },
-        {
-          "title": "Four Christmases",
-          "price": "$4.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/f10b2570-77c5-47a7-9be2-e5d09468047e-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2008,
-          "imdb": {
-            "id": "tt0369436",
-            "rating": 5.8,
-            "votes": 90124,
-            "cast": [
-              "Reese Witherspoon",
-              "Vince Vaughn",
-              "Mary Steenburgen",
-              "Robert Duvall",
-              "Sissy Spacek"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2008,
-            "runtime": 88,
-            "directors": [
-              "Seth Gordon"
-            ]
-          }
-        },
-        {
-          "title": "Miss Congeniality",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/f385bc81-c0a8-4f08-8949-f336d466181a-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2000,
-          "imdb": {
-            "id": "tt0212346",
-            "rating": 6.4,
-            "votes": 254509,
-            "cast": [
-              "Sandra Bullock",
-              "Michael Caine",
-              "Benjamin Bratt",
-              "Candice Bergen",
-              "William Shatner"
-            ],
-            "genres": [
-              "Action",
-              "Comedy",
-              "Crime"
-            ],
-            "year": 2000,
-            "runtime": 109,
-            "directors": [
-              "Donald Petrie"
-            ]
-          }
-        },
-        {
-          "title": "He's Just Not That Into You",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/3da8bc2c-90af-471d-b02a-0b73b317674d-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2009,
-          "imdb": {
-            "id": "tt1001508",
-            "rating": 6.4,
-            "votes": 199230,
-            "cast": [
-              "Ginnifer Goodwin",
-              "Jennifer Aniston",
-              "Jennifer Connelly",
-              "Morgan Lily",
-              "Trenton Rogers"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2009,
-            "runtime": 129,
-            "directors": [
-              "Ken Kwapis"
-            ]
-          }
-        },
-        {
-          "title": "What a Girl Wants",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/ee4f523c-e304-485f-9b23-ae0b6f2e23f9-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2003,
-          "imdb": {
-            "id": "tt0286788",
-            "rating": 5.9,
-            "votes": 72496,
-            "cast": [
-              "Amanda Bynes",
-              "Colin Firth",
-              "Kelly Preston",
-              "Soleil McGhee",
-              "Eileen Atkins"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Family"
-            ],
-            "year": 2003,
-            "runtime": 105,
-            "directors": [
-              "Dennie Gordon"
-            ]
-          }
-        },
-        {
-          "title": "My Big Fat Greek Wedding",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/dbd621a3eb90d7e0ff5791dd8641f626a7c5c5a3585c5a55d9d75bfc8aa30d79",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2002,
-          "imdb": {
-            "id": "tt0259446",
-            "rating": 6.6,
-            "votes": 152926,
-            "cast": [
-              "Nia Vardalos",
-              "John Corbett",
-              "Michael Constantine",
-              "Christina Eleusiniotis",
-              "Kaylee Vieira"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2002,
-            "runtime": 95,
-            "directors": [
-              "Joel Zwick"
-            ]
-          }
-        },
-        {
-          "title": "Drop Dead Gorgeous (1999)",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/195757709f832b631f96220c8d4a9758bb009f69ebbd3c1d2b53a6aff04decb1",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 1999,
-          "runtime": 98,
-          "imdb": {
-            "id": "tt0157503",
-            "rating": 6.7,
-            "votes": 46330,
-            "cast": [
-              "Kirsten Dunst",
-              "Denise Richards",
-              "Ellen Barkin",
-              "Allison Janney",
-              "Kirstie Alley"
-            ],
-            "genres": [
-              "Comedy",
-              "Thriller"
-            ],
-            "year": 1999,
-            "runtime": 97,
-            "directors": [
-              "Michael Patrick Jann"
-            ]
-          }
-        },
-        {
-          "title": "Crazy Rich Asians",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/wb/42f2be9c-acc5-4296-b22a-58161933e21e-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2018,
-          "imdb": {
-            "id": "tt3104988",
-            "rating": 6.9,
-            "votes": 214111,
-            "cast": [
-              "Constance Wu",
-              "Henry Golding",
-              "Michelle Yeoh",
-              "Gemma Chan",
-              "Lisa Lu"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2018,
-            "runtime": 120,
-            "directors": [
-              "Jon M. Chu"
-            ]
-          }
-        },
-        {
-          "title": "A Cinderella Story",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/1d908ffe-1d4d-4cfb-a2cb-3ceca0442ece-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2004,
-          "imdb": {
-            "id": "tt0356470",
-            "rating": 6,
-            "votes": 105178,
-            "cast": [
-              "Hilary Duff",
-              "Chad Michael Murray",
-              "Jennifer Coolidge",
-              "Dan Byrd",
-              "Regina King"
-            ],
-            "genres": [
-              "Comedy",
-              "Family",
-              "Romance"
-            ],
-            "year": 2004,
-            "runtime": 95,
-            "directors": [
-              "Mark Rosman"
-            ]
-          }
-        },
-        {
-          "title": "The Sisterhood of the Traveling Pants",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/45805063-dad3-4dc3-80b9-4678b72b883d-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2005,
-          "imdb": {
-            "id": "tt0403508",
-            "rating": 6.5,
-            "votes": 67998,
-            "cast": [
-              "Amber Tamblyn",
-              "Alexis Bledel",
-              "America Ferrera",
-              "Blake Lively",
-              "Jenna Boyd"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2005,
-            "runtime": 119,
-            "directors": [
-              "Ken Kwapis"
-            ]
-          }
-        },
-        {
-          "title": "How To Be Single",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/wb/c3ada73c-e68f-4c7e-9f7b-3d6919369dd9-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2016,
-          "imdb": {
-            "id": "tt1292566",
-            "rating": 6.1,
-            "votes": 100770,
-            "cast": [
-              "Dakota Johnson",
-              "Rebel Wilson",
-              "Leslie Mann",
-              "Alison Brie",
-              "Damon Wayans Jr."
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2016,
-            "runtime": 110,
-            "directors": [
-              "Christian Ditter"
-            ]
-          }
-        },
-        {
-          "title": "The Great Gatsby",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/wb/a1674116-8d41-4bbe-886e-d37b7781a848-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2013,
-          "imdb": {
-            "id": "tt1343092",
-            "rating": 7.2,
-            "votes": 653452,
-            "cast": [
-              "Leonardo DiCaprio",
-              "Carey Mulligan",
-              "Joel Edgerton",
-              "Tobey Maguire",
-              "Lisa Adam"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 2013,
-            "runtime": 143,
-            "directors": [
-              "Baz Luhrmann"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "/c/1mkqqy32zmm9w-wintertime-tv",
       "url": "https://fanflix.co/c/1mkqqy32zmm9w-wintertime-tv",
       "banner": "https://img.fanflix.co/T12Y/4b4aa1fca84fb05adb79f34093e226958151ebe3ceb10669a9dc64cc42d35e1e",
@@ -4193,7 +3717,7 @@
       "items": [
         {
           "title": "All American: Homecoming: The Complete Series",
-          "price": "$19.99",
+          "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/eb534c506e2f0cb26bb59fe34a62968068f89f55c7d8a60c4a8b35912edb6fa4",
           "year": 2022,
@@ -17532,1583 +17056,6 @@
             "runtime": 69,
             "directors": [
               "Don Bluth"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "/c/1mkn0bt6xyfe4-build-your-collection-only-3-99-ea",
-      "url": "https://fanflix.co/c/1mkn0bt6xyfe4-build-your-collection-only-3-99-ea",
-      "banner": "https://img.fanflix.co/T12Y/a728ddb07665379f11189071edaeae18e279f7b675e1d5ca41b216b2fa77a002",
-      "bannerFile": "images/1mkn0bt6xyfe4-build-your-collection-only-3-99-ea--banner.png",
-      "screenshot": "images/1mkn0bt6xyfe4-build-your-collection-only-3-99-ea.png",
-      "locationScreenshots": {},
-      "bannerAlt": "Build Your Collection - Only $3.99 ea",
-      "bundle": null,
-      "resolutions": {
-        "UHD": 16,
-        "HD": 36,
-        "SD": 2
-      },
-      "title": "Build Your Collection - Only $3.99 ea",
-      "canSplit": true,
-      "checkoutPrice": "",
-      "platforms": [
-        "Fandango at Home"
-      ],
-      "itemCount": 54,
-      "items": [
-        {
-          "title": "Paper Moon",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/2bf80c5765c932f91a1a45d844125cf015bfe1c40a7729d0433eb1f254d4e435",
-          "year": 1973,
-          "imdb": {
-            "id": "tt0070510",
-            "rating": 8.1,
-            "votes": 58825,
-            "cast": [
-              "Ryan O'Neal",
-              "Tatum O'Neal",
-              "Madeline Kahn",
-              "John Hillerman",
-              "P.J. Johnson"
-            ],
-            "genres": [
-              "Comedy",
-              "Crime",
-              "Drama"
-            ],
-            "year": 1973,
-            "runtime": 102,
-            "directors": [
-              "Peter Bogdanovich"
-            ]
-          }
-        },
-        {
-          "title": "Harold & Maude (Restored)",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/a144dcf2fcd7a4b89d8aea3562c165ad93256624f7fd3a06f50fc50726880e48",
-          "year": 1971,
-          "imdb": {
-            "id": "tt0067185",
-            "rating": 7.8,
-            "votes": 86187,
-            "cast": [
-              "Ruth Gordon",
-              "Bud Cort",
-              "Vivian Pickles",
-              "Cyril Cusack",
-              "Charles Tyner"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 1971,
-            "runtime": 91,
-            "directors": [
-              "Hal Ashby"
-            ]
-          }
-        },
-        {
-          "title": "Escape From Alcatraz",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/ec06ece4b42515f94efb46bc6a3fdf1cbbe7c83f804a1ac93b1f95f0476aae22",
-          "year": 1979,
-          "imdb": {
-            "id": "tt0079116",
-            "rating": 7.5,
-            "votes": 167950,
-            "cast": [
-              "Clint Eastwood",
-              "Patrick McGoohan",
-              "Roberts Blossom",
-              "Jack Thibeau",
-              "Fred Ward"
-            ],
-            "genres": [
-              "Biography",
-              "Crime",
-              "Drama"
-            ],
-            "year": 1979,
-            "runtime": 112,
-            "directors": [
-              "Don Siegel"
-            ]
-          }
-        },
-        {
-          "title": "The Man Who Shot Liberty Valance",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/fff61a9ec8b28a3f4759aed89d4a9e3c1b7772fd3f505f6d4e5e14d38833f3da",
-          "year": 1962,
-          "imdb": {
-            "id": "tt0056217",
-            "rating": 8.1,
-            "votes": 90368,
-            "cast": [
-              "James Stewart",
-              "John Wayne",
-              "Vera Miles",
-              "Lee Marvin",
-              "Edmond O'Brien"
-            ],
-            "genres": [
-              "Drama",
-              "Western"
-            ],
-            "year": 1962,
-            "runtime": 123,
-            "directors": [
-              "John Ford"
-            ]
-          }
-        },
-        {
-          "title": "Witness",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/cdf0a93394c04d574623382acf1b710cd91fe04584723ad91e3fcb6996c14092",
-          "year": 1985,
-          "imdb": {
-            "id": "tt0090329",
-            "rating": 7.3,
-            "votes": 116336,
-            "cast": [
-              "Harrison Ford",
-              "Kelly McGillis",
-              "Lukas Haas",
-              "Josef Sommer",
-              "Jan Rubes"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Romance"
-            ],
-            "year": 1985,
-            "runtime": 112,
-            "directors": [
-              "Peter Weir"
-            ]
-          }
-        },
-        {
-          "title": "Death Wish (1974)",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/0cd1111a2b102b9954d09b84d234b725a292f647953e5d998c3e1c3fef2a5cd2",
-          "year": 1974,
-          "imdb": {
-            "id": "tt0071402",
-            "rating": 6.9,
-            "votes": 49204,
-            "cast": [
-              "Charles Bronson",
-              "Hope Lange",
-              "Vincent Gardenia",
-              "Steven Keats",
-              "William Redfield"
-            ],
-            "genres": [
-              "Action",
-              "Crime",
-              "Drama"
-            ],
-            "year": 1974,
-            "runtime": 93,
-            "directors": [
-              "Michael Winner"
-            ]
-          }
-        },
-        {
-          "title": "Murder On The Orient Express",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/62c9eff68e8c5b83ccff35db0fab2cb98326a338b0cde0c05f4d0fd151c27a37",
-          "year": 1974,
-          "imdb": {
-            "id": "tt0071877",
-            "rating": 7.2,
-            "votes": 76006,
-            "cast": [
-              "Albert Finney",
-              "Lauren Bacall",
-              "Ingrid Bergman",
-              "Sean Connery",
-              "Martin Balsam"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 1974,
-            "runtime": 128,
-            "directors": [
-              "Sidney Lumet"
-            ]
-          }
-        },
-        {
-          "title": "Danger: Diabolik",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/6cca6943e7561db84e649ca130b7e96fd3ed4ae435e3d878cd043acec33c46f2",
-          "year": 1968,
-          "runtime": 100,
-          "imdb": {
-            "id": "tt0062861",
-            "rating": 6.5,
-            "votes": 8276,
-            "cast": [
-              "John Phillip Law",
-              "Marisa Mell",
-              "Michel Piccoli",
-              "Adolfo Celi",
-              "Claudio Gora"
-            ],
-            "genres": [
-              "Action",
-              "Comedy",
-              "Crime"
-            ],
-            "year": 1968,
-            "runtime": 105,
-            "directors": [
-              "Mario Bava"
-            ]
-          }
-        },
-        {
-          "title": "The Best Of Youth",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/b57827870d4a81473d40ad6bac3f685fe873aa2f39830e21006797626bcc9e5c",
-          "year": 2003,
-          "imdb": {
-            "id": "tt0346336",
-            "rating": 8.4,
-            "votes": 29196,
-            "cast": [
-              "Luigi Lo Cascio",
-              "Alessio Boni",
-              "Jasmine Trinca",
-              "Adriana Asti",
-              "Sonia Bergamasco"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 2003,
-            "runtime": 374,
-            "directors": [
-              "Marco Tullio Giordana"
-            ]
-          }
-        },
-        {
-          "title": "I'm Not Scared",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/ea99b7443c2661b7c88b5ecdcae58d90d419fd7fdf3a3f39007b17f6094efa9f",
-          "year": 2003,
-          "imdb": {
-            "id": "tt0326977",
-            "rating": 7.4,
-            "votes": 18238,
-            "cast": [
-              "Aitana Sánchez-Gijón",
-              "Dino Abbrescia",
-              "Giorgio Careccia",
-              "Riccardo Zinna",
-              "Michele Vasca"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 2003,
-            "runtime": 108,
-            "directors": [
-              "Gabriele Salvatores"
-            ]
-          }
-        },
-        {
-          "title": "Italian For Beginners",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/68f093dd8b7cdf74951758cb3440542bda691757bdacd40f7a1e2763339ec9bb",
-          "year": 2000,
-          "runtime": 95,
-          "imdb": {
-            "id": "tt0243862",
-            "rating": 7,
-            "votes": 14555,
-            "cast": [
-              "Anders W. Berthelsen",
-              "Ann Eleonora Jørgensen",
-              "Anette Støvelbæk",
-              "Peter Gantzler",
-              "Lars Kaalund"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 2000,
-            "runtime": 112,
-            "directors": [
-              "Lone Scherfig"
-            ]
-          }
-        },
-        {
-          "title": "Children Of Heaven",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/3775820b0929db3e008c2d805a3c99eb76423810da610770100bcd1bfa6fdd10",
-          "year": 1999,
-          "runtime": 88,
-          "imdb": {
-            "id": "tt0118849",
-            "rating": 8.2,
-            "votes": 92133,
-            "cast": [
-              "Reza Naji",
-              "Amir Farrokh Hashemian",
-              "Bahare Seddiqi",
-              "Nafise Jafar-Mohammadi",
-              "Fereshte Sarabandi"
-            ],
-            "genres": [
-              "Drama",
-              "Family",
-              "Sport"
-            ],
-            "year": 1997,
-            "runtime": 89,
-            "directors": [
-              "Majid Majidi"
-            ]
-          }
-        },
-        {
-          "title": "With Or Without You",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/745a2ad5643cf157c69c4a6e4485c7792d447116a3f9bc38b850f7cb46e31f0f",
-          "year": 1999,
-          "imdb": {
-            "id": "tt0160596",
-            "rating": 6.1,
-            "votes": 956,
-            "cast": [
-              "Christopher Eccleston",
-              "Dervla Kirwan",
-              "Yvan Attal",
-              "Julie Graham",
-              "Alun Armstrong"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 1999,
-            "runtime": 93,
-            "directors": [
-              "Michael Winterbottom"
-            ]
-          }
-        },
-        {
-          "title": "It's All True",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/aa4179910d26d21a9827fed184fb6370c8f0e7f23454f7f48970743b36945c05",
-          "year": 1993,
-          "runtime": 86,
-          "imdb": {
-            "id": "tt0107233",
-            "rating": 7.1,
-            "votes": 925,
-            "cast": [
-              "Miguel Ferrer",
-              "Carmen Miranda",
-              "Edmar Morel",
-              "Grande Otelo"
-            ],
-            "genres": [
-              "Documentary"
-            ],
-            "year": 1993,
-            "runtime": 87,
-            "directors": [
-              "Bill Krohn",
-              "Myron Meisel"
-            ]
-          }
-        },
-        {
-          "title": "Grease 2",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/83143e02f22f78cd4850ed5439ba5d6d735962bb833efcab0a193644b5a3872d",
-          "year": 1982,
-          "imdb": {
-            "id": "tt0084021",
-            "rating": 4.7,
-            "votes": 42046,
-            "cast": [
-              "Michelle Pfeiffer",
-              "Maxwell Caulfield",
-              "Lorna Luft",
-              "Maureen Teefy",
-              "Alison Price"
-            ],
-            "genres": [
-              "Comedy",
-              "Music",
-              "Musical"
-            ],
-            "year": 1982,
-            "runtime": 115,
-            "directors": [
-              "Patricia Birch"
-            ]
-          }
-        },
-        {
-          "title": "Atlantic City",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/4dd34adad1a37c48b7b85c2a835c884b8240e28dd89347b90b7d12799f341c08",
-          "year": 1981,
-          "runtime": 104,
-          "imdb": {
-            "id": "tt0080388",
-            "rating": 7.3,
-            "votes": 20202,
-            "cast": [
-              "Burt Lancaster",
-              "Susan Sarandon",
-              "Kate Reid",
-              "Michel Piccoli",
-              "Hollis McLaren"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Romance"
-            ],
-            "year": 1980,
-            "runtime": 104,
-            "directors": [
-              "Louis Malle"
-            ]
-          }
-        },
-        {
-          "title": "Mommie Dearest",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/4ceeed41baf18f88ff3a43de735b5c61d4bc6fae574561eff53f862f974b8dfc",
-          "year": 1981,
-          "imdb": {
-            "id": "tt0082766",
-            "rating": 6.7,
-            "votes": 20444,
-            "cast": [
-              "Faye Dunaway",
-              "Diana Scarwid",
-              "Steve Forrest",
-              "Howard Da Silva",
-              "Mara Hobel"
-            ],
-            "genres": [
-              "Biography",
-              "Drama"
-            ],
-            "year": 1981,
-            "runtime": 129,
-            "directors": [
-              "Frank Perry"
-            ]
-          }
-        },
-        {
-          "title": "Ragtime (Remastered)",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/f59f9946a1df3abbd81d0222e5b270d05849281839a01778fb2ff0649c4d072e",
-          "year": 1981,
-          "imdb": {
-            "id": "tt0082970",
-            "rating": 7.3,
-            "votes": 11777,
-            "cast": [
-              "James Cagney",
-              "Elizabeth McGovern",
-              "Howard E. Rollins Jr.",
-              "Brad Dourif",
-              "Moses Gunn"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1981,
-            "runtime": 155,
-            "directors": [
-              "Miloš Forman"
-            ]
-          }
-        },
-        {
-          "title": "Ordinary People",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/115a94a34eacede429c67f422faf2039daa25a759e84850d2239ae24a2ae09fb",
-          "year": 1980,
-          "imdb": {
-            "id": "tt0081283",
-            "rating": 7.7,
-            "votes": 63050,
-            "cast": [
-              "Donald Sutherland",
-              "Mary Tyler Moore",
-              "Judd Hirsch",
-              "Timothy Hutton",
-              "M. Emmet Walsh"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1980,
-            "runtime": 124,
-            "directors": [
-              "Robert Redford"
-            ]
-          }
-        },
-        {
-          "title": "An Almost Perfect Affair",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/dc9f53152e6ec7b2a70c7cab922f6f278474e5ce0ab584d285a6163a4fd4af96",
-          "year": 1979,
-          "runtime": 92,
-          "imdb": {
-            "id": "tt0078757",
-            "rating": 5.3,
-            "votes": 405,
-            "cast": [
-              "Keith Carradine",
-              "Monica Vitti",
-              "Raf Vallone",
-              "Christian De Sica",
-              "Dick Anthony Williams"
-            ],
-            "genres": [
-              "Comedy",
-              "Romance"
-            ],
-            "year": 1979,
-            "runtime": 93,
-            "directors": [
-              "Michael Ritchie"
-            ]
-          }
-        },
-        {
-          "title": "French Postcards",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/b62413248c45296733cd6e5f0940c842497d23488dd05a4d4304ac4afeb872bb",
-          "year": 1979,
-          "runtime": 95,
-          "imdb": {
-            "id": "tt0079176",
-            "rating": 5.8,
-            "votes": 780,
-            "cast": [
-              "Miles Chapin",
-              "Blanche Baker",
-              "David Marshall Grant",
-              "Valérie Quennessen",
-              "Debra Winger"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 1979,
-            "runtime": 95,
-            "directors": [
-              "Willard Huyck"
-            ]
-          }
-        },
-        {
-          "title": "Islands in the Stream",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/b75c63380303e21d30d36b77793bfd02fb69c95c5f7948f87edd3d7c73f436fe",
-          "year": 1977,
-          "imdb": {
-            "id": "tt0076211",
-            "rating": 6.5,
-            "votes": 1808,
-            "cast": [
-              "George C. Scott",
-              "David Hemmings",
-              "Gilbert Roland",
-              "Susan Tyrrell",
-              "Richard Evans"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1977,
-            "runtime": 104,
-            "directors": [
-              "Franklin J. Schaffner"
-            ]
-          }
-        },
-        {
-          "title": "Looking For Mr. Goodbar",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/20cf9397368e4d9b01b761357323ab25184fdf0290eb06476f2876982d864f14",
-          "year": 1977,
-          "runtime": 136,
-          "imdb": {
-            "id": "tt0076327",
-            "rating": 6.7,
-            "votes": 10204,
-            "cast": [
-              "Diane Keaton",
-              "Richard Gere",
-              "Tuesday Weld",
-              "William Atherton",
-              "Richard Kiley"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1977,
-            "runtime": 136,
-            "directors": [
-              "Richard Brooks"
-            ]
-          }
-        },
-        {
-          "title": "Lifeguard",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/bbbd7353d51abb42d9cc0f0072c1a4eff8600871ef6df3a5e3897c008fa3cc81",
-          "year": 1976,
-          "imdb": {
-            "id": "tt0074798",
-            "rating": 6.6,
-            "votes": 2207,
-            "cast": [
-              "Sam Elliott",
-              "Anne Archer",
-              "Stephen Young",
-              "Parker Stevenson",
-              "Kathleen Quinlan"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 1976,
-            "runtime": 96,
-            "directors": [
-              "Daniel Petrie"
-            ]
-          }
-        },
-        {
-          "title": "The Day of the Locust",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/5374e7df2c4eb1ff66e5307da460d425bcd1c606b877e42f336352ea13e72158",
-          "year": 1975,
-          "imdb": {
-            "id": "tt0072848",
-            "rating": 6.9,
-            "votes": 7159,
-            "cast": [
-              "Donald Sutherland",
-              "Karen Black",
-              "Burgess Meredith",
-              "William Atherton",
-              "Geraldine Page"
-            ],
-            "genres": [
-              "Drama",
-              "Thriller"
-            ],
-            "year": 1975,
-            "runtime": 144,
-            "directors": [
-              "John Schlesinger"
-            ]
-          }
-        },
-        {
-          "title": "Daisy Miller",
-          "price": "$3.99",
-          "resolution": "SD",
-          "image": "https://img.fanflix.co/PARAMOUNT/8c9d96c355f33e8d4d03f30ec7f3279e2a89716ac85215d39a1272d176f72e45",
-          "year": 1974,
-          "runtime": 91,
-          "imdb": {
-            "id": "tt0071385",
-            "rating": 6.2,
-            "votes": 2364,
-            "cast": [
-              "Cybill Shepherd",
-              "Barry Brown",
-              "Cloris Leachman",
-              "Mildred Natwick",
-              "Eileen Brennan"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama",
-              "Romance"
-            ],
-            "year": 1974,
-            "runtime": 91,
-            "directors": [
-              "Peter Bogdanovich"
-            ]
-          }
-        },
-        {
-          "title": "The Klansman",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/f4bd650c2883cc5d1dda90c1a8df267091af568a60670d99b237971a9c88e5ba",
-          "year": 1974,
-          "runtime": 112,
-          "imdb": {
-            "id": "tt0071721",
-            "rating": 5.3,
-            "votes": 2043,
-            "cast": [
-              "Lee Marvin",
-              "Richard Burton",
-              "Cameron Mitchell",
-              "O.J. Simpson",
-              "Lola Falana"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Thriller"
-            ],
-            "year": 1974,
-            "runtime": 112,
-            "directors": [
-              "Terence Young"
-            ]
-          }
-        },
-        {
-          "title": "Bang The Drum Slowly",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/788baf2150f0263adb4fd0735d14ff8815589a67e9949e584986f5c685ede2ca",
-          "year": 1973,
-          "runtime": 98,
-          "imdb": {
-            "id": "tt0069765",
-            "rating": 6.7,
-            "votes": 6949,
-            "cast": [
-              "Michael Moriarty",
-              "Robert De Niro",
-              "Vincent Gardenia",
-              "Phil Foster",
-              "Ann Wedgeworth"
-            ],
-            "genres": [
-              "Drama",
-              "Sport"
-            ],
-            "year": 1973,
-            "runtime": 96,
-            "directors": [
-              "John D. Hancock"
-            ]
-          }
-        },
-        {
-          "title": "The Optimists",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/c31d9a1ee6de4fe15f373e0260fbf6a6c3e26c99efc565210fce866a10437610",
-          "year": 1973,
-          "imdb": {
-            "id": "tt0070488",
-            "rating": 6.6,
-            "votes": 639,
-            "cast": [
-              "Peter Sellers",
-              "Donna Mullane",
-              "John Chaffey",
-              "David Daker",
-              "Marjorie Yates"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1973,
-            "runtime": 110,
-            "directors": [
-              "Anthony Simmons"
-            ]
-          }
-        },
-        {
-          "title": "Julius Caesar",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/215591cb0350174ff3ff8e9234ea8c2ddd6b42df5e88e622e1565bc492f0fc31",
-          "year": 1970,
-          "imdb": {
-            "id": "tt0065922",
-            "rating": 6.1,
-            "votes": 2404,
-            "cast": [
-              "Charlton Heston",
-              "Jason Robards",
-              "John Gielgud",
-              "Richard Johnson",
-              "Robert Vaughn"
-            ],
-            "genres": [
-              "Drama",
-              "History",
-              "War"
-            ],
-            "year": 1970,
-            "runtime": 117,
-            "directors": [
-              "Stuart Burge"
-            ]
-          }
-        },
-        {
-          "title": "Love Story",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/bd6b9a0ed8a546010a98cbe7b4a214d5574d491168c455dcd3a298bf50cab8ab",
-          "year": 1970,
-          "imdb": {
-            "id": "tt0066011",
-            "rating": 6.9,
-            "votes": 40989,
-            "cast": [
-              "Ali MacGraw",
-              "Ryan O'Neal",
-              "John Marley",
-              "Ray Milland",
-              "Russell Nype"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 1970,
-            "runtime": 100,
-            "directors": [
-              "Arthur Hiller"
-            ]
-          }
-        },
-        {
-          "title": "The Molly Maguires",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/b345ba1ecaaa36bd5d910311c8cb36923e6f71a5c7c044f24ee504fa3ed64d05",
-          "year": 1970,
-          "imdb": {
-            "id": "tt0066090",
-            "rating": 6.9,
-            "votes": 4965,
-            "cast": [
-              "Sean Connery",
-              "Richard Harris",
-              "Samantha Eggar",
-              "Frank Finlay",
-              "Anthony Zerbe"
-            ],
-            "genres": [
-              "Drama",
-              "History"
-            ],
-            "year": 1970,
-            "runtime": 124,
-            "directors": [
-              "Martin Ritt"
-            ]
-          }
-        },
-        {
-          "title": "Tropic of Cancer",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/fe4b523a5a910f88509832cadabe959b0632e7bcb5a1c8c6d870b35cf5c3fa20",
-          "year": 1970,
-          "runtime": 87,
-          "imdb": {
-            "id": "tt0066494",
-            "rating": 5.5,
-            "votes": 792,
-            "cast": [
-              "Rip Torn",
-              "James T. Callahan",
-              "Ellen Burstyn",
-              "David Baur",
-              "Laurence Lignières"
-            ],
-            "genres": [
-              "Biography",
-              "Drama"
-            ],
-            "year": 1970,
-            "runtime": 87,
-            "directors": [
-              "Joseph Strick"
-            ]
-          }
-        },
-        {
-          "title": "Romeo and Juliet",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/3b5530c1366373f72878e61e78e8f1becb8eb02219354c5e13faa823f1c13001",
-          "year": 1968,
-          "imdb": {
-            "id": "tt0063518",
-            "rating": 7.6,
-            "votes": 38082,
-            "cast": [
-              "Leonard Whiting",
-              "Olivia Hussey",
-              "John McEnery",
-              "Milo O'Shea",
-              "Pat Heywood"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 1968,
-            "runtime": 138,
-            "directors": [
-              "Franco Zeffirelli"
-            ]
-          }
-        },
-        {
-          "title": "The Naked Prey",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/b0e378f295dae5458fc79bb571deef8f8b5f14d6c9072cb72ca1e02dc3e5b8d0",
-          "year": 1966,
-          "imdb": {
-            "id": "tt0060736",
-            "rating": 7.3,
-            "votes": 6418,
-            "cast": [
-              "Cornel Wilde",
-              "Gert van den Bergh",
-              "Ken Gampu",
-              "Patrick Mynhardt",
-              "Bella Randles"
-            ],
-            "genres": [
-              "Adventure",
-              "Drama",
-              "Thriller"
-            ],
-            "year": 1965,
-            "runtime": 96,
-            "directors": [
-              "Cornel Wilde"
-            ]
-          }
-        },
-        {
-          "title": "Harlow",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/a830be22b8a04a171a7bfd5204d4fa82955832123d891db182f9177e37fde54e",
-          "year": 1965,
-          "runtime": 125,
-          "imdb": {
-            "id": "tt0059252",
-            "rating": 5.5,
-            "votes": 1288,
-            "cast": [
-              "Carroll Baker",
-              "Red Buttons",
-              "Raf Vallone",
-              "Angela Lansbury",
-              "Peter Lawford"
-            ],
-            "genres": [
-              "Biography",
-              "Drama",
-              "Romance"
-            ],
-            "year": 1965,
-            "runtime": 125,
-            "directors": [
-              "Gordon Douglas"
-            ]
-          }
-        },
-        {
-          "title": "The Pawnbroker",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/5045b9916e819ca4546975361e83ddeb785a53e1a6016b0a72a1a22e24d1b027",
-          "year": 1965,
-          "runtime": 116,
-          "imdb": {
-            "id": "tt0059575",
-            "rating": 7.6,
-            "votes": 11933,
-            "cast": [
-              "Rod Steiger",
-              "Geraldine Fitzgerald",
-              "Brock Peters",
-              "Jaime Sánchez",
-              "Thelma Oliver"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1964,
-            "runtime": 116,
-            "directors": [
-              "Sidney Lumet"
-            ]
-          }
-        },
-        {
-          "title": "The Sons of Katie Elder",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/65c0d2047d1549f09630fc1f5eb0d40a7414e6b35d83edd7fa1edcb60e0400b3",
-          "year": 1965,
-          "imdb": {
-            "id": "tt0059740",
-            "rating": 7.1,
-            "votes": 20027,
-            "cast": [
-              "John Wayne",
-              "Dean Martin",
-              "Martha Hyer",
-              "Michael Anderson Jr.",
-              "Earl Holliman"
-            ],
-            "genres": [
-              "Drama",
-              "Western"
-            ],
-            "year": 1965,
-            "runtime": 122,
-            "directors": [
-              "Henry Hathaway"
-            ]
-          }
-        },
-        {
-          "title": "McLintock! (Producer's Cut)",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/2d052b572ff6aea7338fb55ec7e37e2e9468dce4f875f84bae1d22dd6c7864fb",
-          "year": 1963,
-          "runtime": 127,
-          "imdb": {
-            "id": "tt0057298",
-            "rating": 7.1,
-            "votes": 18699,
-            "cast": [
-              "John Wayne",
-              "Maureen O'Hara",
-              "Patrick Wayne",
-              "Stefanie Powers",
-              "Jack Kruschen"
-            ],
-            "genres": [
-              "Comedy",
-              "Western"
-            ],
-            "year": 1963,
-            "runtime": 126,
-            "directors": [
-              "Andrew V. McLaglen"
-            ]
-          }
-        },
-        {
-          "title": "Papa's Delicate Condition",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/1623891023723f6baa948128410abaf6f5ea8fa5aa049ae2a82b954dd3a85c3e",
-          "year": 1963,
-          "runtime": 98,
-          "imdb": {
-            "id": "tt0057400",
-            "rating": 6.5,
-            "votes": 870,
-            "cast": [
-              "Jackie Gleason",
-              "Glynis Johns",
-              "Charles Ruggles",
-              "Laurel Goodwin",
-              "Linda Bruhl"
-            ],
-            "genres": [
-              "Comedy"
-            ],
-            "year": 1963,
-            "runtime": 98,
-            "directors": [
-              "George Marshall"
-            ]
-          }
-        },
-        {
-          "title": "The Horrible Dr. Hichcock",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/8c182e524cd1b3c481a14f3fc5f1f7abf1e85206dd146dc39e8429c4b6a62aae",
-          "year": 1962,
-          "runtime": 76,
-          "imdb": {
-            "id": "tt0056315",
-            "rating": 6.3,
-            "votes": 2413,
-            "cast": [
-              "Barbara Steele",
-              "Robert Flemyng",
-              "Silvano Tranquilli",
-              "Maria Teresa Vianello",
-              "Harriet Medin"
-            ],
-            "genres": [
-              "Horror"
-            ],
-            "year": 1962,
-            "runtime": 76,
-            "directors": [
-              "Riccardo Freda"
-            ]
-          }
-        },
-        {
-          "title": "The Last Train From Gun Hill",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/240b3df0d8d869bd2e1ee95444226e5a043f32209e93981af1c0618bfa39ff51",
-          "year": 1959,
-          "imdb": {
-            "id": "tt0052993",
-            "rating": 7.3,
-            "votes": 10038,
-            "cast": [
-              "Kirk Douglas",
-              "Anthony Quinn",
-              "Carolyn Jones",
-              "Earl Holliman",
-              "Brad Dexter"
-            ],
-            "genres": [
-              "Drama",
-              "Western"
-            ],
-            "year": 1959,
-            "runtime": 95,
-            "directors": [
-              "John Sturges"
-            ]
-          }
-        },
-        {
-          "title": "Bullwhip",
-          "price": "$3.99",
-          "resolution": "SD",
-          "image": "https://img.fanflix.co/PARAMOUNT/725b955fc5b5f8356368808544760ab776f4069dbf6ff969228c0a58369e6d6a",
-          "year": 1958,
-          "imdb": {
-            "id": "tt0051438",
-            "rating": 5.3,
-            "votes": 596,
-            "cast": [
-              "Guy Madison",
-              "Rhonda Fleming",
-              "James Griffith",
-              "Don Beddoe",
-              "Peter Adams"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Romance"
-            ],
-            "year": 1958,
-            "runtime": 80,
-            "directors": [
-              "Harmon Jones"
-            ]
-          }
-        },
-        {
-          "title": "The Colossus of New York",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/7a2c7523027ff57f605d4feb98514dae2cfd46b981ffafb0668eaeda3d53edd8",
-          "year": 1958,
-          "imdb": {
-            "id": "tt0051484",
-            "rating": 5.9,
-            "votes": 1471,
-            "cast": [
-              "John Baragrey",
-              "Mala Powers",
-              "Otto Kruger",
-              "Robert Hutton",
-              "Ross Martin"
-            ],
-            "genres": [
-              "Horror",
-              "Sci-Fi"
-            ],
-            "year": 1958,
-            "runtime": 70,
-            "directors": [
-              "Eugène Lourié"
-            ]
-          }
-        },
-        {
-          "title": "Come Next Spring",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/2567079d90ac09a72f2f372dfae421993e94a845a3fed55e5a4d27627734fc23",
-          "year": 1956,
-          "imdb": {
-            "id": "tt0049088",
-            "rating": 7.1,
-            "votes": 800,
-            "cast": [
-              "Ann Sheridan",
-              "Steve Cochran",
-              "Walter Brennan",
-              "Sherry Jackson",
-              "Richard Eyer"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 1956,
-            "runtime": 92,
-            "directors": [
-              "R.G. Springsteen"
-            ]
-          }
-        },
-        {
-          "title": "The Desperate Hours",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/fb460552e370175ca64b14ae2de64fc04673ff65d588e68151fd13ee6d9eacbe",
-          "year": 1955,
-          "runtime": 113,
-          "imdb": {
-            "id": "tt0047985",
-            "rating": 7.5,
-            "votes": 12043,
-            "cast": [
-              "Humphrey Bogart",
-              "Fredric March",
-              "Arthur Kennedy",
-              "Martha Scott",
-              "Dewey Martin"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Film-Noir"
-            ],
-            "year": 1955,
-            "runtime": 112,
-            "directors": [
-              "William Wyler"
-            ]
-          }
-        },
-        {
-          "title": "Shane",
-          "price": "$3.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/PARAMOUNT/67439bc31434bd92f911ccf97120348186050765bdff654f1c301369cfeb5a8d",
-          "year": 1953,
-          "imdb": {
-            "id": "tt0046303",
-            "rating": 7.6,
-            "votes": 48605,
-            "cast": [
-              "Alan Ladd",
-              "Jean Arthur",
-              "Van Heflin",
-              "Brandon De Wilde",
-              "Jack Palance"
-            ],
-            "genres": [
-              "Drama",
-              "Western"
-            ],
-            "year": 1953,
-            "runtime": 118,
-            "directors": [
-              "George Stevens"
-            ]
-          }
-        },
-        {
-          "title": "The Men",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/77ecd291919277d5b855e8afb9752e588a6107b198059f76f499cd1b71c9cf30",
-          "year": 1950,
-          "imdb": {
-            "id": "tt0042727",
-            "rating": 7.1,
-            "votes": 5712,
-            "cast": [
-              "Marlon Brando",
-              "Teresa Wright",
-              "Everett Sloane",
-              "Jack Webb",
-              "Richard Erdman"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1950,
-            "runtime": 87,
-            "directors": [
-              "Fred Zinnemann"
-            ]
-          }
-        },
-        {
-          "title": "The Furies",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/d457464575fd3e12bea79fd39ea26972e0d096faee20219190d446405e3dcdb3",
-          "year": 1950,
-          "runtime": 109,
-          "imdb": {
-            "id": "tt0042490",
-            "rating": 7.2,
-            "votes": 4458,
-            "cast": [
-              "Barbara Stanwyck",
-              "Wendell Corey",
-              "Walter Huston",
-              "Judith Anderson",
-              "Gilbert Roland"
-            ],
-            "genres": [
-              "Drama",
-              "Western"
-            ],
-            "year": 1950,
-            "runtime": 109,
-            "directors": [
-              "Anthony Mann"
-            ]
-          }
-        },
-        {
-          "title": "Pimpernel Smith",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/61aa47f30d41d6dbf34dcd90fa7a840cfcc68b5ea16e47388eb8fb724f80061a",
-          "year": 1941,
-          "imdb": {
-            "id": "tt0034027",
-            "rating": 7.2,
-            "votes": 2061,
-            "cast": [
-              "Leslie Howard",
-              "Francis L. Sullivan",
-              "Allan Jeayes",
-              "Mary Morris",
-              "Hugh McDermott"
-            ],
-            "genres": [
-              "Adventure",
-              "Drama",
-              "Thriller"
-            ],
-            "year": 1941,
-            "runtime": 120,
-            "directors": [
-              "Leslie Howard"
-            ]
-          }
-        },
-        {
-          "title": "The Adventures of Sherlock Holmes",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/8ddf121227dcbf70012e37af386373764fc15d66675d1c3fc4b9b893efd0614e",
-          "year": 1939,
-          "runtime": 82,
-          "imdb": {
-            "id": "tt0031022",
-            "rating": 7.2,
-            "votes": 8387,
-            "cast": [
-              "Basil Rathbone",
-              "Nigel Bruce",
-              "Ida Lupino",
-              "Alan Marshal",
-              "Terry Kilburn"
-            ],
-            "genres": [
-              "Crime",
-              "Mystery",
-              "Thriller"
-            ],
-            "year": 1939,
-            "runtime": 85,
-            "directors": [
-              "Alfred L. Werker"
-            ]
-          }
-        },
-        {
-          "title": "Sherlock Holmes and The Hound of The Baskervilles",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/48008af918988c3e09f50b3f339f2276977d34e85a35d347682cc541220c0eb0",
-          "year": 1939,
-          "runtime": 100,
-          "imdb": {
-            "id": "tt0031448",
-            "rating": 7.4,
-            "votes": 13306,
-            "manual": true,
-            "cast": [
-              "Basil Rathbone",
-              "Nigel Bruce",
-              "Richard Greene",
-              "Wendy Barrie",
-              "Lionel Atwill"
-            ],
-            "genres": [
-              "Crime",
-              "Mystery",
-              "Thriller"
-            ],
-            "year": 1939,
-            "runtime": 80,
-            "directors": [
-              "Sidney Lanfield"
-            ]
-          }
-        },
-        {
-          "title": "Sherlock Holmes In Terror by Night",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/a599f47ddc03b81e35ab62d6106cb82c8beb7729043e0fe622fc2ceca0a242ea",
-          "year": 1946,
-          "runtime": 60,
-          "imdb": {
-            "id": "tt0039017",
-            "rating": 6.7,
-            "votes": 7901,
-            "manual": true,
-            "cast": [
-              "Basil Rathbone",
-              "Nigel Bruce",
-              "Alan Mowbray",
-              "Dennis Hoey",
-              "Renee Godfrey"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Film-Noir"
-            ],
-            "year": 1946,
-            "runtime": 60,
-            "directors": [
-              "Roy William Neill"
-            ]
-          }
-        },
-        {
-          "title": "Sherlock Holmes in Dressed to Kill",
-          "price": "$3.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/PARAMOUNT/3fedc5605b2d298c67718548a77c225f4c3667b6cc2696cbf133b68992fa96f8",
-          "year": 1946,
-          "runtime": 72,
-          "imdb": {
-            "id": "tt0038494",
-            "rating": 6.7,
-            "votes": 7840,
-            "manual": true,
-            "cast": [
-              "Basil Rathbone",
-              "Nigel Bruce",
-              "Patricia Morison",
-              "Edmund Breon",
-              "Frederick Worlock"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 1946,
-            "runtime": 71,
-            "directors": [
-              "Roy William Neill"
             ]
           }
         }
