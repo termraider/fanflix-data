@@ -119,14 +119,60 @@
           "price": "",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/f726244acaee217ee1411888473c1b1e3769c89a0aa3f0ffdc732a556f8a9c47",
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt21445686",
+            "rating": 7.5,
+            "votes": 4697,
+            "manual": true,
+            "cast": [
+              "Jensen Ackles",
+              "Laila Berzins",
+              "Frances Callier",
+              "Greg Chun",
+              "David Dastmalchian"
+            ],
+            "genres": [
+              "Action",
+              "Animation",
+              "Crime"
+            ],
+            "year": 2021,
+            "runtime": 168,
+            "directors": [
+              "Chris Palmer"
+            ]
+          }
         },
         {
           "title": "Batman: Hush",
           "price": "",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/wb/d8372bab-a7c0-47fb-bfa4-836021b771ba-2x3.png",
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt8752440",
+            "rating": 6.9,
+            "votes": 26890,
+            "manual": true,
+            "cast": [
+              "Jason O'Mara",
+              "Jennifer Morrison",
+              "Stuart Allan",
+              "Sachie Alessio",
+              "Geoffrey Arend"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2019,
+            "runtime": 81,
+            "directors": [
+              "Justin Copeland"
+            ]
+          }
         },
         {
           "title": "Batman: The Killing Joke",
@@ -770,7 +816,36 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/f5f189c680c98706f4b706b5688397d0d65c336b6d7d40e81301d32ecea29f0b",
           "seasons": 1,
-          "year": 2024
+          "year": 2024,
+          "imdb": {
+            "id": "tt26656917",
+            "rating": 7.6,
+            "votes": 38049,
+            "manual": true,
+            "season": {
+              "n": 1,
+              "rating": 7.6,
+              "votes": 14346,
+              "episodes": 10
+            },
+            "cast": [
+              "Michael Fassbender",
+              "Jeffrey Wright",
+              "Jodie Turner-Smith",
+              "Katherine Waterston",
+              "Harriet Sansom Harris"
+            ],
+            "genres": [
+              "Drama",
+              "Thriller"
+            ],
+            "year": 2024,
+            "runtime": 60,
+            "directors": [
+              "Neil Burger",
+              "Grant Heslov"
+            ]
+          }
         },
         {
           "title": "Central Intelligence: The Agency: Season 2",
@@ -778,7 +853,36 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/11980f4dbcc1964cb38a87b731255ba0398d3d21b7c41ab25ebbc5b690e45eac",
           "seasons": 1,
-          "year": 2026
+          "year": 2026,
+          "imdb": {
+            "id": "tt26656917",
+            "rating": 7.6,
+            "votes": 38049,
+            "manual": true,
+            "season": {
+              "n": 2,
+              "rating": 8.3,
+              "votes": 7746,
+              "episodes": 10
+            },
+            "cast": [
+              "Michael Fassbender",
+              "Jeffrey Wright",
+              "Jodie Turner-Smith",
+              "Katherine Waterston",
+              "Harriet Sansom Harris"
+            ],
+            "genres": [
+              "Drama",
+              "Thriller"
+            ],
+            "year": 2024,
+            "runtime": 60,
+            "directors": [
+              "Neil Burger",
+              "Grant Heslov"
+            ]
+          }
         },
         {
           "title": "Girl Taken: Season 1",
@@ -1706,7 +1810,30 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/6a240819a5c952c9f84f79b8c2e3b952db0bbb4319e4bd880cb5c39aa20542cc",
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2712612",
+            "rating": 7.8,
+            "votes": 14147,
+            "manual": true,
+            "cast": [
+              "Derek Waters",
+              "Bennie Arthur",
+              "Craig Cackowski",
+              "Maria Blasucci",
+              "Mort Burke"
+            ],
+            "genres": [
+              "Comedy",
+              "History"
+            ],
+            "year": 2013,
+            "runtime": 22,
+            "directors": [
+              "Jeremy Konner",
+              "Derek Waters"
+            ]
+          }
         },
         {
           "title": "Among Us: Season 1",
@@ -1784,7 +1911,31 @@
           "price": "$9.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/354bd345cb3f936193d07e72546013cfd2435bb0ffd6a477c19e6a5d1935edb3",
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt10473306",
+            "rating": 7.1,
+            "votes": 3213,
+            "manual": true,
+            "cast": [
+              "Bryce Gheisar",
+              "Malia Baker",
+              "Beatrice Kitsos",
+              "Arjun Athalye",
+              "Dominic Mariche"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 2019,
+            "runtime": 44,
+            "directors": [
+              "Dean Israelite",
+              "Jeff Wadlow"
+            ]
+          }
         },
         {
           "title": "Avatar: The Last Airbender + The Legend of Korra The Complete Series Bundle",
@@ -1928,7 +2079,31 @@
           "price": "$9.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/f98d9d4ab84661e4ea59492fa7fcbfcc95d63a889df21196f9e6c1c2535b4f31",
-          "year": 2026
+          "year": 2026,
+          "imdb": {
+            "id": "tt3121722",
+            "rating": 6.1,
+            "votes": 8249,
+            "manual": true,
+            "cast": [
+              "Ron Pardo",
+              "Lilly Noelle Bartlam",
+              "Kallan Holley",
+              "Justin Paul Kelly",
+              "Devan Cohen"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2013,
+            "runtime": 23,
+            "directors": [
+              "Charles E. Bastien",
+              "Paul H. Brown"
+            ]
+          }
         }
       ]
     },
@@ -2795,7 +2970,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/acb63dc7-bce4-45e3-a23c-c8294dacec5a-2x3.png",
-          "year": 1982
+          "year": 1982,
+          "imdb": {
+            "id": "tt0085636",
+            "rating": 5.2,
+            "votes": 70704,
+            "manual": true,
+            "cast": [
+              "Tom Atkins",
+              "Stacey Nelkin",
+              "Dan O'Herlihy",
+              "Michael Currie",
+              "Ralph Strait"
+            ],
+            "genres": [
+              "Horror",
+              "Mystery",
+              "Sci-Fi"
+            ],
+            "year": 1982,
+            "runtime": 98,
+            "directors": [
+              "Tommy Lee Wallace"
+            ]
+          }
         },
         {
           "title": "Halloween II",
@@ -3068,19 +3266,88 @@
               "title": "Pitch Black - Unrated Director's Cut",
               "resolution": "HD",
               "year": 2000,
-              "image": "https://img.fanflix.co/martwork/universal/93b403a5-f6fe-49de-95d5-ee58df11074f-2x3.png"
+              "image": "https://img.fanflix.co/martwork/universal/93b403a5-f6fe-49de-95d5-ee58df11074f-2x3.png",
+              "imdb": {
+                "id": "tt0134847",
+                "rating": 7,
+                "votes": 267309,
+                "manual": true,
+                "cast": [
+                  "Radha Mitchell",
+                  "Cole Hauser",
+                  "Vin Diesel",
+                  "Keith David",
+                  "Lewis Fitz-Gerald"
+                ],
+                "genres": [
+                  "Horror",
+                  "Sci-Fi",
+                  "Thriller"
+                ],
+                "year": 2000,
+                "runtime": 109,
+                "directors": [
+                  "David Twohy"
+                ]
+              }
             },
             {
               "title": "The Chronicles of Riddick - Unrated Director's Cut",
               "resolution": "HD",
               "year": 2004,
-              "image": "https://img.fanflix.co/martwork/universal/8e4c505d-cd25-4d09-9329-71fcea969c65-2x3.png"
+              "image": "https://img.fanflix.co/martwork/universal/8e4c505d-cd25-4d09-9329-71fcea969c65-2x3.png",
+              "imdb": {
+                "id": "tt0296572",
+                "rating": 6.6,
+                "votes": 254537,
+                "manual": true,
+                "cast": [
+                  "Vin Diesel",
+                  "Judi Dench",
+                  "Colm Feore",
+                  "Thandiwe Newton",
+                  "Karl Urban"
+                ],
+                "genres": [
+                  "Action",
+                  "Adventure",
+                  "Sci-Fi"
+                ],
+                "year": 2004,
+                "runtime": 119,
+                "directors": [
+                  "David Twohy"
+                ]
+              }
             },
             {
               "title": "Riddick - Unrated Director's Cut",
               "resolution": "HD",
               "year": 2013,
-              "image": "https://img.fanflix.co/martwork/universal/c1c3bee7-9532-4e7a-bbae-92d0f26e33dc-2x3.png"
+              "image": "https://img.fanflix.co/martwork/universal/c1c3bee7-9532-4e7a-bbae-92d0f26e33dc-2x3.png",
+              "imdb": {
+                "id": "tt1411250",
+                "rating": 6.4,
+                "votes": 188868,
+                "manual": true,
+                "cast": [
+                  "Vin Diesel",
+                  "Karl Urban",
+                  "Katee Sackhoff",
+                  "Jordi Mollà",
+                  "Matt Nable"
+                ],
+                "genres": [
+                  "Action",
+                  "Adventure",
+                  "Sci-Fi"
+                ],
+                "year": 2013,
+                "runtime": 119,
+                "directors": [
+                  "David Twohy"
+                ]
+              }
             }
           ]
         },
@@ -3532,7 +3799,31 @@
           "price": "$9.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/UNIVERSAL/6556cf1769d49a6878273f7879d2fcd0aa61816c797ba1420e6c874326f23cd6",
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt2709692",
+            "rating": 6.4,
+            "votes": 117657,
+            "manual": true,
+            "cast": [
+              "Benedict Cumberbatch",
+              "Cameron Seely",
+              "Rashida Jones",
+              "Pharrell Williams",
+              "Tristan O'Hare"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2018,
+            "runtime": 86,
+            "directors": [
+              "Yarrow Cheney",
+              "Scott Mosier"
+            ]
+          }
         },
         {
           "title": "Dr. Seuss' How The Grinch Stole Christmas",
@@ -3540,7 +3831,30 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/4dd5fdaf-e29d-4f0d-9e5d-98b560a98f7d-2x3.png",
           "year": 2000,
-          "runtime": 104
+          "runtime": 104,
+          "imdb": {
+            "id": "tt0170016",
+            "rating": 6.4,
+            "votes": 339656,
+            "manual": true,
+            "cast": [
+              "Jim Carrey",
+              "Taylor Momsen",
+              "Kelley",
+              "Jeffrey Tambor",
+              "Christine Baranski"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2000,
+            "runtime": 105,
+            "directors": [
+              "Ron Howard"
+            ]
+          }
         },
         {
           "title": "Rudolph the Red-Nosed Reindeer",
@@ -3897,7 +4211,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/7298de4e39569992fff3014c4f9bde9a33f0b759a41e17c13dcd27477f5ca227",
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt3816346",
+            "rating": 6.5,
+            "votes": 640,
+            "manual": true,
+            "cast": [
+              "Jason Alexander",
+              "Sean Hayes",
+              "Dennis Haysbert",
+              "Nick Jameson",
+              "Tom Kenny"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2014,
+            "runtime": 42,
+            "directors": [
+              "Peter Avanzino"
+            ]
+          }
         },
         {
           "title": "The Man Who Invented Christmas",
@@ -3933,14 +4270,58 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/d78d6935-afaf-4fa8-938d-897334a2a82e-2x3.png",
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt5801302",
+            "rating": 4.2,
+            "votes": 314,
+            "manual": true,
+            "cast": [
+              "Edward Asner",
+              "Eric Roberts",
+              "Ellie Patrikios",
+              "Rachel Elizabeth Ames",
+              "Carrie Schroeder"
+            ],
+            "genres": [
+              "Family"
+            ],
+            "year": 2017,
+            "runtime": 94,
+            "directors": [
+              "Bryan Michael Stoller"
+            ]
+          }
         },
         {
           "title": "Mariah Carey's All I Want For Christmas Is You",
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/44640b22-2f25-45b0-a90d-1afa05d48651-2x3.png",
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt6678950",
+            "rating": 5.4,
+            "votes": 1518,
+            "manual": true,
+            "cast": [
+              "Mariah Carey",
+              "Breanna Yde",
+              "Henry Winkler",
+              "Laya DeLeon Hayes",
+              "Montse Hernandez"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2017,
+            "runtime": 91,
+            "directors": [
+              "Guy Vasilovich"
+            ]
+          }
         },
         {
           "title": "Almost Christmas",
@@ -4005,7 +4386,28 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/dfe6b8a0-8a7e-47e4-9bef-64d92fc64591-2x3.png",
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2406468",
+            "rating": 4.8,
+            "votes": 463,
+            "manual": true,
+            "cast": [
+              "Luke Perry",
+              "Ariana Bagley",
+              "Taylor Negron",
+              "Adam Johnson",
+              "James Andrews"
+            ],
+            "genres": [
+              "Family"
+            ],
+            "year": 2013,
+            "runtime": 86,
+            "directors": [
+              "Benjamin Gourley"
+            ]
+          }
         },
         {
           "title": "The Best Man Holiday",
@@ -4071,7 +4473,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/7e7fa9d5-0bb8-4c51-8cba-2eb7f71a1f10-2x3.png",
-          "year": 2011
+          "year": 2011,
+          "imdb": {
+            "id": "tt2091240",
+            "rating": 5.5,
+            "votes": 1953,
+            "manual": true,
+            "cast": [
+              "Diana Kaarina",
+              "Jennifer Waris",
+              "Rachel Drance",
+              "Nevada Brandt",
+              "Lauren Lavoie"
+            ],
+            "genres": [
+              "Animation",
+              "Family",
+              "Musical"
+            ],
+            "year": 2011,
+            "runtime": 74,
+            "directors": [
+              "Mark Baldo"
+            ]
+          }
         },
         {
           "title": "It's a Very Merry Muppet Christmas Movie",
@@ -4107,7 +4532,30 @@
           "price": "$4.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/martwork/universal/6d53c480-3500-41ba-8a76-792a63e0c0c3-2x3.png",
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt0288441",
+            "rating": 6.4,
+            "votes": 10836,
+            "manual": true,
+            "cast": [
+              "Kelly Sheridan",
+              "Kirby Morrow",
+              "Tim Curry",
+              "Peter Kelamis",
+              "Christopher Gaze"
+            ],
+            "genres": [
+              "Animation",
+              "Family",
+              "Musical"
+            ],
+            "year": 2001,
+            "runtime": 76,
+            "directors": [
+              "Owen Hurley"
+            ]
+          }
         },
         {
           "title": "Curious George: A Very Monkey Christmas",
@@ -4144,7 +4592,30 @@
           "price": "$4.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/martwork/universal/9ab714ed-ef7e-4582-989c-157e1b6e9bbf-2x3.png",
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt1314715",
+            "rating": 6.4,
+            "votes": 4600,
+            "manual": true,
+            "cast": [
+              "Kelly Sheridan",
+              "Morwenna Banks",
+              "Melissa Lyons",
+              "Prudence Edwards",
+              "Leanne Araya"
+            ],
+            "genres": [
+              "Animation",
+              "Family"
+            ],
+            "year": 2008,
+            "runtime": 76,
+            "directors": [
+              "William Lau",
+              "David Mitton"
+            ]
+          }
         },
         {
           "title": "The Munsters' Scary Little Christmas",
@@ -4180,7 +4651,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/0f58db603e682114d08e079446a26f2112f78f692ba164ccbbd1a66dfad29f71",
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0488147",
+            "rating": 4.3,
+            "votes": 1109,
+            "manual": true,
+            "cast": [
+              "Kenny Blank",
+              "Grey DeLisle",
+              "Jeannie Elias",
+              "Bill Fagerbakke",
+              "Evan Gore"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2005,
+            "runtime": 67,
+            "directors": [
+              "Greg Sullivan"
+            ]
+          }
         },
         {
           "title": "Felix the Cat Saves Christmas",
@@ -4188,7 +4682,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/5d94af48c76a78937f8f73a68b308a7a88db7684f36d2d8d2c6885f7fc413d69",
           "year": 2004,
-          "runtime": 73
+          "runtime": 73,
+          "imdb": {
+            "id": "tt0439567",
+            "rating": 5,
+            "votes": 205,
+            "manual": true,
+            "cast": [
+              "Dave Coulier",
+              "Tom Bosley",
+              "Don Oriolo",
+              "Jason Marsden",
+              "Catie Gresham"
+            ],
+            "genres": [
+              "Animation",
+              "Family",
+              "Musical"
+            ],
+            "year": 2004,
+            "runtime": 71,
+            "directors": [
+              "Don Oriolo"
+            ]
+          }
         },
         {
           "title": "Stealing Christmas",
@@ -4254,7 +4771,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/d26f1124b6a30a05a42bb82c4c0a30ceb4a11954c8d15f1fdbb2328871c57b30",
           "year": 2001,
-          "runtime": 90
+          "runtime": 90,
+          "imdb": {
+            "id": "tt0273995",
+            "rating": 5.9,
+            "votes": 720,
+            "manual": true,
+            "cast": [
+              "Gavin Fink",
+              "John Corbett",
+              "Stacy Edwards",
+              "Michael O'Keefe",
+              "Jack Palance"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2001,
+            "runtime": 91,
+            "directors": [
+              "Joshua Butler"
+            ]
+          }
         },
         {
           "title": "The Family Man",
@@ -4291,7 +4831,30 @@
           "resolution": "SD",
           "image": "https://img.fanflix.co/martwork/9571c6249ab537c2349ca04b485ac46dfb8ced52b580249aac1abc255905ab08",
           "year": 1999,
-          "runtime": 80
+          "runtime": 80,
+          "imdb": {
+            "id": "tt0284946",
+            "rating": 4.6,
+            "votes": 1336,
+            "manual": true,
+            "cast": [
+              "Brendon Ryan Barrett",
+              "Kathleen Barr",
+              "Ian James Corlett",
+              "David Kaye",
+              "Graeme Kingston"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2000,
+            "runtime": 84,
+            "directors": [
+              "Owen Hurley"
+            ]
+          }
         },
         {
           "title": "Santa Claus Is Comin' to Town",
@@ -4328,7 +4891,31 @@
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/20d509ec42d879ea6bab9d9568bbaa30f121a970f8ea25af378bd23f709f80fa",
-          "year": 1969
+          "year": 1969,
+          "imdb": {
+            "id": "tt0064349",
+            "rating": 7.3,
+            "votes": 25207,
+            "manual": true,
+            "cast": [
+              "Jackie Vernon",
+              "Billy De Wolfe",
+              "Jimmy Durante",
+              "Paul Frees",
+              "June Foray"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Drama"
+            ],
+            "year": 1969,
+            "runtime": 25,
+            "directors": [
+              "Jules Bass",
+              "Arthur Rankin Jr."
+            ]
+          }
         },
         {
           "title": "The Little Drummer Boy",
@@ -4487,7 +5074,31 @@
               "title": "Frosty the Snowman",
               "resolution": "UHD",
               "year": 1969,
-              "image": "https://img.fanflix.co/martwork/20d509ec42d879ea6bab9d9568bbaa30f121a970f8ea25af378bd23f709f80fa"
+              "image": "https://img.fanflix.co/martwork/20d509ec42d879ea6bab9d9568bbaa30f121a970f8ea25af378bd23f709f80fa",
+              "imdb": {
+                "id": "tt0064349",
+                "rating": 7.3,
+                "votes": 25207,
+                "manual": true,
+                "cast": [
+                  "Jackie Vernon",
+                  "Billy De Wolfe",
+                  "Jimmy Durante",
+                  "Paul Frees",
+                  "June Foray"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Drama"
+                ],
+                "year": 1969,
+                "runtime": 25,
+                "directors": [
+                  "Jules Bass",
+                  "Arthur Rankin Jr."
+                ]
+              }
             },
             {
               "title": "Rudolph the Red-Nosed Reindeer",
@@ -4558,14 +5169,61 @@
               "title": "Illumination Presents: Dr. Seuss' The Grinch",
               "resolution": "UHD",
               "year": 2018,
-              "image": "https://img.fanflix.co/UNIVERSAL/6556cf1769d49a6878273f7879d2fcd0aa61816c797ba1420e6c874326f23cd6"
+              "image": "https://img.fanflix.co/UNIVERSAL/6556cf1769d49a6878273f7879d2fcd0aa61816c797ba1420e6c874326f23cd6",
+              "imdb": {
+                "id": "tt2709692",
+                "rating": 6.4,
+                "votes": 117657,
+                "manual": true,
+                "cast": [
+                  "Benedict Cumberbatch",
+                  "Cameron Seely",
+                  "Rashida Jones",
+                  "Pharrell Williams",
+                  "Tristan O'Hare"
+                ],
+                "genres": [
+                  "Animation",
+                  "Comedy",
+                  "Family"
+                ],
+                "year": 2018,
+                "runtime": 86,
+                "directors": [
+                  "Yarrow Cheney",
+                  "Scott Mosier"
+                ]
+              }
             },
             {
               "title": "Dr. Seuss' How The Grinch Stole Christmas",
               "resolution": "UHD",
               "year": 2000,
               "runtime": 104,
-              "image": "https://img.fanflix.co/martwork/universal/4dd5fdaf-e29d-4f0d-9e5d-98b560a98f7d-2x3.png"
+              "image": "https://img.fanflix.co/martwork/universal/4dd5fdaf-e29d-4f0d-9e5d-98b560a98f7d-2x3.png",
+              "imdb": {
+                "id": "tt0170016",
+                "rating": 6.4,
+                "votes": 339656,
+                "manual": true,
+                "cast": [
+                  "Jim Carrey",
+                  "Taylor Momsen",
+                  "Kelley",
+                  "Jeffrey Tambor",
+                  "Christine Baranski"
+                ],
+                "genres": [
+                  "Comedy",
+                  "Family",
+                  "Fantasy"
+                ],
+                "year": 2000,
+                "runtime": 105,
+                "directors": [
+                  "Ron Howard"
+                ]
+              }
             }
           ]
         }
