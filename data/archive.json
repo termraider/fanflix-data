@@ -168504,9 +168504,6 @@
         "year": 1956,
         "runtime": 98,
         "image": "https://img.fanflix.co/martwork/wb/55d33ce5-179a-415a-817f-8c02ba79b59b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0049034",
           "rating": 6,
@@ -168529,7 +168526,10 @@
           "directors": [
             "Norman Taurog"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Susan Slept Here",
