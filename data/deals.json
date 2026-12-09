@@ -7184,7 +7184,8 @@
           "imdb": {
             "id": "tt8622160",
             "rating": 4.6,
-            "votes": 34725,
+            "votes": 34733,
+            "manual": true,
             "season": {
               "n": 1,
               "rating": 5.8,
@@ -13439,7 +13440,29 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/70f8aa84f9b49179073e26f568723e616706cb0d59574445e61819f063a3c7e5",
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt4552118",
+            "rating": 7.5,
+            "votes": 11639,
+            "manual": true,
+            "cast": [
+              "Jonathan Groff",
+              "Frankie J. Alvarez",
+              "Murray Bartlett",
+              "Lauren Weedman",
+              "Russell Tovey"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2016,
+            "runtime": 85,
+            "directors": [
+              "Andrew Haigh"
+            ]
+          }
         },
         {
           "title": "Girls: The Complete Series",
@@ -13892,7 +13915,30 @@
           "price": "$9.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/1e88ccef74006213017be638b7c131164fa989ad2801d5631ad5fffe987071e9",
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt0898266",
+            "rating": 8.1,
+            "votes": 951739,
+            "manual": true,
+            "cast": [
+              "Johnny Galecki",
+              "Jim Parsons",
+              "Kaley Cuoco",
+              "Simon Helberg",
+              "Kunal Nayyar"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2007,
+            "runtime": 22,
+            "directors": [
+              "Mark Cendrowski",
+              "Anthony Rich"
+            ]
+          }
         },
         {
           "title": "The New Adventures of Old Christine: Complete Series",
@@ -16485,7 +16531,30 @@
             "Movies Anywhere"
           ],
           "year": 1956,
-          "runtime": 98
+          "runtime": 98,
+          "imdb": {
+            "id": "tt0049034",
+            "rating": 6,
+            "votes": 1604,
+            "manual": true,
+            "cast": [
+              "Eddie Fisher",
+              "Debbie Reynolds",
+              "Adolphe Menjou",
+              "Tommy Noonan",
+              "Nita Talbot"
+            ],
+            "genres": [
+              "Comedy",
+              "Musical",
+              "Romance"
+            ],
+            "year": 1956,
+            "runtime": 98,
+            "directors": [
+              "Norman Taurog"
+            ]
+          }
         },
         {
           "title": "Susan Slept Here",
@@ -23067,7 +23136,31 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/c366b0b374a14e3e167db3adc92d651bee6af4a05b95dc899fc5e4f0c7279484",
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt7772600",
+            "rating": 8.2,
+            "votes": 924,
+            "manual": true,
+            "cast": [
+              "Sabrina Newton-Fisher",
+              "Ben Whishaw",
+              "Morwenna Banks",
+              "Darren Boyd",
+              "Bobby Beynon"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2019,
+            "runtime": 21,
+            "directors": [
+              "Chris Drew",
+              "Jez Hall"
+            ]
+          }
         },
         {
           "title": "The Equalizer: The Complete Series",

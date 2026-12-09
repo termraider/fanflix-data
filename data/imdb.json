@@ -22844,6 +22844,11 @@
    "votes": 613,
    "checked": "2026-12-03"
   },
+  "tt0049034": {
+   "rating": 6,
+   "votes": 1604,
+   "checked": "2026-12-09"
+  },
   "tt0049035": {
    "rating": 6.5,
    "votes": 2336,
@@ -23659,6 +23664,11 @@
    "votes": 1746,
    "checked": "2026-12-09"
   },
+  "tt0898266": {
+   "rating": 8.1,
+   "votes": 951739,
+   "checked": "2026-12-09"
+  },
   "tt0918511": {
    "rating": 4.7,
    "votes": 2394,
@@ -24304,6 +24314,11 @@
    "votes": 18247,
    "checked": "2026-12-04"
   },
+  "tt4552118": {
+   "rating": 7.5,
+   "votes": 11639,
+   "checked": "2026-12-09"
+  },
   "tt4616014": {
    "rating": 5.1,
    "votes": 4545,
@@ -24434,6 +24449,11 @@
    "votes": 1079302,
    "checked": "2026-12-04"
   },
+  "tt7772600": {
+   "rating": 8.2,
+   "votes": 924,
+   "checked": "2026-12-09"
+  },
   "tt7942796": {
    "rating": 6.4,
    "votes": 19763,
@@ -24463,6 +24483,11 @@
    "rating": 5.9,
    "votes": 14920,
    "checked": "2026-12-04"
+  },
+  "tt8622160": {
+   "rating": 4.6,
+   "votes": 34733,
+   "checked": "2026-12-09"
   },
   "tt8690814": {
    "rating": 8.4,
@@ -31073,6 +31098,19 @@
    ],
    "dir": [
     "Michael Curtiz"
+   ]
+  },
+  "tt0049034": {
+   "checked": "2026-12-09",
+   "names": [
+    "Eddie Fisher",
+    "Debbie Reynolds",
+    "Adolphe Menjou",
+    "Tommy Noonan",
+    "Nita Talbot"
+   ],
+   "dir": [
+    "Norman Taurog"
    ]
   },
   "tt0049035": {
@@ -72093,6 +72131,19 @@
     "Yann Demange"
    ]
   },
+  "tt4552118": {
+   "checked": "2026-12-09",
+   "names": [
+    "Jonathan Groff",
+    "Frankie J. Alvarez",
+    "Murray Bartlett",
+    "Lauren Weedman",
+    "Russell Tovey"
+   ],
+   "dir": [
+    "Andrew Haigh"
+   ]
+  },
   "tt4555426": {
    "checked": "2026-11-18",
    "names": [
@@ -75876,6 +75927,20 @@
     "Ric Roman Waugh"
    ]
   },
+  "tt7772600": {
+   "checked": "2026-12-09",
+   "names": [
+    "Sabrina Newton-Fisher",
+    "Ben Whishaw",
+    "Morwenna Banks",
+    "Darren Boyd",
+    "Bobby Beynon"
+   ],
+   "dir": [
+    "Chris Drew",
+    "Jez Hall"
+   ]
+  },
   "tt7775720": {
    "checked": "2026-12-07",
    "names": [
@@ -79131,6 +79196,16 @@
    ],
    "y": 1955,
    "rt": 106
+  },
+  "tt0049034": {
+   "checked": "2026-12-09",
+   "g": [
+    "Comedy",
+    "Musical",
+    "Romance"
+   ],
+   "y": 1956,
+   "rt": 98
   },
   "tt0049035": {
    "checked": "2026-11-19",
@@ -108860,6 +108935,15 @@
    "y": 2018,
    "rt": 111
   },
+  "tt4552118": {
+   "checked": "2026-12-09",
+   "g": [
+    "Comedy",
+    "Drama"
+   ],
+   "y": 2016,
+   "rt": 85
+  },
   "tt4555426": {
    "checked": "2026-11-18",
    "g": [
@@ -111574,6 +111658,16 @@
    ],
    "y": 2020,
    "rt": 119
+  },
+  "tt7772600": {
+   "checked": "2026-12-09",
+   "g": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2019,
+   "rt": 21
   },
   "tt7775720": {
    "checked": "2026-12-07",
