@@ -39,7 +39,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt0851851",
+            "rating": 7.6,
+            "votes": 66231,
+            "cast": [
+              "Lena Headey",
+              "Thomas Dekker",
+              "Summer Glau",
+              "Richard T. Jones",
+              "Brian Austin Green"
+            ],
+            "genres": [
+              "Action",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 2008,
+            "runtime": 60,
+            "directors": [
+              "Charles Beeson",
+              "Jeffrey G. Hunt"
+            ]
+          }
         },
         {
           "title": "Terminator 4: Salvation",
@@ -59,7 +82,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt0438488",
+            "rating": 6.5,
+            "votes": 397212,
+            "cast": [
+              "Christian Bale",
+              "Sam Worthington",
+              "Anton Yelchin",
+              "Moon Bloodgood",
+              "Helena Bonham Carter"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi"
+            ],
+            "year": 2009,
+            "runtime": 115,
+            "directors": [
+              "McG"
+            ]
+          }
         }
       ]
     },
@@ -95,7 +140,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/619b47fa1840d3c30c65c8b2ee89c33ee37face3a6bbed53f7ccfbe71b6a0fb1",
           "priceFromBundle": true,
-          "year": 1947
+          "year": 1947,
+          "imdb": {
+            "id": "tt0038650",
+            "rating": 8.6,
+            "votes": 564915,
+            "cast": [
+              "James Stewart",
+              "Donna Reed",
+              "Lionel Barrymore",
+              "Thomas Mitchell",
+              "Henry Travers"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 1946,
+            "runtime": 130,
+            "directors": [
+              "Frank Capra"
+            ]
+          }
         },
         {
           "title": "Bad Santa (Director's Cut)",
@@ -104,7 +171,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/11c219bffd460189fcb7cea9bace918764a1bb0b2a6dba28930dfa443f8a7bbb",
           "priceFromBundle": true,
           "year": 2003,
-          "runtime": 93
+          "runtime": 93,
+          "imdb": {
+            "id": "tt0307987",
+            "rating": 7,
+            "votes": 169857,
+            "cast": [
+              "Billy Bob Thornton",
+              "Bernie Mac",
+              "Lauren Graham",
+              "John Ritter",
+              "Tony Cox"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2003,
+            "runtime": 92,
+            "directors": [
+              "Terry Zwigoff"
+            ]
+          }
         },
         {
           "title": "Scrooged",
@@ -112,7 +201,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/6388e867af9329c8d7bae9f173f5ae966f781467df168158cacd70af1f26e921",
           "priceFromBundle": true,
-          "year": 1988
+          "year": 1988,
+          "imdb": {
+            "id": "tt0096061",
+            "rating": 6.9,
+            "votes": 130985,
+            "cast": [
+              "Bill Murray",
+              "Karen Allen",
+              "John Forsythe",
+              "John Glover",
+              "Bobcat Goldthwait"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 1988,
+            "runtime": 101,
+            "directors": [
+              "Richard Donner"
+            ]
+          }
         },
         {
           "title": "Reindeer Games (The Director's Cut)",
@@ -120,7 +231,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/d38cba918323aa3a1c2e0ac28a8f22cab7cd1c5fee4fe6e4745440088cd7a788",
           "priceFromBundle": true,
-          "year": 2000
+          "year": 2000,
+          "imdb": {
+            "id": "tt0184858",
+            "rating": 5.8,
+            "votes": 45268,
+            "cast": [
+              "Ben Affleck",
+              "Gary Sinise",
+              "Charlize Theron",
+              "James Frain",
+              "Dana Stubblefield"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Thriller"
+            ],
+            "year": 2000,
+            "runtime": 104,
+            "directors": [
+              "John Frankenheimer"
+            ]
+          }
         },
         {
           "title": "Reindeer Games",
@@ -128,7 +261,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/efc13b67718b60ba9d2b8aa50b697d3f6140cba2414776d777d2db6e8a1fe266",
           "priceFromBundle": true,
-          "year": 2000
+          "year": 2000,
+          "imdb": {
+            "id": "tt0184858",
+            "rating": 5.8,
+            "votes": 45268,
+            "cast": [
+              "Ben Affleck",
+              "Gary Sinise",
+              "Charlize Theron",
+              "James Frain",
+              "Dana Stubblefield"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Thriller"
+            ],
+            "year": 2000,
+            "runtime": 104,
+            "directors": [
+              "John Frankenheimer"
+            ]
+          }
         },
         {
           "title": "Dear Santa",
@@ -136,7 +291,28 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/5219447e04fba4fe8139c685b74c232541d24c6cf8ff647959a3b661d36b7855",
           "priceFromBundle": true,
-          "year": 2024
+          "year": 2024,
+          "imdb": {
+            "id": "tt2396431",
+            "rating": 5.4,
+            "votes": 23160,
+            "cast": [
+              "Jack Black",
+              "Robert Timothy Smith",
+              "Keegan-Michael Key",
+              "Brianne Howey",
+              "Hayes MacArthur"
+            ],
+            "genres": [
+              "Comedy",
+              "Fantasy"
+            ],
+            "year": 2024,
+            "runtime": 107,
+            "directors": [
+              "Bobby Farrelly"
+            ]
+          }
         },
         {
           "title": "Surviving Christmas",
@@ -145,7 +321,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/64aee6903db9055fb4d7c1a57344108ba1ea8f2e21a033019eab291fe84c7d17",
           "priceFromBundle": true,
           "year": 2004,
-          "runtime": 91
+          "runtime": 91,
+          "imdb": {
+            "id": "tt0252028",
+            "rating": 5.5,
+            "votes": 31461,
+            "cast": [
+              "Ben Affleck",
+              "Christina Applegate",
+              "James Gandolfini",
+              "Catherine O'Hara",
+              "Josh Zuckerman"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2004,
+            "runtime": 91,
+            "directors": [
+              "Mike Mitchell"
+            ]
+          }
         },
         {
           "title": "Daddy's Home",
@@ -153,7 +350,28 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/f8a47f8faca43dedecc861f58f3fcb9a0949a108f0a070789d40aea13136e4fa",
           "priceFromBundle": true,
-          "year": 2015
+          "year": 2015,
+          "imdb": {
+            "id": "tt1528854",
+            "rating": 6.2,
+            "votes": 141647,
+            "cast": [
+              "Will Ferrell",
+              "Mark Wahlberg",
+              "Linda Cardellini",
+              "Thomas Haden Church",
+              "Scarlett Estevez"
+            ],
+            "genres": [
+              "Comedy",
+              "Family"
+            ],
+            "year": 2015,
+            "runtime": 96,
+            "directors": [
+              "Sean Anders"
+            ]
+          }
         },
         {
           "title": "Daddy's Home 2",
@@ -161,7 +379,27 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/96926fa8fb12388c5bb2d090223e3c940b913183e130a85e0b6d47c43be316c3",
           "priceFromBundle": true,
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt5657846",
+            "rating": 6.1,
+            "votes": 94834,
+            "cast": [
+              "Will Ferrell",
+              "Mark Wahlberg",
+              "Mel Gibson",
+              "John Lithgow",
+              "Linda Cardellini"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2017,
+            "runtime": 100,
+            "directors": [
+              "Sean Anders"
+            ]
+          }
         },
         {
           "title": "Bad Santa (Unrated Version)",
@@ -169,7 +407,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/c50d9d7c8cb2304010161109be8fafea969ed39dd7ea4a5be64488be7d2ce83b",
           "priceFromBundle": true,
-          "year": 2003
+          "year": 2003,
+          "imdb": {
+            "id": "tt0307987",
+            "rating": 7,
+            "votes": 169857,
+            "cast": [
+              "Billy Bob Thornton",
+              "Bernie Mac",
+              "Lauren Graham",
+              "John Ritter",
+              "Tony Cox"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2003,
+            "runtime": 92,
+            "directors": [
+              "Terry Zwigoff"
+            ]
+          }
         },
         {
           "title": "Bad Santa",
@@ -177,7 +437,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/e05cbaf58b339516a52b4ae9bd65c96b8d316a62523dddcb71be09ec4f1f9014",
           "priceFromBundle": true,
-          "year": 2003
+          "year": 2003,
+          "imdb": {
+            "id": "tt0307987",
+            "rating": 7,
+            "votes": 169857,
+            "cast": [
+              "Billy Bob Thornton",
+              "Bernie Mac",
+              "Lauren Graham",
+              "John Ritter",
+              "Tony Cox"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2003,
+            "runtime": 92,
+            "directors": [
+              "Terry Zwigoff"
+            ]
+          }
         },
         {
           "title": "Bad Santa 2 (Unrated)",
@@ -186,7 +468,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/a4afca738b6453ac9705ba85d5e0506d52df45a422a6e13737462bbcc7836f20",
           "priceFromBundle": true,
           "year": 2016,
-          "runtime": 95
+          "runtime": 95,
+          "imdb": {
+            "id": "tt1798603",
+            "rating": 5.6,
+            "votes": 32380,
+            "cast": [
+              "Billy Bob Thornton",
+              "Kathy Bates",
+              "Tony Cox",
+              "Christina Hendricks",
+              "Brett Kelly"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2016,
+            "runtime": 92,
+            "directors": [
+              "Mark Waters"
+            ]
+          }
         },
         {
           "title": "Bad Santa 2",
@@ -195,7 +499,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/8a0f88b6fb4fc59ad25f03c3c93bfd978fdb98cd4c179ace9ddb178472427f4a",
           "priceFromBundle": true,
           "year": 2016,
-          "runtime": 120
+          "runtime": 120,
+          "imdb": {
+            "id": "tt1798603",
+            "rating": 5.6,
+            "votes": 32380,
+            "cast": [
+              "Billy Bob Thornton",
+              "Kathy Bates",
+              "Tony Cox",
+              "Christina Hendricks",
+              "Brett Kelly"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2016,
+            "runtime": 92,
+            "directors": [
+              "Mark Waters"
+            ]
+          }
         },
         {
           "title": "Planes, Trains And Automobiles",
@@ -203,7 +529,28 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/d6e2119f1c9d43a5b55aa50a0b0498e7e8955362937b168371d0a04fc2274c96",
           "priceFromBundle": true,
-          "year": 1987
+          "year": 1987,
+          "imdb": {
+            "id": "tt0093748",
+            "rating": 7.6,
+            "votes": 185539,
+            "cast": [
+              "Steve Martin",
+              "John Candy",
+              "Laila Robins",
+              "Michael McKean",
+              "Kevin Bacon"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 1987,
+            "runtime": 93,
+            "directors": [
+              "John Hughes"
+            ]
+          }
         },
         {
           "title": "Trading Places",
@@ -211,7 +558,27 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/0b50f1225d0597720f47a7031e37c3baf0ee4b77ef0ae02d4fafb14c7919eb6e",
           "priceFromBundle": true,
-          "year": 1983
+          "year": 1983,
+          "imdb": {
+            "id": "tt0086465",
+            "rating": 7.5,
+            "votes": 186099,
+            "cast": [
+              "Eddie Murphy",
+              "Dan Aykroyd",
+              "Ralph Bellamy",
+              "Don Ameche",
+              "Denholm Elliott"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1983,
+            "runtime": 116,
+            "directors": [
+              "John Landis"
+            ]
+          }
         },
         {
           "title": "Scrooge",
@@ -220,7 +587,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/6e47b7323201ef249232d5fd367cb7b90ec285982a08a3ac5c50c2a84f16a68f",
           "priceFromBundle": true,
           "year": 1970,
-          "runtime": 114
+          "runtime": 114,
+          "imdb": {
+            "id": "tt0066344",
+            "rating": 7.5,
+            "votes": 14288,
+            "cast": [
+              "Albert Finney",
+              "Alec Guinness",
+              "Edith Evans",
+              "Kenneth More",
+              "Laurence Naismith"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 1970,
+            "runtime": 113,
+            "directors": [
+              "Ronald Neame"
+            ]
+          }
         },
         {
           "title": "White Christmas",
@@ -228,7 +617,29 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/fb640449b51807e3d528b163d289187fe93ec86e9e6d60ccc64ae48948405748",
           "priceFromBundle": true,
-          "year": 1954
+          "year": 1954,
+          "imdb": {
+            "id": "tt0047673",
+            "rating": 7.6,
+            "votes": 57969,
+            "cast": [
+              "Bing Crosby",
+              "Danny Kaye",
+              "Rosemary Clooney",
+              "Vera-Ellen",
+              "Dean Jagger"
+            ],
+            "genres": [
+              "Comedy",
+              "Musical",
+              "Romance"
+            ],
+            "year": 1954,
+            "runtime": 120,
+            "directors": [
+              "Michael Curtiz"
+            ]
+          }
         },
         {
           "title": "Christmas Eve - 1947",
@@ -237,7 +648,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/4fb3d7c5e744adaf714c83580af475a35afb04a48262509e811b1cb91a71590d",
           "priceFromBundle": true,
           "year": 1947,
-          "runtime": 90
+          "runtime": 90,
+          "imdb": {
+            "id": "tt0039266",
+            "rating": 5.7,
+            "votes": 1015,
+            "manual": true,
+            "cast": [
+              "George Raft",
+              "George Brent",
+              "Randolph Scott",
+              "Joan Blondell",
+              "Virginia Field"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 1947,
+            "runtime": 90,
+            "directors": [
+              "Edwin L. Marin"
+            ]
+          }
         },
         {
           "title": "A Christmas Miracle for Daisy",
@@ -246,7 +679,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/07c5f33b2d04855c8e3a74d6944babb002ccf9931f0eec392308ce3080ee52c3",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 85
+          "runtime": 85,
+          "imdb": {
+            "id": "tt16275882",
+            "rating": 6,
+            "votes": 3532,
+            "cast": [
+              "Jill Wagner",
+              "Nick Bateman",
+              "Rubi Tupper",
+              "Tegan Moss",
+              "Joe Costa"
+            ],
+            "genres": [
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 85,
+            "directors": [
+              "Mike Rohl"
+            ]
+          }
         },
         {
           "title": "A Kindhearted Christmas",
@@ -255,7 +708,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/7bb8db07563d650d94519945c54ce4e9a2167a75b541ec6e1ad17adcd68c07d5",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 86
+          "runtime": 86,
+          "imdb": {
+            "id": "tt15979222",
+            "rating": 6.1,
+            "votes": 2549,
+            "cast": [
+              "Jennie Garth",
+              "Cameron Mathison",
+              "Emily Tennant",
+              "Bronwen Smith",
+              "Blair Penner"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 84,
+            "directors": [
+              "Alysse Leite-Rogers"
+            ]
+          }
         },
         {
           "title": "Christmas Is You",
@@ -264,7 +738,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/bbbc786c305ac0caec352e405ea74be9ac0832576789737b38d9aff470b7602b",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 84
+          "runtime": 84,
+          "imdb": {
+            "id": "tt16280514",
+            "rating": 5.9,
+            "votes": 534,
+            "cast": [
+              "Becca Tobin",
+              "Matthew MacCaull",
+              "Casey Manderson",
+              "Carmel Amit",
+              "Karen Kruper"
+            ],
+            "genres": [
+              "Family",
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 84,
+            "directors": [
+              "Allan Harmon"
+            ]
+          }
         },
         {
           "title": "Jingle Bell Princess",
@@ -273,7 +768,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/17aa3baad50ed5e93e19411ec86dbceb4579dbd7f2a6943fe2be631bde98100f",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 85
+          "runtime": 85,
+          "imdb": {
+            "id": "tt16343836",
+            "rating": 6.4,
+            "votes": 1662,
+            "cast": [
+              "Merritt Patterson",
+              "Trevor Donovan",
+              "Charlie Boyle",
+              "Marnie McPhail",
+              "Lindsay Owen Pierre"
+            ],
+            "genres": [
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 84,
+            "directors": [
+              "Don McBrearty"
+            ]
+          }
         },
         {
           "title": "Much Ado About Christmas",
@@ -282,7 +797,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/ecfe5f99c35e9142973a91d02dbe501d5be58dcbc840f5033fc2d66b3981b9fd",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 85
+          "runtime": 85,
+          "imdb": {
+            "id": "tt11585172",
+            "rating": 6.8,
+            "votes": 1413,
+            "cast": [
+              "Susie Abromeit",
+              "Torrance Coombs",
+              "James Rottger",
+              "Sakura Sykes",
+              "Jacinta Mulcahy"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 85,
+            "directors": [
+              "Michael Damian"
+            ]
+          }
         },
         {
           "title": "Royally Wrapped for Christmas",
@@ -291,7 +828,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/5b06cf66610a423f118328e87b4bd001f478e7adbe05f67c379815727d808c16",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 85
+          "runtime": 85,
+          "imdb": {
+            "id": "tt15819904",
+            "rating": 6.3,
+            "votes": 1093,
+            "cast": [
+              "Jen Lilley",
+              "Brendan Fehr",
+              "Michael Hanrahan",
+              "Fiona Reid",
+              "Meher Pavri"
+            ],
+            "genres": [
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 85,
+            "directors": [
+              "T.W. Peacocke"
+            ]
+          }
         },
         {
           "title": "Fit for Christmas",
@@ -300,7 +857,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/574a237b7d153260e0e5b6cc6bdc0db33ea50d9b8c89af33f24ce57adfdfbd35",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 88
+          "runtime": 88,
+          "imdb": {
+            "id": "tt19499500",
+            "rating": 5.7,
+            "votes": 875,
+            "cast": [
+              "Amanda Kloots",
+              "Paul Greene",
+              "Rebecca Budig",
+              "Stephan Miers",
+              "Darryl Hinds"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2022,
+            "runtime": 87,
+            "directors": [
+              "Jessica Harmon"
+            ]
+          }
         },
         {
           "title": "Must Love Christmas",
@@ -309,7 +888,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/7a7e86efdd4fe8f3590e46802990f79d035e3c6ee52d47d3289b3092ae795aea",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 87
+          "runtime": 87,
+          "imdb": {
+            "id": "tt19499664",
+            "rating": 6.4,
+            "votes": 835,
+            "cast": [
+              "Liza Lapira",
+              "Neal Bledsoe",
+              "Nathan Witte",
+              "Adam Beauchesne",
+              "Ian Collins"
+            ],
+            "genres": [
+              "Comedy",
+              "Fantasy",
+              "Romance"
+            ],
+            "year": 2022,
+            "runtime": 87,
+            "directors": [
+              "Martin Wood"
+            ]
+          }
         },
         {
           "title": "When Christmas Was Young",
@@ -318,7 +919,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/4c34da20b7dcc3f7b6e9fdec1f4958d78dc65ea278a64e194700cef6b61dea56",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 90
+          "runtime": 90,
+          "imdb": {
+            "id": "tt14777778",
+            "rating": 6.2,
+            "votes": 563,
+            "cast": [
+              "Karen David",
+              "Tyler Hilton",
+              "Jayce Barreiro",
+              "Meghan Heffern",
+              "Grace Sunar"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2022,
+            "runtime": 87,
+            "directors": [
+              "Monika Mitchell"
+            ]
+          }
         },
         {
           "title": "A Nashville Country Christmas",
@@ -327,7 +949,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/d5d7a87394eff74bad1ba3b90468f0b1feb15cafb075610538363c46140db832",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 86
+          "runtime": 86,
+          "imdb": {
+            "id": "tt22688146",
+            "rating": 6.6,
+            "votes": 124,
+            "cast": [
+              "Tanya Tucker",
+              "Keith Carradine",
+              "Ana Ortiz",
+              "Clayton Cooper",
+              "Rosalie Acevedo"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Family"
+            ],
+            "year": 2022,
+            "runtime": 86,
+            "directors": [
+              "Ashley Williams"
+            ]
+          }
         },
         {
           "title": "A New Diva's Christmas Carol",
@@ -336,7 +980,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/729aa7923c428ba5a2325413407b2a1384fb7ff6396d413bb3c4b3f31c5b4476",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 84
+          "runtime": 84,
+          "imdb": {
+            "id": "tt23101288",
+            "rating": 5.4,
+            "votes": 203,
+            "cast": [
+              "Ashanti",
+              "Mckenzie Small",
+              "Vivica A. Fox",
+              "Robin Givens",
+              "Eva Marcille"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2022,
+            "runtime": 84,
+            "directors": [
+              "Rusty Cundieff"
+            ]
+          }
         },
         {
           "title": "All I Didn't Want for Christmas",
@@ -345,7 +1009,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/260a95de8eb29a763cd2f5de8937b011e63dd4233183c01673a76d47f8128300",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 89
+          "runtime": 89,
+          "imdb": {
+            "id": "tt23099300",
+            "rating": 5.8,
+            "votes": 273,
+            "cast": [
+              "Gabourey Sidibe",
+              "Loretta Devine",
+              "Kel Mitchell",
+              "Andrew Bushell",
+              "Karen Knox"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2022,
+            "runtime": 89,
+            "directors": [
+              "Brittany Scott Smith"
+            ]
+          }
         },
         {
           "title": "Fuhgeddabout Christmas",
@@ -372,7 +1057,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/f7d8fd87a705d81c46ba044d46af6208545ea4d4b5655251b9f8af57ee44f006",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 87
+          "runtime": 87,
+          "imdb": {
+            "id": "tt23838598",
+            "rating": 4.6,
+            "votes": 171,
+            "cast": [
+              "Woody Almazan",
+              "Pedro Arjon",
+              "Bun B",
+              "Farheen Barey",
+              "Kasey Bass"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2022,
+            "runtime": 86,
+            "directors": [
+              "Greg Carter"
+            ]
+          }
         },
         {
           "title": "The Bitch Who Stole Christmas",
@@ -381,7 +1086,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/dcbc42c9eddff3363f582b08476d2748ff618c2e4a6c21185a0869bc59ca1ade",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 87
+          "runtime": 87,
+          "imdb": {
+            "id": "tt15800254",
+            "rating": 5.6,
+            "votes": 1017,
+            "cast": [
+              "Krysta Rodriguez",
+              "Andy Ridings",
+              "Anna Maria Horsford",
+              "RuPaul",
+              "Michelle Visage"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2021,
+            "runtime": 86,
+            "directors": [
+              "Don Scardino"
+            ]
+          }
         },
         {
           "title": "Matt Rogers: Have You Heard of Christmas?",
@@ -399,7 +1124,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/550229d529da3b9230e162ef5012ae879fc4d100f9e5cad90e7b61fbb77eb1eb",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 86
+          "runtime": 86,
+          "imdb": {
+            "id": "tt14916046",
+            "rating": 5.1,
+            "votes": 134,
+            "cast": [
+              "Rachel Aladdin",
+              "Rebekah Aladdin",
+              "Thea Camara",
+              "Jenean Coleman",
+              "Sherrice Eaglin"
+            ],
+            "genres": [
+              "Family"
+            ],
+            "year": 2021,
+            "runtime": 90,
+            "directors": [
+              "Christopher Nolen"
+            ]
+          }
         },
         {
           "title": "Christmas Takes Flight",
@@ -408,7 +1153,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/5d1681964c5f3d572b7a89fb58e759b8e3864fb1096a2ae7e8a07b34c4b83287",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 90
+          "runtime": 90,
+          "imdb": {
+            "id": "tt15012044",
+            "rating": 5.8,
+            "votes": 572,
+            "cast": [
+              "Katie Lowes",
+              "Evan Williams",
+              "Andrew Airlie",
+              "Erik Gow",
+              "Keisha Haines"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 86,
+            "directors": [
+              "Michael Robison"
+            ]
+          }
         },
         {
           "title": "A Christmas Proposal",
@@ -417,7 +1183,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/cbf49c9a6e3f15b449252ad153ae5789040dae4dd71cf4515459f0455aca7756",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 88
+          "runtime": 88,
+          "imdb": {
+            "id": "tt14807078",
+            "rating": 6.9,
+            "votes": 1108,
+            "cast": [
+              "Adam Rodriguez",
+              "Jessica Camacho",
+              "Jaime M. Callica",
+              "Bianca Caroca",
+              "Tyler Carver"
+            ],
+            "genres": [
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 87,
+            "directors": [
+              "Martin Wood"
+            ]
+          }
         },
         {
           "title": "A Clüsterfünke Christmas",
@@ -426,7 +1212,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/d25861a88be73d66628bb36683546b62b4c2f7ef955f5e98f07004025d198628",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 88
+          "runtime": 88,
+          "imdb": {
+            "id": "tt14932820",
+            "rating": 6.2,
+            "votes": 1385,
+            "cast": [
+              "Michael Benyaer",
+              "Kerën Burkett",
+              "Sharon Crandall",
+              "Alia Domino",
+              "Aaron Douglas"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 87,
+            "directors": [
+              "Anna Dokoza"
+            ]
+          }
         },
         {
           "title": "A Rich Christmas",
@@ -435,7 +1242,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/b7dcd6cd0e2c16078868cd18e9841c7e91dd975b000dc9b3b9b9702dc26598ec",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 89
+          "runtime": 89,
+          "imdb": {
+            "id": "tt12807538",
+            "rating": 4.9,
+            "votes": 203,
+            "cast": [
+              "Bill Bellamy",
+              "Tyler Abron",
+              "Brandee Evans",
+              "Denise Boutte",
+              "RaVal Davis"
+            ],
+            "genres": [
+              "Drama",
+              "Family"
+            ],
+            "year": 2021,
+            "runtime": 91,
+            "directors": [
+              "Victoria Rowell"
+            ]
+          }
         },
         {
           "title": "Adventures in Christmasing",
@@ -444,7 +1272,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/7e1f5729a328d21236184c4b9a9cf6e26263c4b2c11bc4a843df094da5b740e5",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 88
+          "runtime": 88,
+          "imdb": {
+            "id": "tt15800166",
+            "rating": 5.5,
+            "votes": 157,
+            "cast": [
+              "Kim Fields",
+              "Adrian Holmes",
+              "Jennifer Rose Garcia",
+              "Oliver Rice",
+              "Bobby Stewart"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 2021,
+            "runtime": 87,
+            "directors": [
+              "Troy Scott"
+            ]
+          }
         },
         {
           "title": "Christmas Déjà Vu",
@@ -453,7 +1301,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/b22a0eee368228624cc923c37ca98856abd5813ea9ebed251bca673229f39aee",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 92
+          "runtime": 92,
+          "imdb": {
+            "id": "tt15133668",
+            "rating": 5.5,
+            "votes": 192,
+            "cast": [
+              "Jessica Nicole Brown",
+              "Tanya Chisholm",
+              "Tanya Danielle Cooley",
+              "Loretta Devine",
+              "Rachel Dinkins"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 2021,
+            "runtime": 92,
+            "directors": [
+              "Christel Gibson"
+            ]
+          }
         },
         {
           "title": "Hot Mess Holiday",
@@ -462,7 +1332,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/93455ca2c1c1eaf4117e3f2488282d4b21aa1aa36eabb5723dcb41b235d1dbc2",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 71
+          "runtime": 71,
+          "imdb": {
+            "id": "tt15450798",
+            "rating": 5.5,
+            "votes": 515,
+            "cast": [
+              "Melanie Chandra",
+              "Surina Jindal",
+              "Punam Patel",
+              "Kunal Dudheker",
+              "Desmond Chiam"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2021,
+            "runtime": 70,
+            "directors": [
+              "Jaffar Mahmood"
+            ]
+          }
         },
         {
           "title": "Miracles Across 125th Street",
@@ -471,7 +1361,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/844620a8ae4e0dc872953f24b02b2023efd936af16a59b0458e8abffdc793632",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 87
+          "runtime": 87,
+          "imdb": {
+            "id": "tt15800558",
+            "rating": 5.3,
+            "votes": 205,
+            "cast": [
+              "Teyana Taylor",
+              "Bobb'e J. Thompson",
+              "Nick Cannon",
+              "Tommy Davidson",
+              "Marsha Warfield"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "year": 2021,
+            "runtime": 86,
+            "directors": [
+              "Nick Cannon"
+            ]
+          }
         },
         {
           "title": "Soul Santa",
@@ -480,7 +1391,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/22c3cd46aa5314ec0ce73f73c0193ca41d819f99a9b05d25c4e9b5475ed6b31b",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 95
+          "runtime": 95,
+          "imdb": {
+            "id": "tt13651204",
+            "rating": 5.7,
+            "votes": 148,
+            "cast": [
+              "David Mann",
+              "Tamela J. Mann",
+              "Brooke Monroe Conaway",
+              "Christopher Gurr",
+              "Sam Brice"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 2021,
+            "runtime": 95,
+            "directors": [
+              "Terri J. Vaughn"
+            ]
+          }
         },
         {
           "title": "Buttons: A Christmas Tale",
@@ -497,7 +1429,27 @@
           "image": "https://img.fanflix.co/PARAMOUNT/f0872f45bb16c37e600f0d1595f0d8ebaf440369946eebaff26f78d9df363681",
           "priceFromBundle": true,
           "year": 2012,
-          "runtime": 102
+          "runtime": 102,
+          "imdb": {
+            "id": "tt2331880",
+            "rating": 6.3,
+            "votes": 1780,
+            "cast": [
+              "Kerry Bishé",
+              "Edward Burns",
+              "Heather Burns",
+              "Marsha Dietlein",
+              "Caitlin FitzGerald"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 2012,
+            "runtime": 99,
+            "directors": [
+              "Edward Burns"
+            ]
+          }
         },
         {
           "title": "Tiny Christmas",
@@ -505,7 +1457,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/2a14e2d8ddc708e27c8997ca3d79b1d1af13940d189500d3910a6515f1f197ca",
           "priceFromBundle": true,
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt6727816",
+            "rating": 4.8,
+            "votes": 400,
+            "cast": [
+              "Riele Downs",
+              "Lizzy Greene",
+              "Graeme McComb",
+              "Panou",
+              "Patricia Drake"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2017,
+            "runtime": 66,
+            "directors": [
+              "Jonathan A. Rosenbaum"
+            ]
+          }
         },
         {
           "title": "SpongeBob Squarepants: It's a SpongeBob Christmas",
@@ -522,7 +1496,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/af930adb68d588ead48848a803312f929e040801dd8f7286e524cd2b6c259185",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 78
+          "runtime": 78,
+          "imdb": {
+            "id": "tt23622516",
+            "rating": 4.3,
+            "votes": 412,
+            "cast": [
+              "Fabi Aguirre",
+              "Logan Aultman",
+              "Deena Aziz",
+              "Ky Baldwin",
+              "Lilly Noelle Bartlam"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Musical"
+            ],
+            "year": 2022,
+            "runtime": 77,
+            "directors": [
+              "Michael Lembeck"
+            ]
+          }
         },
         {
           "title": "Snow Day (2000)",
@@ -531,7 +1527,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/0e1cc87b462a6d93880730e9539dceb2b8073ace9df055c2e258aaba575e8d35",
           "priceFromBundle": true,
           "year": 2000,
-          "runtime": 90
+          "runtime": 90,
+          "imdb": {
+            "id": "tt0184907",
+            "rating": 5.3,
+            "votes": 14894,
+            "cast": [
+              "Chevy Chase",
+              "Mark Webber",
+              "Schuyler Fisk",
+              "Chris Elliott",
+              "Jean Smart"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2000,
+            "runtime": 89,
+            "directors": [
+              "Chris Koch"
+            ]
+          }
         },
         {
           "title": "A Fairly Odd Christmas",
@@ -539,7 +1557,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/54dea3c82cb59d50dc640db50487acfa53795e4155fe0503073477dc5143d85e",
           "priceFromBundle": true,
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt2299368",
+            "rating": 4.3,
+            "votes": 1301,
+            "cast": [
+              "Drake Bell",
+              "Daniella Monet",
+              "David James Lewis",
+              "Daran Norris",
+              "Devyn Dalton"
+            ],
+            "genres": [
+              "Comedy",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2012,
+            "runtime": 68,
+            "directors": [
+              "Savage Steve Holland"
+            ]
+          }
         },
         {
           "title": "A Loud House Christmas",
@@ -548,7 +1588,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/006cc493c26829fc220054d14170a9e787866f3712091d81edfdcdd0e7a9314f",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 65
+          "runtime": 65,
+          "imdb": {
+            "id": "tt11947282",
+            "rating": 4.5,
+            "votes": 2004,
+            "cast": [
+              "Wolfgang Schaeffer",
+              "Jahzir Bruno",
+              "Lexi DiBenedetto",
+              "Dora Dolphin",
+              "Sophia Woodward"
+            ],
+            "genres": [
+              "Comedy",
+              "Family"
+            ],
+            "year": 2021,
+            "runtime": 64,
+            "directors": [
+              "Jonathan Judge"
+            ]
+          }
         },
         {
           "title": "A Paw Patrol Christmas",
@@ -556,7 +1617,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/e5d4b08057dc26f03c0f992ed0ff997e91dce7054e2531e2b4a4e45d588e34e8",
           "priceFromBundle": true,
-          "year": 2025
+          "year": 2025,
+          "imdb": {
+            "id": "tt37671699",
+            "rating": 5.1,
+            "votes": 338,
+            "cast": [
+              "Lilly Noelle Bartlam",
+              "Christian Corrao",
+              "Luke Dietz",
+              "David Dixon",
+              "Lucien Duncan-Reid"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2025,
+            "runtime": 60,
+            "directors": [
+              "Jamie Whitney",
+              "Joey So"
+            ]
+          }
         },
         {
           "title": "Dora's Christmas Carol Adventure",
@@ -564,7 +1648,30 @@
           "resolution": "SD",
           "image": "https://img.fanflix.co/PARAMOUNT/c15c1fc2e0abb67edbc89a6d34243ad370defa4be9cc1ecde069e8e11e7aef63",
           "priceFromBundle": true,
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt1579947",
+            "rating": 4.8,
+            "votes": 72,
+            "cast": [
+              "Caitlin Sanchez",
+              "Regan Mizrahi",
+              "Maya Barrera",
+              "Jean Carlos Celi",
+              "Harry Chase"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Family"
+            ],
+            "year": 2009,
+            "runtime": 48,
+            "directors": [
+              "George Chialtas",
+              "Allan Jacobsen"
+            ]
+          }
         }
       ]
     },
@@ -1029,7 +2136,30 @@
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/21a337ffe876e442a7d04bee3041fc196c3078e63063d38187e93553ca25c726",
           "priceFromBundle": true,
-          "year": 1981
+          "year": 1981,
+          "imdb": {
+            "id": "tt0081858",
+            "rating": 6.2,
+            "votes": 4844,
+            "manual": true,
+            "cast": [
+              "Jane Wyman",
+              "Lorenzo Lamas",
+              "Chao Li Chi",
+              "David Selby",
+              "Susan Sullivan"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 1981,
+            "runtime": 60,
+            "directors": [
+              "Reza Badiyi",
+              "Harry Harris"
+            ]
+          }
         },
         {
           "title": "Full House: The Complete Series",
@@ -4034,7 +5164,29 @@
           "image": "https://img.fanflix.co/PARAMOUNT/a3732d474a5e5e4750789d802bd2aef8f20c73c73966a48a271dfb185284963f",
           "priceFromBundle": true,
           "year": 1952,
-          "runtime": 89
+          "runtime": 89,
+          "imdb": {
+            "id": "tt0044537",
+            "rating": 5.7,
+            "votes": 702,
+            "manual": true,
+            "cast": [
+              "Edmond O'Brien",
+              "Sterling Hayden",
+              "Dean Jagger",
+              "Kasey Rogers",
+              "Lyle Bettger"
+            ],
+            "genres": [
+              "Drama",
+              "Western"
+            ],
+            "year": 1952,
+            "runtime": 89,
+            "directors": [
+              "Byron Haskin"
+            ]
+          }
         },
         {
           "title": "High Noon",
@@ -4858,7 +6010,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1985
+          "year": 1985,
+          "imdb": {
+            "id": "tt0089961",
+            "rating": 6.3,
+            "votes": 17625,
+            "manual": true,
+            "cast": [
+              "Dudley Moore",
+              "John Lithgow",
+              "David Huddleston",
+              "Burgess Meredith",
+              "Judy Cornwell"
+            ],
+            "genres": [
+              "Adventure",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 1985,
+            "runtime": 107,
+            "directors": [
+              "Jeannot Szwarc"
+            ]
+          }
         },
         {
           "title": "A Gift From Bob",
@@ -4868,7 +6043,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt9564270",
+            "rating": 6.4,
+            "votes": 3207,
+            "manual": true,
+            "cast": [
+              "Bob the Cat",
+              "Luke Treadaway",
+              "Ella Jarvis",
+              "Sheena Bhattessa",
+              "Tim McDonnell"
+            ],
+            "genres": [
+              "Drama",
+              "Family"
+            ],
+            "year": 2020,
+            "runtime": 92,
+            "directors": [
+              "Charles Martin Smith"
+            ]
+          }
         },
         {
           "title": "Get Santa",
@@ -5411,7 +6608,28 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt7584456",
+            "rating": 5.5,
+            "votes": 88,
+            "manual": true,
+            "cast": [
+              "Morningstar Angeline",
+              "Andrew Martin",
+              "Ajuawak Kapashesit",
+              "Gail Maurice",
+              "Billy Merasty"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2019,
+            "runtime": 96,
+            "directors": [
+              "Shelley Niro"
+            ]
+          }
         },
         {
           "title": "Zoey's Extraordinary Christmas",
@@ -5453,7 +6671,31 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt4155534",
+            "rating": 5.8,
+            "votes": 4656,
+            "manual": true,
+            "cast": [
+              "Emily Blunt",
+              "Danny DeVito",
+              "John Krasinski",
+              "Ian McKellen",
+              "Raven-Symoné"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2017,
+            "runtime": 105,
+            "directors": [
+              "Tony Bancroft",
+              "Scott Christian Sava"
+            ]
+          }
         },
         {
           "title": "Charlie's Christmas Wish",
@@ -5904,7 +7146,31 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2013
+          "year": 2013,
+          "imdb": {
+            "id": "tt2204315",
+            "rating": 5.3,
+            "votes": 2884,
+            "manual": true,
+            "cast": [
+              "Newell Alexander",
+              "Noel Clarke",
+              "Joan Collins",
+              "Tim Conway",
+              "David Cowgill"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2013,
+            "runtime": 83,
+            "directors": [
+              "Leon Joosen",
+              "Aaron Seelman"
+            ]
+          }
         },
         {
           "title": "It's Christmas, Carol!",
@@ -5946,7 +7212,31 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt2502186",
+            "rating": 1.5,
+            "votes": 556,
+            "manual": true,
+            "cast": [
+              "Sonja Ball",
+              "Holly Gauthier-Frankel",
+              "Bruce Dinsmore",
+              "Rick Jones",
+              "Mike Paterson"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2012,
+            "runtime": 61,
+            "directors": [
+              "Bernie Denk",
+              "Jürgen Korduletsch"
+            ]
+          }
         },
         {
           "title": "A Christmas Wedding Tail",
@@ -6206,7 +7496,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt0804476",
+            "rating": 6.3,
+            "votes": 56,
+            "manual": true,
+            "cast": [
+              "Jatnna Toribio",
+              "Giselle Blondet",
+              "Reymond Wittman",
+              "Raul de Molina",
+              "José Feliciano"
+            ],
+            "genres": [
+              "Comedy",
+              "Family"
+            ],
+            "year": 2005,
+            "runtime": 90,
+            "directors": [
+              "Michael Baez"
+            ]
+          }
         },
         {
           "title": "The Happy Elf",
@@ -6216,7 +7528,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0492460",
+            "rating": 5.1,
+            "votes": 543,
+            "manual": true,
+            "cast": [
+              "Harry Connick Jr.",
+              "Rob Paulsen",
+              "Carol Kane",
+              "Mickey Rooney",
+              "Kevin Michael Richardson"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Family"
+            ],
+            "year": 2005,
+            "runtime": 45,
+            "directors": [
+              "John Rice"
+            ]
+          }
         },
         {
           "title": "Dear Santa",
@@ -6319,7 +7654,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2000
+          "year": 2000,
+          "imdb": {
+            "id": "tt0268677",
+            "rating": 7,
+            "votes": 696,
+            "manual": true,
+            "cast": [
+              "Tom Bosley",
+              "Jenna Elfman",
+              "Howie Mandel",
+              "David Hyde Pierce",
+              "Jonathan Taylor Thomas"
+            ],
+            "genres": [
+              "Animation",
+              "Family"
+            ],
+            "year": 2000,
+            "runtime": 48,
+            "directors": [
+              "Bert Ring"
+            ]
+          }
         },
         {
           "title": "Christmas Classics Series: We Wish You A Merry Christmas",
@@ -6329,7 +7686,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2001
+          "year": 2001,
+          "imdb": {
+            "id": "tt0242135",
+            "rating": 5.7,
+            "votes": 143,
+            "manual": true,
+            "cast": [
+              "Nell Carter",
+              "Lacey Chabert",
+              "John Forsythe",
+              "Tahj Mowry",
+              "Travis Tritt"
+            ],
+            "genres": [
+              "Animation",
+              "Family"
+            ],
+            "year": 1999,
+            "runtime": 48,
+            "directors": [
+              "Bert Ring"
+            ]
+          }
         },
         {
           "title": "Christmas Classics Series: Jingle Bells",
@@ -6339,7 +7718,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1999
+          "year": 1999,
+          "imdb": {
+            "id": "tt0228459",
+            "rating": 5.6,
+            "votes": 194,
+            "manual": true,
+            "cast": [
+              "Jason Alexander",
+              "James Eckhouse",
+              "Don Knotts",
+              "Shelley Long",
+              "Mae Whitman"
+            ],
+            "genres": [
+              "Animation",
+              "Family"
+            ],
+            "year": 1999,
+            "runtime": 48,
+            "directors": [
+              "Bert Ring"
+            ]
+          }
         },
         {
           "title": "Christmas Classics Series: O' Christmas Tree",
@@ -6349,7 +7750,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1999
+          "year": 1999,
+          "imdb": {
+            "id": "tt0284362",
+            "rating": 5.7,
+            "votes": 147,
+            "manual": true,
+            "cast": [
+              "Edward Asner",
+              "Tim Conway",
+              "Marie Osmond",
+              "Debi Derryberry",
+              "Pamela Adlon"
+            ],
+            "genres": [
+              "Animation",
+              "Family",
+              "Musical"
+            ],
+            "year": 1999,
+            "runtime": 48,
+            "directors": [
+              "Bert Ring"
+            ]
+          }
         },
         {
           "title": "A Different Kind Of Christmas",
@@ -6359,7 +7783,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2003
+          "year": 2003,
+          "imdb": {
+            "id": "tt0182983",
+            "rating": 5.5,
+            "votes": 532,
+            "manual": true,
+            "cast": [
+              "Shelley Long",
+              "Barry Bostwick",
+              "Nathan Lawrence",
+              "Nancy McLoughlin",
+              "Michael E. Knight"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 1995,
+            "runtime": 90,
+            "directors": [
+              "Tom McLoughlin"
+            ]
+          }
         },
         {
           "title": "Santa's Christmas Crash",
@@ -6369,7 +7816,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1995
+          "year": 1995,
+          "imdb": {
+            "id": "tt7338732",
+            "rating": 4.8,
+            "votes": 31,
+            "manual": true,
+            "cast": [
+              "French Tickner",
+              "Terry Klassen",
+              "David Kaye",
+              "Andrea Libman",
+              "Chris Turner"
+            ],
+            "genres": [
+              "Animation",
+              "Short"
+            ],
+            "year": 1995,
+            "runtime": 26,
+            "directors": [
+              "Henri Heidsieck"
+            ]
+          }
         },
         {
           "title": "Santa's Christmas Snooze",
@@ -6379,7 +7848,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1995
+          "year": 1995,
+          "imdb": {
+            "id": "tt2180515",
+            "rating": 6,
+            "votes": 23,
+            "manual": true,
+            "cast": [
+              "Sophie Arthuys",
+              "Catherine Cadet",
+              "Natacha Gerritsen",
+              "Edgar Givry",
+              "Janyse Jaud"
+            ],
+            "genres": [
+              "Animation",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 1995,
+            "runtime": 26,
+            "directors": [
+              "Henri Heidsieck"
+            ]
+          }
         },
         {
           "title": "The Bear Who Slept Through Christmas",
@@ -7033,7 +8525,7 @@
           "imdb": {
             "id": "tt1877830",
             "rating": 7.8,
-            "votes": 961417,
+            "votes": 962127,
             "cast": [
               "Robert Pattinson",
               "Zoë Kravitz",
@@ -7180,7 +8672,7 @@
           "imdb": {
             "id": "tt9619824",
             "rating": 6.7,
-            "votes": 176628,
+            "votes": 177022,
             "cast": [
               "Kaitlyn Santa Juana",
               "Teo Briones",
@@ -7581,7 +9073,7 @@
           "imdb": {
             "id": "tt1392214",
             "rating": 8.2,
-            "votes": 972119,
+            "votes": 973066,
             "cast": [
               "Hugh Jackman",
               "Jake Gyllenhaal",
@@ -7610,7 +9102,7 @@
           "imdb": {
             "id": "tt0488120",
             "rating": 7.2,
-            "votes": 240257,
+            "votes": 240361,
             "cast": [
               "Anthony Hopkins",
               "Ryan Gosling",
@@ -7639,7 +9131,7 @@
           "imdb": {
             "id": "tt0118971",
             "rating": 7.5,
-            "votes": 456038,
+            "votes": 456271,
             "cast": [
               "Keanu Reeves",
               "Al Pacino",
@@ -15923,7 +17415,7 @@
           "imdb": {
             "id": "tt35995947",
             "rating": 4.7,
-            "votes": 188,
+            "votes": 208,
             "cast": [
               "Madeleine McGraw",
               "Violet McGraw",
@@ -16878,7 +18370,7 @@
           "imdb": {
             "id": "tt0293815",
             "rating": 5.8,
-            "votes": 33388,
+            "votes": 33417,
             "cast": [
               "Ice Cube",
               "Mike Epps",
