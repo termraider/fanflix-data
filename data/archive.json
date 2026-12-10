@@ -171578,7 +171578,30 @@
         "image": "https://img.fanflix.co/WB/18fd9bba4aa068104ddd2af2487c801735346d1933fd2167c55e906a0e3efc39",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt11815682",
+          "rating": 8.3,
+          "votes": 72317,
+          "manual": true,
+          "cast": [
+            "Jean Smart",
+            "Hannah Einbinder",
+            "Carl Clemons-Hopkins",
+            "Mark Indelicato",
+            "Paul W. Downs"
+          ],
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "year": 2021,
+          "runtime": 30,
+          "directors": [
+            "Lucia Aniello",
+            "Paul W. Downs"
+          ]
+        }
       },
       {
         "title": "The Carrie Diaries: The Complete Series",
@@ -171828,7 +171851,31 @@
         "image": "https://img.fanflix.co/WB/afdd9af942e60bbb9f84ad7f8868dccf31b73f34c89d227a27b44f4c45169f09",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt3920596",
+          "rating": 8.4,
+          "votes": 250480,
+          "manual": true,
+          "cast": [
+            "Reese Witherspoon",
+            "Nicole Kidman",
+            "Shailene Woodley",
+            "Zoë Kravitz",
+            "Laura Dern"
+          ],
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "year": 2017,
+          "runtime": 50,
+          "directors": [
+            "Jean-Marc Vallée",
+            "Andrea Arnold"
+          ]
+        }
       },
       {
         "title": "Practical Magic 2",

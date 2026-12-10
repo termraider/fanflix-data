@@ -24070,6 +24070,11 @@
    "votes": 1804,
    "checked": "2026-12-05"
   },
+  "tt11815682": {
+   "rating": 8.3,
+   "votes": 72317,
+   "checked": "2026-12-10"
+  },
   "tt1190689": {
    "rating": 7.9,
    "votes": 34177,
@@ -24569,6 +24574,11 @@
    "rating": 6.6,
    "votes": 3246,
    "checked": "2026-12-04"
+  },
+  "tt3920596": {
+   "rating": 8.4,
+   "votes": 250480,
+   "checked": "2026-12-10"
   },
   "tt4145760": {
    "rating": 6.9,
@@ -57810,6 +57820,20 @@
     "Dan Trachtenberg"
    ]
   },
+  "tt11815682": {
+   "checked": "2026-12-10",
+   "names": [
+    "Jean Smart",
+    "Hannah Einbinder",
+    "Carl Clemons-Hopkins",
+    "Mark Indelicato",
+    "Paul W. Downs"
+   ],
+   "dir": [
+    "Lucia Aniello",
+    "Paul W. Downs"
+   ]
+  },
   "tt11832046": {
    "checked": "2026-11-18",
    "names": [
@@ -72291,6 +72315,20 @@
    "dir": [
     "Paul McEvoy",
     "Sungku Cho"
+   ]
+  },
+  "tt3920596": {
+   "checked": "2026-12-10",
+   "names": [
+    "Reese Witherspoon",
+    "Nicole Kidman",
+    "Shailene Woodley",
+    "Zoë Kravitz",
+    "Laura Dern"
+   ],
+   "dir": [
+    "Jean-Marc Vallée",
+    "Andrea Arnold"
    ]
   },
   "tt3921180": {
@@ -99329,6 +99367,15 @@
    "y": 2016,
    "rt": 103
   },
+  "tt11815682": {
+   "checked": "2026-12-10",
+   "g": [
+    "Comedy",
+    "Drama"
+   ],
+   "y": 2021,
+   "rt": 30
+  },
   "tt11832046": {
    "checked": "2026-11-18",
    "g": [
@@ -109764,6 +109811,16 @@
    ],
    "y": 2014,
    "rt": 74
+  },
+  "tt3920596": {
+   "checked": "2026-12-10",
+   "g": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "y": 2017,
+   "rt": 50
   },
   "tt3921180": {
    "checked": "2026-11-18",
