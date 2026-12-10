@@ -72,7 +72,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2009
+          "year": 2009,
+          "imdb": {
+            "id": "tt0438488",
+            "rating": 6.5,
+            "votes": 397212,
+            "manual": true,
+            "cast": [
+              "Christian Bale",
+              "Sam Worthington",
+              "Anton Yelchin",
+              "Moon Bloodgood",
+              "Helena Bonham Carter"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi"
+            ],
+            "year": 2009,
+            "runtime": 115,
+            "directors": [
+              "McG"
+            ]
+          }
         },
         {
           "title": "Terminator Salvation (Director's Cut)",
@@ -1039,7 +1062,30 @@
           "image": "https://img.fanflix.co/PARAMOUNT/1bcf0d0410d0289716da5abfbaab6d68d4b22bce84d9d37326abe3f8a3c6e8dc",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 66
+          "runtime": 66,
+          "imdb": {
+            "id": "tt25002668",
+            "rating": 4.9,
+            "votes": 316,
+            "manual": true,
+            "cast": [
+              "Justina Valentine",
+              "Darren 'Big Baby' Brand",
+              "Royce Bell",
+              "Gabby Blum",
+              "Jonathan Sway Calloway"
+            ],
+            "genres": [
+              "Comedy",
+              "Reality-TV"
+            ],
+            "year": 2022,
+            "runtime": 65,
+            "directors": [
+              "Kevin Losani",
+              "Justina Valentine"
+            ]
+          }
         },
         {
           "title": "A Hip Hop Family Christmas",
@@ -1048,7 +1094,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/df3ff88f80ec28d1b39fad5240423e3be1dd00689fba96a86272d08d92dbc8a4",
           "priceFromBundle": true,
           "year": 2021,
-          "runtime": 89
+          "runtime": 89,
+          "imdb": {
+            "id": "tt15800378",
+            "rating": 5.2,
+            "votes": 171,
+            "manual": true,
+            "cast": [
+              "Jodi Lyn O'Keefe",
+              "Durrell 'Tank' Babbs",
+              "Demetrius Shipp Jr.",
+              "Jonathan Kite",
+              "Valarie Pettiford"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 2021,
+            "runtime": 89,
+            "directors": [
+              "Greg Carter"
+            ]
+          }
         },
         {
           "title": "Hip Hop Family Christmas Wedding",
@@ -1115,7 +1182,28 @@
           "image": "https://img.fanflix.co/PARAMOUNT/6a9f0dc08cc32fdd6f9d1970761b96bd6f0f849096ec5afd069c9c55781e99cc",
           "priceFromBundle": true,
           "year": 2022,
-          "runtime": 56
+          "runtime": 56,
+          "imdb": {
+            "id": "tt23036172",
+            "rating": 6.3,
+            "votes": 209,
+            "manual": true,
+            "cast": [
+              "Bowen Yang",
+              "Matt Rogers",
+              "Edy Modica",
+              "Josh Sharp",
+              "Pat Regan"
+            ],
+            "genres": [
+              "Comedy",
+              "Music"
+            ],
+            "year": 2022,
+            "directors": [
+              "Doron Max Hagay"
+            ]
+          }
         },
         {
           "title": "Merry Switchmas",
@@ -1420,7 +1508,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/179b9446d95e0add60405f61a426cc83846c11bde0d3572c6c2011421f331214",
           "priceFromBundle": true,
-          "year": 2019
+          "year": 2019,
+          "imdb": {
+            "id": "tt9248032",
+            "rating": 5.3,
+            "votes": 817,
+            "manual": true,
+            "cast": [
+              "Alivia Clark",
+              "Kate Winslet",
+              "Robert Redford",
+              "Dick Van Dyke",
+              "Abigail Spencer"
+            ],
+            "genres": [
+              "Drama",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2018,
+            "runtime": 115,
+            "directors": [
+              "Tim Janis"
+            ]
+          }
         },
         {
           "title": "The Fitzgerald Family Christmas",

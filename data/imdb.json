@@ -23835,6 +23835,11 @@
    "votes": 2920,
    "checked": "2026-12-04"
   },
+  "tt0438488": {
+   "rating": 6.5,
+   "votes": 397212,
+   "checked": "2026-12-10"
+  },
   "tt0439567": {
    "rating": 5,
    "votes": 205,
@@ -24220,6 +24225,11 @@
    "votes": 167,
    "checked": "2026-12-04"
   },
+  "tt15800378": {
+   "rating": 5.2,
+   "votes": 171,
+   "checked": "2026-12-10"
+  },
   "tt1592154": {
    "rating": 7.7,
    "votes": 56839,
@@ -24365,6 +24375,11 @@
    "votes": 164086,
    "checked": "2026-12-04"
   },
+  "tt23036172": {
+   "rating": 6.3,
+   "votes": 209,
+   "checked": "2026-12-10"
+  },
   "tt2356777": {
    "rating": 8.8,
    "votes": 780646,
@@ -24394,6 +24409,11 @@
    "rating": 5.2,
    "votes": 2348,
    "checked": "2026-12-08"
+  },
+  "tt25002668": {
+   "rating": 4.9,
+   "votes": 316,
+   "checked": "2026-12-10"
   },
   "tt2502186": {
    "rating": 1.5,
@@ -24809,6 +24829,11 @@
    "rating": 4.6,
    "votes": 550,
    "checked": "2026-12-04"
+  },
+  "tt9248032": {
+   "rating": 5.3,
+   "votes": 817,
+   "checked": "2026-12-10"
   },
   "tt9564270": {
    "rating": 6.4,
@@ -62170,6 +62195,19 @@
     "Don Scardino"
    ]
   },
+  "tt15800378": {
+   "checked": "2026-12-10",
+   "names": [
+    "Jodi Lyn O'Keefe",
+    "Durrell 'Tank' Babbs",
+    "Demetrius Shipp Jr.",
+    "Jonathan Kite",
+    "Valarie Pettiford"
+   ],
+   "dir": [
+    "Greg Carter"
+   ]
+  },
   "tt15800558": {
    "checked": "2026-12-10",
    "names": [
@@ -66836,6 +66874,19 @@
     "Antoine Fuqua"
    ]
   },
+  "tt23036172": {
+   "checked": "2026-12-10",
+   "names": [
+    "Bowen Yang",
+    "Matt Rogers",
+    "Edy Modica",
+    "Josh Sharp",
+    "Pat Regan"
+   ],
+   "dir": [
+    "Doron Max Hagay"
+   ]
+  },
   "tt23037488": {
    "checked": "2026-11-21",
    "names": [
@@ -67650,6 +67701,20 @@
    ],
    "dir": [
     "Kazuaki Kiriya"
+   ]
+  },
+  "tt25002668": {
+   "checked": "2026-12-10",
+   "names": [
+    "Justina Valentine",
+    "Darren 'Big Baby' Brand",
+    "Royce Bell",
+    "Gabby Blum",
+    "Jonathan Sway Calloway"
+   ],
+   "dir": [
+    "Kevin Losani",
+    "Justina Valentine"
    ]
   },
   "tt2502186": {
@@ -78035,6 +78100,19 @@
    ],
    "dir": [
     "Ridley Scott"
+   ]
+  },
+  "tt9248032": {
+   "checked": "2026-12-10",
+   "names": [
+    "Alivia Clark",
+    "Kate Winslet",
+    "Robert Redford",
+    "Dick Van Dyke",
+    "Abigail Spencer"
+   ],
+   "dir": [
+    "Tim Janis"
    ]
   },
   "tt9271672": {
@@ -102511,6 +102589,14 @@
    "y": 2021,
    "rt": 86
   },
+  "tt15800378": {
+   "checked": "2026-12-10",
+   "g": [
+    "Drama"
+   ],
+   "y": 2021,
+   "rt": 89
+  },
   "tt15800558": {
    "checked": "2026-12-10",
    "g": [
@@ -105898,6 +105984,15 @@
    "y": 2013,
    "rt": 119
   },
+  "tt23036172": {
+   "checked": "2026-12-10",
+   "g": [
+    "Comedy",
+    "Music"
+   ],
+   "y": 2022,
+   "rt": 0
+  },
   "tt23037488": {
    "checked": "2026-11-21",
    "g": [
@@ -106489,6 +106584,15 @@
    ],
    "y": 2015,
    "rt": 115
+  },
+  "tt25002668": {
+   "checked": "2026-12-10",
+   "g": [
+    "Comedy",
+    "Reality-TV"
+   ],
+   "y": 2022,
+   "rt": 65
   },
   "tt2502186": {
    "checked": "2026-12-10",
@@ -113938,6 +114042,16 @@
    ],
    "y": 2024,
    "rt": 148
+  },
+  "tt9248032": {
+   "checked": "2026-12-10",
+   "g": [
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "y": 2018,
+   "rt": 115
   },
   "tt9271672": {
    "checked": "2026-11-21",
