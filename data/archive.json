@@ -167325,9 +167325,6 @@
         "year": 2026,
         "runtime": 89,
         "image": "https://img.fanflix.co/martwork/c735b035cbb5e807dbed3515a8a6601c1b0b3e959539795ee0c3ee4f2ed552e2",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt35995947",
           "rating": 4.7,
@@ -167348,7 +167345,10 @@
           "directors": [
             "Shaun Paul Piccinino"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Urkel Saves Santa: The Movie!",
@@ -168280,9 +168280,6 @@
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/martwork/wb/0659774e-5d83-4554-8783-ecc6c1339609-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0293815",
           "rating": 5.8,
@@ -168303,7 +168300,10 @@
           "directors": [
             "Marcus Raboy"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Jack Frost",
@@ -184961,9 +184961,6 @@
         "resolution": "UHD",
         "year": 1985,
         "image": "https://img.fanflix.co/LG/1a44aa56b08cf3b3f1a4311d355601d29faa7a3205354367f797435ad2091ff2",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0089961",
           "rating": 6.3,
@@ -184986,7 +184983,10 @@
           "directors": [
             "Jeannot Szwarc"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "A Gift From Bob",
@@ -184994,9 +184994,6 @@
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/LG/977c754a490d048b92425f4396fb6f30c0748b6551b9f0ad5e1c7e94dbf984ed",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt9564270",
           "rating": 6.4,
@@ -185018,7 +185015,10 @@
           "directors": [
             "Charles Martin Smith"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Get Santa",
@@ -185559,9 +185559,6 @@
         "resolution": "HD",
         "year": 2021,
         "image": "https://img.fanflix.co/LG/fde9c8116161d82e5293cda0a913780e243d6ff719cea2658c641a06902ed155",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt7584456",
           "rating": 5.5,
@@ -185582,7 +185579,10 @@
           "directors": [
             "Shelley Niro"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Zoey's Extraordinary Christmas",
@@ -185622,9 +185622,6 @@
         "resolution": "HD",
         "year": 2020,
         "image": "https://img.fanflix.co/LG/7267090c411210e8dabcf6bacf29808f6d652186f6023c611bf31e0a7e2add21",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt4155534",
           "rating": 5.8,
@@ -185648,7 +185645,10 @@
             "Tony Bancroft",
             "Scott Christian Sava"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Charlie's Christmas Wish",
@@ -186097,9 +186097,6 @@
         "resolution": "HD",
         "year": 2013,
         "image": "https://img.fanflix.co/LG/95fa7979e64c142b9e10e983da6277ff615f8da08cf75df4c1413dc7851f05bf",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt2204315",
           "rating": 5.3,
@@ -186123,7 +186120,10 @@
             "Leon Joosen",
             "Aaron Seelman"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "It's Christmas, Carol!",
@@ -186163,9 +186163,6 @@
         "resolution": "HD",
         "year": 2012,
         "image": "https://img.fanflix.co/LG/fa42c7615fb0fe0a3ac5e761beb1a0c4a4673428fb5b5b6ff6e5e6dc4d15da50",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt2502186",
           "rating": 1.5,
@@ -186189,7 +186186,10 @@
             "Bernie Denk",
             "Jürgen Korduletsch"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "A Christmas Wedding Tail",
@@ -186447,9 +186447,6 @@
         "resolution": "HD",
         "year": 2007,
         "image": "https://img.fanflix.co/LG/dff68ff739107511dc645accb9dc2fb4d5d40402e546c6f21c4a603f7211afcd",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0804476",
           "rating": 6.3,
@@ -186471,7 +186468,10 @@
           "directors": [
             "Michael Baez"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "The Happy Elf",
@@ -186479,9 +186479,6 @@
         "resolution": "HD",
         "year": 2005,
         "image": "https://img.mdeo.co/mh-b5bc2667fcf24f2505737cb5fa0e5121fa42942ad1d817485d1ddc2b8d59b132",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0492460",
           "rating": 5.1,
@@ -186504,7 +186501,10 @@
           "directors": [
             "John Rice"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Dear Santa",
@@ -186605,9 +186605,6 @@
         "resolution": "SD",
         "year": 2000,
         "image": "https://img.fanflix.co/LG/956596f9df860eedb699a4c044cf632821038675753d5f088d51dd46a4e244c4",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0268677",
           "rating": 7,
@@ -186629,7 +186626,10 @@
           "directors": [
             "Bert Ring"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Christmas Classics Series: We Wish You A Merry Christmas",
@@ -186637,9 +186637,6 @@
         "resolution": "SD",
         "year": 2001,
         "image": "https://img.mdeo.co/mh-fa2b9dffe6948514ad7e39e6d66abbc2ca19f0d93ba1e656d16cb331b669b9fa",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0242135",
           "rating": 5.7,
@@ -186661,7 +186658,10 @@
           "directors": [
             "Bert Ring"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Christmas Classics Series: Jingle Bells",
@@ -186669,9 +186669,6 @@
         "resolution": "SD",
         "year": 1999,
         "image": "https://img.mdeo.co/mh-820bf3cc2a3ef8a3e4f1546635d3494ca0f6c7e597412f4a98553e1131b70d65",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0228459",
           "rating": 5.6,
@@ -186693,7 +186690,10 @@
           "directors": [
             "Bert Ring"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Christmas Classics Series: O' Christmas Tree",
@@ -186701,9 +186701,6 @@
         "resolution": "SD",
         "year": 1999,
         "image": "https://img.mdeo.co/mh-6396f932b7ff3bf8ae36c112ba322b06c385167207aac5231a9cc51e06a62f93",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0284362",
           "rating": 5.7,
@@ -186726,7 +186723,10 @@
           "directors": [
             "Bert Ring"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "A Different Kind Of Christmas",
@@ -186734,9 +186734,6 @@
         "resolution": "HD",
         "year": 2003,
         "image": "https://img.fanflix.co/LG/571a414f0eb70864a3d8bec1a9633076593bee897cb50bd4c5b90fdd45846bb9",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0182983",
           "rating": 5.5,
@@ -186759,7 +186756,10 @@
           "directors": [
             "Tom McLoughlin"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Santa's Christmas Crash",
@@ -186767,9 +186767,6 @@
         "resolution": "SD",
         "year": 1995,
         "image": "https://img.mdeo.co/mh-3a9061a7d38a4a9c4aa28649c93aa9aafbebe7847b1d7162515434e91c65ec38",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt7338732",
           "rating": 4.8,
@@ -186791,7 +186788,10 @@
           "directors": [
             "Henri Heidsieck"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Santa's Christmas Snooze",
@@ -186799,9 +186799,6 @@
         "resolution": "SD",
         "year": 1995,
         "image": "https://img.mdeo.co/mh-a1cbb76100c8b02994cf8115081cbf614cb665cc97e6ff4636b674e252af2eee",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt2180515",
           "rating": 6,
@@ -186824,7 +186821,10 @@
           "directors": [
             "Henri Heidsieck"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "The Bear Who Slept Through Christmas",
@@ -187448,9 +187448,6 @@
         "resolution": "HD",
         "year": 2008,
         "image": "https://img.fanflix.co/WB/ef44d446d5b19005ffed7fb463b8c2b98f65be2304180935ce23e4fa38e853fd",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0851851",
           "rating": 7.6,
@@ -187473,7 +187470,10 @@
             "Charles Beeson",
             "Jeffrey G. Hunt"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Terminator 4: Salvation",
@@ -187481,9 +187481,6 @@
         "resolution": "UHD",
         "year": 2009,
         "image": "https://img.fanflix.co/martwork/wb/47fcc41b-39eb-48b9-8202-f1fa1f0b91f6-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0438488",
           "rating": 6.5,
@@ -187506,7 +187503,10 @@
           "directors": [
             "McG"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Terminator Salvation (Director's Cut)",
@@ -187514,9 +187514,6 @@
         "resolution": "HD",
         "year": 2009,
         "image": "https://img.fanflix.co/martwork/wb/9c1ff75e-cfe7-4bd1-886c-d41c1d671204-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0438488",
           "rating": 6.5,
@@ -187538,7 +187535,10 @@
           "directors": [
             "McG"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       }
     ]
   },
