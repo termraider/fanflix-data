@@ -23540,6 +23540,11 @@
    "votes": 102411,
    "checked": "2026-12-04"
   },
+  "tt0206512": {
+   "rating": 8.2,
+   "votes": 129521,
+   "checked": "2026-12-10"
+  },
   "tt0206588": {
    "rating": 4.2,
    "votes": 7031,
@@ -46624,6 +46629,20 @@
    ],
    "dir": [
     "Thomas Carter"
+   ]
+  },
+  "tt0206512": {
+   "checked": "2026-12-10",
+   "names": [
+    "Tom Kenny",
+    "Rodger Bumpass",
+    "Bill Fagerbakke",
+    "Clancy Brown",
+    "Mr. Lawrence"
+   ],
+   "dir": [
+    "Alan Smart",
+    "Dave Cunningham"
    ]
   },
   "tt0206588": {
@@ -91262,6 +91281,16 @@
    ],
    "y": 2001,
    "rt": 112
+  },
+  "tt0206512": {
+   "checked": "2026-12-10",
+   "g": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "y": 1999,
+   "rt": 23
   },
   "tt0206588": {
    "checked": "2026-11-24",

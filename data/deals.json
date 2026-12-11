@@ -1598,7 +1598,31 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/f69ad7199922179be1da099630f3966f14c2a76c99db2c4e27b2baf2c83061f8",
           "priceFromBundle": true,
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt0206512",
+            "rating": 8.2,
+            "votes": 129521,
+            "manual": true,
+            "cast": [
+              "Tom Kenny",
+              "Rodger Bumpass",
+              "Bill Fagerbakke",
+              "Clancy Brown",
+              "Mr. Lawrence"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 1999,
+            "runtime": 23,
+            "directors": [
+              "Alan Smart",
+              "Dave Cunningham"
+            ]
+          }
         },
         {
           "title": "Snow Day (2022)",
