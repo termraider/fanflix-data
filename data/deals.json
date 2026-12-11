@@ -1,133 +1,531 @@
 {
-  "updatedAt": "2026-12-10T08:03:31.780Z",
+  "updatedAt": "2026-12-11T08:04:02.548Z",
   "deals": [
     {
-      "id": "/c/1mmothtlj9erm-exclusive-flash-sale-terminator-super-bundle-19-99",
-      "url": "https://fanflix.co/c/1mmothtlj9erm-exclusive-flash-sale-terminator-super-bundle-19-99",
-      "banner": "https://img.fanflix.co/T12Y/c0eb867a14679999e72d005672e7b457180889049bf2fa938b3890549128b445",
-      "bannerFile": "images/1mmothtlj9erm-exclusive-flash-sale-terminator-super-bundle-19-99--banner.png",
-      "screenshot": "images/1mmothtlj9erm-exclusive-flash-sale-terminator-super-bundle-19-99.png",
-      "locationScreenshots": {
-        "Fandango at Home": "images/1mmothtlj9erm-exclusive-flash-sale-terminator-super-bundle-19-99--fandango-at-home.png",
-        "Movies Anywhere": "images/1mmothtlj9erm-exclusive-flash-sale-terminator-super-bundle-19-99--movies-anywhere.png"
+      "id": "/c/1mkv9z29t80bs-flash-sale-china-beach-complete-series",
+      "url": "https://fanflix.co/c/1mkv9z29t80bs-flash-sale-china-beach-complete-series",
+      "banner": "https://img.fanflix.co/T12Y/eb9cc5cbd3ccdedc052c0009502754a4760827ad73616a0557511978da8d21b7",
+      "bannerFile": "images/1mkv9z29t80bs-flash-sale-china-beach-complete-series--banner.png",
+      "screenshot": "images/1mkv9z29t80bs-flash-sale-china-beach-complete-series.png",
+      "locationScreenshots": {},
+      "bannerAlt": "China Beach: Complete Series - $14.99 - Flash Sale - 1 Day Only",
+      "bundle": null,
+      "resolutions": {
+        "HD": 1
       },
-      "bannerAlt": "Terminator Super Bundle - $19.99 - 1 Day Flash Sale",
+      "title": "CHINA BEACH: THE COMPLETE SERIES",
+      "canSplit": false,
+      "checkoutPrice": "$14.99",
+      "platforms": [
+        "Fandango at Home"
+      ],
+      "itemCount": 1,
+      "items": [
+        {
+          "title": "China Beach: The Complete Series",
+          "price": "$14.99",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/WB/b988f73721012887f8ff858bea1c0bc0ee34fe3ae46118609b6ba4917bef0bf5",
+          "priceFromCheckout": true,
+          "year": 1988
+        }
+      ]
+    },
+    {
+      "id": "/c/1mkrplubh5i3w-weekend-sale-horror-for-the-holidays-5-for-15",
+      "url": "https://fanflix.co/c/1mkrplubh5i3w-weekend-sale-horror-for-the-holidays-5-for-15",
+      "banner": "https://img.fanflix.co/T12Y/a7c8b7eeaf640a00683cc6be2ecb131ec7c10ee0921b252669fc48c4a2def4df",
+      "bannerFile": "images/1mkrplubh5i3w-weekend-sale-horror-for-the-holidays-5-for-15--banner.png",
+      "screenshot": "images/1mkrplubh5i3w-weekend-sale-horror-for-the-holidays-5-for-15.png",
+      "locationScreenshots": {
+        "Movies Anywhere": "images/1mkrplubh5i3w-weekend-sale-horror-for-the-holidays-5-for-15--movies-anywhere.png",
+        "Fandango at Home": "images/1mkrplubh5i3w-weekend-sale-horror-for-the-holidays-5-for-15--fandango-at-home.png"
+      },
+      "bannerAlt": "Horror for the Holidays - 5 for $15 - Weekend Sale",
       "bundle": {
-        "count": 3,
-        "price": 19.99,
-        "perItem": 6.66,
-        "whole": true
+        "count": 5,
+        "price": 15,
+        "perItem": 3
       },
       "resolutions": {
-        "HD": 2,
-        "UHD": 1
+        "UHD": 9,
+        "HD": 26
       },
-      "title": "Exclusive Flash Sale - Terminator Super Bundle - $19.99",
+      "title": "Weekend Sale - Horror for the Holidays - 5 for $15",
       "canSplit": true,
       "checkoutPrice": "",
       "platforms": [
-        "Fandango at Home",
-        "Movies Anywhere"
+        "Movies Anywhere",
+        "Fandango at Home"
       ],
-      "itemCount": 3,
+      "itemCount": 35,
       "items": [
         {
-          "title": "Terminator: The Sarah Connor Chronicles: The Complete Series",
-          "price": "",
+          "title": "John Carpenter's Ghosts of Mars",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/sphe/28cae3c2-3eb5-44e4-9916-d4db213d408e-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2001
+        },
+        {
+          "title": "John Carpenter's Vampires",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/sphe/1e8b3a62-ca2f-4e04-8b4d-710d6fcaa1d0-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1998
+        },
+        {
+          "title": "30 Days of Night",
+          "price": "$3.00",
           "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/ef44d446d5b19005ffed7fb463b8c2b98f65be2304180935ce23e4fa38e853fd",
+          "image": "https://img.fanflix.co/martwork/sphe/fd99b28c-6fcd-42cb-8a24-6b3c3b04ffed-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2007
+        },
+        {
+          "title": "30 Days of Night: Dark Days",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/ade723da-bc84-4d3d-a19a-51daed4cc548-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2010
+        },
+        {
+          "title": "Anatomy",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/f288b950148b786891749e59602dd2ed80ea5cd1c521de427dfb95b2a132d124",
+          "priceFromBundle": true,
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2008,
-          "imdb": {
-            "id": "tt0851851",
-            "rating": 7.6,
-            "votes": 66231,
-            "cast": [
-              "Lena Headey",
-              "Thomas Dekker",
-              "Summer Glau",
-              "Richard T. Jones",
-              "Brian Austin Green"
-            ],
-            "genres": [
-              "Action",
-              "Drama",
-              "Fantasy"
-            ],
-            "year": 2008,
-            "runtime": 60,
-            "directors": [
-              "Charles Beeson",
-              "Jeffrey G. Hunt"
-            ]
-          }
+          "year": 2000,
+          "runtime": 99
         },
         {
-          "title": "Terminator 4: Salvation",
-          "price": "",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/wb/47fcc41b-39eb-48b9-8202-f1fa1f0b91f6-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2009,
-          "imdb": {
-            "id": "tt0438488",
-            "rating": 6.5,
-            "votes": 397212,
-            "manual": true,
-            "cast": [
-              "Christian Bale",
-              "Sam Worthington",
-              "Anton Yelchin",
-              "Moon Bloodgood",
-              "Helena Bonham Carter"
-            ],
-            "genres": [
-              "Action",
-              "Adventure",
-              "Sci-Fi"
-            ],
-            "year": 2009,
-            "runtime": 115,
-            "directors": [
-              "McG"
-            ]
-          }
-        },
-        {
-          "title": "Terminator Salvation (Director's Cut)",
-          "price": "",
+          "title": "Anatomy 2",
+          "price": "$3.00",
           "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/wb/9c1ff75e-cfe7-4bd1-886c-d41c1d671204-2x3.png",
+          "image": "https://img.fanflix.co/martwork/sphe/12a57e02-20c3-4800-8b20-24fd5474d3f4-2x3.png",
+          "priceFromBundle": true,
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2009,
-          "imdb": {
-            "id": "tt0438488",
-            "rating": 6.5,
-            "votes": 397212,
-            "cast": [
-              "Christian Bale",
-              "Sam Worthington",
-              "Anton Yelchin",
-              "Moon Bloodgood",
-              "Helena Bonham Carter"
-            ],
-            "genres": [
-              "Action",
-              "Adventure",
-              "Sci-Fi"
-            ],
-            "year": 2009,
-            "runtime": 115,
-            "directors": [
-              "McG"
-            ]
-          }
+          "year": 2003
+        },
+        {
+          "title": "The Breed",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/ecaf8287-6ee1-41c9-8b69-a0a18c2bcb6a-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2001
+        },
+        {
+          "title": "The Bride",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/1978ff22-5c25-40ed-b025-cee2f16ac8f8-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1985
+        },
+        {
+          "title": "Deliver Us From Evil",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/sphe/718b8d85-9a69-4a04-bf75-a3f5d7d81f5f-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2014
+        },
+        {
+          "title": "The Evil Dead (1981)",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/c64af01c24b7da188748d1f578b73a11d28cdab58c59bf6acd0cdbc55fe28275",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1981
+        },
+        {
+          "title": "The Exorcism of Emily Rose",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/fd252be4-7790-4eb2-a562-2d750e19e106-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2005
+        },
+        {
+          "title": "Exorcist: The Beginning",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/SPHE/73fe94a58f23f0ce6f60bbcd4008ac915761004b3cc389602d6f2b943917b3c0",
+          "priceFromBundle": true,
+          "platforms": [
+            "Fandango at Home"
+          ],
+          "year": 2004,
+          "runtime": 113
+        },
+        {
+          "title": "The Final Girls",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/3405b30e-7486-4c06-9220-93de1e23aaad-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2015
+        },
+        {
+          "title": "The Fog",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/7f478e42-6b9e-4983-b11b-34be4999389b-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2005
+        },
+        {
+          "title": "Grace: The Possession",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/516ac548-0da3-4569-b50c-68a42f4725f5-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2014
+        },
+        {
+          "title": "Hellboy (2004)",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/sphe/d1123aee-36bd-4cd5-987c-359d8e1634fa-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2004
+        },
+        {
+          "title": "Hollow Man 2",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/e78fac57-75db-4f86-ae32-36e77d46ef03-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2006
+        },
+        {
+          "title": "Hostel",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/ad3a3531-6e86-4e53-b03f-8e48182cf04a-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2006
+        },
+        {
+          "title": "Hostel (Unrated)",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/5e4deb34-1d7b-4d24-85bb-8567efca1119-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2006
+        },
+        {
+          "title": "Hostel Part II",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/101ec014-9fb9-461f-b17a-bc3b159f1883-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2007
+        },
+        {
+          "title": "Hostel: Part II (Unrated)",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/5f91510f-3b8e-471a-8d54-f681e00fca93-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2007
+        },
+        {
+          "title": "Hostel Part III",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/928c7d72-6796-4222-a250-bb8b3629f62c-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2011
+        },
+        {
+          "title": "Hostel: Part III (Unrated Edition)",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/b93d50e9-cf60-4df0-920d-a3a0aaf90582-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2011
+        },
+        {
+          "title": "Idle Hands",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/401854ac-1c8a-43fb-adb6-b2b1893d5a36-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1999
+        },
+        {
+          "title": "John Carpenter Presents Vampires: Los Muertos",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/7f1f4120-535d-4892-babe-15e02469b5be-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2002
+        },
+        {
+          "title": "Life",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/sphe/bb8ab46f-3501-4558-8e56-fa96feb09975-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2017
+        },
+        {
+          "title": "Mary Shelley's Frankenstein",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/sphe/5e9a787f-ac62-48b6-94bb-f695303755e5-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1994
+        },
+        {
+          "title": "Night of the Creeps",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/sphe/6bfc6a44-08c3-42ab-bdca-1fdafa417174-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1986
+        },
+        {
+          "title": "The Possession Of Hannah Grace",
+          "price": "$3.00",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/sphe/d42db915-ccb8-48cb-8907-f1b67162b2f0-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2018
+        },
+        {
+          "title": "Prom Night (2008)",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/0e2e9fdc-4526-4d1b-9d13-09a25d8ab4a5-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2008
+        },
+        {
+          "title": "Prom Night (Extended Cut)",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/cc781d3b-1fc0-4ea7-a59e-c333088d7bf7-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2008
+        },
+        {
+          "title": "Quarantine",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/ce1728c1-1f74-419b-932d-fc22ab5ad228-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2008
+        },
+        {
+          "title": "[Rec]",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/63437aeb-09a4-42b9-bd64-984a07546674-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2008
+        },
+        {
+          "title": "[Rec] 2",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/34482f28-a91b-4867-b61a-cb7838d799d5-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2009
+        },
+        {
+          "title": "Sleepwalkers",
+          "price": "$3.00",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/sphe/49cfe9e0-e116-462a-8052-8e316db67896-2x3.png",
+          "priceFromBundle": true,
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1998
+        }
+      ]
+    },
+    {
+      "id": "/c/1mkroqrcj2g6t-dune-deals",
+      "url": "https://fanflix.co/c/1mkroqrcj2g6t-dune-deals",
+      "banner": "https://img.fanflix.co/T12Y/82198b403757f2e106c287f7291add8a3df8c8ae6bb2bf244654a50a55ba599f",
+      "bannerFile": "images/1mkroqrcj2g6t-dune-deals--banner.png",
+      "screenshot": "images/1mkroqrcj2g6t-dune-deals.png",
+      "locationScreenshots": {
+        "Movies Anywhere": "images/1mkroqrcj2g6t-dune-deals--movies-anywhere.png",
+        "Fandango at Home": "images/1mkroqrcj2g6t-dune-deals--fandango-at-home.png"
+      },
+      "bannerAlt": "Dune Deals",
+      "bundle": null,
+      "resolutions": {
+        "UHD": 4
+      },
+      "title": "Dune Deals",
+      "canSplit": true,
+      "checkoutPrice": "",
+      "platforms": [
+        "Movies Anywhere",
+        "Fandango at Home"
+      ],
+      "itemCount": 4,
+      "items": [
+        {
+          "title": "Dune (2021)",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/e6ed0cea4c9ec0164e6da24c5f3af8bb15f98e47027ede5a5aaa7a50b0858490",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2021
+        },
+        {
+          "title": "Dune: Part Two",
+          "price": "$4.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/8660b5c98bb95311f661391115a287e130c46b7842e1b9b111e1e26c4389769b",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2024
+        },
+        {
+          "title": "Dune 2-Film Collection",
+          "price": "$7.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/793534e7505935e8e3d9fdc70ad9d7be929babbb00dd05b24ac7d6051e5108be",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "pack": [
+            {
+              "title": "Dune (2021)",
+              "resolution": "UHD",
+              "year": 2021,
+              "image": "https://img.fanflix.co/WB/e6ed0cea4c9ec0164e6da24c5f3af8bb15f98e47027ede5a5aaa7a50b0858490"
+            },
+            {
+              "title": "Dune: Part Two",
+              "resolution": "UHD",
+              "year": 2024,
+              "image": "https://img.fanflix.co/WB/8660b5c98bb95311f661391115a287e130c46b7842e1b9b111e1e26c4389769b"
+            }
+          ]
+        },
+        {
+          "title": "Dune: Prophecy: Season 1",
+          "price": "$12.99",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/d42f269478026a5adc494245a7fa1a9a2bf852f7d6bfe1643f927cfe28dd1fda",
+          "seasons": 1,
+          "platforms": [
+            "Fandango at Home"
+          ],
+          "year": 2024
         }
       ]
     },
@@ -1805,662 +2203,6 @@
             "directors": [
               "George Chialtas",
               "Allan Jacobsen"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "/c/1ml9qjd2d4iux-12-days-of-deals-2-for-40-tv-csr-mix-match",
-      "url": "https://fanflix.co/c/1ml9qjd2d4iux-12-days-of-deals-2-for-40-tv-csr-mix-match",
-      "banner": "https://img.fanflix.co/T12Y/c9afad59b488d353998930e9d51c4dc449696701aa1836bd6f61a0516476fddd",
-      "bannerFile": "images/1ml9qjd2d4iux-12-days-of-deals-2-for-40-tv-csr-mix-match--banner.png",
-      "screenshot": "images/1ml9qjd2d4iux-12-days-of-deals-2-for-40-tv-csr-mix-match.png",
-      "locationScreenshots": {},
-      "bannerAlt": "12 Days of Deals - 2 for $40 TV CSR Mix & Match",
-      "bundle": {
-        "count": 2,
-        "price": 40,
-        "perItem": 20
-      },
-      "resolutions": {
-        "HD": 16,
-        "SD": 3
-      },
-      "title": "12 Days of Deals - 2 for $40 - TV CSR Mix & Match",
-      "canSplit": true,
-      "checkoutPrice": "",
-      "platforms": [
-        "Fandango at Home"
-      ],
-      "itemCount": 19,
-      "items": [
-        {
-          "title": "Shameless: The Complete Series Bundle: Seasons 1-11",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/5291f0448bfbc0ba2d495ad955f4c1ecac73dd7c624e094b9351ea7b3036a90b",
-          "seasons": 11,
-          "priceFromBundle": true,
-          "year": 2021,
-          "imdb": {
-            "id": "tt1586680",
-            "rating": 8.5,
-            "votes": 341841,
-            "season": {
-              "seasons": [
-                1,
-                2,
-                3,
-                4,
-                5,
-                6,
-                7,
-                8,
-                9,
-                10,
-                11
-              ],
-              "rating": 8.3,
-              "votes": 327589,
-              "episodes": 134
-            },
-            "cast": [
-              "Emmy Rossum",
-              "William H. Macy",
-              "Ethan Cutkosky",
-              "Jeremy Allen White",
-              "Shanola Hampton"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama"
-            ],
-            "year": 2011,
-            "runtime": 60,
-            "directors": [
-              "Iain B. MacDonald",
-              "Mark Mylod"
-            ]
-          }
-        },
-        {
-          "title": "The West Wing Complete Series Bundle: Seasons 1-7",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/29a96494a1d07733d38096e4d332fb2cb5232def776c876a51354f56818c6833",
-          "seasons": 7,
-          "priceFromBundle": true,
-          "year": 2005,
-          "imdb": {
-            "id": "tt0200276",
-            "rating": 8.9,
-            "votes": 102411,
-            "manual": true,
-            "season": {
-              "seasons": [
-                1,
-                2,
-                3,
-                4,
-                5,
-                6,
-                7
-              ],
-              "rating": 8.3,
-              "votes": 179047,
-              "episodes": 155
-            },
-            "cast": [
-              "Martin Sheen",
-              "Rob Lowe",
-              "Allison Janney",
-              "John Spencer",
-              "Bradley Whitford"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1999,
-            "runtime": 42,
-            "directors": [
-              "Christopher Misiano",
-              "Alex Graves"
-            ]
-          }
-        },
-        {
-          "title": "The Closer: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/4c0f0f8e07cdf5a2b9818db4bbdec2650e06ebbe46a86a7c0f7ce32854a342e3",
-          "priceFromBundle": true,
-          "year": 2018,
-          "imdb": {
-            "id": "tt0458253",
-            "rating": 7.9,
-            "votes": 33779,
-            "cast": [
-              "Kyra Sedgwick",
-              "J.K. Simmons",
-              "Corey Reynolds",
-              "Robert Gossett",
-              "G.W. Bailey"
-            ],
-            "genres": [
-              "Crime",
-              "Drama",
-              "Mystery"
-            ],
-            "year": 2005,
-            "runtime": 46,
-            "directors": [
-              "Michael M. Robin",
-              "Rick Wallace"
-            ]
-          }
-        },
-        {
-          "title": "Nip/Tuck: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/ca76194a1d6f0a479acd6ec3a738745ceacc76536591e6f3faeeb56ddd4a42db",
-          "priceFromBundle": true,
-          "year": 2019,
-          "imdb": {
-            "id": "tt0361217",
-            "rating": 7.7,
-            "votes": 62586,
-            "cast": [
-              "Dylan Walsh",
-              "Julian McMahon",
-              "Joely Richardson",
-              "John Hensley",
-              "Roma Maffia"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 2003,
-            "runtime": 44,
-            "directors": [
-              "Michael M. Robin",
-              "Elodie Keene"
-            ]
-          }
-        },
-        {
-          "title": "All American: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/bdf1adfe5a82391cd677381f481e2b71942c2768b867b3ffd51fb8a47b5b5045",
-          "priceFromBundle": true,
-          "year": 2018,
-          "imdb": {
-            "id": "tt7414406",
-            "rating": 7.6,
-            "votes": 17230,
-            "cast": [
-              "Michael Evans Behling",
-              "Greta Onieogou",
-              "Bre-Z",
-              "Samantha Logan",
-              "Daniel Ezra"
-            ],
-            "genres": [
-              "Drama",
-              "Sport"
-            ],
-            "year": 2018,
-            "runtime": 45,
-            "directors": [
-              "Michael Schultz",
-              "David McWhirter"
-            ]
-          }
-        },
-        {
-          "title": "Blindspot: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/09dc6de9b22950f84b572fab123c831bd92e19335de55e7aad939e80129956c7",
-          "priceFromBundle": true,
-          "year": 2015,
-          "imdb": {
-            "id": "tt4474344",
-            "rating": 7.3,
-            "votes": 86934,
-            "cast": [
-              "Sullivan Stapleton",
-              "Jaimie Alexander",
-              "Audrey Esparza",
-              "Ashley Johnson",
-              "Rob Brown"
-            ],
-            "genres": [
-              "Action",
-              "Crime",
-              "Drama"
-            ],
-            "year": 2015,
-            "runtime": 42,
-            "directors": [
-              "David McWhirter",
-              "Rob Seidenglanz"
-            ]
-          }
-        },
-        {
-          "title": "Arrow: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/ae6d07b750987655c44093c7b810c275c26095c2e2a5452042c2670a0701a636",
-          "priceFromBundle": true,
-          "year": 2020,
-          "imdb": {
-            "id": "tt2193021",
-            "rating": 7.5,
-            "votes": 464775,
-            "cast": [
-              "Stephen Amell",
-              "Katie Cassidy",
-              "David Ramsey",
-              "Susanna Thompson",
-              "Emily Bett Rickards"
-            ],
-            "genres": [
-              "Action",
-              "Adventure",
-              "Crime"
-            ],
-            "year": 2012,
-            "runtime": 42,
-            "directors": [
-              "James Bamford",
-              "John Behring"
-            ]
-          }
-        },
-        {
-          "title": "Black Lightning: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/e1f8a3f19231c45949306f1ab79bac3ecbb7f2f9c8a80b0a358b91e688bf3422",
-          "priceFromBundle": true,
-          "year": 2018,
-          "imdb": {
-            "id": "tt6045840",
-            "rating": 6.1,
-            "votes": 29579,
-            "cast": [
-              "Cress Williams",
-              "Nafessa Williams",
-              "Christine Adams",
-              "Marvin Jones III",
-              "James Remar"
-            ],
-            "genres": [
-              "Action",
-              "Drama",
-              "Sci-Fi"
-            ],
-            "year": 2018,
-            "runtime": 43,
-            "directors": [
-              "Salim Akil",
-              "Oz Scott"
-            ]
-          }
-        },
-        {
-          "title": "Fringe: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/225d6391897d370ebff272410d160e571010d8d921a1ba8ee158c9d861cca5f4",
-          "priceFromBundle": true,
-          "year": 2013,
-          "imdb": {
-            "id": "tt1119644",
-            "rating": 8.4,
-            "votes": 274010,
-            "cast": [
-              "Anna Torv",
-              "Joshua Jackson",
-              "John Noble",
-              "Jasika Nicole",
-              "Lance Reddick"
-            ],
-            "genres": [
-              "Drama",
-              "Mystery",
-              "Sci-Fi"
-            ],
-            "year": 2008,
-            "runtime": 46,
-            "directors": [
-              "Joe Chappelle",
-              "Brad Anderson"
-            ]
-          }
-        },
-        {
-          "title": "Major Crimes: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/1130e39d198359e7cb0526f8ed20a8210dbadb070ce06cab30b592d746f93ad0",
-          "priceFromBundle": true,
-          "year": 2012,
-          "imdb": {
-            "id": "tt1936532",
-            "rating": 7.8,
-            "votes": 18552,
-            "cast": [
-              "G.W. Bailey",
-              "Tony Denison",
-              "Michael Paul Chan",
-              "Raymond Cruz",
-              "Phillip P. Keene"
-            ],
-            "genres": [
-              "Action",
-              "Crime",
-              "Drama"
-            ],
-            "year": 2012,
-            "runtime": 43,
-            "directors": [
-              "Michael M. Robin",
-              "Steve Robin"
-            ]
-          }
-        },
-        {
-          "title": "Animal Kingdom: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/9d68b625fbc5a76503e29066185c796fb9ee59349dfb4e3258aa160dbd10ea67",
-          "priceFromBundle": true,
-          "year": 2016,
-          "imdb": {
-            "id": "tt5574490",
-            "rating": 8.2,
-            "votes": 61270,
-            "cast": [
-              "Shawn Hatosy",
-              "Ben Robson",
-              "Jake Weary",
-              "Finn Cole",
-              "Ellen Barkin"
-            ],
-            "genres": [
-              "Crime",
-              "Drama"
-            ],
-            "year": 2016,
-            "runtime": 60,
-            "directors": [
-              "Nick Copus",
-              "John Wells"
-            ]
-          }
-        },
-        {
-          "title": "Dallas: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/cea9e05325073f64302367b2cf0769105f0b256958eeaf3d04f60bdf0bcf2191",
-          "priceFromBundle": true,
-          "year": 1978,
-          "imdb": {
-            "id": "tt0077000",
-            "rating": 7.1,
-            "votes": 18656,
-            "manual": true,
-            "cast": [
-              "Larry Hagman",
-              "Ken Kercheval",
-              "Patrick Duffy",
-              "Linda Gray",
-              "Barbara Bel Geddes"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 1978,
-            "runtime": 60,
-            "directors": [
-              "Leonard Katzman",
-              "Michael Preece"
-            ]
-          }
-        },
-        {
-          "title": "Knots Landing: The Complete Series",
-          "price": "$20.00",
-          "resolution": "SD",
-          "image": "https://img.fanflix.co/WB/7f69381ba91e32a26dc760fc3b8ae60ef96a752f2c4aaff85035de3905889819",
-          "priceFromBundle": true,
-          "year": 1979,
-          "imdb": {
-            "id": "tt0078638",
-            "rating": 7,
-            "votes": 4093,
-            "cast": [
-              "Michele Lee",
-              "Ted Shackelford",
-              "Joan Van Ark",
-              "Kevin Dobson",
-              "William Devane"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 1979,
-            "runtime": 60,
-            "directors": [
-              "Nicholas Sgarro",
-              "Lorraine Senna"
-            ]
-          }
-        },
-        {
-          "title": "Falcon Crest: The Complete Series",
-          "price": "$20.00",
-          "resolution": "SD",
-          "image": "https://img.fanflix.co/WB/21a337ffe876e442a7d04bee3041fc196c3078e63063d38187e93553ca25c726",
-          "priceFromBundle": true,
-          "year": 1981,
-          "imdb": {
-            "id": "tt0081858",
-            "rating": 6.2,
-            "votes": 4844,
-            "manual": true,
-            "cast": [
-              "Jane Wyman",
-              "Lorenzo Lamas",
-              "Chao Li Chi",
-              "David Selby",
-              "Susan Sullivan"
-            ],
-            "genres": [
-              "Drama",
-              "Romance"
-            ],
-            "year": 1981,
-            "runtime": 60,
-            "directors": [
-              "Reza Badiyi",
-              "Harry Harris"
-            ]
-          }
-        },
-        {
-          "title": "Full House: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/3882ab32e1d947b8cafe3b43aa6cc1a5740a8fac2429ab348764809994d92c66",
-          "priceFromBundle": true,
-          "year": 1987,
-          "imdb": {
-            "id": "tt0092359",
-            "rating": 6.8,
-            "votes": 68291,
-            "cast": [
-              "Bob Saget",
-              "John Stamos",
-              "Dave Coulier",
-              "Candace Cameron Bure",
-              "Jodie Sweetin"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama"
-            ],
-            "year": 1987,
-            "runtime": 22,
-            "directors": [
-              "Joel Zwick",
-              "John Tracy"
-            ]
-          }
-        },
-        {
-          "title": "The Wayans Bros: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/3388f9ea6dec515c9af293c84756baf7574221b6081255233e4ceb49510e1a95",
-          "priceFromBundle": true,
-          "year": 1995,
-          "imdb": {
-            "id": "tt0112220",
-            "rating": 7.3,
-            "votes": 6289,
-            "cast": [
-              "Shawn Wayans",
-              "Marlon Wayans",
-              "John Witherspoon",
-              "Anna Maria Horsford",
-              "Phill Lewis"
-            ],
-            "genres": [
-              "Comedy"
-            ],
-            "year": 1995,
-            "runtime": 30,
-            "directors": [
-              "John Bowab",
-              "Buzz Sapien"
-            ]
-          }
-        },
-        {
-          "title": "Teen Titans Go!: Seasons 1-8",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/ae7d676ff4de428f98bf61f07af6990fb6d2434247be7e1aae1cc188ec8751e3",
-          "seasons": 8,
-          "priceFromBundle": true,
-          "year": 2013,
-          "imdb": {
-            "id": "tt2771780",
-            "rating": 5.8,
-            "votes": 30284,
-            "season": {
-              "seasons": [
-                1,
-                2,
-                3,
-                4,
-                5,
-                6,
-                7,
-                8
-              ],
-              "rating": 6.1,
-              "votes": 78027,
-              "episodes": 399
-            },
-            "cast": [
-              "Greg Cipes",
-              "Scott Menville",
-              "Khary Payton",
-              "Hynden Walch",
-              "Tara Strong"
-            ],
-            "genres": [
-              "Action",
-              "Adventure",
-              "Animation"
-            ],
-            "year": 2013,
-            "runtime": 10,
-            "directors": [
-              "Luke Cormican",
-              "Peter Rida Michail"
-            ]
-          }
-        },
-        {
-          "title": "Space Ghost Coast to Coast: The Complete Series",
-          "price": "$20.00",
-          "resolution": "SD",
-          "image": "https://img.fanflix.co/WB/91a094d316f0729d963dd958fcedcc93dcb6ad09eaf937baec1ae4310e1b0fa2",
-          "priceFromBundle": true,
-          "year": 1994,
-          "imdb": {
-            "id": "tt0108937",
-            "rating": 7.9,
-            "votes": 8478,
-            "cast": [
-              "George Lowe",
-              "C. Martin Croker",
-              "Andy Merrill",
-              "Dave Willis",
-              "Don Kennedy"
-            ],
-            "genres": [
-              "Animation",
-              "Comedy",
-              "Sci-Fi"
-            ],
-            "year": 1993,
-            "runtime": 15,
-            "directors": [
-              "Jeff Doud",
-              "C. Martin Croker"
-            ]
-          }
-        },
-        {
-          "title": "The Venture Bros.: The Complete Series",
-          "price": "$20.00",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/WB/e15d541e896ca3269faacf28a6da3f9866a0a9d081b8785c8460e09fdc44ee02",
-          "priceFromBundle": true,
-          "year": 2014,
-          "imdb": {
-            "id": "tt0417373",
-            "rating": 8.6,
-            "votes": 30569,
-            "cast": [
-              "Christopher McCulloch",
-              "James Urbaniak",
-              "Doc Hammer",
-              "Michael Sinterniklaas",
-              "Patrick Warburton"
-            ],
-            "genres": [
-              "Action",
-              "Adventure",
-              "Animation"
-            ],
-            "year": 2003,
-            "runtime": 22,
-            "directors": [
-              "Christopher McCulloch",
-              "Jon Schnepp"
             ]
           }
         }
