@@ -40502,7 +40502,7 @@
     "title": "Scoobtober 2026 - 5 for $15",
     "url": "https://fanflix.co/c/1mf2wowhwhor8-scoobtober-2026-5-for-15",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -162273,7 +162273,7 @@
     "title": "Deal Season Kickoff - Starting at $4.99",
     "url": "https://fanflix.co/c/1mkurgjdqgdss-deal-season-kickoff-starting-at-4-99",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -162286,8 +162286,7 @@
     "bundle": null,
     "resolutions": {
       "UHD": 66,
-      "HD": 93,
-      "SD": 1
+      "HD": 85
     },
     "items": [
       {
@@ -166654,279 +166653,6 @@
             "Roy William Neill"
           ]
         }
-      },
-      {
-        "title": "Bull: The Complete Series",
-        "price": "$24.99",
-        "resolution": "HD",
-        "year": 2016,
-        "runtime": 5420,
-        "image": "https://img.fanflix.co/PARAMOUNT/24cf5aa5ddc74bd28195cfd2597491f191f2bf84604b10ca01bde03ba82765a2",
-        "imdb": {
-          "id": "tt5827228",
-          "rating": 7.1,
-          "votes": 24986,
-          "cast": [
-            "Michael Weatherly",
-            "Geneva Carr",
-            "Jaime Lee Kirchner",
-            "Chris Jackson",
-            "Freddy Rodríguez"
-          ],
-          "genres": [
-            "Comedy",
-            "Crime",
-            "Drama"
-          ],
-          "year": 2016,
-          "runtime": 60,
-          "directors": [
-            "Dennis Smith",
-            "Dan Lerner"
-          ]
-        }
-      },
-      {
-        "title": "CSI: NY The Complete Series",
-        "price": "$29.99",
-        "resolution": "HD",
-        "year": 2015,
-        "runtime": 8429,
-        "image": "https://img.fanflix.co/PARAMOUNT/6ecb2ab539a9f8ff234eb0b1948c60d989d79d1905c46cf8a598c92690ef541e",
-        "imdb": {
-          "id": "tt0395843",
-          "rating": 7,
-          "votes": 52229,
-          "manual": true,
-          "cast": [
-            "Gary Sinise",
-            "Carmine Giovinazzo",
-            "Hill Harper",
-            "Eddie Cahill",
-            "Anna Belknap"
-          ],
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama"
-          ],
-          "year": 2004,
-          "runtime": 43,
-          "directors": [
-            "Rob Bailey",
-            "Alex Zakrzewski"
-          ]
-        }
-      },
-      {
-        "title": "Episodes: The Complete Series",
-        "price": "$24.99",
-        "resolution": "HD",
-        "year": 2011,
-        "runtime": 1231,
-        "image": "https://img.fanflix.co/PARAMOUNT/49b5b7a48a4c6fc89b9f56d54b185d4606a905432132f59be393340a2dc2e2a8",
-        "imdb": {
-          "id": "tt1582350",
-          "rating": 7.8,
-          "votes": 38091,
-          "cast": [
-            "Matt LeBlanc",
-            "Stephen Mangan",
-            "Tamsin Greig",
-            "John Pankow",
-            "Kathleen Rose Perkins"
-          ],
-          "genres": [
-            "Comedy"
-          ],
-          "year": 2011,
-          "runtime": 30,
-          "directors": [
-            "Iain B. MacDonald",
-            "Jim Field Smith"
-          ]
-        }
-      },
-      {
-        "title": "Jersey Shore: The Complete Series",
-        "price": "$19.99",
-        "resolution": "SD",
-        "year": 2009,
-        "image": "https://img.fanflix.co/PARAMOUNT/edf66ef8af5514a381206c30df9e5c5b0c883536da523570e6a593142e4d3af3",
-        "imdb": {
-          "id": "tt1563069",
-          "rating": 4,
-          "votes": 25455,
-          "cast": [
-            "Paul 'Pauly D' DelVecchio",
-            "Sammi 'Sweetheart' Giancola",
-            "Nicole Polizzi",
-            "Mike 'The Situation' Sorrentino",
-            "Jenni Farley"
-          ],
-          "genres": [
-            "Comedy",
-            "Reality-TV",
-            "Romance"
-          ],
-          "year": 2009,
-          "runtime": 40,
-          "directors": [
-            "Brad Kreisberg"
-          ]
-        }
-      },
-      {
-        "title": "The Adventures of Paddington: Volumes 1-6 Bundle",
-        "price": "$19.99",
-        "resolution": "HD",
-        "year": 2019,
-        "image": "https://img.fanflix.co/PARAMOUNT/c366b0b374a14e3e167db3adc92d651bee6af4a05b95dc899fc5e4f0c7279484",
-        "imdb": {
-          "id": "tt7772600",
-          "rating": 8.2,
-          "votes": 924,
-          "manual": true,
-          "cast": [
-            "Sabrina Newton-Fisher",
-            "Ben Whishaw",
-            "Morwenna Banks",
-            "Darren Boyd",
-            "Bobby Beynon"
-          ],
-          "genres": [
-            "Adventure",
-            "Animation",
-            "Comedy"
-          ],
-          "year": 2019,
-          "runtime": 21,
-          "directors": [
-            "Chris Drew",
-            "Jez Hall"
-          ]
-        }
-      },
-      {
-        "title": "The Equalizer: The Complete Series",
-        "price": "$29.99",
-        "resolution": "HD",
-        "year": 2021,
-        "image": "https://img.fanflix.co/PARAMOUNT/4676cd4b526b35cc9c2744c38b5c9f48ab211b1245223cb01f569faa38a889db",
-        "imdb": {
-          "id": "tt11242246",
-          "rating": 5.6,
-          "votes": 20753,
-          "manual": true,
-          "cast": [
-            "Queen Latifah",
-            "Tory Kittles",
-            "Adam Goldberg",
-            "Liza Lapira",
-            "Laya DeLeon Hayes"
-          ],
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama"
-          ],
-          "year": 2021,
-          "runtime": 43,
-          "directors": [
-            "Solvan Naim",
-            "Randy Zisk"
-          ]
-        }
-      },
-      {
-        "title": "The Thundermans: The Complete Series",
-        "price": "$19.99",
-        "resolution": "HD",
-        "year": 2018,
-        "image": "https://img.fanflix.co/PARAMOUNT/97ca6e9468c43f8bd0777427412ade996ccb62a2581d43e7df417b604a4dd030",
-        "imdb": {
-          "id": "tt2712516",
-          "rating": 6.1,
-          "votes": 10253,
-          "cast": [
-            "Kira Kosarin",
-            "Jack Griffo",
-            "Addison Riecke",
-            "Diego Velazquez",
-            "Chris Tallman"
-          ],
-          "genres": [
-            "Action",
-            "Comedy",
-            "Crime"
-          ],
-          "year": 2013,
-          "runtime": 23,
-          "directors": [
-            "Jonathan Judge",
-            "Trevor Kirschner"
-          ]
-        }
-      },
-      {
-        "title": "The Tudors: The Complete Series",
-        "price": "$24.99",
-        "resolution": "HD",
-        "year": 2010,
-        "image": "https://img.fanflix.co/PARAMOUNT/9aa120473d6e660c6b48917e1d979f229ffd5646c1752d1c6971dd90a2d657f4",
-        "imdb": {
-          "id": "tt0758790",
-          "rating": 8.1,
-          "votes": 89527,
-          "cast": [
-            "Jonathan Rhys Meyers",
-            "Henry Cavill",
-            "Anthony Brophy",
-            "James Frain",
-            "Sarah Bolger"
-          ],
-          "genres": [
-            "Drama",
-            "History",
-            "Romance"
-          ],
-          "year": 2007,
-          "runtime": 60,
-          "directors": [
-            "Ciaran Donnelly",
-            "Jeremy Podeswa"
-          ]
-        }
-      },
-      {
-        "title": "United States of Tara: The Complete Series",
-        "price": "$14.99",
-        "resolution": "HD",
-        "year": 2011,
-        "image": "https://img.fanflix.co/PARAMOUNT/91e35e5f5f5d0caccb71217a00c5014d5cc7b3791fcd234528e2ca44ef75fb71",
-        "imdb": {
-          "id": "tt1001482",
-          "rating": 8,
-          "votes": 26691,
-          "cast": [
-            "Toni Collette",
-            "John Corbett",
-            "Rosemarie DeWitt",
-            "Keir Gilchrist",
-            "Brie Larson"
-          ],
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Romance"
-          ],
-          "year": 2009,
-          "runtime": 30,
-          "directors": [
-            "Craig Zisk",
-            "Craig Gillespie"
-          ]
-        }
       }
     ]
   },
@@ -167076,7 +166802,7 @@
     "title": "Holiday Movie Sale - 3 or more starting at $4.99",
     "url": "https://fanflix.co/c/1mlcv3fm6wp2u-holiday-movie-sale-3-or-more-starting-at-4-99",
     "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -170602,7 +170328,7 @@
     "title": "December TV Special - 2 for $40",
     "url": "https://fanflix.co/c/1mkut985eg3o1-december-tv-special-2-for-40",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -172555,7 +172281,7 @@
     "title": "Wintertime TV",
     "url": "https://fanflix.co/c/1mkqqy32zmm9w-wintertime-tv",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -173807,7 +173533,7 @@
     "title": "Slay the Holidays - 3 for $9.99",
     "url": "https://fanflix.co/c/1ml9ogdalh2bn-slay-the-holidays-3-for-9-99",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -175549,7 +175275,7 @@
     "title": "Holiday Movie Extravaganza - 2 or more starting at $4.99",
     "url": "https://fanflix.co/c/1mkv51lmqtlpx-holiday-movie-extravaganza-2-or-more-starting-at-4-99",
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -177005,7 +176731,7 @@
     "title": "Clayface + 2 More for $30",
     "url": "https://fanflix.co/c/1mkqvc27m98sg-clayface-2-more-for-30",
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -177755,7 +177481,7 @@
     "title": "Festival of TV Deals",
     "url": "https://fanflix.co/c/1mm6ird48kg1z-festival-of-tv-deals",
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -179110,7 +178836,7 @@
     "title": "December Deals - 2 or more starting at $4.99",
     "url": "https://fanflix.co/c/1ml9p4ayzjuyt-december-deals-2-or-more-starting-at-4-99",
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -181409,7 +181135,7 @@
     "title": "Essential Cinema Mix & Match - 10 for $20",
     "url": "https://fanflix.co/c/1mm6v0eb3sl63-essential-cinema-mix-match-10-for-20",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -184899,7 +184625,7 @@
     "title": "Holiday Hits - 3 or more starting at $2.99 w/ 10% Off",
     "url": "https://fanflix.co/c/1mkqxndy8axrq-holiday-hits-3-or-more-starting-at-2-99-w-10-off",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -187544,7 +187270,7 @@
     "title": "Build Your Own Christmas Movie Marathon - 3 for $10",
     "url": "https://fanflix.co/c/1mm6l6l6iprks-build-your-own-christmas-movie-marathon-3-for-10",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -189168,7 +188894,6 @@
     "url": "https://fanflix.co/c/1mkv9z29t80bs-flash-sale-china-beach-complete-series",
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-11",
-    "live": true,
     "canSplit": false,
     "checkoutPrice": "$14.99",
     "platforms": [
@@ -189218,7 +188943,7 @@
     "title": "Weekend Sale - Horror for the Holidays - 5 for $15",
     "url": "https://fanflix.co/c/1mkrplubh5i3w-weekend-sale-horror-for-the-holidays-5-for-15",
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
@@ -190242,7 +189967,7 @@
     "title": "Dune Deals",
     "url": "https://fanflix.co/c/1mkroqrcj2g6t-dune-deals",
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "live": true,
     "canSplit": true,
     "checkoutPrice": "",
