@@ -185444,9 +185444,6 @@
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/LG/8d94e1aee59cd91322505339f2a71aaf7013011234ceac8d26df2740269ff8a0",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt6359956",
           "rating": 5.6,
@@ -185467,7 +185464,10 @@
             "Jon Lucas",
             "Scott Moore"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Saving Christmas (2017)",
