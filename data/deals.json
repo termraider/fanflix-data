@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:04:01.902Z",
+  "updatedAt": "2026-12-14T17:45:36.247Z",
   "deals": [
     {
       "id": "/c/1mm6y751ri1ev-flash-sale-the-andy-griffith-show-complete-series",
@@ -2956,6 +2956,7 @@
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/aa62c25d12c53b05824eac30866fb38c0f77773df9f16a74f1fcbb8ca5852329",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Full Metal Jacket",
@@ -3038,14 +3039,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Ocean's Trilogy (Bundle)",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/36b2d2becd5b0818230bd9888f29de0802fec7e9ece95066f3adb1b918d061f1",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Ocean's Eleven (2001)",
@@ -3128,14 +3129,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "The Hangover Trilogy",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/fbbeae2f07d21a382d7b716bed508694552e81a06541a84ec8fda991dfbd4aa9",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "The Hangover",
@@ -3216,14 +3217,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Magic Mike 3-Film Collection",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/526b268ac4ca304e255ef6ad18a907339e657b636c24d646f9a81b4bfabea07b",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Magic Mike",
@@ -3308,14 +3309,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Jim Carrey - 3-Film Collection",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/5d1bb5af3f2b17dff93c45b50a3f7efd406d7f5950894495c4e972b714dd7447",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "The Mask",
@@ -3398,14 +3399,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Jason Slasher Collection (HD, UHD)",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/89c535cd0927f7846f9359ce0326f9d3273cbd1c319a339d78a28beafdbc5519",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Jason X",
@@ -3489,14 +3490,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Blood Thirsty Vampires 3-Film Collection (UHD, HD)",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/af433f4d4e94ddedbcc6040fb27f43eabd342408d125db5b2c2e4703700da4a0",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Queen of the Damned",
@@ -3581,14 +3582,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "The Lost Boys Trilogy (HD, UHD)",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/2ce813d593b7ec0121d84760e96cf2a19a9c954ca78314ba7b12c7d9c246fa67",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "The Lost Boys",
@@ -3631,14 +3632,14 @@
               "runtime": 80,
               "image": "https://img.fanflix.co/martwork/wb/c6bb467a-d779-4932-9ae0-beb1f70c7bf7-2x3.png"
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Annabelle 3-Film Collection (3pk)",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/a4725ca1888cb9dff944de0403f4fd9e1a17dd29190545ee005b68bf4a48920a",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Annabelle",
@@ -3724,14 +3725,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Deep Blue Sea 3-Film Collection (HD, UHD)",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/15674e05948fcb0b0a67ae4dd1a06631b7fcf6768bc7a5acbe1a84e120676849",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Deep Blue Sea",
@@ -3773,14 +3774,14 @@
               "year": 2020,
               "image": "https://img.fanflix.co/martwork/wb/3acc29bf-be69-4ae2-984c-6036102b29b3-2x3.png"
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "The Hobbit: Trilogy",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/749e93bbb78375e31716777d510399a28e231f5f4f4fd4ffc03e671081b35308",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "The Hobbit: An Unexpected Journey",
@@ -3863,14 +3864,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Fantastic Beasts 3-Film Collection",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/fd91e53dc4fe6c143cce962ab74c827954c67003de62ef6602fef4686b5d093d",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Fantastic Beasts and Where to Find Them",
@@ -3955,14 +3956,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Mortal Kombat 3 Film Bundle (HD, UHD)",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/3164a4576edb5afcdb74675a323486882c0510859319d4c0de24a8df1617f1a7",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Mortal Kombat (2021)",
@@ -4026,14 +4027,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Zack Snyder's Justice League Trilogy",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/5f4abc4f46d0fbb6fc522f5ea935703662556c66f4594b645f828189417b4ae6",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Zack Snyder's Justice League",
@@ -4117,14 +4118,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Justice League: Crisis on Infinite Earths Trilogy",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/36859109bae211c5b464d9dd26c105286abcbf234514a01d9d9c40f4bf22769b",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Justice League: Crisis on Infinite Earths Part One",
@@ -4210,14 +4211,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Blade Trilogy (HD, UHD)",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/f7dc397965858d4ccd2700f36e92ea4fc0a047dbc86f62c9cb5d6bd6ff19efd9",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Blade",
@@ -4303,14 +4304,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Blade Runner 3-Film Collection",
           "price": "$12.50",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/WB/2fdb9dfd2f36d889aea5df814f9a153c1f92cb20b3a95845a8328792bfd91d93",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Blade Runner",
@@ -4396,14 +4397,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Rush Hour 3-Film Collection (3PK)",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/d57a0c59ea49c1d0d7c1b4245fdd9b58cfb333e8ec37999f90fc3b440e5e6347",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Rush Hour",
@@ -4489,14 +4490,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Friday Trilogy (3pk)",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/9f7814bae9c093c61c5a610c84c5b1d5384d521ff682d18273caef8ec31233d2",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Friday",
@@ -4578,14 +4579,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Harold and Kumar Triple Feature",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/5e38236cff548805dfc04c046ca3cb17dbed87eff7857d6ca7bf6171b5b4af1c",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Harold & Kumar Go to White Castle",
@@ -4669,14 +4670,14 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "Teenage Mutant Ninja Turtles 1 - 3 Triple Feature",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/c07dd86401506c8ee515ab5748ae60ae4b7a6e751466a9d759aabac93fed9841",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "Teenage Mutant Ninja Turtles (1990)",
@@ -4740,14 +4741,14 @@
               "year": 1993,
               "image": "https://img.fanflix.co/martwork/wb/f85c04c9-a9b2-4282-967b-a72bf81368dc-2x3.png"
             }
-          ],
-          "priceFromBundle": true
+          ]
         },
         {
           "title": "The Complete Cinderella Story",
           "price": "$12.50",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/79cb53d70ccf740e6aa6edac97e0ac277258079c4a5d7a4dd3466cbc23dfc891",
+          "priceFromBundle": true,
           "pack": [
             {
               "title": "A Cinderella Story",
@@ -4834,8 +4835,7 @@
                 ]
               }
             }
-          ],
-          "priceFromBundle": true
+          ]
         }
       ]
     },
