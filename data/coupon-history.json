@@ -1,6 +1,15 @@
 {
   "coupons": [
     {
+      "added": "2026-12-14T17:42:17Z",
+      "code": "HOLIDAY10",
+      "headline": "Time for a little holiday hookup",
+      "note": "",
+      "pct": 10,
+      "until": "2026-12-31",
+      "firstAdded": "2026-12-14T17:42:17Z"
+    },
+    {
       "added": "2026-12-01T16:21:22Z",
       "code": "PRESENTS10",
       "headline": "A little gift from FanFlix to you!",

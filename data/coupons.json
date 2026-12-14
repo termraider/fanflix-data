@@ -15,6 +15,14 @@
       "note" : "",
       "pct" : 10,
       "until" : "2026-12-13"
+    },
+    {
+      "added" : "2026-12-14T17:42:17Z",
+      "code" : "HOLIDAY10",
+      "headline" : "Time for a little holiday hookup",
+      "note" : "",
+      "pct" : 10,
+      "until" : "2026-12-31"
     }
   ]
 }
