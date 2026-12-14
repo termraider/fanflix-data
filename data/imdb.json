@@ -23943,6 +23943,11 @@
    "votes": 696,
    "checked": "2026-12-10"
   },
+  "tt0272147": {
+   "rating": 4.6,
+   "votes": 8735,
+   "checked": "2026-12-14"
+  },
   "tt0273995": {
    "rating": 5.9,
    "votes": 720,
@@ -24193,6 +24198,11 @@
    "votes": 15343,
    "checked": "2026-12-12"
   },
+  "tt0469916": {
+   "rating": 4.4,
+   "votes": 12079,
+   "checked": "2026-12-14"
+  },
   "tt0472027": {
    "rating": 8.4,
    "votes": 40991,
@@ -24433,6 +24443,11 @@
    "votes": 5877,
    "checked": "2026-12-11"
   },
+  "tt1255916": {
+   "rating": 4.6,
+   "votes": 40296,
+   "checked": "2026-12-14"
+  },
   "tt12838958": {
    "rating": 6.2,
    "votes": 2698,
@@ -24457,6 +24472,11 @@
    "rating": 4.8,
    "votes": 12934,
    "checked": "2026-12-09"
+  },
+  "tt1320304": {
+   "rating": 4.3,
+   "votes": 16585,
+   "checked": "2026-12-14"
   },
   "tt1321511": {
    "rating": 5.8,
@@ -48825,6 +48845,19 @@
     "Rod Lurie"
    ]
   },
+  "tt0272147": {
+   "checked": "2026-12-14",
+   "names": [
+    "Jon Bon Jovi",
+    "Cristián de la Fuente",
+    "Natasha Gregson Wagner",
+    "Arly Jover",
+    "Darius McCrary"
+   ],
+   "dir": [
+    "Tommy Lee Wallace"
+   ]
+  },
   "tt0272207": {
    "checked": "2026-11-18",
    "names": [
@@ -53919,6 +53952,19 @@
    ],
    "dir": [
     "Paul Thomas Anderson"
+   ]
+  },
+  "tt0469916": {
+   "checked": "2026-12-14",
+   "names": [
+    "Christian Slater",
+    "Peter Facinelli",
+    "Laura Regan",
+    "David McIlwraith",
+    "William MacDonald"
+   ],
+   "dir": [
+    "Claudio Fäh"
    ]
   },
   "tt0472027": {
@@ -59397,6 +59443,19 @@
     "Adam Bernstein"
    ]
   },
+  "tt1255916": {
+   "checked": "2026-12-14",
+   "names": [
+    "Kip Pardue",
+    "Brian Hallisay",
+    "John Hensley",
+    "Sarah Habel",
+    "Chris Coy"
+   ],
+   "dir": [
+    "Scott Spiegel"
+   ]
+  },
   "tt12583926": {
    "checked": "2026-11-20",
    "names": [
@@ -59989,6 +60048,19 @@
    ],
    "dir": [
     "Sylvester Stallone"
+   ]
+  },
+  "tt1320304": {
+   "checked": "2026-12-14",
+   "names": [
+    "Kiele Sanchez",
+    "Rhys Coiro",
+    "Diora Baird",
+    "Harold Perrineau",
+    "Mia Kirshner"
+   ],
+   "dir": [
+    "Ben Ketai"
    ]
   },
   "tt1321510": {
@@ -93542,6 +93614,16 @@
    "y": 2001,
    "rt": 131
   },
+  "tt0272147": {
+   "checked": "2026-12-14",
+   "g": [
+    "Action",
+    "Horror",
+    "Thriller"
+   ],
+   "y": 2002,
+   "rt": 93
+  },
   "tt0272207": {
    "checked": "2026-11-18",
    "g": [
@@ -97256,6 +97338,16 @@
    ],
    "y": 2007,
    "rt": 158
+  },
+  "tt0469916": {
+   "checked": "2026-12-14",
+   "g": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "y": 2006,
+   "rt": 91
   },
   "tt0472027": {
    "checked": "2026-11-20",
@@ -101242,6 +101334,16 @@
    "y": 2009,
    "rt": 30
   },
+  "tt1255916": {
+   "checked": "2026-12-14",
+   "g": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "y": 2011,
+   "rt": 88
+  },
   "tt12583926": {
    "checked": "2026-11-20",
    "g": [
@@ -101674,6 +101776,15 @@
    ],
    "y": 2010,
    "rt": 103
+  },
+  "tt1320304": {
+   "checked": "2026-12-14",
+   "g": [
+    "Horror",
+    "Thriller"
+   ],
+   "y": 2010,
+   "rt": 92
   },
   "tt1321510": {
    "checked": "2026-11-19",

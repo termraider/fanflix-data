@@ -189068,7 +189068,29 @@
         "image": "https://img.fanflix.co/martwork/sphe/ade723da-bc84-4d3d-a19a-51daed4cc548-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1320304",
+          "rating": 4.3,
+          "votes": 16585,
+          "manual": true,
+          "cast": [
+            "Kiele Sanchez",
+            "Rhys Coiro",
+            "Diora Baird",
+            "Harold Perrineau",
+            "Mia Kirshner"
+          ],
+          "genres": [
+            "Horror",
+            "Thriller"
+          ],
+          "year": 2010,
+          "runtime": 92,
+          "directors": [
+            "Ben Ketai"
+          ]
+        }
       },
       {
         "title": "Anatomy",
@@ -189459,7 +189481,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/e78fac57-75db-4f86-ae32-36e77d46ef03-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0469916",
+          "rating": 4.4,
+          "votes": 12079,
+          "manual": true,
+          "cast": [
+            "Christian Slater",
+            "Peter Facinelli",
+            "Laura Regan",
+            "David McIlwraith",
+            "William MacDonald"
+          ],
+          "genres": [
+            "Action",
+            "Horror",
+            "Sci-Fi"
+          ],
+          "year": 2006,
+          "runtime": 91,
+          "directors": [
+            "Claudio Fäh"
+          ]
+        }
       },
       {
         "title": "Hostel",
@@ -189589,7 +189634,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/928c7d72-6796-4222-a250-bb8b3629f62c-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1255916",
+          "rating": 4.6,
+          "votes": 40296,
+          "manual": true,
+          "cast": [
+            "Kip Pardue",
+            "Brian Hallisay",
+            "John Hensley",
+            "Sarah Habel",
+            "Chris Coy"
+          ],
+          "genres": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+          ],
+          "year": 2011,
+          "runtime": 88,
+          "directors": [
+            "Scott Spiegel"
+          ]
+        }
       },
       {
         "title": "Hostel: Part III (Unrated Edition)",
@@ -189599,7 +189667,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/b93d50e9-cf60-4df0-920d-a3a0aaf90582-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1255916",
+          "rating": 4.6,
+          "votes": 40296,
+          "manual": true,
+          "cast": [
+            "Kip Pardue",
+            "Brian Hallisay",
+            "John Hensley",
+            "Sarah Habel",
+            "Chris Coy"
+          ],
+          "genres": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+          ],
+          "year": 2011,
+          "runtime": 88,
+          "directors": [
+            "Scott Spiegel"
+          ]
+        }
       },
       {
         "title": "Idle Hands",
@@ -189641,7 +189732,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/7f1f4120-535d-4892-babe-15e02469b5be-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0272147",
+          "rating": 4.6,
+          "votes": 8735,
+          "manual": true,
+          "cast": [
+            "Jon Bon Jovi",
+            "Cristián de la Fuente",
+            "Natasha Gregson Wagner",
+            "Arly Jover",
+            "Darius McCrary"
+          ],
+          "genres": [
+            "Action",
+            "Horror",
+            "Thriller"
+          ],
+          "year": 2002,
+          "runtime": 93,
+          "directors": [
+            "Tommy Lee Wallace"
+          ]
+        }
       },
       {
         "title": "Life",
