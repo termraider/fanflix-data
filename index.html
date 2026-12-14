@@ -770,6 +770,8 @@ function prepare(archive, endsData, postedHidden) {
     // One total for the whole set (World of Wick: 2 codes for $20 = 6 titles): average per title, not per code
     if (d.bundle?.featured) { d.feat = featuredShares(d.bundle); d.perTitle = d.feat.othLo; d.priceMax = d.feat.mainHi; }
     else if (d.bundle?.whole) d.perTitle = Math.round(d.bundle.price / d.titleCount * 100) / 100;
+    // Every item is a pack ("2 Bundles for $25", 3 movies each): per movie, not per bundle (Dec 14)
+    else if (d.bundle?.perItem && d.kind.key !== 'packs' && d.items.length && d.items.every(i => i.pack?.length)) d.perTitle = Math.round(d.bundle.perItem / (d.titleCount / d.items.length) * 100) / 100;
     else if (d.bundle?.perItem) d.perTitle = d.kind.key === 'packs' ? d.bundle.price / (d.items[0]?.pack?.length || d.bundle.count) : d.bundle.perItem;
     else if (!d.canSplit && checkout) d.perTitle = checkout / (d.items.length || 1);
     else { const ps = d.items.map(i => num(i.price)).filter(n => n != null); d.perTitle = ps.length ? Math.min(...ps) : null; d.priceMax = ps.length ? Math.max(...ps) : null; }
@@ -778,7 +780,7 @@ function prepare(archive, endsData, postedHidden) {
     d.res = new Set();
     // per-title rows
     for (const it of d.items) {
-      const rows = it.pack ? it.pack.map(p => ({ ...p, packName: it.title, packCover: it.image || null, price: d.shares?.[it.title] != null ? Math.round(d.shares[it.title] / it.pack.length * 100) / 100 : d.bundle ? d.perTitle : (num(it.price) != null ? num(it.price) / it.pack.length : d.perTitle) })) : [{ ...it, price: d.feat ? (it.title === d.feat.name || norm(it.title) === norm(d.feat.name) ? (d.feat.mainLo + d.feat.mainHi) / 2 : (d.feat.othLo + d.feat.othHi) / 2) : (d.shares?.[it.title] ?? (d.bundle?.whole ? d.perTitle : d.bundle?.perItem)) ?? (num(it.price) ?? (!d.canSplit && checkout && d.items.length === 1 ? checkout : null)) }];
+      const rows = it.pack ? it.pack.map(p => ({ ...p, packName: it.title, packCover: it.image || null, price: d.shares?.[it.title] != null ? Math.round(d.shares[it.title] / it.pack.length * 100) / 100 : d.bundle && !d.bundle.whole && !d.feat && d.items.some(x => !x.pack) ? d.perTitle : (num(it.price) != null ? Math.round(num(it.price) / it.pack.length * 100) / 100 : d.perTitle) })) : [{ ...it, price: d.feat ? (it.title === d.feat.name || norm(it.title) === norm(d.feat.name) ? (d.feat.mainLo + d.feat.mainHi) / 2 : (d.feat.othLo + d.feat.othHi) / 2) : (d.shares?.[it.title] ?? (d.bundle?.whole ? d.perTitle : d.bundle?.perItem)) ?? (num(it.price) ?? (!d.canSplit && checkout && d.items.length === 1 ? checkout : null)) }];
       for (const r of rows) {
         const year = r.year || r.imdb?.year || null;
         // "A Star Is Born (2018)" and "A Star Is Born" from 2018 are the same movie: one key, the year in the name dropped
