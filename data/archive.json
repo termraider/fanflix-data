@@ -189990,9 +189990,6 @@
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/WB/e6ed0cea4c9ec0164e6da24c5f3af8bb15f98e47027ede5a5aaa7a50b0858490",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1160419",
           "rating": 8,
@@ -190014,7 +190011,10 @@
           "directors": [
             "Denis Villeneuve"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dune: Part Two",
