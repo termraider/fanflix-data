@@ -41,7 +41,30 @@
             "Movies Anywhere"
           ],
           "year": 2026,
-          "runtime": 114
+          "runtime": 114,
+          "imdb": {
+            "id": "tt0066993",
+            "rating": 7.8,
+            "votes": 27987,
+            "manual": true,
+            "cast": [
+              "Vanessa Redgrave",
+              "Oliver Reed",
+              "Dudley Sutton",
+              "Max Adrian",
+              "Gemma Jones"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "History"
+            ],
+            "year": 1971,
+            "runtime": 111,
+            "directors": [
+              "Ken Russell"
+            ]
+          }
         },
         {
           "title": "Lisztomania",
@@ -52,7 +75,30 @@
             "Fandango at Home"
           ],
           "year": 1975,
-          "runtime": 103
+          "runtime": 103,
+          "imdb": {
+            "id": "tt0073298",
+            "rating": 6.1,
+            "votes": 3587,
+            "manual": true,
+            "cast": [
+              "Roger Daltrey",
+              "Sara Kestelman",
+              "Paul Nicholas",
+              "Ringo Starr",
+              "Rick Wakeman"
+            ],
+            "genres": [
+              "Biography",
+              "Comedy",
+              "Music"
+            ],
+            "year": 1975,
+            "runtime": 103,
+            "directors": [
+              "Ken Russell"
+            ]
+          }
         },
         {
           "title": "Savage Messiah",
@@ -63,7 +109,29 @@
             "Fandango at Home"
           ],
           "year": 1972,
-          "runtime": 99
+          "runtime": 99,
+          "imdb": {
+            "id": "tt0069225",
+            "rating": 6.9,
+            "votes": 1990,
+            "manual": true,
+            "cast": [
+              "Dorothy Tutin",
+              "Scott Antony",
+              "Helen Mirren",
+              "Lindsay Kemp",
+              "Michael Gough"
+            ],
+            "genres": [
+              "Biography",
+              "Drama"
+            ],
+            "year": 1972,
+            "runtime": 97,
+            "directors": [
+              "Ken Russell"
+            ]
+          }
         },
         {
           "title": "Altered States",
@@ -73,7 +141,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1980
+          "year": 1980,
+          "imdb": {
+            "id": "tt0080360",
+            "rating": 6.9,
+            "votes": 43833,
+            "manual": true,
+            "cast": [
+              "William Hurt",
+              "Blair Brown",
+              "Bob Balaban",
+              "Charles Haid",
+              "Thaao Penghlis"
+            ],
+            "genres": [
+              "Horror",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "year": 1980,
+            "runtime": 102,
+            "directors": [
+              "Ken Russell"
+            ]
+          }
         },
         {
           "title": "Eyes Wide Shut",
@@ -83,7 +174,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1999
+          "year": 1999,
+          "imdb": {
+            "id": "tt0120663",
+            "rating": 7.5,
+            "votes": 447958,
+            "manual": true,
+            "cast": [
+              "Tom Cruise",
+              "Nicole Kidman",
+              "Todd Field",
+              "Sydney Pollack",
+              "Madison Eginton"
+            ],
+            "genres": [
+              "Drama",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 1999,
+            "runtime": 159,
+            "directors": [
+              "Stanley Kubrick"
+            ]
+          }
         },
         {
           "title": "Barry Lyndon",
@@ -93,7 +207,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1975
+          "year": 1975,
+          "imdb": {
+            "id": "tt0072684",
+            "rating": 8.1,
+            "votes": 211045,
+            "cast": [
+              "Ryan O'Neal",
+              "Marisa Berenson",
+              "Patrick Magee",
+              "Hardy Krüger",
+              "Steven Berkoff"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama",
+              "War"
+            ],
+            "year": 1975,
+            "runtime": 185,
+            "directors": [
+              "Stanley Kubrick"
+            ]
+          }
         },
         {
           "title": "Lolita",
@@ -103,7 +239,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1962
+          "year": 1962,
+          "imdb": {
+            "id": "tt0056193",
+            "rating": 7.5,
+            "votes": 118149,
+            "manual": true,
+            "cast": [
+              "James Mason",
+              "Shelley Winters",
+              "Sue Lyon",
+              "Gary Cockrell",
+              "Jerry Stovin"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Romance"
+            ],
+            "year": 1962,
+            "runtime": 153,
+            "directors": [
+              "Stanley Kubrick"
+            ]
+          }
         },
         {
           "title": "Magnolia",
@@ -113,7 +272,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1999
+          "year": 1999,
+          "imdb": {
+            "id": "tt0175880",
+            "rating": 8,
+            "votes": 356564,
+            "cast": [
+              "Tom Cruise",
+              "Jason Robards",
+              "Julianne Moore",
+              "Philip Seymour Hoffman",
+              "Pat Healy"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 1999,
+            "runtime": 188,
+            "directors": [
+              "Paul Thomas Anderson"
+            ]
+          }
         },
         {
           "title": "Boogie Nights",
@@ -123,7 +302,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1997
+          "year": 1997,
+          "imdb": {
+            "id": "tt0118749",
+            "rating": 7.9,
+            "votes": 312138,
+            "cast": [
+              "Mark Wahlberg",
+              "Julianne Moore",
+              "Burt Reynolds",
+              "Luis Guzmán",
+              "Rico Bueno"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 1997,
+            "runtime": 155,
+            "directors": [
+              "Paul Thomas Anderson"
+            ]
+          }
         },
         {
           "title": "Mean Streets",
@@ -133,7 +332,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1973
+          "year": 1973,
+          "imdb": {
+            "id": "tt0070379",
+            "rating": 7.1,
+            "votes": 130783,
+            "manual": true,
+            "cast": [
+              "Robert De Niro",
+              "Harvey Keitel",
+              "David Proval",
+              "Amy Robinson",
+              "Richard Romanus"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Thriller"
+            ],
+            "year": 1973,
+            "runtime": 112,
+            "directors": [
+              "Martin Scorsese"
+            ]
+          }
         },
         {
           "title": "Sorcerer (1977)",
@@ -143,7 +365,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1977
+          "year": 1977,
+          "imdb": {
+            "id": "tt0076740",
+            "rating": 7.7,
+            "votes": 38790,
+            "manual": true,
+            "cast": [
+              "Roy Scheider",
+              "Bruno Cremer",
+              "Francisco Rabal",
+              "Amidou",
+              "Ramon Bieri"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama",
+              "Thriller"
+            ],
+            "year": 1977,
+            "runtime": 121,
+            "directors": [
+              "William Friedkin"
+            ]
+          }
         },
         {
           "title": "Cruising",
@@ -153,7 +398,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1980
+          "year": 1980,
+          "imdb": {
+            "id": "tt0080569",
+            "rating": 6.5,
+            "votes": 31945,
+            "manual": true,
+            "cast": [
+              "Al Pacino",
+              "Paul Sorvino",
+              "Karen Allen",
+              "Richard Cox",
+              "Don Scardino"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Mystery"
+            ],
+            "year": 1980,
+            "runtime": 102,
+            "directors": [
+              "William Friedkin"
+            ]
+          }
         },
         {
           "title": "Dog Day Afternoon",
@@ -163,7 +431,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1975
+          "year": 1975,
+          "imdb": {
+            "id": "tt0072890",
+            "rating": 8,
+            "votes": 296764,
+            "manual": true,
+            "cast": [
+              "Al Pacino",
+              "John Cazale",
+              "Penelope Allen",
+              "Sully Boyar",
+              "Beulah Garrick"
+            ],
+            "genres": [
+              "Biography",
+              "Crime",
+              "Drama"
+            ],
+            "year": 1975,
+            "runtime": 125,
+            "directors": [
+              "Sidney Lumet"
+            ]
+          }
         },
         {
           "title": "Deliverance",
@@ -173,7 +464,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1972
+          "year": 1972,
+          "imdb": {
+            "id": "tt0068473",
+            "rating": 7.6,
+            "votes": 131103,
+            "manual": true,
+            "cast": [
+              "Jon Voight",
+              "Burt Reynolds",
+              "Ned Beatty",
+              "Ronny Cox",
+              "Ed Ramey"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama",
+              "Thriller"
+            ],
+            "year": 1972,
+            "runtime": 109,
+            "directors": [
+              "John Boorman"
+            ]
+          }
         },
         {
           "title": "Polyester",
@@ -183,7 +497,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1981
+          "year": 1981,
+          "imdb": {
+            "id": "tt0082926",
+            "rating": 7,
+            "votes": 10391,
+            "manual": true,
+            "cast": [
+              "Divine",
+              "Tab Hunter",
+              "Edith Massey",
+              "David Samson",
+              "Mary Garlington"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1981,
+            "runtime": 86,
+            "directors": [
+              "John Waters"
+            ]
+          }
         },
         {
           "title": "Female Trouble",
@@ -193,7 +528,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1974
+          "year": 1974,
+          "imdb": {
+            "id": "tt0072979",
+            "rating": 7.1,
+            "votes": 12042,
+            "manual": true,
+            "cast": [
+              "Divine",
+              "David Lochary",
+              "Mary Vivian Pearce",
+              "Mink Stole",
+              "Edith Massey"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime"
+            ],
+            "year": 1974,
+            "runtime": 97,
+            "directors": [
+              "John Waters"
+            ]
+          }
         },
         {
           "title": "The Maltese Falcon",
@@ -203,7 +560,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1941
+          "year": 1941,
+          "imdb": {
+            "id": "tt0033870",
+            "rating": 7.9,
+            "votes": 176632,
+            "cast": [
+              "Humphrey Bogart",
+              "Mary Astor",
+              "Gladys George",
+              "Peter Lorre",
+              "Barton MacLane"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Film-Noir"
+            ],
+            "year": 1941,
+            "runtime": 100,
+            "directors": [
+              "John Huston"
+            ]
+          }
         },
         {
           "title": "Cool Hand Luke",
@@ -213,7 +592,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1967
+          "year": 1967,
+          "imdb": {
+            "id": "tt0061512",
+            "rating": 8,
+            "votes": 198179,
+            "cast": [
+              "Paul Newman",
+              "George Kennedy",
+              "Strother Martin",
+              "J.D. Cannon",
+              "Lou Antonio"
+            ],
+            "genres": [
+              "Crime",
+              "Drama"
+            ],
+            "year": 1967,
+            "runtime": 127,
+            "directors": [
+              "Stuart Rosenberg"
+            ]
+          }
         },
         {
           "title": "Who's Afraid Of Virginia Woolf?",
@@ -223,7 +623,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1966
+          "year": 1966,
+          "imdb": {
+            "id": "tt0061184",
+            "rating": 8,
+            "votes": 84273,
+            "cast": [
+              "Elizabeth Taylor",
+              "Richard Burton",
+              "George Segal",
+              "Sandy Dennis",
+              "Agnes Flanagan"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 1966,
+            "runtime": 131,
+            "directors": [
+              "Mike Nichols"
+            ]
+          }
         },
         {
           "title": "One Flew Over the Cuckoo's Nest",
@@ -233,7 +653,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1975
+          "year": 1975,
+          "imdb": {
+            "id": "tt0073486",
+            "rating": 8.6,
+            "votes": 1175970,
+            "cast": [
+              "Jack Nicholson",
+              "Louise Fletcher",
+              "Michael Berryman",
+              "Peter Brocco",
+              "Dean R. Brooks"
+            ],
+            "genres": [
+              "Drama"
+            ],
+            "year": 1975,
+            "runtime": 133,
+            "directors": [
+              "Miloš Forman"
+            ]
+          }
         },
         {
           "title": "Dangerous Liaisons",
@@ -243,7 +683,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1988
+          "year": 1988,
+          "imdb": {
+            "id": "tt0094947",
+            "rating": 7.5,
+            "votes": 81394,
+            "manual": true,
+            "cast": [
+              "Glenn Close",
+              "John Malkovich",
+              "Michelle Pfeiffer",
+              "Swoosie Kurtz",
+              "Keanu Reeves"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 1988,
+            "runtime": 119,
+            "directors": [
+              "Stephen Frears"
+            ]
+          }
         },
         {
           "title": "The Year of Living Dangerously",
@@ -253,7 +715,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1983
+          "year": 1983,
+          "imdb": {
+            "id": "tt0086617",
+            "rating": 7.1,
+            "votes": 25347,
+            "manual": true,
+            "cast": [
+              "Mel Gibson",
+              "Sigourney Weaver",
+              "Linda Hunt",
+              "Bembol Roco",
+              "Domingo Landicho"
+            ],
+            "genres": [
+              "Drama",
+              "Romance",
+              "War"
+            ],
+            "year": 1982,
+            "runtime": 115,
+            "directors": [
+              "Peter Weir"
+            ]
+          }
         },
         {
           "title": "Badlands (1974)",
@@ -263,7 +748,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1974
+          "year": 1974,
+          "imdb": {
+            "id": "tt0069762",
+            "rating": 7.7,
+            "votes": 86302,
+            "manual": true,
+            "cast": [
+              "Martin Sheen",
+              "Sissy Spacek",
+              "Warren Oates",
+              "Ramon Bieri",
+              "Alan Vint"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Drama"
+            ],
+            "year": 1973,
+            "runtime": 94,
+            "directors": [
+              "Terrence Malick"
+            ]
+          }
         },
         {
           "title": "Night Moves",
@@ -273,7 +781,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1975
+          "year": 1975,
+          "imdb": {
+            "id": "tt0073453",
+            "rating": 7.1,
+            "votes": 22007,
+            "manual": true,
+            "cast": [
+              "Gene Hackman",
+              "Jennifer Warren",
+              "Edward Binns",
+              "Harris Yulin",
+              "Kenneth Mars"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Mystery"
+            ],
+            "year": 1975,
+            "runtime": 100,
+            "directors": [
+              "Arthur Penn"
+            ]
+          }
         },
         {
           "title": "Klute",
@@ -283,7 +814,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1971
+          "year": 1971,
+          "imdb": {
+            "id": "tt0067309",
+            "rating": 7.1,
+            "votes": 34812,
+            "manual": true,
+            "cast": [
+              "Jane Fonda",
+              "Donald Sutherland",
+              "Charles Cioffi",
+              "Roy Scheider",
+              "Dorothy Tristan"
+            ],
+            "genres": [
+              "Crime",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 1971,
+            "runtime": 114,
+            "directors": [
+              "Alan J. Pakula"
+            ]
+          }
         },
         {
           "title": "The Fountain",
@@ -293,7 +847,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2006
+          "year": 2006,
+          "imdb": {
+            "id": "tt0414993",
+            "rating": 7.1,
+            "votes": 260646,
+            "manual": true,
+            "cast": [
+              "Hugh Jackman",
+              "Rachel Weisz",
+              "Sean Patrick Thomas",
+              "Ellen Burstyn",
+              "Mark Margolis"
+            ],
+            "genres": [
+              "Drama",
+              "Mystery",
+              "Romance"
+            ],
+            "year": 2006,
+            "runtime": 97,
+            "directors": [
+              "Darren Aronofsky"
+            ]
+          }
         },
         {
           "title": "The Island Of Dr. Moreau",
@@ -303,7 +880,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1996
+          "year": 1996,
+          "imdb": {
+            "id": "tt0116654",
+            "rating": 4.6,
+            "votes": 38660,
+            "manual": true,
+            "cast": [
+              "David Thewlis",
+              "Marlon Brando",
+              "Val Kilmer",
+              "Fairuza Balk",
+              "Daniel Rigney"
+            ],
+            "genres": [
+              "Horror",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "year": 1996,
+            "runtime": 96,
+            "directors": [
+              "John Frankenheimer"
+            ]
+          }
         },
         {
           "title": "The Boy Friend (1971)",
@@ -313,7 +913,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1971
+          "year": 1971,
+          "imdb": {
+            "id": "tt0066858",
+            "rating": 6.8,
+            "votes": 3960,
+            "cast": [
+              "Twiggy",
+              "Christopher Gable",
+              "Max Adrian",
+              "Bryan Pringle",
+              "Murray Melvin"
+            ],
+            "genres": [
+              "Comedy",
+              "Musical",
+              "Romance"
+            ],
+            "year": 1971,
+            "runtime": 137,
+            "directors": [
+              "Ken Russell"
+            ]
+          }
         },
         {
           "title": "Blade II",
@@ -323,7 +945,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2002
+          "year": 2002,
+          "imdb": {
+            "id": "tt0187738",
+            "rating": 6.7,
+            "votes": 257583,
+            "manual": true,
+            "cast": [
+              "Wesley Snipes",
+              "Kris Kristofferson",
+              "Ron Perlman",
+              "Leonor Varela",
+              "Norman Reedus"
+            ],
+            "genres": [
+              "Action",
+              "Horror",
+              "Sci-Fi"
+            ],
+            "year": 2002,
+            "runtime": 117,
+            "directors": [
+              "Guillermo del Toro"
+            ]
+          }
         },
         {
           "title": "The Maltese Falcon (1931)",
@@ -333,7 +978,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1931
+          "year": 1931,
+          "imdb": {
+            "id": "tt0022111",
+            "rating": 6.8,
+            "votes": 3637,
+            "manual": true,
+            "cast": [
+              "Bebe Daniels",
+              "Ricardo Cortez",
+              "Dudley Digges",
+              "Una Merkel",
+              "Robert Elliott"
+            ],
+            "genres": [
+              "Crime",
+              "Drama",
+              "Film-Noir"
+            ],
+            "year": 1931,
+            "runtime": 80,
+            "directors": [
+              "Roy Del Ruth"
+            ]
+          }
         },
         {
           "title": "The Exorcist: Extended Director’s Cut",
@@ -343,7 +1011,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2000
+          "year": 2000,
+          "imdb": {
+            "id": "tt0070047",
+            "rating": 8.1,
+            "votes": 511332,
+            "manual": true,
+            "cast": [
+              "Ellen Burstyn",
+              "Max von Sydow",
+              "Linda Blair",
+              "Lee J. Cobb",
+              "Kitty Winn"
+            ],
+            "genres": [
+              "Horror"
+            ],
+            "year": 1973,
+            "runtime": 122,
+            "directors": [
+              "William Friedkin"
+            ]
+          }
         },
         {
           "title": "9 1/2 Weeks (Original Uncut Version)",
@@ -353,7 +1042,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1986
+          "year": 1986,
+          "imdb": {
+            "id": "tt0091635",
+            "rating": 5.9,
+            "votes": 47905,
+            "manual": true,
+            "cast": [
+              "Mickey Rourke",
+              "Kim Basinger",
+              "Margaret Whitton",
+              "David Margulies",
+              "Christine Baranski"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 1986,
+            "runtime": 117,
+            "directors": [
+              "Adrian Lyne"
+            ]
+          }
         },
         {
           "title": "Natural Born Killers (The Director's Cut)",
@@ -363,7 +1074,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt0110632",
+            "rating": 7.2,
+            "votes": 271623,
+            "cast": [
+              "Woody Harrelson",
+              "Juliette Lewis",
+              "O-Lan Jones",
+              "Ed White",
+              "Richard Lineback"
+            ],
+            "genres": [
+              "Crime",
+              "Romance"
+            ],
+            "year": 1994,
+            "runtime": 119,
+            "directors": [
+              "Oliver Stone"
+            ]
+          }
         },
         {
           "title": "Dark City (Director's Cut)",
@@ -373,7 +1105,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt0118929",
+            "rating": 7.5,
+            "votes": 230348,
+            "manual": true,
+            "cast": [
+              "Rufus Sewell",
+              "Kiefer Sutherland",
+              "Jennifer Connelly",
+              "William Hurt",
+              "Richard O'Brien"
+            ],
+            "genres": [
+              "Fantasy",
+              "Mystery",
+              "Sci-Fi"
+            ],
+            "year": 1998,
+            "runtime": 100,
+            "directors": [
+              "Alex Proyas"
+            ]
+          }
         },
         {
           "title": "Amadeus (Director's Cut)",
@@ -383,7 +1138,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2002
+          "year": 2002,
+          "imdb": {
+            "id": "tt0086879",
+            "rating": 8.4,
+            "votes": 477066,
+            "manual": true,
+            "cast": [
+              "F. Murray Abraham",
+              "Tom Hulce",
+              "Elizabeth Berridge",
+              "Roy Dotrice",
+              "Simon Callow"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "Music"
+            ],
+            "year": 1984,
+            "runtime": 160,
+            "directors": [
+              "Miloš Forman"
+            ]
+          }
         },
         {
           "title": "The Exorcist",
@@ -393,7 +1171,27 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1973
+          "year": 1973,
+          "imdb": {
+            "id": "tt0070047",
+            "rating": 8.1,
+            "votes": 511156,
+            "cast": [
+              "Ellen Burstyn",
+              "Max von Sydow",
+              "Linda Blair",
+              "Lee J. Cobb",
+              "Kitty Winn"
+            ],
+            "genres": [
+              "Horror"
+            ],
+            "year": 1973,
+            "runtime": 122,
+            "directors": [
+              "William Friedkin"
+            ]
+          }
         },
         {
           "title": "9 1/2 Weeks",
@@ -403,7 +1201,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1986
+          "year": 1986,
+          "imdb": {
+            "id": "tt0091635",
+            "rating": 5.9,
+            "votes": 47905,
+            "manual": true,
+            "cast": [
+              "Mickey Rourke",
+              "Kim Basinger",
+              "Margaret Whitton",
+              "David Margulies",
+              "Christine Baranski"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 1986,
+            "runtime": 117,
+            "directors": [
+              "Adrian Lyne"
+            ]
+          }
         },
         {
           "title": "Natural Born Killers",
@@ -413,7 +1233,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1994
+          "year": 1994,
+          "imdb": {
+            "id": "tt0110632",
+            "rating": 7.2,
+            "votes": 271707,
+            "manual": true,
+            "cast": [
+              "Woody Harrelson",
+              "Juliette Lewis",
+              "O-Lan Jones",
+              "Ed White",
+              "Richard Lineback"
+            ],
+            "genres": [
+              "Crime",
+              "Romance"
+            ],
+            "year": 1994,
+            "runtime": 119,
+            "directors": [
+              "Oliver Stone"
+            ]
+          }
         },
         {
           "title": "Dark City",
@@ -423,7 +1265,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1998
+          "year": 1998,
+          "imdb": {
+            "id": "tt0118929",
+            "rating": 7.5,
+            "votes": 230348,
+            "manual": true,
+            "cast": [
+              "Rufus Sewell",
+              "Kiefer Sutherland",
+              "Jennifer Connelly",
+              "William Hurt",
+              "Richard O'Brien"
+            ],
+            "genres": [
+              "Fantasy",
+              "Mystery",
+              "Sci-Fi"
+            ],
+            "year": 1998,
+            "runtime": 100,
+            "directors": [
+              "Alex Proyas"
+            ]
+          }
         },
         {
           "title": "Amadeus (Theatrical)",
@@ -434,7 +1299,29 @@
             "Movies Anywhere"
           ],
           "year": 1984,
-          "runtime": 160
+          "runtime": 160,
+          "imdb": {
+            "id": "tt0086879",
+            "rating": 8.4,
+            "votes": 476893,
+            "cast": [
+              "F. Murray Abraham",
+              "Tom Hulce",
+              "Elizabeth Berridge",
+              "Roy Dotrice",
+              "Simon Callow"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "Music"
+            ],
+            "year": 1984,
+            "runtime": 160,
+            "directors": [
+              "Miloš Forman"
+            ]
+          }
         }
       ]
     },
@@ -3696,7 +4583,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt1569923",
+            "rating": 8,
+            "votes": 76258,
+            "manual": true,
+            "cast": [
+              "Bruce Greenwood",
+              "Jensen Ackles",
+              "John DiMaggio",
+              "Neil Patrick Harris",
+              "Jason Isaacs"
+            ],
+            "genres": [
+              "Action",
+              "Animation",
+              "Crime"
+            ],
+            "year": 2010,
+            "runtime": 75,
+            "directors": [
+              "Brandon Vietti"
+            ]
+          }
         },
         {
           "title": "The Book of Eli",
@@ -6154,7 +7064,8 @@
           "imdb": {
             "id": "tt0120663",
             "rating": 7.5,
-            "votes": 447358,
+            "votes": 447958,
+            "manual": true,
             "cast": [
               "Tom Cruise",
               "Nicole Kidman",
@@ -10232,7 +11143,8 @@
               "imdb": {
                 "id": "tt0187738",
                 "rating": 6.7,
-                "votes": 257482,
+                "votes": 257583,
+                "manual": true,
                 "cast": [
                   "Wesley Snipes",
                   "Kris Kristofferson",
@@ -13073,7 +13985,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/54148887-49b6-4859-a5c3-86eda43c126b-2x3.png",
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt3807900",
+            "rating": 5.1,
+            "votes": 6046,
+            "manual": true,
+            "cast": [
+              "Lucy Aarden",
+              "Nicholas Aaron",
+              "Jasette Amos",
+              "Victoria Ananieva",
+              "Neli Angelova"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi"
+            ],
+            "year": 2018,
+            "runtime": 109,
+            "directors": [
+              "Don Michael Paul"
+            ]
+          }
         },
         {
           "title": "Skyscraper",
@@ -13167,7 +14102,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/1c5259ce-7175-405b-9def-4bd5a6bff2c9-2x3.png",
           "year": 2016,
-          "runtime": 103
+          "runtime": 103,
+          "imdb": {
+            "id": "tt5241578",
+            "rating": 5.2,
+            "votes": 7532,
+            "manual": true,
+            "cast": [
+              "Scott Adkins",
+              "Robert Knepper",
+              "Rhona Mitra",
+              "Ann Truong",
+              "Temuera Morrison"
+            ],
+            "genres": [
+              "Action",
+              "Thriller"
+            ],
+            "year": 2016,
+            "runtime": 104,
+            "directors": [
+              "Roel Reiné"
+            ]
+          }
         },
         {
           "title": "Machete Kills",
@@ -13232,7 +14189,28 @@
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/e50b2190-0887-449f-a9aa-6a9c8bdd5673-2x3.png",
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt1258972",
+            "rating": 5.4,
+            "votes": 66050,
+            "manual": true,
+            "cast": [
+              "Russell Crowe",
+              "Cung Le",
+              "Lucy Liu",
+              "RZA",
+              "Rick Yune"
+            ],
+            "genres": [
+              "Action"
+            ],
+            "year": 2012,
+            "runtime": 95,
+            "directors": [
+              "RZA"
+            ]
+          }
         },
         {
           "title": "The Man with the Iron Fists",
@@ -13353,7 +14331,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/41a72150-436c-4892-8919-c4a48a816ba8-2x3.png",
-          "year": 2006
+          "year": 2006,
+          "imdb": {
+            "id": "tt0430357",
+            "rating": 6.1,
+            "votes": 135385,
+            "manual": true,
+            "cast": [
+              "Colin Farrell",
+              "Jamie Foxx",
+              "Gong Li",
+              "Naomie Harris",
+              "Ciarán Hinds"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Drama"
+            ],
+            "year": 2006,
+            "runtime": 132,
+            "directors": [
+              "Michael Mann"
+            ]
+          }
         },
         {
           "title": "Miami Vice",
@@ -13477,7 +14478,30 @@
           "price": "$4.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/martwork/universal/4f6bd796-ad4e-47aa-9ce8-3df1b810ce6d-2x3.png",
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0407658",
+            "rating": 6.5,
+            "votes": 12880,
+            "manual": true,
+            "cast": [
+              "Vin Diesel",
+              "Rhiana Griffith",
+              "Keith David",
+              "Roger L. Jackson",
+              "Tress MacNeille"
+            ],
+            "genres": [
+              "Action",
+              "Animation",
+              "Sci-Fi"
+            ],
+            "year": 2004,
+            "runtime": 35,
+            "directors": [
+              "Peter Chung"
+            ]
+          }
         },
         {
           "title": "Van Helsing",
@@ -13514,7 +14538,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/786a5329-ffbb-4a55-9ab7-3d9295ed12e3-2x3.png",
           "year": 2003,
-          "runtime": 92
+          "runtime": 92,
+          "imdb": {
+            "id": "tt0299988",
+            "rating": 4.3,
+            "votes": 4086,
+            "manual": true,
+            "cast": [
+              "Jake Busey",
+              "Kari Wuhrer",
+              "C. Thomas Howell",
+              "Shaun Johnston",
+              "Marty Antonini"
+            ],
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "year": 2003,
+            "runtime": 93,
+            "directors": [
+              "Louis Morneau"
+            ]
+          }
         },
         {
           "title": "Pitch Black",
@@ -13757,7 +14803,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/f3c4f33c-81d2-4d3b-9c26-d112a168b0c5-2x3.png",
-          "year": 1995
+          "year": 1995,
+          "imdb": {
+            "id": "tt0109552",
+            "rating": 5.1,
+            "votes": 6450,
+            "manual": true,
+            "cast": [
+              "Larry Drake",
+              "Arnold Vosloo",
+              "Kim Delaney",
+              "Renée O'Connor",
+              "Lawrence Dane"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Horror"
+            ],
+            "year": 1995,
+            "runtime": 93,
+            "directors": [
+              "Bradford May"
+            ]
+          }
         },
         {
           "title": "Hard Target",
@@ -14118,7 +15187,30 @@
               "title": "Darkman II: The Return of Durant",
               "resolution": "HD",
               "year": 1995,
-              "image": "https://img.fanflix.co/martwork/universal/f3c4f33c-81d2-4d3b-9c26-d112a168b0c5-2x3.png"
+              "image": "https://img.fanflix.co/martwork/universal/f3c4f33c-81d2-4d3b-9c26-d112a168b0c5-2x3.png",
+              "imdb": {
+                "id": "tt0109552",
+                "rating": 5.1,
+                "votes": 6450,
+                "manual": true,
+                "cast": [
+                  "Larry Drake",
+                  "Arnold Vosloo",
+                  "Kim Delaney",
+                  "Renée O'Connor",
+                  "Lawrence Dane"
+                ],
+                "genres": [
+                  "Action",
+                  "Crime",
+                  "Horror"
+                ],
+                "year": 1995,
+                "runtime": 93,
+                "directors": [
+                  "Bradford May"
+                ]
+              }
             },
             {
               "title": "Darkman III: Die Darkman Die",
@@ -20913,7 +22005,8 @@
               "imdb": {
                 "id": "tt0187738",
                 "rating": 6.7,
-                "votes": 257482,
+                "votes": 257583,
+                "manual": true,
                 "cast": [
                   "Wesley Snipes",
                   "Kris Kristofferson",
