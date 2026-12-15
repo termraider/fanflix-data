@@ -1,6 +1,443 @@
 {
-  "updatedAt": "2026-12-15T08:11:18.368Z",
+  "updatedAt": "2026-12-15T17:55:28.287Z",
   "deals": [
+    {
+      "id": "/c/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99",
+      "url": "https://fanflix.co/c/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99",
+      "banner": "https://img.fanflix.co/T12Y/29a04c05e287123293bf133ea6390fb2bf624e7b1b1e9fc3ef7862edb1fead6c",
+      "bannerFile": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--banner.png",
+      "screenshot": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99.png",
+      "locationScreenshots": {
+        "Movies Anywhere": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--movies-anywhere.png",
+        "Fandango at Home": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--fandango-at-home.png"
+      },
+      "bannerAlt": "The Devils + 2 More for $24.99",
+      "bundle": {
+        "count": 3,
+        "price": 24.99,
+        "perItem": 8.33,
+        "featured": "Ken Russell's The Devils"
+      },
+      "resolutions": {
+        "UHD": 12,
+        "HD": 26,
+        "SD": 2
+      },
+      "title": "Ken Russell's The Devils + 2 More for $24.99",
+      "canSplit": true,
+      "checkoutPrice": "",
+      "platforms": [
+        "Movies Anywhere",
+        "Fandango at Home"
+      ],
+      "itemCount": 40,
+      "items": [
+        {
+          "title": "Ken Russell's The Devils",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/554884e63c9aaee094abb92f2fe671eaf5e16e8c02038295239782b5b8145957",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2026,
+          "runtime": 114
+        },
+        {
+          "title": "Lisztomania",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/WB/8b49f0255bae90c7341d2850e5bfe1abf1f20136013ad923984bb4d1ef232c56",
+          "platforms": [
+            "Fandango at Home"
+          ],
+          "year": 1975,
+          "runtime": 103
+        },
+        {
+          "title": "Savage Messiah",
+          "price": "",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/WB/db90972f0d43617bd433cae19768f2243a96097286ebec832064b721c8d2e6e5",
+          "platforms": [
+            "Fandango at Home"
+          ],
+          "year": 1972,
+          "runtime": 99
+        },
+        {
+          "title": "Altered States",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/a5694ceb-0470-4211-83f4-3a63de86b5b0-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1980
+        },
+        {
+          "title": "Eyes Wide Shut",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/wb/4b650d9c-c798-4e02-8cba-c88dd4195123-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1999
+        },
+        {
+          "title": "Barry Lyndon",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/03d63d89f5ecbdffacd697908478cf2d3fea076c2d3a03a4581e3310f66e178b",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1975
+        },
+        {
+          "title": "Lolita",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/0270a977-e1ec-48d4-aee5-c2d6a6c28c51-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1962
+        },
+        {
+          "title": "Magnolia",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/39d965f0099c5131cf4cb125120b485628189c837d5fdf4f7c0bbdb0b5330f39",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1999
+        },
+        {
+          "title": "Boogie Nights",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/4cbc1e308fb67c4e23157d493cf05115c0e712b46fb2b92c0ee80d0e84ab2f84",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1997
+        },
+        {
+          "title": "Mean Streets",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/fd711d47217a64fc916117509cab802a6323a22ee5086cdf585837b5421a816c",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1973
+        },
+        {
+          "title": "Sorcerer (1977)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/WB/488b358c3d01e60581d607b477301157f496cb7c275493cc8069f4092ef9587a",
+          "platforms": [
+            "Fandango at Home"
+          ],
+          "year": 1977
+        },
+        {
+          "title": "Cruising",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/c463b8a6-897a-4fed-aa10-20b93696a5e9-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1980
+        },
+        {
+          "title": "Dog Day Afternoon",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/007a5732-24a1-49cc-9605-c4ee0a521982-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1975
+        },
+        {
+          "title": "Deliverance",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/45017522-1956-4bc4-ad5e-94ce491baf63-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1972
+        },
+        {
+          "title": "Polyester",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/6dbaf760-ac47-4a60-9692-e71f4c8347d9-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1981
+        },
+        {
+          "title": "Female Trouble",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/6df076f7-4a24-445d-8b6d-f5a76fe8d882-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1974
+        },
+        {
+          "title": "The Maltese Falcon",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/5a484e79258427ba68990ec3e80c5f8046ae13ed6b1d55e6a09ad9e8b55f4a1a",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1941
+        },
+        {
+          "title": "Cool Hand Luke",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/d99964c714140fcf55789b9acd1a9ae8b6fa4138e214d243fc6df172e62d10f7",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1967
+        },
+        {
+          "title": "Who's Afraid Of Virginia Woolf?",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/71fe3eddfb371fc7e1a9425719d62acc991f774c8a007b1cec7367433ca6303a",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1966
+        },
+        {
+          "title": "One Flew Over the Cuckoo's Nest",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/6506fe058b7180b065622bf386f59366182a515f66bc619fff31adc4dff19fad",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1975
+        },
+        {
+          "title": "Dangerous Liaisons",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/0d311aeb-6630-41b1-b9a7-53764a50df21-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1988
+        },
+        {
+          "title": "The Year of Living Dangerously",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/4eedaecf-a262-4939-80d4-5874c2601343-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1983
+        },
+        {
+          "title": "Badlands (1974)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/314c682a-d8f9-4cc9-93c9-8b7d6da12535-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1974
+        },
+        {
+          "title": "Night Moves",
+          "price": "",
+          "resolution": "SD",
+          "image": "https://img.fanflix.co/martwork/wb/991b664f-c973-487d-904e-80fe8d21d859-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1975
+        },
+        {
+          "title": "Klute",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/fe2e329e-6c69-4a00-a714-955364151074-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1971
+        },
+        {
+          "title": "The Fountain",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/9b883683-1b89-424c-98cd-6da9b8d67922-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2006
+        },
+        {
+          "title": "The Island Of Dr. Moreau",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/410c0f3e-440b-4020-9265-fbfd67788043-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1996
+        },
+        {
+          "title": "The Boy Friend (1971)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/d8d22a32ebb56a4f114449dbb0b7e953c19080bd7e79a6611ea1a162a308a240",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1971
+        },
+        {
+          "title": "Blade II",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/72590ccf-b783-4498-bfac-16ecc77419b0-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2002
+        },
+        {
+          "title": "The Maltese Falcon (1931)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/fe18a1d8c0f68336208452962ae76bafbc434e2f52c7420327c794c7de8f1188",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1931
+        },
+        {
+          "title": "The Exorcist: Extended Director’s Cut",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/4a5b084dd1a222645efe722f83e43ecd9690fd88d56755daec087dd8ae552226",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2000
+        },
+        {
+          "title": "9 1/2 Weeks (Original Uncut Version)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/6f445ae6-0229-40ee-a108-f6d02f956fa9-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1986
+        },
+        {
+          "title": "Natural Born Killers (The Director's Cut)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/3327f4b9-87ea-47cd-b32a-b8ae3a7e5dff-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2008
+        },
+        {
+          "title": "Dark City (Director's Cut)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/2265406b-e2d9-4fd7-bef6-8159747a019a-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2008
+        },
+        {
+          "title": "Amadeus (Director's Cut)",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/87c7393d-0ea2-4559-a2ae-a91e585b7e1b-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 2002
+        },
+        {
+          "title": "The Exorcist",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/WB/d4feee3afa0e29d50a68b5c5b18384d4694dfbfea1e5427367557509a9650471",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1973
+        },
+        {
+          "title": "9 1/2 Weeks",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/7fe66db7-43b5-4304-91d4-fc92cdfd616a-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1986
+        },
+        {
+          "title": "Natural Born Killers",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/e81ca6bf-7362-4f07-af32-f16a3dc8ede6-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1994
+        },
+        {
+          "title": "Dark City",
+          "price": "",
+          "resolution": "HD",
+          "image": "https://img.fanflix.co/martwork/wb/0cdf70b5-549a-44ca-8419-5a5045382d71-2x3.png",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1998
+        },
+        {
+          "title": "Amadeus (Theatrical)",
+          "price": "",
+          "resolution": "UHD",
+          "image": "https://img.fanflix.co/martwork/ec58b1383109ce2ebc84faa646aaff896ae6215713f855c769b81c6c32395200",
+          "platforms": [
+            "Movies Anywhere"
+          ],
+          "year": 1984,
+          "runtime": 160
+        }
+      ]
+    },
     {
       "id": "/c/1mms3app3c2yr-deck-the-halls-with-movie-deals",
       "url": "https://fanflix.co/c/1mms3app3c2yr-deck-the-halls-with-movie-deals",
