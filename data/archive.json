@@ -194329,9 +194329,6 @@
         "year": 2026,
         "runtime": 99,
         "image": "https://img.fanflix.co/WB/944f2c60ad41c14424bac0017feafc6abc367e2b8cd5b387f7bbba4f492d626c",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt27165187",
           "rating": 6.1,
@@ -194353,7 +194350,10 @@
           "directors": [
             "David Robert Mitchell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Evil Dead Burn",
@@ -194362,9 +194362,6 @@
         "year": 2026,
         "runtime": 111,
         "image": "https://img.fanflix.co/WB/d40aa3e72899b5a336236302fdb6dcafd13869fa8ba2b207b918ecec3849b7be",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt31170389",
           "rating": 6.2,
@@ -194384,7 +194381,10 @@
           "directors": [
             "Sébastien Vanicek"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Conjuring: Last Rites",
@@ -194393,9 +194393,6 @@
         "year": 2025,
         "runtime": 135,
         "image": "https://img.fanflix.co/WB/c67a35ba7e40ad45fbf7fe455f7be97ebf1e937fd535214fc8b0b585f92609d3",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt22898462",
           "rating": 6.2,
@@ -194417,7 +194414,10 @@
           "directors": [
             "Michael Chaves"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Supergirl",
@@ -194426,9 +194426,6 @@
         "year": 2026,
         "runtime": 108,
         "image": "https://img.fanflix.co/WB/2847ba7884d0423e2057d1158f3cb531da8bff693b9bf8b5cd7b251e19fbae1b",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt8814476",
           "rating": 5.8,
@@ -194450,7 +194447,10 @@
           "directors": [
             "Craig Gillespie"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Batman: Knightfall Part 1: Knightfall",
@@ -194458,9 +194458,6 @@
         "resolution": "UHD",
         "year": 2026,
         "image": "https://img.fanflix.co/WB/7b9eb4b01eb34e90a82b708100c725264a8758dc7468a7e0e834ae8c26229022",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt32333324",
           "rating": 7.8,
@@ -194482,7 +194479,10 @@
           "directors": [
             "Jeff Wamester"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Casa Grande",
@@ -194491,9 +194491,6 @@
         "year": 2026,
         "runtime": 114,
         "image": "https://img.fanflix.co/martwork/32c5e1ae835ea78baf0eb3b2830aee0e8fea8781840e3fbd71eeb2ff25ba23e9",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt35887288",
           "rating": 4.6,
@@ -194513,7 +194510,10 @@
           "directors": [
             "Juan Pablo Arias Munoz"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Double Trouble",
@@ -194522,9 +194522,6 @@
         "year": 2026,
         "runtime": 89,
         "image": "https://img.fanflix.co/martwork/c735b035cbb5e807dbed3515a8a6601c1b0b3e959539795ee0c3ee4f2ed552e2",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt35995947",
           "rating": 4.7,
@@ -194545,7 +194542,10 @@
           "directors": [
             "Shaun Paul Piccinino"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Lee Cronin's The Mummy",
@@ -194554,9 +194554,6 @@
         "year": 2026,
         "runtime": 135,
         "image": "https://img.fanflix.co/WB/53a56cd52f27b68328f5b5c60d35d12d2d49e61382dce8ed7f7dc38006747fd0",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt32612507",
           "rating": 6.1,
@@ -194576,7 +194573,10 @@
           "directors": [
             "Lee Cronin"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Model Citizen",
@@ -194585,9 +194585,6 @@
         "year": 2026,
         "runtime": 93,
         "image": "https://img.fanflix.co/martwork/5793dd6dc943dcc24731bb24b7b75ba85be08d69080c1413289f4dcc72742f7d",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt13884466",
           "rating": 3.6,
@@ -194609,7 +194606,10 @@
           "directors": [
             "Tag Mendillo"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Mortal Kombat II",
@@ -194618,9 +194618,6 @@
         "year": 2026,
         "runtime": 116,
         "image": "https://img.fanflix.co/WB/df94d56849355711805adf476ba043b4421a0b9c909566e2bf16ad0b863282da",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt17490712",
           "rating": 6.3,
@@ -194642,7 +194639,10 @@
           "directors": [
             "Simon McQuoid"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Practical Magic 2",
@@ -194651,9 +194651,6 @@
         "year": 2026,
         "runtime": 130,
         "image": "https://img.fanflix.co/WB/e7bd0dd9fa968a63b4e30dc4936932ab9077f1e6b84145c8b527e3f023575b54",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt32588798",
           "rating": 5.9,
@@ -194675,7 +194672,10 @@
           "directors": [
             "Susanne Bier"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Bride!",
@@ -194684,9 +194684,6 @@
         "year": 2026,
         "runtime": 126,
         "image": "https://img.fanflix.co/WB/f385732e1fa42a86e70e60fc908a028048a29c9cb690afc045df1ab6f7ab4ccd",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt30851137",
           "rating": 5.6,
@@ -194708,7 +194705,10 @@
           "directors": [
             "Maggie Gyllenhaal"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "They Will Kill You",
@@ -194717,9 +194717,6 @@
         "year": 2026,
         "runtime": 95,
         "image": "https://img.fanflix.co/WB/3b556b3f0b90b5735ac60659bebabb5f261c7e15d15cb1080fbfae100b1f9c92",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt31728330",
           "rating": 6.3,
@@ -194741,7 +194738,10 @@
           "directors": [
             "Kirill Sokolov"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "\"Wuthering Heights\"",
@@ -194750,9 +194750,6 @@
         "year": 2026,
         "runtime": 136,
         "image": "https://img.fanflix.co/WB/1c8e64ebe93ca7d6366c611a40d9ed95aff334109126446f9c49fc08a6378d67",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt32897959",
           "rating": 6.1,
@@ -194773,7 +194770,10 @@
           "directors": [
             "Emerald Fennell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "A Minecraft Movie",
@@ -194782,9 +194782,6 @@
         "year": 2025,
         "runtime": 101,
         "image": "https://img.fanflix.co/WB/dd329101d58ce796882c0f1bb846ed608e1d1885ec9a7447116e492d4d383b88",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3566834",
           "rating": 5.5,
@@ -194806,7 +194803,10 @@
           "directors": [
             "Jared Hess"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Final Destination Bloodlines",
@@ -194815,9 +194815,6 @@
         "year": 2025,
         "runtime": 109,
         "image": "https://img.fanflix.co/WB/a345472581b5f435cb8b846c4e8c82ef46f9030b3e6c30c5c302ebe5aeff2589",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt9619824",
           "rating": 6.7,
@@ -194839,7 +194836,10 @@
             "Zach Lipovsky",
             "Adam B. Stein"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Mickey 17",
@@ -194847,9 +194847,6 @@
         "resolution": "UHD",
         "year": 2025,
         "image": "https://img.fanflix.co/WB/4293102ba86eb5fc66af10bd2ce454db8924c07f8c4efd8bc62850505bab485c",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt12299608",
           "rating": 6.7,
@@ -194871,7 +194868,10 @@
           "directors": [
             "Bong Joon Ho"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "One Battle After Another",
@@ -194880,9 +194880,6 @@
         "year": 2025,
         "runtime": 170,
         "image": "https://img.fanflix.co/WB/8741ae772fa838c33c428b119a9ff4acd0bfa4ec5b88fa5be6018f6c49474536",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt30144839",
           "rating": 7.6,
@@ -194903,7 +194900,10 @@
           "directors": [
             "Paul Thomas Anderson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Sinners",
@@ -194912,9 +194912,6 @@
         "year": 2025,
         "runtime": 138,
         "image": "https://img.fanflix.co/WB/9ad11854baa1cc46285104f090c8ac7b80e0704e7bc9f9c62172b769f8fd94d3",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt31193180",
           "rating": 7.5,
@@ -194934,7 +194931,10 @@
           "directors": [
             "Ryan Coogler"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Superman (2025)",
@@ -194943,9 +194943,6 @@
         "year": 2025,
         "runtime": 129,
         "image": "https://img.fanflix.co/WB/184e79a4a78d929f95e5335afaf34382b8f2ddd4368f677fe8e8e100aa575667",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt5950044",
           "rating": 7,
@@ -194967,7 +194964,10 @@
           "directors": [
             "James Gunn"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Unholy Trinity",
@@ -194976,9 +194976,6 @@
         "year": 2025,
         "runtime": 95,
         "image": "https://img.fanflix.co/WB/481503b96d95f7d27a605c49f8b2048a762ecf5e49c03d9046744d7f5225676a",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt6300910",
           "rating": 5.5,
@@ -195000,7 +194997,10 @@
           "directors": [
             "Richard Gray"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Weapons",
@@ -195009,9 +195009,6 @@
         "year": 2025,
         "runtime": 128,
         "image": "https://img.fanflix.co/WB/bac4490eaf4d1de1b1b619b19e70744959bce6169ed60e9cf77056a39f2e6e18",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt26581740",
           "rating": 7.4,
@@ -195032,7 +195029,10 @@
           "directors": [
             "Zach Cregger"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Godzilla x Kong: The New Empire",
@@ -195041,9 +195041,6 @@
         "year": 2024,
         "runtime": 115,
         "image": "https://img.fanflix.co/WB/b685cc184155d759f54c03362d320ec5f25a868d55e18d08814302f894bca6a4",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt14539740",
           "rating": 6,
@@ -195065,7 +195062,10 @@
           "directors": [
             "Adam Wingard"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Juror #2",
@@ -195074,9 +195074,6 @@
         "year": 2024,
         "runtime": 114,
         "image": "https://img.fanflix.co/WB/1e899817d65070c92750e20fc7dff5eb7b0870537a40449adeeb6658a6e00b93",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt27403986",
           "rating": 7,
@@ -195098,7 +195095,10 @@
           "directors": [
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Barbie",
@@ -195106,9 +195106,6 @@
         "resolution": "UHD",
         "year": 2023,
         "image": "https://img.fanflix.co/WB/9d93d83ab8620ec8c981ef2857525b613563f702092a37aa8ce41db74dee4403",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1517268",
           "rating": 6.8,
@@ -195130,7 +195127,10 @@
           "directors": [
             "Greta Gerwig"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Wonka",
@@ -195138,9 +195138,6 @@
         "resolution": "UHD",
         "year": 2023,
         "image": "https://img.fanflix.co/WB/7e921ecb4cec3cd322dfd35e9c7eccc038c06f5ae8f8252a20fc3d22d409e8cc",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt6166392",
           "rating": 6.9,
@@ -195162,7 +195159,10 @@
           "directors": [
             "Paul King"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Batman (2022)",
@@ -195170,9 +195170,6 @@
         "resolution": "UHD",
         "year": 2022,
         "image": "https://img.fanflix.co/WB/aa263590b84db3d2ecd94af4473aeff45c1a11da7f886345a2983941a1aa0fe9",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1877830",
           "rating": 7.8,
@@ -195194,7 +195191,10 @@
           "directors": [
             "Matt Reeves"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Don't Worry Darling",
@@ -195202,9 +195202,6 @@
         "resolution": "UHD",
         "year": 2022,
         "image": "https://img.fanflix.co/WB/b78d71249f16038f8cc96ffc2cccc00350a73e303d06ddbd1bf67f07692e129a",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt10731256",
           "rating": 6.3,
@@ -195226,7 +195223,10 @@
           "directors": [
             "Olivia Wilde"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Elvis",
@@ -195234,9 +195234,6 @@
         "resolution": "UHD",
         "year": 2022,
         "image": "https://img.fanflix.co/WB/c82c196524d143bb88d89b574c58c1bfc2022392f554bcb8ee7a009f89057cf0",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3704428",
           "rating": 7.3,
@@ -195258,7 +195255,10 @@
           "directors": [
             "Baz Luhrmann"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Conjuring: The Devil Made Me Do It",
@@ -195266,9 +195266,6 @@
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/WB/c5d9a59f73f1df6773a4e1dc5d8b910012c32122adef93011d84c1ed544a24bc",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt7069210",
           "rating": 6.2,
@@ -195290,7 +195287,10 @@
           "directors": [
             "Michael Chaves"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "In The Heights",
@@ -195298,9 +195298,6 @@
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/WB/1f8413f04f8761056d6428bfeeace48f5ee3cb22ad8822589a23bcf79b0ff9a1",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1321510",
           "rating": 7.2,
@@ -195322,7 +195319,10 @@
           "directors": [
             "Jon M. Chu"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Matrix Resurrections",
@@ -195330,9 +195330,6 @@
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/WB/6ac6a4ef8393278ee984b34e2f647c9a37b2b0267b9aa0581496b346d35e525b",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt10838180",
           "rating": 5.6,
@@ -195353,7 +195350,10 @@
           "directors": [
             "Lana Wachowski"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Mortal Kombat (2021)",
@@ -195361,9 +195361,6 @@
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/WB/4a4e305d864fd6917e9bc15ab2254cee52967858755688a22e523f7b8f0d5f40",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0293429",
           "rating": 6.1,
@@ -195385,7 +195382,10 @@
           "directors": [
             "Simon McQuoid"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Space Jam: A New Legacy",
@@ -195393,9 +195393,6 @@
         "resolution": "UHD",
         "year": 2021,
         "image": "https://img.fanflix.co/WB/8f1e2d1f2b7b64aee36f1566c82e590e5757da514b8a3ed8f294ad5e45367bf6",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3554046",
           "rating": 4.5,
@@ -195417,7 +195414,10 @@
           "directors": [
             "Malcolm D. Lee"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Godzilla Vs. Kong",
@@ -195425,9 +195425,6 @@
         "resolution": "UHD",
         "year": 2020,
         "image": "https://img.fanflix.co/WB/248011144e934ac65fdbddbdba868297eba27ff908f5b2c88fe7a136c4207d84",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt5034838",
           "rating": 6.3,
@@ -195449,7 +195446,10 @@
           "directors": [
             "Adam Wingard"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Witches (2020)",
@@ -195457,9 +195457,6 @@
         "resolution": "UHD",
         "year": 2020,
         "image": "https://img.fanflix.co/WB/53482b07da9f7d5a2a010acac7dc21937c2fbcba45bdbfc8721856ee4642a2d5",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0805647",
           "rating": 5.4,
@@ -195481,7 +195478,10 @@
           "directors": [
             "Robert Zemeckis"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Tenet",
@@ -195489,9 +195489,6 @@
         "resolution": "UHD",
         "year": 2020,
         "image": "https://img.fanflix.co/WB/1cbbbb7e07258ce51822fc6e1615633135afe5776f37cc9b818eb223c052ec93",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt6723592",
           "rating": 7.3,
@@ -195513,7 +195510,10 @@
           "directors": [
             "Christopher Nolan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Doctor Sleep",
@@ -195521,9 +195521,6 @@
         "resolution": "UHD",
         "year": 2019,
         "image": "https://img.fanflix.co/wb/c/1fdwvzkcio09u/DOCTOR_SLEEP_V_DD_KA_TT_2000x3000_300dpi_EN_master-rev-1.jpg",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt5606664",
           "rating": 7.3,
@@ -195545,7 +195542,10 @@
           "directors": [
             "Mike Flanagan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Godzilla: King Of The Monsters",
@@ -195553,9 +195553,6 @@
         "resolution": "UHD",
         "year": 2019,
         "image": "https://img.fanflix.co/WB/2689a49d14b14cc5be4d4d8ec856b5cb20cf0773311907388841aedad7b282ff",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3741700",
           "rating": 6,
@@ -195577,7 +195574,10 @@
           "directors": [
             "Michael Dougherty"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "IT Chapter Two",
@@ -195585,9 +195585,6 @@
         "resolution": "UHD",
         "year": 2019,
         "image": "https://img.fanflix.co/martwork/wb/bcbe6d9f-1db6-4d8c-b9d0-518dec1fe93c-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt7349950",
           "rating": 6.5,
@@ -195609,7 +195606,10 @@
           "directors": [
             "Andy Muschietti"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Pokémon Detective Pikachu",
@@ -195617,9 +195617,6 @@
         "resolution": "UHD",
         "year": 2019,
         "image": "https://img.fanflix.co/wb/c/1fa9d100oooxp/Pokemon_Detective_Pikachu_DigitalArt_2000x3000_V3[2].jpg",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt5884052",
           "rating": 6.5,
@@ -195641,7 +195638,10 @@
           "directors": [
             "Rob Letterman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The LEGO Movie 2: The Second Part",
@@ -195649,9 +195649,6 @@
         "resolution": "UHD",
         "year": 2019,
         "image": "https://img.fanflix.co/martwork/wb/4ac0b6b3-48da-41e6-87ff-e6d3b65bac61-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3513498",
           "rating": 6.5,
@@ -195673,7 +195670,10 @@
           "directors": [
             "Mike Mitchell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Crazy Rich Asians",
@@ -195681,9 +195681,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/martwork/wb/42f2be9c-acc5-4296-b22a-58161933e21e-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3104988",
           "rating": 6.9,
@@ -195705,7 +195702,10 @@
           "directors": [
             "Jon M. Chu"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Game Night",
@@ -195713,9 +195713,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/martwork/wb/deafb871-5fe4-40c6-84fa-1e745302403d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2704998",
           "rating": 6.9,
@@ -195738,7 +195735,10 @@
             "John Francis Daley",
             "Jonathan Goldstein"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Ocean's 8",
@@ -195746,9 +195746,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/martwork/wb/a726b292-d20d-4cb6-b19a-dcb962874f4a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt7320482",
           "rating": 5.2,
@@ -195768,7 +195765,10 @@
           "directors": [
             "Harold Holscher"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Paddington 2",
@@ -195776,9 +195776,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/martwork/wb/1de1f924-2f34-4038-b648-bf9649b0a0f8-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt4468740",
           "rating": 7.8,
@@ -195800,7 +195797,10 @@
           "directors": [
             "Paul King"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Rampage",
@@ -195808,9 +195808,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/martwork/wb/ff8aa10e-21c3-4c96-93ab-015a543c66be-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2231461",
           "rating": 6.1,
@@ -195832,7 +195829,10 @@
           "directors": [
             "Brad Peyton"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Ready Player One",
@@ -195840,9 +195840,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/WB/ead279ba0b376c33d146b4a878dd4e6a073b9b05b855fdb4719e0b97f293f68d",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1677720",
           "rating": 7.4,
@@ -195864,7 +195861,10 @@
           "directors": [
             "Steven Spielberg"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "A Star Is Born (2018)",
@@ -195872,9 +195872,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/martwork/wb/ef3b257f-7e05-493b-9d3e-c58b7031aa89-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1517451",
           "rating": 7.6,
@@ -195896,7 +195893,10 @@
           "directors": [
             "Bradley Cooper"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Tag",
@@ -195904,9 +195904,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/martwork/wb/8aba80d4-cbc3-454c-90b9-7470d8b82b29-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2854926",
           "rating": 6.5,
@@ -195927,7 +195924,10 @@
           "directors": [
             "Jeff Tomsic"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Meg",
@@ -195935,9 +195935,6 @@
         "resolution": "UHD",
         "year": 2018,
         "image": "https://img.fanflix.co/martwork/wb/c8af9b1f-16b9-4f36-9616-7dd5885ef8f5-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt4779682",
           "rating": 5.7,
@@ -195959,7 +195956,10 @@
           "directors": [
             "Jon Turteltaub"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blade Runner 2049",
@@ -195967,9 +195967,6 @@
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/martwork/wb/ff9ef9df-ac18-4533-a2c8-7ba52462d6f9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1856101",
           "rating": 8,
@@ -195991,7 +195988,10 @@
           "directors": [
             "Denis Villeneuve"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dunkirk",
@@ -195999,9 +195999,6 @@
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/martwork/wb/251dbeb4-2e62-4d40-97a5-f4638078b754-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt5013056",
           "rating": 7.8,
@@ -196023,7 +196020,10 @@
           "directors": [
             "Christopher Nolan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "IT",
@@ -196031,9 +196031,6 @@
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/martwork/wb/1e5698e6-05a0-422b-9d85-fc612757d5cd-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1396484",
           "rating": 7.3,
@@ -196053,7 +196050,10 @@
           "directors": [
             "Andy Muschietti"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "King Arthur: Legend of the Sword",
@@ -196061,9 +196061,6 @@
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/martwork/wb/c0441f0e-b66a-476b-a5f7-3f7bdca93b96-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1972591",
           "rating": 6.7,
@@ -196085,7 +196082,10 @@
           "directors": [
             "Guy Ritchie"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Kong: Skull Island",
@@ -196093,9 +196093,6 @@
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/WB/1235bf6ca183ec9f20919c95fe9cf3e1829afab979389b1d35d57a3130d334a6",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3731562",
           "rating": 6.7,
@@ -196117,7 +196114,10 @@
           "directors": [
             "Jordan Vogt-Roberts"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The LEGO Batman Movie",
@@ -196125,9 +196125,6 @@
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/martwork/wb/96a6778a-2248-4dfb-82cd-3c8cd5b9bb22-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt4116284",
           "rating": 7.3,
@@ -196149,7 +196146,10 @@
           "directors": [
             "Chris McKay"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The LEGO Ninjago Movie",
@@ -196157,9 +196157,6 @@
         "resolution": "UHD",
         "year": 2017,
         "image": "https://img.fanflix.co/martwork/wb/a5496757-2a7c-4821-ad33-273901826a94-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3014284",
           "rating": 6.1,
@@ -196182,7 +196179,10 @@
             "Charlie Bean",
             "Paul Fisher"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Accountant",
@@ -196190,9 +196190,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/410d965e-cd7a-43ec-acff-0b3c1c501a4a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2140479",
           "rating": 7.3,
@@ -196214,7 +196211,10 @@
           "directors": [
             "Gavin O'Connor"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Central Intelligence",
@@ -196222,9 +196222,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/465b0657-0cf0-430d-86ae-22e3c27873c3-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1489889",
           "rating": 6.3,
@@ -196246,7 +196243,10 @@
           "directors": [
             "Rawson Marshall Thurber"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Lights Out",
@@ -196254,9 +196254,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/9b578bed-ae6c-46ea-b5f3-3de8a897dd8a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt4786282",
           "rating": 6.3,
@@ -196277,7 +196274,10 @@
           "directors": [
             "David F. Sandberg"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Me Before You",
@@ -196285,9 +196285,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/105b282c-b582-47f8-95a1-5b1a0015a42f-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2674426",
           "rating": 7.4,
@@ -196308,7 +196305,10 @@
           "directors": [
             "Thea Sharrock"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Storks",
@@ -196316,9 +196316,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/76728c19-87f6-424d-848d-1666579f7d30-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt4624424",
           "rating": 6.8,
@@ -196341,7 +196338,10 @@
             "Nicholas Stoller",
             "Doug Sweetland"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Suicide Squad (2016)",
@@ -196349,9 +196349,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/wb/c/1fa9c7q0x3txy/SuicideSquad_TC_V_DD_KA_TT_2000x3000_300dpi_EN.jpg",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1386697",
           "rating": 5.9,
@@ -196373,7 +196370,10 @@
           "directors": [
             "David Ayer"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Sully",
@@ -196381,9 +196381,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/353fbabd-c383-460d-9a2b-7fabe5a47c11-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3263904",
           "rating": 7.4,
@@ -196405,7 +196402,10 @@
           "directors": [
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Conjuring 2",
@@ -196413,9 +196413,6 @@
         "resolution": "HD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/19263390-7507-4e8c-8d0b-ed3f33bbec75-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3065204",
           "rating": 7.3,
@@ -196437,7 +196434,10 @@
           "directors": [
             "James Wan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Nice Guys",
@@ -196445,9 +196445,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/f202865c-ef8e-4a19-8d36-4ae483863e2d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt3799694",
           "rating": 7.4,
@@ -196469,7 +196466,10 @@
           "directors": [
             "Shane Black"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "War Dogs",
@@ -196477,9 +196477,6 @@
         "resolution": "UHD",
         "year": 2016,
         "image": "https://img.fanflix.co/martwork/wb/8244c100-849b-4ff1-9712-1c4dc65f67b9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2005151",
           "rating": 7.1,
@@ -196501,7 +196498,10 @@
           "directors": [
             "Todd Phillips"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Intern",
@@ -196509,9 +196509,6 @@
         "resolution": "UHD",
         "year": 2015,
         "image": "https://img.fanflix.co/martwork/wb/c7ecf409-fb87-4ab0-bf14-e99c5790bb8f-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2361509",
           "rating": 7.1,
@@ -196532,7 +196529,10 @@
           "directors": [
             "Nancy Meyers"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Mad Max: Fury Road",
@@ -196540,9 +196540,6 @@
         "resolution": "UHD",
         "year": 2015,
         "image": "https://img.fanflix.co/martwork/wb/3a36eb3b-39fd-4f9b-a016-fc98a06812f2-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1392190",
           "rating": 8.1,
@@ -196564,7 +196561,10 @@
           "directors": [
             "George Miller"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "San Andreas",
@@ -196572,9 +196572,6 @@
         "resolution": "UHD",
         "year": 2015,
         "image": "https://img.fanflix.co/martwork/wb/ce0dfda3-05b4-41a3-932a-5b294d62653c-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2126355",
           "rating": 6.1,
@@ -196596,7 +196593,10 @@
           "directors": [
             "Brad Peyton"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Vacation",
@@ -196604,9 +196604,6 @@
         "resolution": "UHD",
         "year": 2015,
         "image": "https://img.fanflix.co/martwork/wb/c1ba085a-f53f-4e34-ad91-1c37516c7a9b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1524930",
           "rating": 6.2,
@@ -196628,7 +196625,10 @@
             "John Francis Daley",
             "Jonathan Goldstein"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "American Sniper",
@@ -196636,9 +196636,6 @@
         "resolution": "UHD",
         "year": 2014,
         "image": "https://img.fanflix.co/martwork/wb/efbb0c3b-56ae-42fe-b7f6-74662963fb10-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2179136",
           "rating": 7.3,
@@ -196660,7 +196657,10 @@
           "directors": [
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blended",
@@ -196668,9 +196668,6 @@
         "resolution": "HD",
         "year": 2014,
         "image": "https://img.fanflix.co/martwork/wb/793885b2-e17a-4726-bd60-a16fc01ba7fc-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1086772",
           "rating": 6.5,
@@ -196691,7 +196688,10 @@
           "directors": [
             "Frank Coraci"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Live Die Repeat: Edge of Tomorrow",
@@ -196699,9 +196699,6 @@
         "resolution": "UHD",
         "year": 2014,
         "image": "https://img.fanflix.co/WB/848bb79b25ace89b17d20b571b5541bcc767a5c75a5fe799f8456a3a4c0d8c79",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1631867",
           "rating": 7.9,
@@ -196724,7 +196721,10 @@
           "directors": [
             "Doug Liman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Godzilla (2014)",
@@ -196732,9 +196732,6 @@
         "resolution": "UHD",
         "year": 2014,
         "image": "https://img.fanflix.co/WB/f0fae50f0c14a4f1579346c0549e68b23af74d9922b0947aac34b7e32ea8234d",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0831387",
           "rating": 6.4,
@@ -196756,7 +196753,10 @@
           "directors": [
             "Gareth Edwards"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Hobbit: The Battle of the Five Armies",
@@ -196764,9 +196764,6 @@
         "resolution": "UHD",
         "year": 2014,
         "image": "https://img.fanflix.co/WB/18d48a6b6558a54d38057b531e3584aaf341522309513f10ed523047e2da2d9d",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2310332",
           "rating": 7.4,
@@ -196787,7 +196784,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Lego Movie",
@@ -196795,9 +196795,6 @@
         "resolution": "UHD",
         "year": 2014,
         "image": "https://img.fanflix.co/martwork/wb/b30ca718-f86a-4876-8391-d3c0480c3ed8-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1490017",
           "rating": 7.7,
@@ -196820,7 +196817,10 @@
             "Phil Lord",
             "Christopher Miller"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "This is Where I Leave You",
@@ -196828,9 +196828,6 @@
         "resolution": "HD",
         "year": 2014,
         "image": "https://img.fanflix.co/martwork/wb/c590de29-1e62-4d28-b38f-6fa548494c76-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1371150",
           "rating": 6.7,
@@ -196851,7 +196848,10 @@
           "directors": [
             "Shawn Levy"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "42",
@@ -196859,9 +196859,6 @@
         "resolution": "HD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/cadafeaa-66f0-435d-849c-f05689363702-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0453562",
           "rating": 7.5,
@@ -196883,7 +196880,10 @@
           "directors": [
             "Brian Helgeland"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Conjuring",
@@ -196891,9 +196891,6 @@
         "resolution": "UHD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/de21bfe7-e298-4210-bdef-bfac8b2c53d0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1457767",
           "rating": 7.5,
@@ -196915,7 +196912,10 @@
           "directors": [
             "James Wan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Gravity",
@@ -196923,9 +196923,6 @@
         "resolution": "HD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/2add6638-243c-494d-a1b0-9ab5ba73ca2a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1454468",
           "rating": 7.6,
@@ -196947,7 +196944,10 @@
           "directors": [
             "Alfonso Cuarón"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Great Gatsby",
@@ -196955,9 +196955,6 @@
         "resolution": "UHD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/a1674116-8d41-4bbe-886e-d37b7781a848-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1343092",
           "rating": 7.2,
@@ -196978,7 +196975,10 @@
           "directors": [
             "Baz Luhrmann"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Hangover Part III",
@@ -196986,9 +196986,6 @@
         "resolution": "UHD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/a6bee9c2-5031-4d56-97b1-2d1b035e4f40-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1951261",
           "rating": 5.9,
@@ -197009,7 +197006,10 @@
           "directors": [
             "Todd Phillips"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Her",
@@ -197017,9 +197017,6 @@
         "resolution": "HD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/027206da-a8fb-46ed-a12c-4ed7f88c83c7-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1798709",
           "rating": 7.9,
@@ -197041,7 +197038,10 @@
           "directors": [
             "Spike Jonze"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Hobbit: The Desolation of Smaug",
@@ -197049,9 +197049,6 @@
         "resolution": "UHD",
         "year": 2013,
         "image": "https://img.fanflix.co/WB/67814123432d7fd5831ab3914f75f69d0c1e45e27a95373944b23d9906737d25",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1170358",
           "rating": 7.8,
@@ -197072,7 +197069,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Man of Steel",
@@ -197080,9 +197080,6 @@
         "resolution": "UHD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/6dc52afb-064f-4748-b16f-706089bf83e7-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0770828",
           "rating": 7.1,
@@ -197104,7 +197101,10 @@
           "directors": [
             "Zack Snyder"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Pacific Rim",
@@ -197112,9 +197112,6 @@
         "resolution": "UHD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/c20111ed-e5e3-4139-9b2d-360f40d8570d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1663662",
           "rating": 6.9,
@@ -197136,7 +197133,10 @@
           "directors": [
             "Guillermo del Toro"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Prisoners",
@@ -197144,9 +197144,6 @@
         "resolution": "HD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/855d740e-f40c-4b96-8d30-3ab6cd780640-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1392214",
           "rating": 8.2,
@@ -197168,7 +197165,10 @@
           "directors": [
             "Denis Villeneuve"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "We're the Millers",
@@ -197176,9 +197176,6 @@
         "resolution": "HD",
         "year": 2013,
         "image": "https://img.fanflix.co/martwork/wb/dc935f54-98bc-447c-a8c5-fcc0074249bf-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1723121",
           "rating": 7,
@@ -197199,7 +197196,10 @@
           "directors": [
             "Rawson Marshall Thurber"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Argo",
@@ -197207,9 +197207,6 @@
         "resolution": "UHD",
         "year": 2012,
         "image": "https://img.fanflix.co/martwork/wb/e410c0ef-8f96-49ac-96b3-6de0bfa2cc03-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1024648",
           "rating": 7.7,
@@ -197231,7 +197228,10 @@
           "directors": [
             "Ben Affleck"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Campaign",
@@ -197239,9 +197239,6 @@
         "resolution": "HD",
         "year": 2012,
         "image": "https://img.fanflix.co/martwork/wb/baf78eba-691b-479a-83f1-fe3de10b4806-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1790886",
           "rating": 6.1,
@@ -197261,7 +197258,10 @@
           "directors": [
             "Jay Roach"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Dark Knight Rises",
@@ -197269,9 +197269,6 @@
         "resolution": "UHD",
         "year": 2012,
         "image": "https://img.fanflix.co/martwork/wb/38dd4c91-6758-46bd-969b-6acf010a249b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1345836",
           "rating": 8.4,
@@ -197292,7 +197289,10 @@
           "directors": [
             "Christopher Nolan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Hobbit: An Unexpected Journey",
@@ -197300,9 +197300,6 @@
         "resolution": "UHD",
         "year": 2012,
         "image": "https://img.fanflix.co/WB/98c29eb6adfedd1da34b83c7378cf4259111d785b9afbf47e7810559a3005106",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0903624",
           "rating": 7.8,
@@ -197323,7 +197320,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Lucky One",
@@ -197331,9 +197331,6 @@
         "resolution": "HD",
         "year": 2012,
         "image": "https://img.fanflix.co/martwork/wb/b0fd4abb-069e-42ba-9b2b-8a4011f21231-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1327194",
           "rating": 6.4,
@@ -197355,7 +197352,10 @@
           "directors": [
             "Scott Hicks"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Project X",
@@ -197363,9 +197363,6 @@
         "resolution": "HD",
         "year": 2012,
         "image": "https://img.fanflix.co/martwork/wb/8a424c7c-097b-470a-a5d2-56943c0048a2-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1636826",
           "rating": 6.7,
@@ -197386,7 +197383,10 @@
           "directors": [
             "Nima Nourizadeh"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Trouble With The Curve",
@@ -197394,9 +197394,6 @@
         "resolution": "HD",
         "year": 2012,
         "image": "https://img.fanflix.co/martwork/wb/5087fc29-7270-4e99-9d85-ab67694c27b2-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt2083383",
           "rating": 6.8,
@@ -197418,7 +197415,10 @@
           "directors": [
             "Robert Lorenz"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Contagion",
@@ -197426,9 +197426,6 @@
         "resolution": "UHD",
         "year": 2011,
         "image": "https://img.fanflix.co/WB/d3cae975ed8bf5e371b32f84666f81b342d53d93cb9a36aaba6bcdf5369423ac",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1598778",
           "rating": 6.8,
@@ -197449,7 +197446,10 @@
           "directors": [
             "Steven Soderbergh"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Crazy, Stupid, Love",
@@ -197457,9 +197457,6 @@
         "resolution": "HD",
         "year": 2011,
         "image": "https://img.fanflix.co/martwork/wb/a4933ea5-db05-412a-954f-43d26465d11b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1570728",
           "rating": 7.4,
@@ -197482,7 +197479,10 @@
             "Glenn Ficarra",
             "John Requa"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Hangover Part II",
@@ -197490,9 +197490,6 @@
         "resolution": "UHD",
         "year": 2011,
         "image": "https://img.fanflix.co/martwork/wb/b4718d7c-d5d8-49f1-9004-50bc37c6949c-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1411697",
           "rating": 6.5,
@@ -197512,7 +197509,10 @@
           "directors": [
             "Todd Phillips"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Something Borrowed",
@@ -197520,9 +197520,6 @@
         "resolution": "HD",
         "year": 2011,
         "image": "https://img.fanflix.co/martwork/wb/d2319ca0-edfe-4847-be5e-ebb88f3769c9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0491152",
           "rating": 5.8,
@@ -197544,7 +197541,10 @@
           "directors": [
             "Luke Greenfield"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Batman: Under the Red Hood",
@@ -197562,9 +197562,6 @@
         "resolution": "HD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/ccbc6c74-65cb-48c2-8763-237309c4abbc-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1037705",
           "rating": 6.8,
@@ -197587,7 +197584,10 @@
             "Albert Hughes",
             "Allen Hughes"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Clash of the Titans (2010)",
@@ -197595,9 +197595,6 @@
         "resolution": "HD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/507fc964-8394-4882-ab17-9e4cd33463d9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0800320",
           "rating": 5.8,
@@ -197619,7 +197616,10 @@
           "directors": [
             "Louis Leterrier"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Due Date",
@@ -197627,9 +197627,6 @@
         "resolution": "HD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/ebbd1dfb-00cc-4dfb-8b0b-2887b5c5a4a4-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1231583",
           "rating": 6.5,
@@ -197650,7 +197647,10 @@
           "directors": [
             "Todd Phillips"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Flipped",
@@ -197658,9 +197658,6 @@
         "resolution": "HD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/a5a733c4-c347-493a-9a90-771b799846fe-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0817177",
           "rating": 7.6,
@@ -197682,7 +197679,10 @@
           "directors": [
             "Rob Reiner"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Gettysburg (Director's Cut)",
@@ -197690,9 +197690,6 @@
         "resolution": "HD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/3efae476-6991-4bad-97ca-4e129a0f57c4-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1880209",
           "rating": 6.6,
@@ -197714,7 +197711,10 @@
           "directors": [
             "Adrian Moat"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Inception",
@@ -197722,9 +197722,6 @@
         "resolution": "UHD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/de650b2c-de19-4292-b7f0-961f09730000-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1375666",
           "rating": 8.8,
@@ -197746,7 +197743,10 @@
           "directors": [
             "Christopher Nolan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Town",
@@ -197754,9 +197754,6 @@
         "resolution": "UHD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/79dffe23-c2e4-407d-8347-15a0e391ea85-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0840361",
           "rating": 7.5,
@@ -197778,7 +197775,10 @@
           "directors": [
             "Ben Affleck"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Valentine's Day",
@@ -197786,9 +197786,6 @@
         "resolution": "HD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/44455374-03c6-4681-becd-c81569695ce7-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0817230",
           "rating": 5.8,
@@ -197809,7 +197806,10 @@
           "directors": [
             "Garry Marshall"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Blind Side",
@@ -197817,9 +197817,6 @@
         "resolution": "HD",
         "year": 2009,
         "image": "https://img.fanflix.co/martwork/wb/8dfee7c8-b67c-435a-89a1-261734f53ec5-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0878804",
           "rating": 7.6,
@@ -197841,7 +197838,10 @@
           "directors": [
             "John Lee Hancock"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Hangover",
@@ -197849,9 +197849,6 @@
         "resolution": "UHD",
         "year": 2009,
         "image": "https://img.fanflix.co/martwork/wb/92201c53-a2d7-40f9-a0c9-ae018f711cfc-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1119646",
           "rating": 7.7,
@@ -197871,7 +197868,10 @@
           "directors": [
             "Todd Phillips"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "He's Just Not That Into You",
@@ -197879,9 +197879,6 @@
         "resolution": "HD",
         "year": 2009,
         "image": "https://img.fanflix.co/martwork/wb/3da8bc2c-90af-471d-b02a-0b73b317674d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1001508",
           "rating": 6.4,
@@ -197903,7 +197900,10 @@
           "directors": [
             "Ken Kwapis"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Sherlock Holmes",
@@ -197911,9 +197911,6 @@
         "resolution": "UHD",
         "year": 2009,
         "image": "https://img.fanflix.co/martwork/wb/5188ee57-26c5-4a7a-b64d-7b3e842a7e9b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0988045",
           "rating": 7.5,
@@ -197935,7 +197932,10 @@
           "directors": [
             "Guy Ritchie"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Taking Chance",
@@ -197944,9 +197944,6 @@
         "year": 2009,
         "runtime": 78,
         "image": "https://img.fanflix.co/WB/e430c6b8efc306325614bd95d780e1fe43bfd598dc862475201d72e4d82e4604",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt1019454",
           "rating": 7.4,
@@ -197967,7 +197964,10 @@
           "directors": [
             "Ross Katz"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Another Cinderella Story",
@@ -197975,9 +197975,6 @@
         "resolution": "HD",
         "year": 2008,
         "image": "https://img.fanflix.co/martwork/wb/bfc7063a-9f84-46bf-b979-4b19a9227932-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1071358",
           "rating": 5.8,
@@ -197999,7 +197996,10 @@
           "directors": [
             "Damon Santostefano"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Dark Knight",
@@ -198007,9 +198007,6 @@
         "resolution": "UHD",
         "year": 2008,
         "image": "https://img.fanflix.co/martwork/wb/c6140695-a35f-46e2-adb7-45ed829fc0c0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0468569",
           "rating": 9.1,
@@ -198030,7 +198027,10 @@
           "directors": [
             "Christopher Nolan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Fool's Gold",
@@ -198038,9 +198038,6 @@
         "resolution": "HD",
         "year": 2008,
         "image": "https://img.fanflix.co/martwork/wb/3cb0588c-f9a5-45f0-8637-033e25369e09-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0770752",
           "rating": 5.8,
@@ -198062,7 +198059,10 @@
           "directors": [
             "Andy Tennant"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Gran Torino",
@@ -198070,9 +198070,6 @@
         "resolution": "HD",
         "year": 2008,
         "image": "https://img.fanflix.co/martwork/wb/dc8d9fdf-1646-407b-a4a7-53f6083ad00b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1205489",
           "rating": 8.1,
@@ -198092,7 +198089,10 @@
           "directors": [
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Sex and the City: The Movie",
@@ -198100,9 +198100,6 @@
         "resolution": "HD",
         "year": 2008,
         "image": "https://img.fanflix.co/martwork/wb/67440e60-ccc3-4985-9e92-464f7d3e778d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1000774",
           "rating": 5.7,
@@ -198125,7 +198122,10 @@
           "directors": [
             "Michael Patrick King"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Speed Racer",
@@ -198133,9 +198133,6 @@
         "resolution": "UHD",
         "year": 2008,
         "image": "https://img.fanflix.co/martwork/wb/a15363e0-4a8b-480e-b868-e37309f44b58-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0811080",
           "rating": 6.1,
@@ -198158,7 +198155,10 @@
             "Lana Wachowski",
             "Lilly Wachowski"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "300",
@@ -198166,9 +198166,6 @@
         "resolution": "UHD",
         "year": 2007,
         "image": "https://img.fanflix.co/WB/772a46354577ed884d19fc84b8ceca40cc712e520a8ff867a80588f6c8b50df9",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0416449",
           "rating": 7.6,
@@ -198189,7 +198186,10 @@
           "directors": [
             "Zack Snyder"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "August Rush",
@@ -198197,9 +198197,6 @@
         "resolution": "HD",
         "year": 2007,
         "image": "https://img.fanflix.co/martwork/wb/8ae11737-fea2-4118-b952-c0a21c65282c-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0426931",
           "rating": 7.4,
@@ -198220,7 +198217,10 @@
           "directors": [
             "Kirsten Sheridan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Fracture",
@@ -198228,9 +198228,6 @@
         "resolution": "HD",
         "year": 2007,
         "image": "https://img.fanflix.co/martwork/wb/1f7b8367-2bfe-4ace-a506-2bd494210bbd-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0488120",
           "rating": 7.2,
@@ -198252,7 +198249,10 @@
           "directors": [
             "Gregory Hoblit"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Hairspray (2007)",
@@ -198260,9 +198260,6 @@
         "resolution": "HD",
         "year": 2007,
         "image": "https://img.fanflix.co/martwork/wb/6e937310-0409-499e-aefb-599621bf78ea-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0427327",
           "rating": 6.7,
@@ -198284,7 +198281,10 @@
           "directors": [
             "Adam Shankman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "I Am Legend",
@@ -198292,9 +198292,6 @@
         "resolution": "UHD",
         "year": 2007,
         "image": "https://img.fanflix.co/martwork/wb/2838a862-a8a4-4f54-9a22-bc2fba7264a3-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0480249",
           "rating": 7.2,
@@ -198316,7 +198313,10 @@
           "directors": [
             "Francis Lawrence"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "P.S. I Love You",
@@ -198324,9 +198324,6 @@
         "resolution": "HD",
         "year": 2007,
         "image": "https://img.fanflix.co/martwork/wb/0bd479ce-1cc9-4618-b53a-5d53c506b9dd-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0431308",
           "rating": 7,
@@ -198348,7 +198345,10 @@
           "directors": [
             "Richard LaGravenese"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blood Diamond",
@@ -198356,9 +198356,6 @@
         "resolution": "HD",
         "year": 2006,
         "image": "https://img.fanflix.co/martwork/wb/18a79a70-b15a-461a-b242-06cc1e8f5837-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0450259",
           "rating": 8,
@@ -198380,7 +198377,10 @@
           "directors": [
             "Edward Zwick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Departed",
@@ -198388,9 +198388,6 @@
         "resolution": "UHD",
         "year": 2006,
         "image": "https://img.fanflix.co/WB/01ce4d9240ad41cb0a7ecda6a86c61229b0c604231e2806212bd332ac08980e3",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0407887",
           "rating": 8.5,
@@ -198412,7 +198409,10 @@
           "directors": [
             "Martin Scorsese"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Happy Feet",
@@ -198420,9 +198420,6 @@
         "resolution": "HD",
         "year": 2006,
         "image": "https://img.fanflix.co/martwork/wb/c2e7fd57-02ad-43fa-ace1-a0c6ac393548-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0366548",
           "rating": 6.4,
@@ -198445,7 +198442,10 @@
             "George Miller",
             "Warren Coleman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Lake House",
@@ -198453,9 +198453,6 @@
         "resolution": "HD",
         "year": 2006,
         "image": "https://img.fanflix.co/martwork/wb/d6fe8102-5268-468d-906a-9caf42ddecb4-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0410297",
           "rating": 6.8,
@@ -198477,7 +198474,10 @@
           "directors": [
             "Alejandro Agresti"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "V for Vendetta",
@@ -198485,9 +198485,6 @@
         "resolution": "UHD",
         "year": 2006,
         "image": "https://img.fanflix.co/WB/bc8fb9fa59a4cc2c225e751fd1961162992169374895487f38f64635b50cede5",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0434409",
           "rating": 8.1,
@@ -198509,7 +198506,10 @@
           "directors": [
             "James McTeigue"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Batman Begins",
@@ -198517,9 +198517,6 @@
         "resolution": "UHD",
         "year": 2005,
         "image": "https://img.fanflix.co/martwork/wb/462ae734-2342-40d8-85c5-9cfe4bd116b3-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0372784",
           "rating": 8.2,
@@ -198539,7 +198536,10 @@
           "directors": [
             "Christopher Nolan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Charlie and the Chocolate Factory",
@@ -198547,9 +198547,6 @@
         "resolution": "HD",
         "year": 2005,
         "image": "https://img.fanflix.co/martwork/wb/1336299a-03db-44be-8bf8-bf8a976143ca-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0367594",
           "rating": 6.7,
@@ -198571,7 +198568,10 @@
           "directors": [
             "Tim Burton"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Constantine",
@@ -198579,9 +198579,6 @@
         "resolution": "UHD",
         "year": 2005,
         "image": "https://img.fanflix.co/WB/49b331872db9e715d30aedc7fc1d58048bde0c3fa3933fd9e588aa20ff4edfa2",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0360486",
           "rating": 7,
@@ -198603,7 +198600,10 @@
           "directors": [
             "Francis Lawrence"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Just Friends",
@@ -198611,9 +198611,6 @@
         "resolution": "HD",
         "year": 2005,
         "image": "https://img.fanflix.co/martwork/wb/7afc9615-67fa-4c6f-a39d-964eec3f8708-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0433400",
           "rating": 6.2,
@@ -198634,7 +198631,10 @@
           "directors": [
             "Roger Kumble"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Sisterhood of the Traveling Pants",
@@ -198642,9 +198642,6 @@
         "resolution": "HD",
         "year": 2005,
         "image": "https://img.fanflix.co/martwork/wb/45805063-dad3-4dc3-80b9-4678b72b883d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0403508",
           "rating": 6.5,
@@ -198666,7 +198663,10 @@
           "directors": [
             "Ken Kwapis"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Tim Burton's Corpse Bride",
@@ -198674,9 +198674,6 @@
         "resolution": "UHD",
         "year": 2005,
         "image": "https://img.fanflix.co/WB/b834b82107e1bc62aa485e9d608d11c8af8d0d62d99732e1b0c6c544b5fbe371",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0121164",
           "rating": 7.4,
@@ -198699,7 +198696,10 @@
             "Tim Burton",
             "Mike Johnson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Wedding Crashers",
@@ -198707,9 +198707,6 @@
         "resolution": "HD",
         "year": 2005,
         "image": "https://img.fanflix.co/martwork/wb/6b2c2aae-3c75-4dd3-a593-6f3f5ef9e154-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0396269",
           "rating": 7,
@@ -198730,7 +198727,10 @@
           "directors": [
             "David Dobkin"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Butterfly Effect",
@@ -198738,9 +198738,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/75023931-3c5c-4f5c-b529-04b6191a2e8b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0289879",
           "rating": 7.6,
@@ -198763,7 +198760,10 @@
             "Eric Bress",
             "J. Mackye Gruber"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "A Cinderella Story",
@@ -198771,9 +198771,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/1d908ffe-1d4d-4cfb-a2cb-3ceca0442ece-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0356470",
           "rating": 6,
@@ -198795,7 +198792,10 @@
           "directors": [
             "Mark Rosman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Notebook",
@@ -198803,9 +198803,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/b0cf1ba3-0535-41e1-8713-fad6f87e245d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0332280",
           "rating": 7.8,
@@ -198826,7 +198823,10 @@
           "directors": [
             "Nick Cassavetes"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Ocean's Twelve",
@@ -198834,9 +198834,6 @@
         "resolution": "UHD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/ba7fc43b-6aea-43c2-8473-210e3ec5f0b0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0349903",
           "rating": 6.5,
@@ -198857,7 +198854,10 @@
           "directors": [
             "Steven Soderbergh"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Phantom of the Opera",
@@ -198865,9 +198865,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/057e30a1-eca3-4484-9996-2cc3f77e27f4-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0293508",
           "rating": 7.2,
@@ -198889,7 +198886,10 @@
           "directors": [
             "Joel Schumacher"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Scooby-Doo 2: Monsters Unleashed",
@@ -198897,9 +198897,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/103f5ae8-28d0-4bc4-85a0-65a789642848-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0331632",
           "rating": 5.4,
@@ -198921,7 +198918,10 @@
           "directors": [
             "Raja Gosnell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Troy",
@@ -198929,9 +198929,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/9179305f-0547-465d-a8aa-3e9571c7b28e-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0332452",
           "rating": 7.3,
@@ -198952,7 +198949,10 @@
           "directors": [
             "Wolfgang Petersen"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Troy (Director's Cut)",
@@ -198960,9 +198960,6 @@
         "resolution": "HD",
         "year": 2004,
         "image": "https://img.fanflix.co/martwork/wb/f34cc7c2-4672-41f8-9bc0-2e7a92cfeffb-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0332452",
           "rating": 7.3,
@@ -198983,7 +198980,10 @@
           "directors": [
             "Wolfgang Petersen"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Freddy vs. Jason",
@@ -198991,9 +198991,6 @@
         "resolution": "HD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/3153dadb-1c94-4cdc-a04b-f75b826207ff-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0329101",
           "rating": 5.8,
@@ -199013,7 +199010,10 @@
           "directors": [
             "Ronny Yu"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Last Samurai",
@@ -199021,9 +199021,6 @@
         "resolution": "HD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/1569c14b-c76e-44ce-bc53-c8400f4e14f0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0325710",
           "rating": 7.8,
@@ -199044,7 +199041,10 @@
           "directors": [
             "Edward Zwick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Lord of the Rings: The Return of the King (Extended Edition)",
@@ -199052,9 +199052,6 @@
         "resolution": "UHD",
         "year": 2004,
         "image": "https://img.fanflix.co/WB/cbfd34d9531e585cdee097214f9eddab9f3d0cf1fd6155b74338c03b4782af13",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0167260",
           "rating": 9,
@@ -199076,7 +199073,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Lord of the Rings: The Return of the King",
@@ -199084,9 +199084,6 @@
         "resolution": "UHD",
         "year": 2003,
         "image": "https://img.fanflix.co/WB/36327a63f4533e40257a9fa7db7fc0bbb31ee1b44a3a0e0cff019fc05292c3b6",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0167260",
           "rating": 9,
@@ -199108,7 +199105,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Love Don't Cost a Thing",
@@ -199116,9 +199116,6 @@
         "resolution": "HD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/276aeff9-afec-4d70-957d-23be203487e9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0337592",
           "rating": 5.3,
@@ -199140,7 +199137,10 @@
           "directors": [
             "Troy Byer"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Malibu's Most Wanted",
@@ -199148,9 +199148,6 @@
         "resolution": "HD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/64ba00d8-8c45-4313-b737-35993cc97ef2-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0328099",
           "rating": 5.3,
@@ -199171,7 +199168,10 @@
           "directors": [
             "John Whitesell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Matrix Reloaded",
@@ -199179,9 +199179,6 @@
         "resolution": "UHD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/bf0e3529-c361-416a-a36f-e5de52f12647-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0234215",
           "rating": 7.2,
@@ -199203,7 +199200,10 @@
             "Lana Wachowski",
             "Lilly Wachowski"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Matrix Revolutions",
@@ -199211,9 +199211,6 @@
         "resolution": "UHD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/0157a712-4120-49aa-afdf-5c7cd60d8e92-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0242653",
           "rating": 6.8,
@@ -199235,7 +199232,10 @@
             "Lana Wachowski",
             "Lilly Wachowski"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Mystic River",
@@ -199243,9 +199243,6 @@
         "resolution": "HD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/d6e5f166-0635-4a2a-a376-2ae122fe2d85-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0327056",
           "rating": 7.9,
@@ -199267,7 +199264,10 @@
           "directors": [
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Secondhand Lions",
@@ -199275,9 +199275,6 @@
         "resolution": "HD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/5f8ab797-71cf-4dea-868f-edbfabaa9c94-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0327137",
           "rating": 7.5,
@@ -199299,7 +199296,10 @@
           "directors": [
             "Tim McCanlies"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "What a Girl Wants",
@@ -199307,9 +199307,6 @@
         "resolution": "HD",
         "year": 2003,
         "image": "https://img.fanflix.co/martwork/wb/ee4f523c-e304-485f-9b23-ae0b6f2e23f9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0286788",
           "rating": 5.9,
@@ -199331,7 +199328,10 @@
           "directors": [
             "Dennie Gordon"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Austin Powers in Goldmember",
@@ -199339,9 +199339,6 @@
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/martwork/wb/52ba5c0d-dc40-490f-b30f-cbfd23d46ddc-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0295178",
           "rating": 6.3,
@@ -199363,7 +199360,10 @@
           "directors": [
             "Jay Roach"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Friday After Next",
@@ -199371,9 +199371,6 @@
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/martwork/wb/0659774e-5d83-4554-8783-ecc6c1339609-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0293815",
           "rating": 5.8,
@@ -199394,7 +199391,10 @@
           "directors": [
             "Marcus Raboy"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Lord of the Rings: The Two Towers (Extended Edition)",
@@ -199402,9 +199402,6 @@
         "resolution": "UHD",
         "year": 2003,
         "image": "https://img.fanflix.co/WB/101726cc59137fc4ca53d88a62389c21926c700f92119711b30a9cea5a858c2f",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0167261",
           "rating": 8.8,
@@ -199426,7 +199423,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Lord of the Rings: The Two Towers",
@@ -199434,9 +199434,6 @@
         "resolution": "UHD",
         "year": 2002,
         "image": "https://img.fanflix.co/WB/16418e52ffa2125771a6b64946e3760bc1e3852080b5dcb4d309c9fbe0925fc2",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0167261",
           "rating": 8.8,
@@ -199458,7 +199455,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "My Big Fat Greek Wedding",
@@ -199466,9 +199466,6 @@
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/WB/dbd621a3eb90d7e0ff5791dd8641f626a7c5c5a3585c5a55d9d75bfc8aa30d79",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0259446",
           "rating": 6.6,
@@ -199490,7 +199487,10 @@
           "directors": [
             "Joel Zwick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Queen of the Damned",
@@ -199498,9 +199498,6 @@
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/martwork/wb/8e99a6cf-2f4f-4857-b33b-f1443e8b5b04-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0238546",
           "rating": 5.3,
@@ -199522,7 +199519,10 @@
           "directors": [
             "Michael Rymer"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Scooby-Doo: The Movie",
@@ -199530,9 +199530,6 @@
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/martwork/wb/89e0779f-d2c4-4859-9974-7b68bb973932-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0267913",
           "rating": 5.5,
@@ -199555,7 +199552,10 @@
           "directors": [
             "Raja Gosnell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blow",
@@ -199563,9 +199563,6 @@
         "resolution": "HD",
         "year": 2001,
         "image": "https://img.fanflix.co/martwork/wb/08a01799-d359-4688-9780-cb77225763fd-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0221027",
           "rating": 7.5,
@@ -199587,7 +199584,10 @@
           "directors": [
             "Ted Demme"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Lord of the Rings: The Fellowship of the Ring (Extended Edition)",
@@ -199595,9 +199595,6 @@
         "resolution": "UHD",
         "year": 2001,
         "image": "https://img.fanflix.co/WB/990126f269071ce7b9c8e8b24ba6ebb671e267ae6c2a776e5d40dc8c6c6d83d4",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120737",
           "rating": 8.9,
@@ -199619,7 +199616,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -199627,9 +199627,6 @@
         "resolution": "UHD",
         "year": 2001,
         "image": "https://img.fanflix.co/WB/1e45b8293ef6a9919fc5a84004589a4eb7c3fc6cac318d718311d4bc56ef4033",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120737",
           "rating": 8.9,
@@ -199651,7 +199648,10 @@
           "directors": [
             "Peter Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Ocean's Eleven (2001)",
@@ -199659,9 +199659,6 @@
         "resolution": "UHD",
         "year": 2001,
         "image": "https://img.fanflix.co/WB/e050ae673bdb2f8c74fd9a3cf1ea8208c3a7a91963103a0946e6d0750093c7b0",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0240772",
           "rating": 7.7,
@@ -199682,7 +199679,10 @@
           "directors": [
             "Steven Soderbergh"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Rush Hour 2",
@@ -199690,9 +199690,6 @@
         "resolution": "HD",
         "year": 2001,
         "image": "https://img.fanflix.co/martwork/wb/17a13bf5-e6af-46ca-aaf4-8051416bbac0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0266915",
           "rating": 6.7,
@@ -199714,7 +199711,10 @@
           "directors": [
             "Brett Ratner"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Thirteen Ghosts",
@@ -199722,9 +199722,6 @@
         "resolution": "HD",
         "year": 2001,
         "image": "https://img.fanflix.co/martwork/wb/7fc99f8b-0e73-4ce4-b1cb-4e3475aa59b4-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0245674",
           "rating": 5.7,
@@ -199746,7 +199743,10 @@
           "directors": [
             "Steve Beck"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Training Day",
@@ -199754,9 +199754,6 @@
         "resolution": "UHD",
         "year": 2001,
         "image": "https://img.fanflix.co/WB/80b8c67b5f612aaff980399437fb38ccd89d5a02357c07dc35c8096eaad3bc5d",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0139654",
           "rating": 7.8,
@@ -199778,7 +199775,10 @@
           "directors": [
             "Antoine Fuqua"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Best in Show",
@@ -199786,9 +199786,6 @@
         "resolution": "HD",
         "year": 2000,
         "image": "https://img.fanflix.co/martwork/wb/ea5fa910-7254-4499-920f-21d904e8b44a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0218839",
           "rating": 7.5,
@@ -199808,7 +199805,10 @@
           "directors": [
             "Christopher Guest"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Little Nicky",
@@ -199816,9 +199816,6 @@
         "resolution": "HD",
         "year": 2000,
         "image": "https://img.fanflix.co/martwork/wb/0cfa731a-7f25-4be5-b412-674ef8caed22-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0185431",
           "rating": 5.3,
@@ -199839,7 +199836,10 @@
           "directors": [
             "Steven Brill"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Miss Congeniality",
@@ -199847,9 +199847,6 @@
         "resolution": "HD",
         "year": 2000,
         "image": "https://img.fanflix.co/martwork/wb/f385bc81-c0a8-4f08-8949-f336d466181a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0212346",
           "rating": 6.4,
@@ -199871,7 +199868,10 @@
           "directors": [
             "Donald Petrie"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Perfect Storm",
@@ -199879,9 +199879,6 @@
         "resolution": "HD",
         "year": 2000,
         "image": "https://img.fanflix.co/martwork/wb/1bbd8f84-2ecc-4c31-a232-88a211eb6778-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0177971",
           "rating": 6.5,
@@ -199903,7 +199900,10 @@
           "directors": [
             "Wolfgang Petersen"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Replacements",
@@ -199911,9 +199911,6 @@
         "resolution": "HD",
         "year": 2000,
         "image": "https://img.fanflix.co/martwork/wb/0415bd0d-225b-4994-ad87-2819bc742d10-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0191397",
           "rating": 6.7,
@@ -199934,7 +199931,10 @@
           "directors": [
             "Howard Deutch"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Austin Powers: The Spy Who Shagged Me",
@@ -199942,9 +199942,6 @@
         "resolution": "HD",
         "year": 1999,
         "image": "https://img.fanflix.co/martwork/wb/7fe0235c-2066-46dd-9c46-96f97239c551-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0145660",
           "rating": 6.7,
@@ -199966,7 +199963,10 @@
           "directors": [
             "Jay Roach"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blast from the Past",
@@ -199974,9 +199974,6 @@
         "resolution": "HD",
         "year": 1999,
         "image": "https://img.fanflix.co/martwork/wb/2838d70f-ddaf-4f16-bd5b-c92bf6d52932-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0124298",
           "rating": 6.7,
@@ -199998,7 +199995,10 @@
           "directors": [
             "Hugh Wilson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Eyes Wide Shut",
@@ -200006,9 +200006,6 @@
         "resolution": "UHD",
         "year": 1999,
         "image": "https://img.fanflix.co/martwork/wb/4b650d9c-c798-4e02-8cba-c88dd4195123-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120663",
           "rating": 7.5,
@@ -200030,7 +200027,10 @@
           "directors": [
             "Stanley Kubrick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Green Mile",
@@ -200038,9 +200038,6 @@
         "resolution": "UHD",
         "year": 1999,
         "image": "https://img.fanflix.co/WB/f60844e3c938adcf97d716950b0037933a4108c37e99ea068a1fff21ff34113a",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120689",
           "rating": 8.6,
@@ -200062,7 +200059,10 @@
           "directors": [
             "Frank Darabont"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Iron Giant",
@@ -200070,9 +200070,6 @@
         "resolution": "HD",
         "year": 1999,
         "image": "https://img.fanflix.co/martwork/wb/e988f17e-4862-47f7-a2c6-0e86fad6de38-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0129167",
           "rating": 8.1,
@@ -200094,7 +200091,10 @@
           "directors": [
             "Brad Bird"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Iron Giant (Signature Edition)",
@@ -200102,9 +200102,6 @@
         "resolution": "HD",
         "year": 1999,
         "image": "https://img.fanflix.co/martwork/wb/72cabc85-2f17-4b08-89c2-5c9b944139c9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0129167",
           "rating": 8.1,
@@ -200126,7 +200123,10 @@
           "directors": [
             "Brad Bird"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Matrix",
@@ -200134,9 +200134,6 @@
         "resolution": "UHD",
         "year": 1999,
         "image": "https://img.fanflix.co/martwork/wb/94aa20fe-6767-49f4-ba36-cf601f4c5d9c-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0133093",
           "rating": 8.7,
@@ -200158,7 +200155,10 @@
             "Lana Wachowski",
             "Lilly Wachowski"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Scooby-Doo and the Witch's Ghost",
@@ -200167,9 +200167,6 @@
         "year": 1999,
         "runtime": 70,
         "image": "https://img.fanflix.co/martwork/wb/f6903c8f-4a8b-4277-bd2d-307cc1821800-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0196931",
           "rating": 7.3,
@@ -200192,7 +200189,10 @@
           "directors": [
             "Jim Stenstrum"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "American History X",
@@ -200200,9 +200200,6 @@
         "resolution": "HD",
         "year": 1998,
         "image": "https://img.fanflix.co/martwork/wb/f4dd344c-17c2-490f-b5d1-6620ae2b3163-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120586",
           "rating": 8.5,
@@ -200223,7 +200220,10 @@
           "directors": [
             "Tony Kaye"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blade",
@@ -200231,9 +200231,6 @@
         "resolution": "UHD",
         "year": 1998,
         "image": "https://img.fanflix.co/WB/e92ca5520bb5f6fdf2741c13f9a453371a553a35ef71db9bda0f3d53650879c7",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120611",
           "rating": 7.1,
@@ -200255,7 +200252,10 @@
           "directors": [
             "Stephen Norrington"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "City of Angels",
@@ -200263,9 +200263,6 @@
         "resolution": "HD",
         "year": 1998,
         "image": "https://img.fanflix.co/martwork/wb/3ef83b8f-b659-42d5-8c50-fa392f8fd938-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120632",
           "rating": 6.7,
@@ -200287,7 +200284,10 @@
           "directors": [
             "Brad Silberling"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Practical Magic",
@@ -200295,9 +200295,6 @@
         "resolution": "UHD",
         "year": 1998,
         "image": "https://img.fanflix.co/WB/fd267f78146fe9edb521c446918cfd384e1c5d9c838538299d695975e1609e2e",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120791",
           "rating": 6.4,
@@ -200319,7 +200316,10 @@
           "directors": [
             "Griffin Dunne"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Rush Hour",
@@ -200327,9 +200327,6 @@
         "resolution": "HD",
         "year": 1998,
         "image": "https://img.fanflix.co/martwork/wb/3d643b4b-cf42-4c44-9e05-a09b62a39c78-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120812",
           "rating": 7.1,
@@ -200351,7 +200348,10 @@
           "directors": [
             "Brett Ratner"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Scooby-Doo On Zombie Island",
@@ -200359,9 +200359,6 @@
         "resolution": "HD",
         "year": 1998,
         "image": "https://img.fanflix.co/martwork/wb/1ec6a102-9645-45c1-ad1e-fe419361a64c-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0166792",
           "rating": 7.7,
@@ -200384,7 +200381,10 @@
           "directors": [
             "Jim Stenstrum"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Wedding Singer",
@@ -200392,9 +200392,6 @@
         "resolution": "HD",
         "year": 1998,
         "image": "https://img.fanflix.co/martwork/wb/36240f9d-ac8c-4859-92e1-2f34e3430c76-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120888",
           "rating": 6.9,
@@ -200416,7 +200413,10 @@
           "directors": [
             "Frank Coraci"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "You've Got Mail",
@@ -200424,9 +200424,6 @@
         "resolution": "HD",
         "year": 1998,
         "image": "https://img.fanflix.co/martwork/wb/f1b4f9c6-3be1-4f33-b031-9211d0587e80-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0128853",
           "rating": 6.8,
@@ -200448,7 +200445,10 @@
           "directors": [
             "Nora Ephron"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Austin Powers: International Man of Mystery",
@@ -200456,9 +200456,6 @@
         "resolution": "HD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/cc7e2799-4c77-4294-912c-908f2bf46398-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0118655",
           "rating": 7,
@@ -200479,7 +200476,10 @@
           "directors": [
             "Jay Roach"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Boogie Nights",
@@ -200487,9 +200487,6 @@
         "resolution": "UHD",
         "year": 1997,
         "image": "https://img.fanflix.co/WB/4cbc1e308fb67c4e23157d493cf05115c0e712b46fb2b92c0ee80d0e84ab2f84",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0118749",
           "rating": 7.9,
@@ -200509,7 +200506,10 @@
           "directors": [
             "Paul Thomas Anderson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Contact",
@@ -200517,9 +200517,6 @@
         "resolution": "HD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/2c09da50-25f6-4723-aa85-8e7d96152898-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0118884",
           "rating": 7.5,
@@ -200541,7 +200538,10 @@
           "directors": [
             "Robert Zemeckis"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Devil's Advocate",
@@ -200549,9 +200549,6 @@
         "resolution": "HD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/f628b4c7-755f-4c5c-8837-166f2103b7c7-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0118971",
           "rating": 7.5,
@@ -200573,7 +200570,10 @@
           "directors": [
             "Taylor Hackford"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Love Jones",
@@ -200581,9 +200581,6 @@
         "resolution": "SD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/28fb107d-4f46-4715-9bf0-72a58dce0baf-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0119572",
           "rating": 7.3,
@@ -200605,7 +200602,10 @@
           "directors": [
             "Theodore Witcher"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Midnight in the Garden of Good and Evil",
@@ -200613,9 +200613,6 @@
         "resolution": "HD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/43dcef12-62d7-4dfa-b4b8-8e77668637a0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0119668",
           "rating": 6.6,
@@ -200637,7 +200634,10 @@
           "directors": [
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Selena",
@@ -200645,9 +200645,6 @@
         "resolution": "HD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/2c93154a-aa3f-4035-8228-6fd815e9e65b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120094",
           "rating": 6.9,
@@ -200669,7 +200666,10 @@
           "directors": [
             "Gregory Nava"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Vegas Vacation",
@@ -200677,9 +200677,6 @@
         "resolution": "HD",
         "year": 1997,
         "image": "https://img.fanflix.co/martwork/wb/3eabebe4-6c84-435f-9c05-ec3881df1714-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120434",
           "rating": 6,
@@ -200699,7 +200696,10 @@
           "directors": [
             "Stephen Kessler"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Mars Attacks!",
@@ -200707,9 +200707,6 @@
         "resolution": "UHD",
         "year": 1996,
         "image": "https://img.fanflix.co/WB/a8981f34218e2318e508c3de49f5817d444f66392e57e44ca73a9f6d435574fd",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0116996",
           "rating": 6.4,
@@ -200730,7 +200727,10 @@
           "directors": [
             "Tim Burton"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Space Jam",
@@ -200738,9 +200738,6 @@
         "resolution": "UHD",
         "year": 1996,
         "image": "https://img.fanflix.co/WB/cdae9dcc8d520e9ee8205d5a9b5b0345ac36ddc628f9c8cf72a7b1a5c9b0e528",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0117705",
           "rating": 6.5,
@@ -200762,7 +200759,10 @@
           "directors": [
             "Joe Pytka"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "A Time to Kill",
@@ -200770,9 +200770,6 @@
         "resolution": "HD",
         "year": 1996,
         "image": "https://img.fanflix.co/martwork/wb/ad51415e-28d1-4e44-be65-71b63761e2cd-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0117913",
           "rating": 7.5,
@@ -200794,7 +200791,10 @@
           "directors": [
             "Joel Schumacher"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Tin Cup",
@@ -200802,9 +200802,6 @@
         "resolution": "HD",
         "year": 1996,
         "image": "https://img.fanflix.co/martwork/wb/65d74154-57ba-4829-b4bd-30adf0e18258-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0117918",
           "rating": 6.4,
@@ -200826,7 +200823,10 @@
           "directors": [
             "Ron Shelton"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Twister (1996)",
@@ -200834,9 +200834,6 @@
         "resolution": "UHD",
         "year": 1996,
         "image": "https://img.fanflix.co/WB/c07c199ded28a5e0e8e099cf54215e153f754876430e6a095bdccea7af416be2",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0117998",
           "rating": 6.6,
@@ -200858,7 +200855,10 @@
           "directors": [
             "Jan de Bont"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The American President",
@@ -200866,9 +200866,6 @@
         "resolution": "HD",
         "year": 1995,
         "image": "https://img.fanflix.co/martwork/wb/65ba7458-e5b0-46ec-9fe0-d9d195f04014-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0112346",
           "rating": 6.9,
@@ -200890,7 +200887,10 @@
           "directors": [
             "Rob Reiner"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Before Sunrise",
@@ -200898,9 +200898,6 @@
         "resolution": "HD",
         "year": 1995,
         "image": "https://img.fanflix.co/martwork/wb/010c7118-9f45-44c8-a38a-0c1c529e6f8c-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0112471",
           "rating": 8.1,
@@ -200922,7 +200919,10 @@
           "directors": [
             "Richard Linklater"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Friday",
@@ -200930,9 +200930,6 @@
         "resolution": "HD",
         "year": 1995,
         "image": "https://img.fanflix.co/martwork/wb/69c9fa37-d4e7-44be-ab72-bea656ab4958-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0113118",
           "rating": 7.2,
@@ -200953,7 +200950,10 @@
           "directors": [
             "F. Gary Gray"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "A Little Princess",
@@ -200961,9 +200961,6 @@
         "resolution": "HD",
         "year": 1995,
         "image": "https://img.fanflix.co/martwork/wb/b706676d-b0d8-46e5-8c51-da9760816c67-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0113670",
           "rating": 7.6,
@@ -200985,7 +200982,10 @@
           "directors": [
             "Alfonso Cuarón"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Now and Then",
@@ -200994,9 +200994,6 @@
         "year": 1995,
         "runtime": 102,
         "image": "https://img.fanflix.co/WB/8d0912c2c1eb47a7926ec21b088b0966f91fe1f382d944592a5e72958812ad23",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0114011",
           "rating": 6.8,
@@ -201018,7 +201015,10 @@
           "directors": [
             "Lesli Linka Glatter"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Seven",
@@ -201026,9 +201026,6 @@
         "resolution": "UHD",
         "year": 1995,
         "image": "https://img.fanflix.co/WB/a6bca5a4e225ecd52171b3c9ff58124830d3f7b82ae12526b3d9938216103a50",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0114369",
           "rating": 8.6,
@@ -201050,7 +201047,10 @@
           "directors": [
             "David Fincher"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Something To Talk About",
@@ -201058,9 +201058,6 @@
         "resolution": "HD",
         "year": 1995,
         "image": "https://img.fanflix.co/martwork/wb/a1ab5659-0bca-449f-94f3-2f26afdd7e9d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0114496",
           "rating": 5.8,
@@ -201082,7 +201079,10 @@
           "directors": [
             "Lasse Hallström"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "8 Seconds",
@@ -201090,9 +201090,6 @@
         "resolution": "HD",
         "year": 1994,
         "image": "https://img.fanflix.co/martwork/wb/78c854e5-3a4a-4986-911d-2f8cfda71647-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0109021",
           "rating": 6.7,
@@ -201114,7 +201111,10 @@
           "directors": [
             "John G. Avildsen"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dumb and Dumber",
@@ -201122,9 +201122,6 @@
         "resolution": "HD",
         "year": 1994,
         "image": "https://img.fanflix.co/martwork/wb/03ceac83-088d-4f2d-b15f-ae297f7dd925-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0109686",
           "rating": 7.3,
@@ -201144,7 +201141,10 @@
           "directors": [
             "Peter Farrelly"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Interview With the Vampire: The Vampire Chronicles",
@@ -201152,9 +201152,6 @@
         "resolution": "UHD",
         "year": 1994,
         "image": "https://img.fanflix.co/WB/52820a6ea458df1d367e3062bc104d413472e18f33eec23a455cc9b6ab66cecf",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0110148",
           "rating": 7.5,
@@ -201176,7 +201173,10 @@
           "directors": [
             "Neil Jordan"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Little Giants",
@@ -201184,9 +201184,6 @@
         "resolution": "HD",
         "year": 1994,
         "image": "https://img.fanflix.co/martwork/wb/2d8c61e5-c463-4a89-b4a5-ee9105e19d1d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0110364",
           "rating": 6.5,
@@ -201208,7 +201205,10 @@
           "directors": [
             "Duwayne Dunham"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Mask",
@@ -201216,9 +201216,6 @@
         "resolution": "HD",
         "year": 1994,
         "image": "https://img.fanflix.co/martwork/wb/ec5eb97a-54a7-4615-b773-b976d2b36a90-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0110475",
           "rating": 7,
@@ -201240,7 +201237,10 @@
           "directors": [
             "Chuck Russell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Maverick",
@@ -201248,9 +201248,6 @@
         "resolution": "HD",
         "year": 1994,
         "image": "https://img.fanflix.co/martwork/wb/804d1c8b-b44e-47a1-85e3-e71d00e1b86e-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0110478",
           "rating": 7,
@@ -201272,7 +201269,10 @@
           "directors": [
             "Richard Donner"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Richie Rich",
@@ -201280,9 +201280,6 @@
         "resolution": "HD",
         "year": 1994,
         "image": "https://img.fanflix.co/martwork/wb/13938c0e-2b3e-4b07-9b48-d1988e7a7af7-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0110989",
           "rating": 5.5,
@@ -201303,7 +201300,10 @@
           "directors": [
             "Donald Petrie"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Shawshank Redemption",
@@ -201311,9 +201311,6 @@
         "resolution": "UHD",
         "year": 1994,
         "image": "https://img.fanflix.co/WB/3689f8f36df658bbc19c7658e0b5bfd8611d2ce3c11782e45a5c8fc0b37a4bbf",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0111161",
           "rating": 9.3,
@@ -201333,7 +201330,10 @@
           "directors": [
             "Frank Darabont"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Demolition Man",
@@ -201341,9 +201341,6 @@
         "resolution": "HD",
         "year": 1993,
         "image": "https://img.fanflix.co/martwork/wb/6f5ada79-354d-4b1b-8b4f-d9eee85d4b47-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0106697",
           "rating": 6.7,
@@ -201365,7 +201362,10 @@
           "directors": [
             "Marco Brambilla"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dennis the Menace",
@@ -201373,9 +201373,6 @@
         "resolution": "HD",
         "year": 1993,
         "image": "https://img.fanflix.co/martwork/wb/c4f255ff-2790-4b67-a11d-bae9e78084f4-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0106701",
           "rating": 5.7,
@@ -201396,7 +201393,10 @@
           "directors": [
             "Nick Castle"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Falling Down",
@@ -201404,9 +201404,6 @@
         "resolution": "HD",
         "year": 1993,
         "image": "https://img.fanflix.co/martwork/wb/2f3b107c-be67-4c00-b5fc-76706af34f52-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0106856",
           "rating": 7.5,
@@ -201428,7 +201425,10 @@
           "directors": [
             "Joel Schumacher"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Free Willy",
@@ -201436,9 +201436,6 @@
         "resolution": "HD",
         "year": 1993,
         "image": "https://img.fanflix.co/martwork/wb/7d94a0a7-b942-4050-a244-d48c74ca3806-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0106965",
           "rating": 6.1,
@@ -201460,7 +201457,10 @@
           "directors": [
             "Simon Wincer"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Fugitive",
@@ -201468,9 +201468,6 @@
         "resolution": "UHD",
         "year": 1993,
         "image": "https://img.fanflix.co/WB/5a7b1229dc4d4bb8fca54daaf1e34bc4a9106b3078682bd34a45e358e3cb6705",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0106977",
           "rating": 7.8,
@@ -201492,7 +201489,10 @@
           "directors": [
             "Andrew Davis"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Grumpy Old Men",
@@ -201500,9 +201500,6 @@
         "resolution": "HD",
         "year": 1993,
         "image": "https://img.fanflix.co/martwork/wb/7972eb58-4d3e-462c-a5ff-d77d5e7553bf-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0107050",
           "rating": 7,
@@ -201524,7 +201521,10 @@
           "directors": [
             "Donald Petrie"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Pelican Brief",
@@ -201532,9 +201532,6 @@
         "resolution": "HD",
         "year": 1993,
         "image": "https://img.fanflix.co/martwork/wb/8204e102-1504-4a15-8b11-bfc15d862588-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0107798",
           "rating": 6.7,
@@ -201556,7 +201553,10 @@
           "directors": [
             "Alan J. Pakula"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Secret Garden",
@@ -201564,9 +201564,6 @@
         "resolution": "HD",
         "year": 1993,
         "image": "https://img.fanflix.co/martwork/wb/c7ac93ff-2c49-47e1-8c3f-aa1cbaf2bf32-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0108071",
           "rating": 7.3,
@@ -201588,7 +201585,10 @@
           "directors": [
             "Agnieszka Holland"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Bodyguard",
@@ -201596,9 +201596,6 @@
         "resolution": "HD",
         "year": 1992,
         "image": "https://img.fanflix.co/martwork/wb/1345d861-2352-487b-ac72-a104f2ddccb0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0103855",
           "rating": 6.4,
@@ -201620,7 +201617,10 @@
           "directors": [
             "Mick Jackson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Pure Country",
@@ -201628,9 +201628,6 @@
         "resolution": "HD",
         "year": 1992,
         "image": "https://img.fanflix.co/martwork/wb/1b8365c5-637d-411e-a9fe-07f56aa8fd6a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0105191",
           "rating": 7.1,
@@ -201652,7 +201649,10 @@
           "directors": [
             "Christopher Cain"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "JFK",
@@ -201660,9 +201660,6 @@
         "resolution": "HD",
         "year": 1991,
         "image": "https://img.fanflix.co/martwork/wb/5b55c989-df53-4f0e-bbbc-eab031a73432-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0102138",
           "rating": 8,
@@ -201684,7 +201681,10 @@
           "directors": [
             "Oliver Stone"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Robin Hood: Prince of Thieves",
@@ -201692,9 +201692,6 @@
         "resolution": "HD",
         "year": 1991,
         "image": "https://img.fanflix.co/martwork/wb/8c51dfda-8285-4fa6-a227-9443873ffb2a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0102798",
           "rating": 6.9,
@@ -201716,7 +201713,10 @@
           "directors": [
             "Kevin Reynolds"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Goodfellas",
@@ -201724,9 +201724,6 @@
         "resolution": "UHD",
         "year": 1990,
         "image": "https://img.fanflix.co/martwork/wb/298e1118-a7d2-41a7-a22d-b927ab9d2a14-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0099685",
           "rating": 8.7,
@@ -201748,7 +201745,10 @@
           "directors": [
             "Martin Scorsese"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Teenage Mutant Ninja Turtles",
@@ -201756,9 +201756,6 @@
         "resolution": "HD",
         "year": 1990,
         "image": "https://img.fanflix.co/martwork/wb/e4422611-b182-4306-b04e-89ec65ce11ba-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0100758",
           "rating": 6.8,
@@ -201780,7 +201777,10 @@
           "directors": [
             "Steve Barron"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
@@ -201788,9 +201788,6 @@
         "resolution": "HD",
         "year": 1991,
         "image": "https://img.fanflix.co/martwork/wb/89a018ef-8674-48e6-a4a1-c7927a545189-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0103060",
           "rating": 6.1,
@@ -201812,7 +201809,10 @@
           "directors": [
             "Michael Pressman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Witches (1990)",
@@ -201820,9 +201820,6 @@
         "resolution": "HD",
         "year": 1990,
         "image": "https://img.fanflix.co/martwork/wb/1ab9574b-b152-4658-9972-9ded7f46e1ef-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0100944",
           "rating": 6.8,
@@ -201844,7 +201841,10 @@
           "directors": [
             "Nicolas Roeg"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Beetlejuice",
@@ -201852,9 +201852,6 @@
         "resolution": "UHD",
         "year": 1988,
         "image": "https://img.fanflix.co/WB/2dd6ddcbf1e10694fbacf37fba6b4b4e80f1a85552c77f6ce802041780bff87f",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0094721",
           "rating": 7.4,
@@ -201875,7 +201872,10 @@
           "directors": [
             "Tim Burton"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Full Metal Jacket",
@@ -201883,9 +201883,6 @@
         "resolution": "UHD",
         "year": 1987,
         "image": "https://img.fanflix.co/WB/3fab50004e1466b62a8c8c8d5a69194966984f59ed7d1e99b9996d7860a4555a",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0093058",
           "rating": 8.2,
@@ -201906,7 +201903,10 @@
           "directors": [
             "Stanley Kubrick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Lethal Weapon",
@@ -201914,9 +201914,6 @@
         "resolution": "UHD",
         "year": 1987,
         "image": "https://img.fanflix.co/martwork/wb/e594c05c-effb-45e0-93bb-15cda7a1a14d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0093409",
           "rating": 7.6,
@@ -201938,7 +201935,10 @@
           "directors": [
             "Richard Donner"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Lost Boys",
@@ -201946,9 +201946,6 @@
         "resolution": "UHD",
         "year": 1987,
         "image": "https://img.fanflix.co/WB/2e8262eb9239b6fcd21cb6cbb3642e9586fc36744e79613d45493afbf938e126",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0093437",
           "rating": 7.2,
@@ -201969,7 +201966,10 @@
           "directors": [
             "Joel Schumacher"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Heartbreak Ridge",
@@ -201977,9 +201977,6 @@
         "resolution": "HD",
         "year": 1986,
         "image": "https://img.fanflix.co/martwork/wb/269ae20a-5fee-4b78-a442-7ef27097ec15-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0091187",
           "rating": 6.8,
@@ -202000,7 +201997,10 @@
           "directors": [
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Little Shop of Horrors",
@@ -202008,9 +202008,6 @@
         "resolution": "UHD",
         "year": 1986,
         "image": "https://img.fanflix.co/WB/18e45326e0b655e39485571104324421dacad7a647e411d4a3322dae492be1e9",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0091419",
           "rating": 7.1,
@@ -202032,7 +202029,10 @@
           "directors": [
             "Frank Oz"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Goonies",
@@ -202040,9 +202040,6 @@
         "resolution": "UHD",
         "year": 1985,
         "image": "https://img.fanflix.co/WB/a48cef4079be9ca86b04a6df8b72c788f04af8e7f25a5c14bc71175a276a7ffd",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0089218",
           "rating": 7.7,
@@ -202064,7 +202061,10 @@
           "directors": [
             "Richard Donner"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Pee-Wee's Big Adventure",
@@ -202072,9 +202072,6 @@
         "resolution": "UHD",
         "year": 1985,
         "image": "https://img.fanflix.co/WB/d4171bcc8fc7c866d40e81a79dcd16464fdfb2b474da62f15517396f6ff51035",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0089791",
           "rating": 7.1,
@@ -202096,7 +202093,10 @@
           "directors": [
             "Tim Burton"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Amadeus (Theatrical)",
@@ -202105,9 +202105,6 @@
         "year": 1984,
         "runtime": 160,
         "image": "https://img.fanflix.co/martwork/ec58b1383109ce2ebc84faa646aaff896ae6215713f855c769b81c6c32395200",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0086879",
           "rating": 8.4,
@@ -202129,7 +202126,10 @@
           "directors": [
             "Miloš Forman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Gremlins",
@@ -202137,9 +202137,6 @@
         "resolution": "UHD",
         "year": 1984,
         "image": "https://img.fanflix.co/martwork/wb/38df67d5-fe6a-40d2-abad-d765c1bc187d-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0087363",
           "rating": 7.3,
@@ -202161,7 +202158,10 @@
           "directors": [
             "Joe Dante"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Neverending Story",
@@ -202169,9 +202169,6 @@
         "resolution": "HD",
         "year": 1984,
         "image": "https://img.fanflix.co/martwork/wb/2b55e367-f378-4aa7-8abe-fe65259d3f39-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0088323",
           "rating": 7.3,
@@ -202193,7 +202190,10 @@
           "directors": [
             "Wolfgang Petersen"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "A Nightmare on Elm Street (1984)",
@@ -202201,9 +202201,6 @@
         "resolution": "UHD",
         "year": 1984,
         "image": "https://img.fanflix.co/WB/ae5e4e46cef87ae098bc2ec74b73ea0159d7fcbcaa8a8653720695c3faa4a7d6",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0087800",
           "rating": 7.4,
@@ -202223,7 +202220,10 @@
           "directors": [
             "Wes Craven"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Purple Rain",
@@ -202231,9 +202231,6 @@
         "resolution": "UHD",
         "year": 1984,
         "image": "https://img.fanflix.co/WB/be878c4116e804890e57b67eec4c90f64b8227049d4cc07a960ce8258964ccc9",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0087957",
           "rating": 6.5,
@@ -202255,7 +202252,10 @@
           "directors": [
             "Albert Magnoli"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Supergirl (1984)",
@@ -202263,9 +202263,6 @@
         "resolution": "HD",
         "year": 1984,
         "image": "https://img.fanflix.co/martwork/wb/95ca923e-a006-47df-acf3-f32a8ab98914-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0088206",
           "rating": 4.4,
@@ -202287,7 +202284,10 @@
           "directors": [
             "Jeannot Szwarc"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "National Lampoon's Vacation",
@@ -202295,9 +202295,6 @@
         "resolution": "UHD",
         "year": 1983,
         "image": "https://img.fanflix.co/WB/0f67f55645ed8bd27bb8d347d6b5cfbf82a73588b715a3c5cdb85eb90d613ded",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0085995",
           "rating": 7.3,
@@ -202318,7 +202315,10 @@
           "directors": [
             "Harold Ramis"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Outsiders",
@@ -202326,9 +202326,6 @@
         "resolution": "UHD",
         "year": 1983,
         "image": "https://img.fanflix.co/martwork/wb/1bf2ddca-7b76-4f98-b81d-fd423ebdafd4-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0086066",
           "rating": 7,
@@ -202349,7 +202346,10 @@
           "directors": [
             "Francis Ford Coppola"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Outsiders: The Complete Novel",
@@ -202357,9 +202357,6 @@
         "resolution": "UHD",
         "year": 1983,
         "image": "https://img.fanflix.co/WB/0c87f168e1298e1f94ad81245fc7a37f2566a69b1015bd7d8e505b1932d3a17b",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0086066",
           "rating": 7,
@@ -202381,7 +202378,10 @@
           "directors": [
             "Francis Ford Coppola"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blade Runner (Final Cut)",
@@ -202389,9 +202389,6 @@
         "resolution": "UHD",
         "year": 1982,
         "image": "https://img.fanflix.co/martwork/wb/adff8cb7-d215-47c2-b42b-785a362cfc5b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0083658",
           "rating": 8.1,
@@ -202413,7 +202410,10 @@
           "directors": [
             "Ridley Scott"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Poltergeist",
@@ -202421,9 +202421,6 @@
         "resolution": "UHD",
         "year": 1982,
         "image": "https://img.fanflix.co/WB/a6de3f104afad5d0671d98be9d8b20751fe6df31a03af23e2ffd1d1310f1f8a5",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0084516",
           "rating": 7.3,
@@ -202444,7 +202441,10 @@
           "directors": [
             "Tobe Hooper"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Excalibur",
@@ -202452,9 +202452,6 @@
         "resolution": "HD",
         "year": 1981,
         "image": "https://img.fanflix.co/martwork/wb/172b8b85-a873-4415-9b7e-086fcc337799-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0082348",
           "rating": 7.3,
@@ -202476,7 +202473,10 @@
           "directors": [
             "John Boorman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Caddyshack",
@@ -202484,9 +202484,6 @@
         "resolution": "HD",
         "year": 1980,
         "image": "https://img.fanflix.co/martwork/wb/d7528700-979e-4946-a7af-39540ef960b0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0080487",
           "rating": 7.2,
@@ -202507,7 +202504,10 @@
           "directors": [
             "Harold Ramis"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "All the President's Men",
@@ -202515,9 +202515,6 @@
         "resolution": "UHD",
         "year": 1976,
         "image": "https://img.fanflix.co/martwork/wb/db43a584-7f4f-422a-b2a9-1f6d5c9b1153-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0074119",
           "rating": 7.9,
@@ -202539,7 +202536,10 @@
           "directors": [
             "Alan J. Pakula"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Outlaw Josey Wales",
@@ -202547,9 +202547,6 @@
         "resolution": "UHD",
         "year": 1976,
         "image": "https://img.fanflix.co/WB/645add58a336f29fcca25a7bbabc410e9643639e89018f8c069282cf2849295b",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0075029",
           "rating": 7.8,
@@ -202570,7 +202567,10 @@
           "directors": [
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "One Flew Over the Cuckoo's Nest",
@@ -202578,9 +202578,6 @@
         "resolution": "UHD",
         "year": 1975,
         "image": "https://img.fanflix.co/WB/6506fe058b7180b065622bf386f59366182a515f66bc619fff31adc4dff19fad",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0073486",
           "rating": 8.6,
@@ -202600,7 +202597,10 @@
           "directors": [
             "Miloš Forman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blazing Saddles",
@@ -202608,9 +202608,6 @@
         "resolution": "UHD",
         "year": 1974,
         "image": "https://img.fanflix.co/WB/6921ae715c7051caec43f29a682ac41afb98d40bcf10b68af666cee18787f030",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0071230",
           "rating": 7.6,
@@ -202631,7 +202628,10 @@
           "directors": [
             "Mel Brooks"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Year Without a Santa Claus",
@@ -202640,9 +202640,6 @@
         "year": 1974,
         "runtime": 51,
         "image": "https://img.fanflix.co/WB/273ba936b5df5c2f20dfdf9f6d24768a46ab5a60316d9fc542cc0cdccde99427",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0072424",
           "rating": 7.7,
@@ -202665,7 +202662,10 @@
             "Jules Bass",
             "Arthur Rankin Jr."
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Exorcist",
@@ -202673,9 +202673,6 @@
         "resolution": "UHD",
         "year": 1973,
         "image": "https://img.fanflix.co/WB/d4feee3afa0e29d50a68b5c5b18384d4694dfbfea1e5427367557509a9650471",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0070047",
           "rating": 8.1,
@@ -202695,7 +202692,10 @@
           "directors": [
             "William Friedkin"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Jeremiah Johnson",
@@ -202703,9 +202703,6 @@
         "resolution": "HD",
         "year": 1972,
         "image": "https://img.fanflix.co/martwork/wb/1366af99-26dd-4fbc-98b4-f0b768808736-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0068762",
           "rating": 7.6,
@@ -202727,7 +202724,10 @@
           "directors": [
             "Sydney Pollack"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dirty Harry",
@@ -202735,9 +202735,6 @@
         "resolution": "UHD",
         "year": 1971,
         "image": "https://img.fanflix.co/martwork/wb/abe210c2-30e8-434e-8b8a-ec1631aa3475-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0066999",
           "rating": 7.7,
@@ -202760,7 +202757,10 @@
             "Don Siegel",
             "Clint Eastwood"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Willy Wonka & The Chocolate Factory",
@@ -202768,9 +202768,6 @@
         "resolution": "UHD",
         "year": 1971,
         "image": "https://img.fanflix.co/WB/173c26ee70b53f3d560c8239103214ad8fb2925e5ee3a8f5ba73c7486bc1f938",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0067992",
           "rating": 7.8,
@@ -202792,7 +202789,10 @@
           "directors": [
             "Mel Stuart"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Kelly's Heroes",
@@ -202800,9 +202800,6 @@
         "resolution": "HD",
         "year": 1970,
         "image": "https://img.fanflix.co/martwork/wb/fc077602-0478-4c0b-b468-a4105bed7326-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0065938",
           "rating": 7.6,
@@ -202824,7 +202821,10 @@
           "directors": [
             "Brian G. Hutton"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "2001: A Space Odyssey",
@@ -202832,9 +202832,6 @@
         "resolution": "UHD",
         "year": 1968,
         "image": "https://img.fanflix.co/martwork/wb/16bdd081-25b2-4526-9d29-f541d01b9237-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0062622",
           "rating": 8.3,
@@ -202855,7 +202852,10 @@
           "directors": [
             "Stanley Kubrick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Rio Bravo",
@@ -202863,9 +202863,6 @@
         "resolution": "UHD",
         "year": 1959,
         "image": "https://img.fanflix.co/martwork/wb/2feb42f2-bf0a-4a33-8a07-31dd6bcdecbc-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0053221",
           "rating": 7.9,
@@ -202885,7 +202882,10 @@
           "directors": [
             "Howard Hawks"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Casablanca",
@@ -202893,9 +202893,6 @@
         "resolution": "UHD",
         "year": 1942,
         "image": "https://img.fanflix.co/WB/528eba933678a7b67cf8fa88b75a62f4f63f276927c4d405b3c1d95808e008b0",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0034583",
           "rating": 8.5,
@@ -202917,7 +202914,10 @@
           "directors": [
             "Michael Curtiz"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Gone with the Wind",
@@ -202925,9 +202925,6 @@
         "resolution": "UHD",
         "year": 1939,
         "image": "https://img.fanflix.co/WB/96273e0c129c997d072a7a607e7fa0d161a96babe0b3f145cc5f2e92484edd4e",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0031381",
           "rating": 8.2,
@@ -202949,7 +202946,10 @@
           "directors": [
             "Victor Fleming"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Wizard of Oz",
@@ -202957,9 +202957,6 @@
         "resolution": "UHD",
         "year": 1939,
         "image": "https://img.fanflix.co/WB/55b45b02c46d31babafb8df38562d75f55d0bd16824f79a083c0b9058702baa7",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0032138",
           "rating": 8.1,
@@ -202982,7 +202979,10 @@
             "Victor Fleming",
             "George Cukor"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Evil Dead Rise & Evil Dead Burn 2-Film Collection",
