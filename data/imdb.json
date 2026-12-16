@@ -24732,6 +24732,11 @@
    "votes": 60004,
    "checked": "2026-12-15"
   },
+  "tt0091326": {
+   "rating": 6.2,
+   "votes": 112193,
+   "checked": "2026-12-16"
+  },
   "tt0091635": {
    "rating": 5.9,
    "votes": 47905,
@@ -24826,6 +24831,11 @@
    "rating": 5.9,
    "votes": 19024,
    "checked": "2026-12-11"
+  },
+  "tt0108588": {
+   "rating": 4.1,
+   "votes": 934,
+   "checked": "2026-12-16"
   },
   "tt0108778": {
    "rating": 8.8,
@@ -24926,6 +24936,11 @@
    "rating": 7.5,
    "votes": 230348,
    "checked": "2026-12-15"
+  },
+  "tt0119576": {
+   "rating": 3,
+   "votes": 5044,
+   "checked": "2026-12-16"
   },
   "tt0120476": {
    "rating": 7.1,
@@ -25317,6 +25332,11 @@
    "votes": 138413,
    "checked": "2026-12-14"
   },
+  "tt0406375": {
+   "rating": 6.3,
+   "votes": 129466,
+   "checked": "2026-12-16"
+  },
   "tt0407658": {
    "rating": 6.5,
    "votes": 12880,
@@ -25406,6 +25426,11 @@
    "rating": 8.4,
    "votes": 40991,
    "checked": "2026-12-11"
+  },
+  "tt0472602": {
+   "rating": 4.3,
+   "votes": 6044,
+   "checked": "2026-12-16"
   },
   "tt0475784": {
    "rating": 8.4,
@@ -25862,6 +25887,11 @@
    "votes": 460,
    "checked": "2026-12-16"
   },
+  "tt1984279": {
+   "rating": 3.1,
+   "votes": 1451,
+   "checked": "2026-12-16"
+  },
   "tt1985443": {
    "rating": 7.9,
    "votes": 31529,
@@ -26237,6 +26267,11 @@
    "votes": 198859,
    "checked": "2026-12-14"
   },
+  "tt5220122": {
+   "rating": 6.3,
+   "votes": 104165,
+   "checked": "2026-12-16"
+  },
   "tt5241578": {
    "rating": 5.2,
    "votes": 7532,
@@ -26251,6 +26286,16 @@
    "rating": 5.5,
    "votes": 615,
    "checked": "2026-12-12"
+  },
+  "tt5513260": {
+   "rating": 4.4,
+   "votes": 4151,
+   "checked": "2026-12-16"
+  },
+  "tt5664636": {
+   "rating": 5.6,
+   "votes": 27467,
+   "checked": "2026-12-16"
   },
   "tt5711280": {
    "rating": 7.2,
@@ -39930,6 +39975,19 @@
     "Mike Nichols"
    ]
   },
+  "tt0091326": {
+   "checked": "2026-12-16",
+   "names": [
+    "Pat Morita",
+    "Ralph Macchio",
+    "Pat E. Johnson",
+    "Bruce Malmuth",
+    "Eddie Smith"
+   ],
+   "dir": [
+    "John G. Avildsen"
+   ]
+  },
   "tt0091419": {
    "checked": "2026-11-18",
    "names": [
@@ -43508,6 +43566,19 @@
     "Lasse Hallström"
    ]
   },
+  "tt0108588": {
+   "checked": "2026-12-16",
+   "names": [
+    "Jeff Fahey",
+    "Bo Derek",
+    "Steven Bauer",
+    "Robert Mitchum",
+    "Thomas Hall"
+   ],
+   "dir": [
+    "Robert Ginty"
+   ]
+  },
   "tt0108757": {
    "checked": "2026-11-20",
    "names": [
@@ -46249,6 +46320,19 @@
    ],
    "dir": [
     "Theodore Witcher"
+   ]
+  },
+  "tt0119576": {
+   "checked": "2026-12-16",
+   "names": [
+    "Mickey Rourke",
+    "Agathe de La Fontaine",
+    "Angie Everhart",
+    "Steven Berkoff",
+    "Dougray Scott"
+   ],
+   "dir": [
+    "Anne Goursaud"
    ]
   },
   "tt0119594": {
@@ -54631,6 +54715,19 @@
     "Judd Apatow"
    ]
   },
+  "tt0406375": {
+   "checked": "2026-12-16",
+   "names": [
+    "Josh Hutcherson",
+    "Jonah Bobo",
+    "Dax Shepard",
+    "Tim Robbins",
+    "Kristen Stewart"
+   ],
+   "dir": [
+    "Jon Favreau"
+   ]
+  },
   "tt0407265": {
    "checked": "2026-12-16",
    "names": [
@@ -56496,6 +56593,19 @@
    ],
    "dir": [
     "Raja Gosnell"
+   ]
+  },
+  "tt0472602": {
+   "checked": "2026-12-16",
+   "names": [
+    "Michael J. Fox",
+    "Geena Davis",
+    "Hugh Laurie",
+    "Wayne Brady",
+    "Kevin Schon"
+   ],
+   "dir": [
+    "Audu Paden"
    ]
   },
   "tt0473267": {
@@ -68928,6 +69038,19 @@
     "Danielle Harris"
    ]
   },
+  "tt1984279": {
+   "checked": "2026-12-16",
+   "names": [
+    "Jennifer Miller",
+    "Joseph Medrano",
+    "David Lodge",
+    "Catherine Lavine",
+    "James Arrington"
+   ],
+   "dir": [
+    "Richard Rich"
+   ]
+  },
   "tt19847976": {
    "checked": "2026-11-21",
    "names": [
@@ -78438,6 +78561,19 @@
     "Jon Gunn"
    ]
   },
+  "tt5220122": {
+   "checked": "2026-12-16",
+   "names": [
+    "Adam Sandler",
+    "Andy Samberg",
+    "Selena Gomez",
+    "Kevin James",
+    "Fran Drescher"
+   ],
+   "dir": [
+    "Genndy Tartakovsky"
+   ]
+  },
   "tt5241578": {
    "checked": "2026-12-15",
    "names": [
@@ -78769,6 +78905,19 @@
     "Joshua Caldwell"
    ]
   },
+  "tt5513260": {
+   "checked": "2026-12-16",
+   "names": [
+    "Jeremy Shada",
+    "Jon Heder",
+    "Melissa Sturm",
+    "John Cena",
+    "Mark Calaway"
+   ],
+   "dir": [
+    "Henry Yu"
+   ]
+  },
   "tt5521550": {
    "checked": "2026-11-18",
    "names": [
@@ -78952,6 +79101,19 @@
    ],
    "dir": [
     "Sean Anders"
+   ]
+  },
+  "tt5664636": {
+   "checked": "2026-12-16",
+   "names": [
+    "Wendi McLendon-Covey",
+    "Madison Iseman",
+    "Jeremy Ray Taylor",
+    "Caleel Harris",
+    "Ken Jeong"
+   ],
+   "dir": [
+    "Ari Sandel"
    ]
   },
   "tt5670152": {
@@ -89834,6 +89996,16 @@
    "y": 1986,
    "rt": 108
   },
+  "tt0091326": {
+   "checked": "2026-12-16",
+   "g": [
+    "Action",
+    "Family",
+    "Sport"
+   ],
+   "y": 1986,
+   "rt": 113
+  },
   "tt0091419": {
    "checked": "2026-11-18",
    "g": [
@@ -92426,6 +92598,16 @@
    "y": 1993,
    "rt": 118
   },
+  "tt0108588": {
+   "checked": "2026-12-16",
+   "g": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "y": 1994,
+   "rt": 97
+  },
   "tt0108757": {
    "checked": "2026-11-20",
    "g": [
@@ -94410,6 +94592,15 @@
    ],
    "y": 1997,
    "rt": 109
+  },
+  "tt0119576": {
+   "checked": "2026-12-16",
+   "g": [
+    "Drama",
+    "Romance"
+   ],
+   "y": 1997,
+   "rt": 105
   },
   "tt0119594": {
    "checked": "2026-11-18",
@@ -100546,6 +100737,16 @@
    "y": 2005,
    "rt": 116
   },
+  "tt0406375": {
+   "checked": "2026-12-16",
+   "g": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "y": 2005,
+   "rt": 101
+  },
   "tt0407265": {
    "checked": "2026-12-16",
    "g": [
@@ -101914,6 +102115,16 @@
    ],
    "y": 2011,
    "rt": 103
+  },
+  "tt0472602": {
+   "checked": "2026-12-16",
+   "g": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "y": 2005,
+   "rt": 72
   },
   "tt0473267": {
    "checked": "2026-11-20",
@@ -110935,6 +111146,16 @@
    "y": 2012,
    "rt": 80
   },
+  "tt1984279": {
+   "checked": "2026-12-16",
+   "g": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2012,
+   "rt": 83
+  },
   "tt19847976": {
    "checked": "2026-11-21",
    "g": [
@@ -117783,6 +118004,16 @@
    "y": 2025,
    "rt": 109
   },
+  "tt5220122": {
+   "checked": "2026-12-16",
+   "g": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2018,
+   "rt": 97
+  },
   "tt5241578": {
    "checked": "2026-12-15",
    "g": [
@@ -118025,6 +118256,16 @@
    "y": 2016,
    "rt": 88
   },
+  "tt5513260": {
+   "checked": "2026-12-16",
+   "g": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2016,
+   "rt": 84
+  },
   "tt5521550": {
    "checked": "2026-11-18",
    "g": [
@@ -118151,6 +118392,16 @@
    ],
    "y": 2017,
    "rt": 100
+  },
+  "tt5664636": {
+   "checked": "2026-12-16",
+   "g": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "y": 2018,
+   "rt": 90
   },
   "tt5670152": {
    "checked": "2026-11-20",

@@ -125669,7 +125669,30 @@
             "title": "The Karate Kid II",
             "resolution": "UHD",
             "year": 1986,
-            "image": "https://img.fanflix.co/SPHE/5460688e10e8496182b46cf1f344a58647cb1af9517c379a39ac4c456e964295"
+            "image": "https://img.fanflix.co/SPHE/5460688e10e8496182b46cf1f344a58647cb1af9517c379a39ac4c456e964295",
+            "imdb": {
+              "id": "tt0091326",
+              "rating": 6.2,
+              "votes": 112193,
+              "manual": true,
+              "cast": [
+                "Pat Morita",
+                "Ralph Macchio",
+                "Pat E. Johnson",
+                "Bruce Malmuth",
+                "Eddie Smith"
+              ],
+              "genres": [
+                "Action",
+                "Family",
+                "Sport"
+              ],
+              "year": 1986,
+              "runtime": 113,
+              "directors": [
+                "John G. Avildsen"
+              ]
+            }
           },
           {
             "title": "The Karate Kid: Part III",
@@ -150550,7 +150573,30 @@
             "title": "Woman Of Desire",
             "resolution": "HD",
             "year": 1994,
-            "image": "https://img.fanflix.co/LG/7e6c493a80bacc71c8528345c0c4b46265e5c39534c8bb4ab9d88a1312a629e4"
+            "image": "https://img.fanflix.co/LG/7e6c493a80bacc71c8528345c0c4b46265e5c39534c8bb4ab9d88a1312a629e4",
+            "imdb": {
+              "id": "tt0108588",
+              "rating": 4.1,
+              "votes": 934,
+              "manual": true,
+              "cast": [
+                "Jeff Fahey",
+                "Bo Derek",
+                "Steven Bauer",
+                "Robert Mitchum",
+                "Thomas Hall"
+              ],
+              "genres": [
+                "Drama",
+                "Mystery",
+                "Thriller"
+              ],
+              "year": 1994,
+              "runtime": 97,
+              "directors": [
+                "Robert Ginty"
+              ]
+            }
           },
           {
             "title": "Scorned (2014)",
@@ -150690,7 +150736,29 @@
             "title": "Another 9 1/2 Weeks",
             "resolution": "HD",
             "year": 1997,
-            "image": "https://img.mdeo.co/mh-7e262b04a83b04c0280f45d539ef4a4d805c2297da1302794a582ecc0f4ae1a5"
+            "image": "https://img.mdeo.co/mh-7e262b04a83b04c0280f45d539ef4a4d805c2297da1302794a582ecc0f4ae1a5",
+            "imdb": {
+              "id": "tt0119576",
+              "rating": 3,
+              "votes": 5044,
+              "manual": true,
+              "cast": [
+                "Mickey Rourke",
+                "Agathe de La Fontaine",
+                "Angie Everhart",
+                "Steven Berkoff",
+                "Dougray Scott"
+              ],
+              "genres": [
+                "Drama",
+                "Romance"
+              ],
+              "year": 1997,
+              "runtime": 105,
+              "directors": [
+                "Anne Goursaud"
+              ]
+            }
           },
           {
             "title": "Alice, Darling",
@@ -214401,7 +214469,29 @@
         "image": "https://img.mdeo.co/mh-7e262b04a83b04c0280f45d539ef4a4d805c2297da1302794a582ecc0f4ae1a5",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0119576",
+          "rating": 3,
+          "votes": 5044,
+          "manual": true,
+          "cast": [
+            "Mickey Rourke",
+            "Agathe de La Fontaine",
+            "Angie Everhart",
+            "Steven Berkoff",
+            "Dougray Scott"
+          ],
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "year": 1997,
+          "runtime": 105,
+          "directors": [
+            "Anne Goursaud"
+          ]
+        }
       },
       {
         "title": "The First 9 1/2 Weeks",
@@ -214442,7 +214532,30 @@
         "image": "https://img.fanflix.co/LG/7e6c493a80bacc71c8528345c0c4b46265e5c39534c8bb4ab9d88a1312a629e4",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0108588",
+          "rating": 4.1,
+          "votes": 934,
+          "manual": true,
+          "cast": [
+            "Jeff Fahey",
+            "Bo Derek",
+            "Steven Bauer",
+            "Robert Mitchum",
+            "Thomas Hall"
+          ],
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "year": 1994,
+          "runtime": 97,
+          "directors": [
+            "Robert Ginty"
+          ]
+        }
       },
       {
         "title": "Dangerous Touch",
@@ -218627,7 +218740,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/4ea866b7-91d4-4890-a1ba-599cdcc0d596-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt5664636",
+          "rating": 5.6,
+          "votes": 27467,
+          "manual": true,
+          "cast": [
+            "Wendi McLendon-Covey",
+            "Madison Iseman",
+            "Jeremy Ray Taylor",
+            "Caleel Harris",
+            "Ken Jeong"
+          ],
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Fantasy"
+          ],
+          "year": 2018,
+          "runtime": 90,
+          "directors": [
+            "Ari Sandel"
+          ]
+        }
       },
       {
         "title": "Hotel Transylvania 3",
@@ -218637,7 +218773,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/61d77953-8ede-49bc-a81a-d83a278f9172-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt5220122",
+          "rating": 6.3,
+          "votes": 104165,
+          "manual": true,
+          "cast": [
+            "Adam Sandler",
+            "Andy Samberg",
+            "Selena Gomez",
+            "Kevin James",
+            "Fran Drescher"
+          ],
+          "genres": [
+            "Adventure",
+            "Animation",
+            "Comedy"
+          ],
+          "year": 2018,
+          "runtime": 97,
+          "directors": [
+            "Genndy Tartakovsky"
+          ]
+        }
       },
       {
         "title": "Peter Rabbit",
@@ -218868,7 +219027,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/8a9d97b1-4b3c-4ba3-942f-8e7bfc63e89b-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt5513260",
+          "rating": 4.4,
+          "votes": 4151,
+          "manual": true,
+          "cast": [
+            "Jeremy Shada",
+            "Jon Heder",
+            "Melissa Sturm",
+            "John Cena",
+            "Mark Calaway"
+          ],
+          "genres": [
+            "Adventure",
+            "Animation",
+            "Comedy"
+          ],
+          "year": 2016,
+          "runtime": 84,
+          "directors": [
+            "Henry Yu"
+          ]
+        }
       },
       {
         "title": "Passengers (2016)",
@@ -219386,7 +219568,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/871de8d7-144e-4537-9d40-c57b7da11914-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1984279",
+          "rating": 3.1,
+          "votes": 1451,
+          "manual": true,
+          "cast": [
+            "Jennifer Miller",
+            "Joseph Medrano",
+            "David Lodge",
+            "Catherine Lavine",
+            "James Arrington"
+          ],
+          "genres": [
+            "Adventure",
+            "Animation",
+            "Comedy"
+          ],
+          "year": 2012,
+          "runtime": 83,
+          "directors": [
+            "Richard Rich"
+          ]
+        }
       },
       {
         "title": "Hotel Transylvania",
@@ -220254,7 +220459,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/df756713-2b39-4eb8-9819-7cb8664bbf05-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0472602",
+          "rating": 4.3,
+          "votes": 6044,
+          "manual": true,
+          "cast": [
+            "Michael J. Fox",
+            "Geena Davis",
+            "Hugh Laurie",
+            "Wayne Brady",
+            "Kevin Schon"
+          ],
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Family"
+          ],
+          "year": 2005,
+          "runtime": 72,
+          "directors": [
+            "Audu Paden"
+          ]
+        }
       },
       {
         "title": "Zathura",
@@ -220264,7 +220492,30 @@
         "image": "https://img.fanflix.co/martwork/sphe/fc2d647c-8d51-48f1-81c6-13ad3f321a12-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0406375",
+          "rating": 6.3,
+          "votes": 129466,
+          "manual": true,
+          "cast": [
+            "Josh Hutcherson",
+            "Jonah Bobo",
+            "Dax Shepard",
+            "Tim Robbins",
+            "Kristen Stewart"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "year": 2005,
+          "runtime": 101,
+          "directors": [
+            "Jon Favreau"
+          ]
+        }
       },
       {
         "title": "Hitch",
@@ -220974,7 +221225,30 @@
         "image": "https://img.fanflix.co/SPHE/5460688e10e8496182b46cf1f344a58647cb1af9517c379a39ac4c456e964295",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0091326",
+          "rating": 6.2,
+          "votes": 112193,
+          "manual": true,
+          "cast": [
+            "Pat Morita",
+            "Ralph Macchio",
+            "Pat E. Johnson",
+            "Bruce Malmuth",
+            "Eddie Smith"
+          ],
+          "genres": [
+            "Action",
+            "Family",
+            "Sport"
+          ],
+          "year": 1986,
+          "runtime": 113,
+          "directors": [
+            "John G. Avildsen"
+          ]
+        }
       },
       {
         "title": "Ghostbusters",
@@ -221239,7 +221513,30 @@
             "title": "Hotel Transylvania 3",
             "resolution": "UHD",
             "year": 2018,
-            "image": "https://img.fanflix.co/martwork/sphe/61d77953-8ede-49bc-a81a-d83a278f9172-2x3.png"
+            "image": "https://img.fanflix.co/martwork/sphe/61d77953-8ede-49bc-a81a-d83a278f9172-2x3.png",
+            "imdb": {
+              "id": "tt5220122",
+              "rating": 6.3,
+              "votes": 104165,
+              "manual": true,
+              "cast": [
+                "Adam Sandler",
+                "Andy Samberg",
+                "Selena Gomez",
+                "Kevin James",
+                "Fran Drescher"
+              ],
+              "genres": [
+                "Adventure",
+                "Animation",
+                "Comedy"
+              ],
+              "year": 2018,
+              "runtime": 97,
+              "directors": [
+                "Genndy Tartakovsky"
+              ]
+            }
           },
           {
             "title": "Hotel Transylvania: Transformania",

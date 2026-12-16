@@ -2353,7 +2353,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1997
+          "year": 1997,
+          "imdb": {
+            "id": "tt0119576",
+            "rating": 3,
+            "votes": 5044,
+            "manual": true,
+            "cast": [
+              "Mickey Rourke",
+              "Agathe de La Fontaine",
+              "Angie Everhart",
+              "Steven Berkoff",
+              "Dougray Scott"
+            ],
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "year": 1997,
+            "runtime": 105,
+            "directors": [
+              "Anne Goursaud"
+            ]
+          }
         },
         {
           "title": "The First 9 1/2 Weeks",
@@ -2396,7 +2418,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1994
+          "year": 1994,
+          "imdb": {
+            "id": "tt0108588",
+            "rating": 4.1,
+            "votes": 934,
+            "manual": true,
+            "cast": [
+              "Jeff Fahey",
+              "Bo Derek",
+              "Steven Bauer",
+              "Robert Mitchum",
+              "Thomas Hall"
+            ],
+            "genres": [
+              "Drama",
+              "Mystery",
+              "Thriller"
+            ],
+            "year": 1994,
+            "runtime": 97,
+            "directors": [
+              "Robert Ginty"
+            ]
+          }
         },
         {
           "title": "Dangerous Touch",
@@ -6687,7 +6732,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt5664636",
+            "rating": 5.6,
+            "votes": 27467,
+            "manual": true,
+            "cast": [
+              "Wendi McLendon-Covey",
+              "Madison Iseman",
+              "Jeremy Ray Taylor",
+              "Caleel Harris",
+              "Ken Jeong"
+            ],
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Fantasy"
+            ],
+            "year": 2018,
+            "runtime": 90,
+            "directors": [
+              "Ari Sandel"
+            ]
+          }
         },
         {
           "title": "Hotel Transylvania 3",
@@ -6697,7 +6765,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt5220122",
+            "rating": 6.3,
+            "votes": 104165,
+            "manual": true,
+            "cast": [
+              "Adam Sandler",
+              "Andy Samberg",
+              "Selena Gomez",
+              "Kevin James",
+              "Fran Drescher"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2018,
+            "runtime": 97,
+            "directors": [
+              "Genndy Tartakovsky"
+            ]
+          }
         },
         {
           "title": "Peter Rabbit",
@@ -6928,7 +7019,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt5513260",
+            "rating": 4.4,
+            "votes": 4151,
+            "manual": true,
+            "cast": [
+              "Jeremy Shada",
+              "Jon Heder",
+              "Melissa Sturm",
+              "John Cena",
+              "Mark Calaway"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2016,
+            "runtime": 84,
+            "directors": [
+              "Henry Yu"
+            ]
+          }
         },
         {
           "title": "Passengers (2016)",
@@ -7446,7 +7560,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt1984279",
+            "rating": 3.1,
+            "votes": 1451,
+            "manual": true,
+            "cast": [
+              "Jennifer Miller",
+              "Joseph Medrano",
+              "David Lodge",
+              "Catherine Lavine",
+              "James Arrington"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2012,
+            "runtime": 83,
+            "directors": [
+              "Richard Rich"
+            ]
+          }
         },
         {
           "title": "Hotel Transylvania",
@@ -8314,7 +8451,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0472602",
+            "rating": 4.3,
+            "votes": 6044,
+            "manual": true,
+            "cast": [
+              "Michael J. Fox",
+              "Geena Davis",
+              "Hugh Laurie",
+              "Wayne Brady",
+              "Kevin Schon"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Family"
+            ],
+            "year": 2005,
+            "runtime": 72,
+            "directors": [
+              "Audu Paden"
+            ]
+          }
         },
         {
           "title": "Zathura",
@@ -8324,7 +8484,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2005
+          "year": 2005,
+          "imdb": {
+            "id": "tt0406375",
+            "rating": 6.3,
+            "votes": 129466,
+            "manual": true,
+            "cast": [
+              "Josh Hutcherson",
+              "Jonah Bobo",
+              "Dax Shepard",
+              "Tim Robbins",
+              "Kristen Stewart"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy"
+            ],
+            "year": 2005,
+            "runtime": 101,
+            "directors": [
+              "Jon Favreau"
+            ]
+          }
         },
         {
           "title": "Hitch",
@@ -9034,7 +9217,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1986
+          "year": 1986,
+          "imdb": {
+            "id": "tt0091326",
+            "rating": 6.2,
+            "votes": 112193,
+            "manual": true,
+            "cast": [
+              "Pat Morita",
+              "Ralph Macchio",
+              "Pat E. Johnson",
+              "Bruce Malmuth",
+              "Eddie Smith"
+            ],
+            "genres": [
+              "Action",
+              "Family",
+              "Sport"
+            ],
+            "year": 1986,
+            "runtime": 113,
+            "directors": [
+              "John G. Avildsen"
+            ]
+          }
         },
         {
           "title": "Ghostbusters",
@@ -9303,7 +9509,30 @@
               "title": "Hotel Transylvania 3",
               "resolution": "UHD",
               "year": 2018,
-              "image": "https://img.fanflix.co/martwork/sphe/61d77953-8ede-49bc-a81a-d83a278f9172-2x3.png"
+              "image": "https://img.fanflix.co/martwork/sphe/61d77953-8ede-49bc-a81a-d83a278f9172-2x3.png",
+              "imdb": {
+                "id": "tt5220122",
+                "rating": 6.3,
+                "votes": 104165,
+                "manual": true,
+                "cast": [
+                  "Adam Sandler",
+                  "Andy Samberg",
+                  "Selena Gomez",
+                  "Kevin James",
+                  "Fran Drescher"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Animation",
+                  "Comedy"
+                ],
+                "year": 2018,
+                "runtime": 97,
+                "directors": [
+                  "Genndy Tartakovsky"
+                ]
+              }
             },
             {
               "title": "Hotel Transylvania: Transformania",
