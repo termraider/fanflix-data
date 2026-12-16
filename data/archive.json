@@ -197579,9 +197579,6 @@
         "resolution": "HD",
         "year": 2010,
         "image": "https://img.fanflix.co/martwork/wb/ccf0aca2-bc40-421a-b52d-693bf264195a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt1569923",
           "rating": 8,
@@ -197604,7 +197601,10 @@
           "directors": [
             "Brandon Vietti"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Book of Eli",
@@ -200056,9 +200056,6 @@
         "resolution": "UHD",
         "year": 1999,
         "image": "https://img.fanflix.co/martwork/wb/4b650d9c-c798-4e02-8cba-c88dd4195123-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120663",
           "rating": 7.5,
@@ -200081,7 +200078,10 @@
           "directors": [
             "Stanley Kubrick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Green Mile",
@@ -210807,14 +210807,14 @@
     "canSplit": true,
     "checkoutPrice": "",
     "platforms": [
-      "Movies Anywhere",
-      "Fandango at Home"
+      "Fandango at Home",
+      "Movies Anywhere"
     ],
     "bannerFile": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--banner.png",
     "screenshot": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99.png",
     "locationScreenshots": {
-      "Movies Anywhere": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--movies-anywhere.png",
-      "Fandango at Home": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--fandango-at-home.png"
+      "Fandango at Home": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--fandango-at-home.png",
+      "Movies Anywhere": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--movies-anywhere.png"
     },
     "bundle": {
       "count": 3,
@@ -210835,9 +210835,6 @@
         "year": 2026,
         "runtime": 114,
         "image": "https://img.fanflix.co/martwork/554884e63c9aaee094abb92f2fe671eaf5e16e8c02038295239782b5b8145957",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0066993",
           "rating": 7.8,
@@ -210860,7 +210857,10 @@
           "directors": [
             "Ken Russell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Lisztomania",
@@ -210869,9 +210869,6 @@
         "year": 1975,
         "runtime": 103,
         "image": "https://img.fanflix.co/WB/8b49f0255bae90c7341d2850e5bfe1abf1f20136013ad923984bb4d1ef232c56",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0073298",
           "rating": 6.1,
@@ -210894,7 +210891,10 @@
           "directors": [
             "Ken Russell"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Savage Messiah",
@@ -210903,9 +210903,6 @@
         "year": 1972,
         "runtime": 99,
         "image": "https://img.fanflix.co/WB/db90972f0d43617bd433cae19768f2243a96097286ebec832064b721c8d2e6e5",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0069225",
           "rating": 6.9,
@@ -210927,7 +210924,10 @@
           "directors": [
             "Ken Russell"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Altered States",
@@ -210935,9 +210935,6 @@
         "resolution": "HD",
         "year": 1980,
         "image": "https://img.fanflix.co/martwork/wb/a5694ceb-0470-4211-83f4-3a63de86b5b0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0080360",
           "rating": 6.9,
@@ -210960,7 +210957,10 @@
           "directors": [
             "Ken Russell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Eyes Wide Shut",
@@ -210968,9 +210968,6 @@
         "resolution": "UHD",
         "year": 1999,
         "image": "https://img.fanflix.co/martwork/wb/4b650d9c-c798-4e02-8cba-c88dd4195123-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0120663",
           "rating": 7.5,
@@ -210993,7 +210990,10 @@
           "directors": [
             "Stanley Kubrick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Barry Lyndon",
@@ -211001,9 +211001,6 @@
         "resolution": "UHD",
         "year": 1975,
         "image": "https://img.fanflix.co/WB/03d63d89f5ecbdffacd697908478cf2d3fea076c2d3a03a4581e3310f66e178b",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0072684",
           "rating": 8.1,
@@ -211025,7 +211022,10 @@
           "directors": [
             "Stanley Kubrick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Lolita",
@@ -211033,9 +211033,6 @@
         "resolution": "HD",
         "year": 1962,
         "image": "https://img.fanflix.co/martwork/wb/0270a977-e1ec-48d4-aee5-c2d6a6c28c51-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0056193",
           "rating": 7.5,
@@ -211058,7 +211055,10 @@
           "directors": [
             "Stanley Kubrick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Magnolia",
@@ -211066,9 +211066,6 @@
         "resolution": "UHD",
         "year": 1999,
         "image": "https://img.fanflix.co/WB/39d965f0099c5131cf4cb125120b485628189c837d5fdf4f7c0bbdb0b5330f39",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0175880",
           "rating": 8,
@@ -211088,7 +211085,10 @@
           "directors": [
             "Paul Thomas Anderson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Boogie Nights",
@@ -211096,9 +211096,6 @@
         "resolution": "UHD",
         "year": 1997,
         "image": "https://img.fanflix.co/WB/4cbc1e308fb67c4e23157d493cf05115c0e712b46fb2b92c0ee80d0e84ab2f84",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0118749",
           "rating": 7.9,
@@ -211118,7 +211115,10 @@
           "directors": [
             "Paul Thomas Anderson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Mean Streets",
@@ -211126,9 +211126,6 @@
         "resolution": "UHD",
         "year": 1973,
         "image": "https://img.fanflix.co/WB/fd711d47217a64fc916117509cab802a6323a22ee5086cdf585837b5421a816c",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0070379",
           "rating": 7.1,
@@ -211151,7 +211148,10 @@
           "directors": [
             "Martin Scorsese"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Sorcerer (1977)",
@@ -211159,9 +211159,6 @@
         "resolution": "HD",
         "year": 1977,
         "image": "https://img.fanflix.co/WB/488b358c3d01e60581d607b477301157f496cb7c275493cc8069f4092ef9587a",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0076740",
           "rating": 7.7,
@@ -211184,7 +211181,10 @@
           "directors": [
             "William Friedkin"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Cruising",
@@ -211192,9 +211192,6 @@
         "resolution": "HD",
         "year": 1980,
         "image": "https://img.fanflix.co/martwork/wb/c463b8a6-897a-4fed-aa10-20b93696a5e9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0080569",
           "rating": 6.5,
@@ -211217,7 +211214,10 @@
           "directors": [
             "William Friedkin"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dog Day Afternoon",
@@ -211225,9 +211225,6 @@
         "resolution": "HD",
         "year": 1975,
         "image": "https://img.fanflix.co/martwork/wb/007a5732-24a1-49cc-9605-c4ee0a521982-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0072890",
           "rating": 8,
@@ -211250,7 +211247,10 @@
           "directors": [
             "Sidney Lumet"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Deliverance",
@@ -211258,9 +211258,6 @@
         "resolution": "HD",
         "year": 1972,
         "image": "https://img.fanflix.co/martwork/wb/45017522-1956-4bc4-ad5e-94ce491baf63-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0068473",
           "rating": 7.6,
@@ -211283,7 +211280,10 @@
           "directors": [
             "John Boorman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Polyester",
@@ -211291,9 +211291,6 @@
         "resolution": "HD",
         "year": 1981,
         "image": "https://img.fanflix.co/martwork/wb/6dbaf760-ac47-4a60-9692-e71f4c8347d9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0082926",
           "rating": 7,
@@ -211314,7 +211311,10 @@
           "directors": [
             "John Waters"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Female Trouble",
@@ -211322,9 +211322,6 @@
         "resolution": "HD",
         "year": 1974,
         "image": "https://img.fanflix.co/martwork/wb/6df076f7-4a24-445d-8b6d-f5a76fe8d882-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0072979",
           "rating": 7.1,
@@ -211346,7 +211343,10 @@
           "directors": [
             "John Waters"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Maltese Falcon",
@@ -211354,9 +211354,6 @@
         "resolution": "UHD",
         "year": 1941,
         "image": "https://img.fanflix.co/WB/5a484e79258427ba68990ec3e80c5f8046ae13ed6b1d55e6a09ad9e8b55f4a1a",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0033870",
           "rating": 7.9,
@@ -211378,7 +211375,10 @@
           "directors": [
             "John Huston"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Cool Hand Luke",
@@ -211386,9 +211386,6 @@
         "resolution": "UHD",
         "year": 1967,
         "image": "https://img.fanflix.co/WB/d99964c714140fcf55789b9acd1a9ae8b6fa4138e214d243fc6df172e62d10f7",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0061512",
           "rating": 8,
@@ -211409,7 +211406,10 @@
           "directors": [
             "Stuart Rosenberg"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Who's Afraid Of Virginia Woolf?",
@@ -211417,9 +211417,6 @@
         "resolution": "HD",
         "year": 1966,
         "image": "https://img.fanflix.co/martwork/71fe3eddfb371fc7e1a9425719d62acc991f774c8a007b1cec7367433ca6303a",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0061184",
           "rating": 8,
@@ -211439,7 +211436,10 @@
           "directors": [
             "Mike Nichols"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "One Flew Over the Cuckoo's Nest",
@@ -211447,9 +211447,6 @@
         "resolution": "UHD",
         "year": 1975,
         "image": "https://img.fanflix.co/WB/6506fe058b7180b065622bf386f59366182a515f66bc619fff31adc4dff19fad",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0073486",
           "rating": 8.6,
@@ -211469,7 +211466,10 @@
           "directors": [
             "Miloš Forman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dangerous Liaisons",
@@ -211477,9 +211477,6 @@
         "resolution": "HD",
         "year": 1988,
         "image": "https://img.fanflix.co/martwork/wb/0d311aeb-6630-41b1-b9a7-53764a50df21-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0094947",
           "rating": 7.5,
@@ -211501,7 +211498,10 @@
           "directors": [
             "Stephen Frears"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Year of Living Dangerously",
@@ -211509,9 +211509,6 @@
         "resolution": "HD",
         "year": 1983,
         "image": "https://img.fanflix.co/martwork/wb/4eedaecf-a262-4939-80d4-5874c2601343-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0086617",
           "rating": 7.1,
@@ -211534,7 +211531,10 @@
           "directors": [
             "Peter Weir"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Badlands (1974)",
@@ -211542,9 +211542,6 @@
         "resolution": "HD",
         "year": 1974,
         "image": "https://img.fanflix.co/martwork/wb/314c682a-d8f9-4cc9-93c9-8b7d6da12535-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0069762",
           "rating": 7.7,
@@ -211567,7 +211564,10 @@
           "directors": [
             "Terrence Malick"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Night Moves",
@@ -211575,9 +211575,6 @@
         "resolution": "SD",
         "year": 1975,
         "image": "https://img.fanflix.co/martwork/wb/991b664f-c973-487d-904e-80fe8d21d859-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0073453",
           "rating": 7.1,
@@ -211600,7 +211597,10 @@
           "directors": [
             "Arthur Penn"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Klute",
@@ -211608,9 +211608,6 @@
         "resolution": "HD",
         "year": 1971,
         "image": "https://img.fanflix.co/martwork/wb/fe2e329e-6c69-4a00-a714-955364151074-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0067309",
           "rating": 7.1,
@@ -211633,7 +211630,10 @@
           "directors": [
             "Alan J. Pakula"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Fountain",
@@ -211641,9 +211641,6 @@
         "resolution": "HD",
         "year": 2006,
         "image": "https://img.fanflix.co/martwork/wb/9b883683-1b89-424c-98cd-6da9b8d67922-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0414993",
           "rating": 7.1,
@@ -211666,7 +211663,10 @@
           "directors": [
             "Darren Aronofsky"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Island Of Dr. Moreau",
@@ -211674,9 +211674,6 @@
         "resolution": "HD",
         "year": 1996,
         "image": "https://img.fanflix.co/martwork/wb/410c0f3e-440b-4020-9265-fbfd67788043-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0116654",
           "rating": 4.6,
@@ -211699,7 +211696,10 @@
           "directors": [
             "John Frankenheimer"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Boy Friend (1971)",
@@ -211707,9 +211707,6 @@
         "resolution": "HD",
         "year": 1971,
         "image": "https://img.fanflix.co/martwork/d8d22a32ebb56a4f114449dbb0b7e953c19080bd7e79a6611ea1a162a308a240",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0066858",
           "rating": 6.8,
@@ -211731,7 +211728,10 @@
           "directors": [
             "Ken Russell"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Blade II",
@@ -211739,9 +211739,6 @@
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/martwork/wb/72590ccf-b783-4498-bfac-16ecc77419b0-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0187738",
           "rating": 6.7,
@@ -211764,7 +211761,10 @@
           "directors": [
             "Guillermo del Toro"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Maltese Falcon (1931)",
@@ -211772,9 +211772,6 @@
         "resolution": "HD",
         "year": 1931,
         "image": "https://img.fanflix.co/martwork/fe18a1d8c0f68336208452962ae76bafbc434e2f52c7420327c794c7de8f1188",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0022111",
           "rating": 6.8,
@@ -211797,7 +211794,10 @@
           "directors": [
             "Roy Del Ruth"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Exorcist: Extended Director’s Cut",
@@ -211805,9 +211805,6 @@
         "resolution": "UHD",
         "year": 2000,
         "image": "https://img.fanflix.co/WB/4a5b084dd1a222645efe722f83e43ecd9690fd88d56755daec087dd8ae552226",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0070047",
           "rating": 8.1,
@@ -211828,7 +211825,10 @@
           "directors": [
             "William Friedkin"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "9 1/2 Weeks (Original Uncut Version)",
@@ -211836,9 +211836,6 @@
         "resolution": "HD",
         "year": 1986,
         "image": "https://img.fanflix.co/martwork/wb/6f445ae6-0229-40ee-a108-f6d02f956fa9-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0091635",
           "rating": 5.9,
@@ -211860,7 +211857,10 @@
           "directors": [
             "Adrian Lyne"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Natural Born Killers (The Director's Cut)",
@@ -211868,9 +211868,6 @@
         "resolution": "HD",
         "year": 2008,
         "image": "https://img.fanflix.co/martwork/wb/3327f4b9-87ea-47cd-b32a-b8ae3a7e5dff-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0110632",
           "rating": 7.2,
@@ -211891,7 +211888,10 @@
           "directors": [
             "Oliver Stone"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dark City (Director's Cut)",
@@ -211899,9 +211899,6 @@
         "resolution": "HD",
         "year": 2008,
         "image": "https://img.fanflix.co/martwork/wb/2265406b-e2d9-4fd7-bef6-8159747a019a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0118929",
           "rating": 7.5,
@@ -211924,7 +211921,10 @@
           "directors": [
             "Alex Proyas"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Amadeus (Director's Cut)",
@@ -211932,9 +211932,6 @@
         "resolution": "HD",
         "year": 2002,
         "image": "https://img.fanflix.co/martwork/wb/87c7393d-0ea2-4559-a2ae-a91e585b7e1b-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0086879",
           "rating": 8.4,
@@ -211957,7 +211954,10 @@
           "directors": [
             "Miloš Forman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "The Exorcist",
@@ -211965,9 +211965,6 @@
         "resolution": "UHD",
         "year": 1973,
         "image": "https://img.fanflix.co/WB/d4feee3afa0e29d50a68b5c5b18384d4694dfbfea1e5427367557509a9650471",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0070047",
           "rating": 8.1,
@@ -211987,7 +211984,10 @@
           "directors": [
             "William Friedkin"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "9 1/2 Weeks",
@@ -211995,9 +211995,6 @@
         "resolution": "HD",
         "year": 1986,
         "image": "https://img.fanflix.co/martwork/wb/7fe66db7-43b5-4304-91d4-fc92cdfd616a-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0091635",
           "rating": 5.9,
@@ -212019,7 +212016,10 @@
           "directors": [
             "Adrian Lyne"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Natural Born Killers",
@@ -212027,9 +212027,6 @@
         "resolution": "HD",
         "year": 1994,
         "image": "https://img.fanflix.co/martwork/wb/e81ca6bf-7362-4f07-af32-f16a3dc8ede6-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0110632",
           "rating": 7.2,
@@ -212051,7 +212048,10 @@
           "directors": [
             "Oliver Stone"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Dark City",
@@ -212059,9 +212059,6 @@
         "resolution": "HD",
         "year": 1998,
         "image": "https://img.fanflix.co/martwork/wb/0cdf70b5-549a-44ca-8419-5a5045382d71-2x3.png",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0118929",
           "rating": 7.5,
@@ -212084,7 +212081,10 @@
           "directors": [
             "Alex Proyas"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Amadeus (Theatrical)",
@@ -212093,9 +212093,6 @@
         "year": 1984,
         "runtime": 160,
         "image": "https://img.fanflix.co/martwork/ec58b1383109ce2ebc84faa646aaff896ae6215713f855c769b81c6c32395200",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0086879",
           "rating": 8.4,
@@ -212117,7 +212114,10 @@
           "directors": [
             "Miloš Forman"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       }
     ]
   }

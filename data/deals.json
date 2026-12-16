@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:55:28.287Z",
+  "updatedAt": "2026-12-16T04:25:40.821Z",
   "deals": [
     {
       "id": "/c/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99",
@@ -8,8 +8,8 @@
       "bannerFile": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--banner.png",
       "screenshot": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99.png",
       "locationScreenshots": {
-        "Movies Anywhere": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--movies-anywhere.png",
-        "Fandango at Home": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--fandango-at-home.png"
+        "Fandango at Home": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--fandango-at-home.png",
+        "Movies Anywhere": "images/1mmvh7yq5fqvc-ken-russell-s-the-devils-2-more-for-24-99--movies-anywhere.png"
       },
       "bannerAlt": "The Devils + 2 More for $24.99",
       "bundle": {
@@ -27,8 +27,8 @@
       "canSplit": true,
       "checkoutPrice": "",
       "platforms": [
-        "Movies Anywhere",
-        "Fandango at Home"
+        "Fandango at Home",
+        "Movies Anywhere"
       ],
       "itemCount": 40,
       "items": [
