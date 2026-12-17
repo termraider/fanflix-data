@@ -222083,7 +222083,30 @@
         "price": "$3.00",
         "resolution": "UHD",
         "year": 2023,
-        "image": "https://img.fanflix.co/martwork/af0764bf3a9c4bf7ef2e126bd75e0767c53cc12f8f650092e6ff11bc29b64b11"
+        "image": "https://img.fanflix.co/martwork/af0764bf3a9c4bf7ef2e126bd75e0767c53cc12f8f650092e6ff11bc29b64b11",
+        "imdb": {
+          "id": "tt27712788",
+          "rating": 6.6,
+          "votes": 2053,
+          "manual": true,
+          "cast": [
+            "Bruce Boxleitner",
+            "Claudia Christian",
+            "Peter Jurasik",
+            "Bill Mumy",
+            "Tracy Scoggins"
+          ],
+          "genres": [
+            "Animation",
+            "Drama",
+            "Sci-Fi"
+          ],
+          "year": 2023,
+          "runtime": 79,
+          "directors": [
+            "Matt Peters"
+          ]
+        }
       },
       {
         "title": "Moonshot",
@@ -222353,7 +222376,30 @@
         "price": "$3.00",
         "resolution": "UHD",
         "year": 2009,
-        "image": "https://img.fanflix.co/martwork/wb/aa709705-3aae-462d-bc48-5d74ebe5d3e1-2x3.png"
+        "image": "https://img.fanflix.co/martwork/wb/aa709705-3aae-462d-bc48-5d74ebe5d3e1-2x3.png",
+        "imdb": {
+          "id": "tt0409459",
+          "rating": 7.6,
+          "votes": 619647,
+          "manual": true,
+          "cast": [
+            "Jackie Earle Haley",
+            "Patrick Wilson",
+            "Carla Gugino",
+            "Malin Akerman",
+            "Billy Crudup"
+          ],
+          "genres": [
+            "Action",
+            "Drama",
+            "Mystery"
+          ],
+          "year": 2009,
+          "runtime": 162,
+          "directors": [
+            "Zack Snyder"
+          ]
+        }
       },
       {
         "title": "Watchmen",
@@ -222710,7 +222756,30 @@
         "price": "$3.00",
         "resolution": "HD",
         "year": 1994,
-        "image": "https://img.fanflix.co/martwork/wb/e895d40a-01cb-4438-8eda-080bf9de3944-2x3.png"
+        "image": "https://img.fanflix.co/martwork/wb/e895d40a-01cb-4438-8eda-080bf9de3944-2x3.png",
+        "imdb": {
+          "id": "tt0109965",
+          "rating": 5.8,
+          "votes": 4288,
+          "manual": true,
+          "cast": [
+            "David Hayter",
+            "Kathy Christopherson",
+            "Bruno Patrick",
+            "Christopher Michael",
+            "Stuart Weiss"
+          ],
+          "genres": [
+            "Action",
+            "Horror",
+            "Sci-Fi"
+          ],
+          "year": 1994,
+          "runtime": 127,
+          "directors": [
+            "Steve Wang"
+          ]
+        }
       },
       {
         "title": "Blade Runner (Theatrical Cut)",
@@ -222832,7 +222901,30 @@
         "price": "$3.00",
         "resolution": "HD",
         "year": 1971,
-        "image": "https://img.fanflix.co/martwork/wb/86ee3099-b879-4680-ab9b-ab0f39dcb8df-2x3.png"
+        "image": "https://img.fanflix.co/martwork/wb/86ee3099-b879-4680-ab9b-ab0f39dcb8df-2x3.png",
+        "imdb": {
+          "id": "tt0066434",
+          "rating": 6.6,
+          "votes": 58317,
+          "manual": true,
+          "cast": [
+            "Robert Duvall",
+            "Donald Pleasence",
+            "Don Pedro Colley",
+            "Maggie McOmie",
+            "Ian Wolfe"
+          ],
+          "genres": [
+            "Drama",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "year": 1971,
+          "runtime": 86,
+          "directors": [
+            "George Lucas"
+          ]
+        }
       },
       {
         "title": "The Omega Man",
@@ -223049,7 +223141,30 @@
         "image": "https://img.mdeo.co/mh-efa57c0755e7a97d14f5f5f36c9ffd0e34f4b2ef9504091af5eafdeb2c9d449f",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0091828",
+          "rating": 5.6,
+          "votes": 42018,
+          "manual": true,
+          "cast": [
+            "Arnold Schwarzenegger",
+            "Kathryn Harrold",
+            "Sam Wanamaker",
+            "Paul Shenar",
+            "Robert Davi"
+          ],
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "year": 1986,
+          "runtime": 106,
+          "directors": [
+            "John Irvin"
+          ]
+        }
       },
       {
         "title": "All Is Bright",
@@ -223662,7 +223777,30 @@
         "image": "https://img.fanflix.co/LG/14f3276a5967e229135c30925022c17889f7d8522a949321732390682c2884a0",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1320253",
+          "rating": 6.4,
+          "votes": 384719,
+          "manual": true,
+          "cast": [
+            "Sylvester Stallone",
+            "Jason Statham",
+            "Jet Li",
+            "Dolph Lundgren",
+            "Eric Roberts"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Thriller"
+          ],
+          "year": 2010,
+          "runtime": 103,
+          "directors": [
+            "Sylvester Stallone"
+          ]
+        }
       },
       {
         "title": "The Expendables",
@@ -223892,7 +224030,28 @@
         "image": "https://img.fanflix.co/LG/9c7b8319c88b6c69ce774cff9eb4c73d642f166a2d92c8800b4951d9a2a43329",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1116186",
+          "rating": 4.9,
+          "votes": 7584,
+          "manual": true,
+          "cast": [
+            "Adam Carolla",
+            "John Michael Higgins",
+            "Rob Benedict",
+            "Steve Howey",
+            "Rob Kerkovich"
+          ],
+          "genres": [
+            "Comedy"
+          ],
+          "year": 2009,
+          "runtime": 88,
+          "directors": [
+            "Jeff Balis"
+          ]
+        }
       },
       {
         "title": "Still Waiting (Rated)",
@@ -223902,7 +224061,28 @@
         "image": "https://img.fanflix.co/LG/6c057c10b71e4cfb273ebd95c2fe5aed38af86af92ecd3b268b3df978a461a6d",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1116186",
+          "rating": 4.9,
+          "votes": 7584,
+          "manual": true,
+          "cast": [
+            "Adam Carolla",
+            "John Michael Higgins",
+            "Rob Benedict",
+            "Steve Howey",
+            "Rob Kerkovich"
+          ],
+          "genres": [
+            "Comedy"
+          ],
+          "year": 2009,
+          "runtime": 88,
+          "directors": [
+            "Jeff Balis"
+          ]
+        }
       },
       {
         "title": "Black Christmas (2006)",
@@ -224356,7 +224536,30 @@
         "image": "https://img.mdeo.co/mh-1591a11f3007bf8690e10207eabc2a4a8738261a6b2fe8426deeb5b52cfe370c",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0120847",
+          "rating": 5.2,
+          "votes": 4227,
+          "manual": true,
+          "cast": [
+            "Owen Stadele",
+            "Edoardo Ballerini",
+            "Christopher Cousins",
+            "Chuck Jeffreys",
+            "Susan May Pratt"
+          ],
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "year": 1998,
+          "runtime": 89,
+          "directors": [
+            "Steven Pearl"
+          ]
+        }
       },
       {
         "title": "The Substitute 3",
@@ -224366,7 +224569,30 @@
         "image": "https://img.mdeo.co/mh-320ca0da19c1332661737e01f5e7d5f019fc5211bc9ffc4ad4044e1a0334b277",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0197924",
+          "rating": 4.8,
+          "votes": 2297,
+          "manual": true,
+          "cast": [
+            "Treat Williams",
+            "David Jensen",
+            "Barbara Jane Reams",
+            "Brian Simpson",
+            "Jeff Jensen"
+          ],
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "year": 1999,
+          "runtime": 89,
+          "directors": [
+            "Robert Radler"
+          ]
+        }
       },
       {
         "title": "The Substitute 4",
@@ -224376,7 +224602,30 @@
         "image": "https://img.mdeo.co/mh-d9ff7b2367fb7a6aa4b2763e66f18d456c642a872c19063e67ed61812bb902c0",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0240944",
+          "rating": 4.7,
+          "votes": 1764,
+          "manual": true,
+          "cast": [
+            "Treat Williams",
+            "Angie Everhart",
+            "Patrick Kilpatrick",
+            "Bill Nunn",
+            "Tim Abell"
+          ],
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "year": 2001,
+          "runtime": 91,
+          "directors": [
+            "Robert Radler"
+          ]
+        }
       },
       {
         "title": "Bad Lieutenant (R-Rated)",
@@ -224576,7 +224825,28 @@
         "image": "https://img.fanflix.co/LG/7dc619165c2ee18f3696a6a0be8a65c281c20e971a2d9824b203755755b23a9a",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0098331",
+          "rating": 3.5,
+          "votes": 4216,
+          "manual": true,
+          "cast": [
+            "Samantha Scully",
+            "Bill Moseley",
+            "Richard C. Adams",
+            "Richard Beymer",
+            "Melissa Hellman"
+          ],
+          "genres": [
+            "Horror"
+          ],
+          "year": 1989,
+          "runtime": 90,
+          "directors": [
+            "Monte Hellman"
+          ]
+        }
       },
       {
         "title": "Silent Night, Deadly Night 4: Initiation",
@@ -224586,7 +224856,28 @@
         "image": "https://img.fanflix.co/LG/f78d9d5d77ff28d65798d5936e057763237279e1028f02bbcbd0e13ada6d930f",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0100618",
+          "rating": 4.3,
+          "votes": 3679,
+          "manual": true,
+          "cast": [
+            "Clint Howard",
+            "Neith Hunter",
+            "Tommy Hinkley",
+            "Hugh Fink",
+            "Richard N. Gladstein"
+          ],
+          "genres": [
+            "Horror"
+          ],
+          "year": 1990,
+          "runtime": 87,
+          "directors": [
+            "Brian Yuzna"
+          ]
+        }
       },
       {
         "title": "Silent Night, Deadly Night 5: The Toymaker",
@@ -224596,7 +224887,29 @@
         "image": "https://img.fanflix.co/LG/1e706173c70b490d417cd282cd2eff706e449ac10ab0f203a538c8221c24c4d7",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0105410",
+          "rating": 4.7,
+          "votes": 3546,
+          "manual": true,
+          "cast": [
+            "William Thorne",
+            "Jane Higginson",
+            "Van Quattro",
+            "Tracy Fraim",
+            "Neith Hunter"
+          ],
+          "genres": [
+            "Horror",
+            "Sci-Fi"
+          ],
+          "year": 1991,
+          "runtime": 86,
+          "directors": [
+            "Martin Kitrosser"
+          ]
+        }
       }
     ]
   },
@@ -225267,7 +225580,36 @@
         "resolution": "HD",
         "year": 2024,
         "seasons": 1,
-        "image": "https://img.fanflix.co/PARAMOUNT/1e37ba1b79f26eb86467ca2f7805e9445c3fff268fbcab1988a145139532cdab"
+        "image": "https://img.fanflix.co/PARAMOUNT/1e37ba1b79f26eb86467ca2f7805e9445c3fff268fbcab1988a145139532cdab",
+        "imdb": {
+          "id": "tt26591147",
+          "rating": 7.5,
+          "votes": 19209,
+          "manual": true,
+          "season": {
+            "n": 1,
+            "rating": 7.9,
+            "votes": 16183,
+            "episodes": 19
+          },
+          "cast": [
+            "Kathy Bates",
+            "Skye P. Marshall",
+            "Jason Ritter",
+            "Leah Lewis",
+            "Sam Anderson"
+          ],
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "year": 2024,
+          "runtime": 45,
+          "directors": [
+            "Kat Coiro",
+            "Tessa Blake"
+          ]
+        }
       },
       {
         "title": "NCIS: Origins: Season 1",
@@ -225349,7 +225691,37 @@
         "year": 2021,
         "runtime": 440,
         "seasons": 1,
-        "image": "https://img.fanflix.co/PARAMOUNT/925237e77da7186c36f12b5d7fe93bb78dd42549fc21e595ef28060a997c8e6d"
+        "image": "https://img.fanflix.co/PARAMOUNT/925237e77da7186c36f12b5d7fe93bb78dd42549fc21e595ef28060a997c8e6d",
+        "imdb": {
+          "id": "tt11242246",
+          "rating": 5.6,
+          "votes": 20755,
+          "manual": true,
+          "season": {
+            "n": 1,
+            "rating": 7.1,
+            "votes": 6631,
+            "episodes": 10
+          },
+          "cast": [
+            "Queen Latifah",
+            "Tory Kittles",
+            "Adam Goldberg",
+            "Liza Lapira",
+            "Laya DeLeon Hayes"
+          ],
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "year": 2021,
+          "runtime": 43,
+          "directors": [
+            "Solvan Naim",
+            "Randy Zisk"
+          ]
+        }
       },
       {
         "title": "The Great: The Complete Series",
@@ -226959,7 +227331,30 @@
         "image": "https://img.fanflix.co/SPHE/b689a00cc9721326a3308f6d160d7b8e57ade3b7c2244657471381b25e600f5c",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt12226632",
+          "rating": 6.7,
+          "votes": 13225,
+          "manual": true,
+          "cast": [
+            "Khris Davis",
+            "Jasmine Mathews",
+            "Sullivan Jones",
+            "Lawrence Gilliard Jr.",
+            "John Magaro"
+          ],
+          "genres": [
+            "Biography",
+            "Drama",
+            "Sport"
+          ],
+          "year": 2023,
+          "runtime": 129,
+          "directors": [
+            "George Tillman Jr."
+          ]
+        }
       },
       {
         "title": "The Invitation",
@@ -227064,7 +227459,29 @@
         "image": "https://img.fanflix.co/SPHE/cb074534963e545d85e8116d3228a076d8e483989793f5d49d3bece53fa3516f",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt10262648",
+          "rating": 7.2,
+          "votes": 19129,
+          "manual": true,
+          "cast": [
+            "Seidi Haarla",
+            "Yura Borisov",
+            "Dinara Drukarova",
+            "Yuliya Aug",
+            "Lidia Kostina"
+          ],
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "year": 2021,
+          "runtime": 107,
+          "directors": [
+            "Juho Kuosmanen"
+          ]
+        }
       },
       {
         "title": "A Man Called Otto",
@@ -228127,7 +228544,28 @@
         "image": "https://img.fanflix.co/martwork/sphe/617e3f64-390d-446a-8220-93ad7c6a145a-2x3.png",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt4126340",
+          "rating": 4.2,
+          "votes": 7162,
+          "manual": true,
+          "cast": [
+            "David Spade",
+            "Brittany Daniel",
+            "Christopher Walken",
+            "Adam Beach",
+            "Patrick Warburton"
+          ],
+          "genres": [
+            "Comedy"
+          ],
+          "year": 2015,
+          "runtime": 107,
+          "directors": [
+            "Fred Wolf"
+          ]
+        }
       },
       {
         "title": "Paul Blart: Mall Cop 2",
