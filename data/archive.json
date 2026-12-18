@@ -234663,7 +234663,11 @@
       "Movies Anywhere": "images/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99--movies-anywhere.png",
       "Fandango at Home": "images/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99--fandango-at-home.png"
     },
-    "bundle": null,
+    "bundle": {
+      "count": 10,
+      "price": 9.99,
+      "perItem": 1
+    },
     "resolutions": {
       "HD": 4,
       "UHD": 6
