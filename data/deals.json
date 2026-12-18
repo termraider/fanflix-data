@@ -2370,7 +2370,31 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/52d1ed57def765a02ceb7c853ef20894b8cf9cbad226e6079cfe526101ed2482",
           "year": 2019,
-          "runtime": 1233
+          "runtime": 1233,
+          "imdb": {
+            "id": "tt5607976",
+            "rating": 7.7,
+            "votes": 96854,
+            "manual": true,
+            "cast": [
+              "Dafne Keen",
+              "Kit Connor",
+              "Ruth Wilson",
+              "Amir Wilson",
+              "Will Keen"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama",
+              "Fantasy"
+            ],
+            "year": 2019,
+            "runtime": 60,
+            "directors": [
+              "Jamie Childs",
+              "William McGregor"
+            ]
+          }
         },
         {
           "title": "House of the Dragon: The Complete First Season",
@@ -2646,7 +2670,30 @@
           "price": "$24.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/14debbcceb1fe4b243208033c4e59cab0eb4416b697bfe6dcec2398fdc28f544",
-          "year": 1985
+          "year": 1985,
+          "imdb": {
+            "id": "tt0088583",
+            "rating": 8.1,
+            "votes": 13407,
+            "manual": true,
+            "cast": [
+              "Kirstie Alley",
+              "Georg Stanford Brown",
+              "David Carradine",
+              "Philip Casnoff",
+              "Lesley-Anne Down"
+            ],
+            "genres": [
+              "Drama",
+              "History",
+              "Romance"
+            ],
+            "year": 1985,
+            "runtime": 94,
+            "directors": [
+              "Richard T. Heffron"
+            ]
+          }
         },
         {
           "title": "Oz: The Complete Series",
@@ -2713,7 +2760,31 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/7ade48d657dc31b80b115f1635bf667cd39611eeab36bcffda1dd0dfd4bb0042",
-          "year": 1977
+          "year": 1977,
+          "imdb": {
+            "id": "tt0075572",
+            "rating": 8.4,
+            "votes": 20430,
+            "manual": true,
+            "cast": [
+              "LeVar Burton",
+              "Robert Reed",
+              "John Amos",
+              "Louis Gossett Jr.",
+              "Lynda Day George"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "History"
+            ],
+            "year": 1977,
+            "runtime": 74,
+            "directors": [
+              "Marvin J. Chomsky",
+              "John Erman"
+            ]
+          }
         },
         {
           "title": "Sex and the City: The Complete Series",
@@ -4397,14 +4468,62 @@
           "price": "$9.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/f953fad17a0307092d9e57aaaa6533a119e98b8b1cb926a5a5325b6b3726044c",
-          "year": 2001
+          "year": 2001,
+          "imdb": {
+            "id": "tt0279600",
+            "rating": 7.5,
+            "votes": 158892,
+            "manual": true,
+            "cast": [
+              "Tom Welling",
+              "Michael Rosenbaum",
+              "Allison Mack",
+              "Kristin Kreuk",
+              "John Glover"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama"
+            ],
+            "year": 2001,
+            "runtime": 60,
+            "directors": [
+              "James Marshall",
+              "Greg Beeman"
+            ]
+          }
         },
         {
           "title": "Superman: The Complete Animated Series",
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/0b2600a1934cba19d326be23bd9860454b6c623d7e9c8b10e262d7c853ec08a0",
-          "year": 1996
+          "year": 1996,
+          "imdb": {
+            "id": "tt0115378",
+            "rating": 8.1,
+            "votes": 20413,
+            "manual": true,
+            "cast": [
+              "Tim Daly",
+              "Joseph Bologna",
+              "Dana Delany",
+              "David Kaufman",
+              "Clancy Brown"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 1996,
+            "runtime": 30,
+            "directors": [
+              "Curt Geda",
+              "Dan Riba"
+            ]
+          }
         },
         {
           "title": "Lois & Clark: The New Adventures of Superman S1-4 Bundle",
@@ -4565,7 +4684,31 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/ff68ec39de56118222c242382206fe09c9f47a8068691a5965bcea699958f685",
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0398417",
+            "rating": 7.4,
+            "votes": 15762,
+            "manual": true,
+            "cast": [
+              "Rino Romano",
+              "Alastair Duncan",
+              "Eve Sabara",
+              "Danielle Judovits",
+              "Kevin Michael Richardson"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2004,
+            "runtime": 22,
+            "directors": [
+              "Brandon Vietti",
+              "Seung Eun Kim"
+            ]
+          }
         },
         {
           "title": "Batman the Brave and The Bold: The Complete Series Collection",
@@ -4801,7 +4944,31 @@
           "price": "$9.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/67d3b987719d15aee1b9c0b32f137813892812c2f1bf94f13316c00a61d95033",
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt13146488",
+            "rating": 8.2,
+            "votes": 203645,
+            "manual": true,
+            "cast": [
+              "John Cena",
+              "Danielle Brooks",
+              "Freddie Stroma",
+              "Jennifer Holland",
+              "Steve Agee"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy"
+            ],
+            "year": 2022,
+            "runtime": 40,
+            "directors": [
+              "James Gunn",
+              "Alethea Jones"
+            ]
+          }
         },
         {
           "title": "The Penguin: Season 1",
@@ -4947,14 +5114,62 @@
           "price": "$29.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/20602c7b7f67a2b4eae2b7695639677763c6fc86943ac57cea4dc68752a13658",
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt4532368",
+            "rating": 6.7,
+            "votes": 116036,
+            "manual": true,
+            "cast": [
+              "Caity Lotz",
+              "Amy Louise Pemberton",
+              "Dominic Purcell",
+              "Nick Zano",
+              "Brandon Routh"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama"
+            ],
+            "year": 2016,
+            "runtime": 42,
+            "directors": [
+              "Kevin Mock",
+              "David Geddes"
+            ]
+          }
         },
         {
           "title": "DC’s Titans: The Complete Series",
           "price": "$29.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/d180f0f95aacd80bcd756c0a95d3f830e5e26895c0bf6d20af3e0e564815f9f6",
-          "year": 2018
+          "year": 2018,
+          "imdb": {
+            "id": "tt1043813",
+            "rating": 7.4,
+            "votes": 121901,
+            "manual": true,
+            "cast": [
+              "Brenton Thwaites",
+              "Anna Diop",
+              "Ryan Potter",
+              "Teagan Croft",
+              "Joshua Orpin"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Crime"
+            ],
+            "year": 2018,
+            "runtime": 45,
+            "directors": [
+              "Carol Banker",
+              "Boris Mojsovski"
+            ]
+          }
         },
         {
           "title": "The Sandman: The Complete Series",
@@ -5267,7 +5482,29 @@
           "price": "$29.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/d1d7e95cf6be6ed3b96c29b5e06588d8fb5d187cea004d73c4fd584db90e9bb9",
-          "year": 1976
+          "year": 1976,
+          "imdb": {
+            "id": "tt0073955",
+            "rating": 6.9,
+            "votes": 6467,
+            "manual": true,
+            "cast": [
+              "Linda Lavin",
+              "Vic Tayback",
+              "Beth Howland",
+              "Philip McKeon",
+              "Polly Holliday"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1976,
+            "runtime": 30,
+            "directors": [
+              "Marc Daniels",
+              "William Asher"
+            ]
+          }
         },
         {
           "title": "The Big Bang Theory: The Complete Series",
@@ -7170,14 +7407,61 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/9904ecee7af823d58699a138603cc9489fefa587f94d9a28d4700f69475db161",
-          "year": 1972
+          "year": 1972,
+          "imdb": {
+            "id": "tt0068093",
+            "rating": 7.6,
+            "votes": 8525,
+            "manual": true,
+            "cast": [
+              "David Carradine",
+              "Keye Luke",
+              "Radames Pera",
+              "Philip Ahn",
+              "James Hong"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama",
+              "Western"
+            ],
+            "year": 1972,
+            "runtime": 60,
+            "directors": [
+              "Richard Lang",
+              "Jerry Thorpe"
+            ]
+          }
         },
         {
           "title": "Kung Fu (2021): The Complete Series",
           "price": "$24.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/06f2aa353b703fb8147a43c9e10107aa8ed8a00e0dbc468eacc23f99ce4e367b",
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt7475590",
+            "rating": 5.8,
+            "votes": 5525,
+            "manual": true,
+            "cast": [
+              "Olivia Liang",
+              "Kheng Hua Tan",
+              "Eddie Liu",
+              "Shannon Dang",
+              "Jon Prasida"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama"
+            ],
+            "year": 2021,
+            "directors": [
+              "Joe Menendez",
+              "Richard Speight Jr."
+            ]
+          }
         },
         {
           "title": "The Last Ship: Season 5",
@@ -7252,7 +7536,31 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/fe198a31b50db7dc906c20f627a4b772ece6ca4e33651a90061087396477b6f7",
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt5164196",
+            "rating": 7.8,
+            "votes": 43317,
+            "manual": true,
+            "cast": [
+              "Damon Wayans",
+              "Keesha Sharp",
+              "Kevin Rahm",
+              "Michelle Mitchenor",
+              "Johnathan Fernandez"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy"
+            ],
+            "year": 2016,
+            "runtime": 44,
+            "directors": [
+              "Steve Boyum",
+              "Nick Copus"
+            ]
+          }
         },
         {
           "title": "Longmire: The Complete Series",
@@ -7482,7 +7790,29 @@
           "price": "$39.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/5ad69458902cb16ec18f0f0dd886c0dd6be6b778b5af688d493f02a909d56b0b",
-          "year": 1984
+          "year": 1984,
+          "imdb": {
+            "id": "tt0086770",
+            "rating": 7.7,
+            "votes": 20103,
+            "manual": true,
+            "cast": [
+              "Harry Anderson",
+              "John Larroquette",
+              "Richard Moll",
+              "Charles Robinson",
+              "Markie Post"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1984,
+            "runtime": 30,
+            "directors": [
+              "Jeff Melman",
+              "Jim Drake"
+            ]
+          }
         },
         {
           "title": "Nikita: The Complete Series",
@@ -8150,7 +8480,31 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/b03d9126154d104bd4b65ad9330cdf002b7e360fcc1c5c20c17a609958f7123d",
           "year": 2009,
-          "runtime": 1
+          "runtime": 1,
+          "imdb": {
+            "id": "tt1307824",
+            "rating": 6.8,
+            "votes": 61697,
+            "manual": true,
+            "cast": [
+              "Elizabeth Mitchell",
+              "Morris Chestnut",
+              "Joel Gretsch",
+              "Logan Huffman",
+              "Laura Vandervoort"
+            ],
+            "genres": [
+              "Drama",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "year": 2009,
+            "runtime": 42,
+            "directors": [
+              "Yves Simoneau",
+              "David Barrett"
+            ]
+          }
         },
         {
           "title": "The Vampire Diaries: The Complete Series",
@@ -8555,7 +8909,31 @@
           "price": "$24.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/49609c102f585cb203af2c4dd08b9358c5b848518f0621c4ac74c82f5af7ac1f",
-          "year": 2010
+          "year": 2010,
+          "imdb": {
+            "id": "tt1622696",
+            "rating": 7.9,
+            "votes": 16163,
+            "manual": true,
+            "cast": [
+              "Yuri Lowenthal",
+              "Ashley Johnson",
+              "Dee Bradley Baker",
+              "Greg Cipes",
+              "John DiMaggio"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 2010,
+            "runtime": 22,
+            "directors": [
+              "Dan Riba",
+              "Butch Lukic"
+            ]
+          }
         },
         {
           "title": "Ben 10: Omniverse: The Complete Series",
@@ -8592,7 +8970,31 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/f091aec4108470346e3f77112d633d0a2387efe6796249efba603a5fb2e9d584",
-          "year": 1990
+          "year": 1990,
+          "imdb": {
+            "id": "tt0098763",
+            "rating": 6.7,
+            "votes": 13791,
+            "manual": true,
+            "cast": [
+              "David Coburn",
+              "Joey Dedio",
+              "Kath Soucie",
+              "LeVar Burton",
+              "Janice Kawaye"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 1990,
+            "runtime": 23,
+            "directors": [
+              "Jim Duffy",
+              "Joanna Romersa"
+            ]
+          }
         },
         {
           "title": "Codename: Kids Next Door: The Complete Series",
@@ -8897,7 +9299,31 @@
           "price": "$24.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/fcb3633bb00d7c75d06a6b8bf337d55aaabe1f1b300115f01340164314465f47",
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt8543208",
+            "rating": 8,
+            "votes": 2598,
+            "manual": true,
+            "cast": [
+              "Eric Bauza",
+              "Jeff Bergman",
+              "Bob Bergen",
+              "Fred Tatasciore",
+              "Candi Milo"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2019,
+            "runtime": 12,
+            "directors": [
+              "David Gemmill",
+              "Ryan Kramer"
+            ]
+          }
         },
         {
           "title": "The Mask: The Complete Animated Series",
@@ -8905,7 +9331,30 @@
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/2fc637aa53794c7ed7b09e99cc7f30b1b88ba34a6b9ff86e1a05b8841da3ccbf",
           "year": 1995,
-          "runtime": 1212
+          "runtime": 1212,
+          "imdb": {
+            "id": "tt0112064",
+            "rating": 6.9,
+            "votes": 14281,
+            "manual": true,
+            "cast": [
+              "Rob Paulsen",
+              "Frank Welker",
+              "Jim Cummings",
+              "Neil Ross",
+              "Mark L. Taylor"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 1995,
+            "runtime": 22,
+            "directors": [
+              "Juli Murphy"
+            ]
+          }
         },
         {
           "title": "Steven Spielberg Presents: Pinky and the Brain: The Complete Series",
@@ -9109,7 +9558,31 @@
           "price": "$19.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/1992c35c033c257bddaedde2fde0a5c40479f06eed6aca288ee583c2107cf2ee",
-          "year": 1979
+          "year": 1979,
+          "imdb": {
+            "id": "tt0083475",
+            "rating": 6.3,
+            "votes": 5180,
+            "manual": true,
+            "cast": [
+              "Casey Kasem",
+              "Don Messick",
+              "Heather North",
+              "Frank Welker",
+              "Lennie Weinrib"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1979,
+            "runtime": 30,
+            "directors": [
+              "Oscar Dufau",
+              "George Gordon"
+            ]
+          }
         },
         {
           "title": "A Pup Named Scooby-Doo: The Complete Series",
@@ -9326,7 +9799,30 @@
           "price": "$29.99",
           "resolution": "SD",
           "image": "https://img.fanflix.co/WB/794ef665b37b97317a4d29859afda4f7833b0f9709b4dc9d2c35dabaf3743f5f",
-          "year": 1985
+          "year": 1985,
+          "imdb": {
+            "id": "tt0088631",
+            "rating": 7.9,
+            "votes": 20940,
+            "manual": true,
+            "cast": [
+              "Bob McFadden",
+              "Larry Kenney",
+              "Earl Hammond",
+              "Lynne Lipton",
+              "Earle Hyman"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Animation"
+            ],
+            "year": 1985,
+            "runtime": 30,
+            "directors": [
+              "Katsuhito Akiyama"
+            ]
+          }
         },
         {
           "title": "Tom and Jerry: Volumes 1-6",
@@ -14423,7 +14919,30 @@
           "price": "$6.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/e724888471679e629b2f50eaa4051587e185beecd8b60a8a4a21a76b64d4e3b7",
-          "year": 2022
+          "year": 2022,
+          "imdb": {
+            "id": "tt16116174",
+            "rating": 8,
+            "votes": 50994,
+            "manual": true,
+            "cast": [
+              "Ralph Fiennes",
+              "Gary Oldman",
+              "Daniel Radcliffe",
+              "Emma Watson",
+              "Chris Columbus"
+            ],
+            "genres": [
+              "Documentary",
+              "Family"
+            ],
+            "year": 2022,
+            "runtime": 102,
+            "directors": [
+              "Casey Patterson",
+              "Joe Pearlman"
+            ]
+          }
         },
         {
           "title": "Fantastic Beasts and Where to Find Them",
@@ -14545,7 +15064,30 @@
           "price": "$7.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/WB/e337e3c766f1d967ad85df4f488e6e5bc4956de18b76c849c131209b52ae700f",
-          "year": 2001
+          "year": 2001,
+          "imdb": {
+            "id": "tt0241527",
+            "rating": 7.7,
+            "votes": 979796,
+            "manual": true,
+            "cast": [
+              "Daniel Radcliffe",
+              "Rupert Grint",
+              "Emma Watson",
+              "Richard Harris",
+              "Maggie Smith"
+            ],
+            "genres": [
+              "Adventure",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2001,
+            "runtime": 152,
+            "directors": [
+              "Chris Columbus"
+            ]
+          }
         },
         {
           "title": "Harry Potter and the Chamber of Secrets",
