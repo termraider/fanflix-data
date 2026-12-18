@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:10:50.478Z",
+  "updatedAt": "2026-12-18T15:52:43.401Z",
   "deals": [
     {
       "id": "/c/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99",
@@ -8,8 +8,8 @@
       "bannerFile": "images/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99--banner.png",
       "screenshot": "images/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99.png",
       "locationScreenshots": {
-        "Movies Anywhere": "images/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99--movies-anywhere.png",
-        "Fandango at Home": "images/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99--fandango-at-home.png"
+        "Fandango at Home": "images/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99--fandango-at-home.png",
+        "Movies Anywhere": "images/1mnl7c6bj5qtt-weekend-flash-sale-naughty-holiday-10-movie-collection-9-99--movies-anywhere.png"
       },
       "bannerAlt": "Naughty Holiday 10-Movie Collection - $9.99 - Weekend Sale",
       "bundle": {
@@ -25,16 +25,17 @@
       "canSplit": true,
       "checkoutPrice": "",
       "platforms": [
-        "Movies Anywhere",
-        "Fandango at Home"
+        "Fandango at Home",
+        "Movies Anywhere"
       ],
       "itemCount": 10,
       "items": [
         {
           "title": "Bad Santa",
-          "price": "",
+          "price": "$1.00",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/e05cbaf58b339516a52b4ae9bd65c96b8d316a62523dddcb71be09ec4f1f9014",
+          "priceFromBundle": true,
           "platforms": [
             "Movies Anywhere"
           ],
@@ -64,9 +65,10 @@
         },
         {
           "title": "Bad Santa 2",
-          "price": "",
+          "price": "$1.00",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/8a0f88b6fb4fc59ad25f03c3c93bfd978fdb98cd4c179ace9ddb178472427f4a",
+          "priceFromBundle": true,
           "platforms": [
             "Movies Anywhere"
           ],
@@ -97,9 +99,10 @@
         },
         {
           "title": "Dear Santa",
-          "price": "",
+          "price": "$1.00",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/5219447e04fba4fe8139c685b74c232541d24c6cf8ff647959a3b661d36b7855",
+          "priceFromBundle": true,
           "platforms": [
             "Movies Anywhere"
           ],
@@ -128,9 +131,10 @@
         },
         {
           "title": "Home for the Holidays",
-          "price": "",
+          "price": "$1.00",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/d8a12d38fb02e53bc39322c38aeb928d60abeeef7b2a5201c02bf67b9c4a9cb0",
+          "priceFromBundle": true,
           "platforms": [
             "Fandango at Home"
           ],
@@ -161,9 +165,10 @@
         },
         {
           "title": "Reindeer Games",
-          "price": "",
+          "price": "$1.00",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/efc13b67718b60ba9d2b8aa50b697d3f6140cba2414776d777d2db6e8a1fe266",
+          "priceFromBundle": true,
           "platforms": [
             "Fandango at Home"
           ],
@@ -193,9 +198,10 @@
         },
         {
           "title": "Trading Places",
-          "price": "",
+          "price": "$1.00",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/0b50f1225d0597720f47a7031e37c3baf0ee4b77ef0ae02d4fafb14c7919eb6e",
+          "priceFromBundle": true,
           "platforms": [
             "Movies Anywhere"
           ],
@@ -223,9 +229,10 @@
         },
         {
           "title": "Surviving Christmas",
-          "price": "",
+          "price": "$1.00",
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/64aee6903db9055fb4d7c1a57344108ba1ea8f2e21a033019eab291fe84c7d17",
+          "priceFromBundle": true,
           "platforms": [
             "Fandango at Home"
           ],
@@ -255,9 +262,10 @@
         },
         {
           "title": "Office Christmas Party",
-          "price": "",
+          "price": "$1.00",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/b6c94ebf305b8ee22782e03a0d14aadbfd8d7de89054f6de52078479194f6313",
+          "priceFromBundle": true,
           "platforms": [
             "Fandango at Home"
           ],
@@ -286,9 +294,10 @@
         },
         {
           "title": "Scrooged",
-          "price": "",
+          "price": "$1.00",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/6388e867af9329c8d7bae9f173f5ae966f781467df168158cacd70af1f26e921",
+          "priceFromBundle": true,
           "platforms": [
             "Movies Anywhere"
           ],
@@ -318,9 +327,10 @@
         },
         {
           "title": "Turbulence",
-          "price": "",
+          "price": "$1.00",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/f30fc68858af2758347cf2bc2da36478df04152a6ce5f3a8f9304fad5368c33e",
+          "priceFromBundle": true,
           "platforms": [
             "Fandango at Home"
           ],
