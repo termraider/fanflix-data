@@ -260657,9 +260657,6 @@
         "resolution": "HD",
         "year": 2012,
         "image": "https://img.fanflix.co/PARAMOUNT/ef759f0233af5863dc2846dac4bb31243ad21c7de044d54b2e75ac70bd7d9efd",
-        "platforms": [
-          "Fandango at Home"
-        ],
         "imdb": {
           "id": "tt0113253",
           "rating": 4.6,
@@ -260681,7 +260678,10 @@
           "directors": [
             "Joe Chappelle"
           ]
-        }
+        },
+        "platforms": [
+          "Fandango at Home"
+        ]
       },
       {
         "title": "Halloween H20: 20 Years Later",
@@ -262107,9 +262107,6 @@
         "resolution": "UHD",
         "year": 1994,
         "image": "https://img.fanflix.co/PARAMOUNT/0779a4573597d0e9897e09659caeb5edf8218ccb88b74f41699810ce228bc5f9",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0111280",
           "rating": 6.6,
@@ -262132,7 +262129,10 @@
           "directors": [
             "David Carson"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Star Trek IX: Insurrection",
@@ -262173,9 +262173,6 @@
         "resolution": "UHD",
         "year": 2002,
         "image": "https://img.fanflix.co/PARAMOUNT/1b75a233e26cd580b9167c5a34a942db3ae84953ba8ac887395959d0c604b32e",
-        "platforms": [
-          "Movies Anywhere"
-        ],
         "imdb": {
           "id": "tt0253754",
           "rating": 6.4,
@@ -262198,7 +262195,10 @@
           "directors": [
             "Stuart Baird"
           ]
-        }
+        },
+        "platforms": [
+          "Movies Anywhere"
+        ]
       },
       {
         "title": "Days of Heaven",
