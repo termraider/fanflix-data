@@ -26838,6 +26838,11 @@
    "votes": 271707,
    "checked": "2026-12-15"
   },
+  "tt0111280": {
+   "rating": 6.6,
+   "votes": 92802,
+   "checked": "2026-12-19"
+  },
   "tt0112064": {
    "rating": 6.9,
    "votes": 14281,
@@ -27122,6 +27127,11 @@
    "rating": 6.9,
    "votes": 9597,
    "checked": "2026-12-18"
+  },
+  "tt0253754": {
+   "rating": 6.4,
+   "votes": 89189,
+   "checked": "2026-12-19"
   },
   "tt0267657": {
    "rating": 5.8,
@@ -47914,6 +47924,19 @@
     "Frank Darabont"
    ]
   },
+  "tt0111280": {
+   "checked": "2026-12-19",
+   "names": [
+    "Patrick Stewart",
+    "William Shatner",
+    "Malcolm McDowell",
+    "Jonathan Frakes",
+    "Brent Spiner"
+   ],
+   "dir": [
+    "David Carson"
+   ]
+  },
   "tt0111333": {
    "checked": "2026-11-20",
    "names": [
@@ -54832,6 +54855,19 @@
    ],
    "dir": [
     "Jim Stenstrum"
+   ]
+  },
+  "tt0253754": {
+   "checked": "2026-12-19",
+   "names": [
+    "Patrick Stewart",
+    "Jonathan Frakes",
+    "Brent Spiner",
+    "LeVar Burton",
+    "Michael Dorn"
+   ],
+   "dir": [
+    "Stuart Baird"
    ]
   },
   "tt0253840": {
@@ -100585,6 +100621,16 @@
    "y": 1994,
    "rt": 142
   },
+  "tt0111280": {
+   "checked": "2026-12-19",
+   "g": [
+    "Action",
+    "Adventure",
+    "Mystery"
+   ],
+   "y": 1994,
+   "rt": 118
+  },
   "tt0111333": {
    "checked": "2026-11-20",
    "g": [
@@ -105642,6 +105688,16 @@
    ],
    "y": 2000,
    "rt": 74
+  },
+  "tt0253754": {
+   "checked": "2026-12-19",
+   "g": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "y": 2002,
+   "rt": 116
   },
   "tt0253840": {
    "checked": "2026-11-18",
