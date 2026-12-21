@@ -27203,6 +27203,11 @@
    "votes": 25325,
    "checked": "2026-12-15"
   },
+  "tt0065371": {
+   "rating": 5.7,
+   "votes": 484,
+   "checked": "2026-12-21"
+  },
   "tt0066434": {
    "rating": 6.6,
    "votes": 58317,
@@ -27297,6 +27302,11 @@
    "rating": 6.1,
    "votes": 2460,
    "checked": "2026-12-16"
+  },
+  "tt0076504": {
+   "rating": 5.8,
+   "votes": 15344,
+   "checked": "2026-12-21"
   },
   "tt0076740": {
    "rating": 7.7,
@@ -27443,6 +27453,11 @@
    "votes": 20940,
    "checked": "2026-12-18"
   },
+  "tt0089173": {
+   "rating": 4.8,
+   "votes": 51896,
+   "checked": "2026-12-21"
+  },
   "tt0089880": {
    "rating": 6.5,
    "votes": 200281,
@@ -27493,6 +27508,11 @@
    "votes": 81394,
    "checked": "2026-12-15"
   },
+  "tt0095179": {
+   "rating": 5.2,
+   "votes": 49766,
+   "checked": "2026-12-21"
+  },
   "tt0095684": {
    "rating": 6.1,
    "votes": 4975,
@@ -27502,6 +27522,11 @@
    "rating": 5.8,
    "votes": 152679,
    "checked": "2026-12-16"
+  },
+  "tt0097388": {
+   "rating": 4.5,
+   "votes": 50384,
+   "checked": "2026-12-21"
   },
   "tt0098331": {
    "rating": 3.5,
@@ -27588,6 +27613,11 @@
    "votes": 19032,
    "checked": "2026-12-18"
   },
+  "tt0108517": {
+   "rating": 5.4,
+   "votes": 7730,
+   "checked": "2026-12-21"
+  },
   "tt0108588": {
    "rating": 4.1,
    "votes": 934,
@@ -27602,6 +27632,11 @@
    "rating": 6.9,
    "votes": 12403,
    "checked": "2026-12-19"
+  },
+  "tt0108941": {
+   "rating": 7.1,
+   "votes": 41991,
+   "checked": "2026-12-21"
   },
   "tt0109552": {
    "rating": 5.1,
@@ -27787,6 +27822,11 @@
    "rating": 6.1,
    "votes": 157,
    "checked": "2026-12-18"
+  },
+  "tt0157171": {
+   "rating": 3.8,
+   "votes": 2881,
+   "checked": "2026-12-21"
   },
   "tt0166792": {
    "rating": 7.7,
@@ -28183,6 +28223,11 @@
    "votes": 106454,
    "checked": "2026-12-19"
   },
+  "tt0419724": {
+   "rating": 5.8,
+   "votes": 8809,
+   "checked": "2026-12-21"
+  },
   "tt0424228": {
    "rating": 5.5,
    "votes": 2304,
@@ -28258,6 +28303,11 @@
    "votes": 895549,
    "checked": "2026-12-17"
   },
+  "tt0481937": {
+   "rating": 4.8,
+   "votes": 1802,
+   "checked": "2026-12-21"
+  },
   "tt0483268": {
    "rating": 4.5,
    "votes": 1305,
@@ -28307,6 +28357,11 @@
    "rating": 6.3,
    "votes": 56,
    "checked": "2026-12-17"
+  },
+  "tt0840040": {
+   "rating": 3.7,
+   "votes": 910,
+   "checked": "2026-12-21"
   },
   "tt0892791": {
    "rating": 6.4,
@@ -28737,6 +28792,11 @@
    "votes": 526711,
    "checked": "2026-12-18"
   },
+  "tt1849213": {
+   "rating": 4.7,
+   "votes": 394,
+   "checked": "2026-12-21"
+  },
   "tt1855134": {
    "rating": 4.4,
    "votes": 1997,
@@ -28751,6 +28811,11 @@
    "rating": 5.2,
    "votes": 460,
    "checked": "2026-12-16"
+  },
+  "tt1954610": {
+   "rating": 8.6,
+   "votes": 30,
+   "checked": "2026-12-21"
   },
   "tt1984279": {
    "rating": 3.1,
@@ -28816,6 +28881,11 @@
    "rating": 5.5,
    "votes": 2174,
    "checked": "2026-12-16"
+  },
+  "tt2248891": {
+   "rating": 7.4,
+   "votes": 51,
+   "checked": "2026-12-21"
   },
   "tt2248893": {
    "rating": 7.3,
@@ -29037,6 +29107,11 @@
    "votes": 37,
    "checked": "2026-12-18"
   },
+  "tt3729920": {
+   "rating": 6.3,
+   "votes": 13797,
+   "checked": "2026-12-21"
+  },
   "tt3743822": {
    "rating": 6.7,
    "votes": 156197,
@@ -29046,6 +29121,11 @@
    "rating": 9,
    "votes": 1125,
    "checked": "2026-12-18"
+  },
+  "tt3770662": {
+   "rating": 4.1,
+   "votes": 153,
+   "checked": "2026-12-21"
   },
   "tt3807900": {
    "rating": 5.1,
@@ -29841,6 +29921,16 @@
      "rating": 8.031,
      "votes": 25414,
      "episodes": 24
+    }
+   }
+  },
+  "tt0108941": {
+   "checked": "2026-12-21",
+   "s": {
+    "1": {
+     "rating": 7.173,
+     "votes": 3978,
+     "episodes": 4
     }
    }
   },
@@ -35753,6 +35843,19 @@
     "Mervyn LeRoy"
    ]
   },
+  "tt0041673": {
+   "checked": "2026-12-21",
+   "names": [
+    "John Lund",
+    "Diana Lynn",
+    "Don DeFore",
+    "Marie Wilson",
+    "Dean Martin"
+   ],
+   "dir": [
+    "George Marshall"
+   ]
+  },
   "tt0041694": {
    "checked": "2026-11-18",
    "names": [
@@ -37217,6 +37320,19 @@
     "Melville Shavelson"
    ]
   },
+  "tt0051756": {
+   "checked": "2026-12-21",
+   "names": [
+    "Tom Tryon",
+    "Gloria Talbott",
+    "Peter Baldwin",
+    "Robert Ivers",
+    "Chuck Wassil"
+   ],
+   "dir": [
+    "Gene Fowler Jr."
+   ]
+  },
   "tt0051773": {
    "checked": "2026-11-18",
    "names": [
@@ -37346,6 +37462,19 @@
    ],
    "dir": [
     "Samuel Fuller"
+   ]
+  },
+  "tt0052749": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jerry Lewis",
+    "Dina Merrill",
+    "Diana Spencer",
+    "Mickey Shaughnessy",
+    "Robert Middleton"
+   ],
+   "dir": [
+    "Norman Taurog"
    ]
   },
   "tt0052847": {
@@ -37491,6 +37620,19 @@
    ],
    "dir": [
     "Norman Taurog"
+   ]
+  },
+  "tt0053957": {
+   "checked": "2026-12-21",
+   "names": [
+    "Clark Gable",
+    "Sophia Loren",
+    "Vittorio De Sica",
+    "Marietto",
+    "Paolo Carlini"
+   ],
+   "dir": [
+    "Melville Shavelson"
    ]
   },
   "tt0054331": {
@@ -38152,6 +38294,19 @@
     "Gerry Chiniquy"
    ]
   },
+  "tt0058283": {
+   "checked": "2026-12-21",
+   "names": [
+    "Olivia de Havilland",
+    "James Caan",
+    "Jennifer Billingsley",
+    "Rafael Campos",
+    "William Swan"
+   ],
+   "dir": [
+    "Walter Grauman"
+   ]
+  },
   "tt0058336": {
    "checked": "2026-11-18",
    "names": [
@@ -38655,6 +38810,19 @@
    "dir": [
     "Chuck Jones",
     "Ben Washam"
+   ]
+  },
+  "tt0060437": {
+   "checked": "2026-12-21",
+   "names": [
+    "Michael Caine",
+    "Oscar Homolka",
+    "Paul Hubschmid",
+    "Eva Renzi",
+    "Guy Doleman"
+   ],
+   "dir": [
+    "Guy Hamilton"
    ]
   },
   "tt0060490": {
@@ -39241,6 +39409,19 @@
     "Joshua Logan"
    ]
   },
+  "tt0064860": {
+   "checked": "2026-12-21",
+   "names": [
+    "Terence Hill",
+    "Bud Spencer",
+    "Eli Wallach",
+    "Brock Peters",
+    "Kevin McCarthy"
+   ],
+   "dir": [
+    "Giuseppe Colizzi"
+   ]
+  },
   "tt0064886": {
    "checked": "2026-11-18",
    "names": [
@@ -39291,6 +39472,19 @@
    ],
    "dir": [
     "Phil Karlson"
+   ]
+  },
+  "tt0065371": {
+   "checked": "2026-12-21",
+   "names": [
+    "Michael Douglas",
+    "Lee Purcell",
+    "Joe Don Baker",
+    "Louise Latham",
+    "Charles Aidman"
+   ],
+   "dir": [
+    "Robert Scheerer"
    ]
   },
   "tt0065486": {
@@ -39421,6 +39615,19 @@
    ],
    "dir": [
     "Martin Ritt"
+   ]
+  },
+  "tt0066181": {
+   "checked": "2026-12-21",
+   "names": [
+    "Barbra Streisand",
+    "Yves Montand",
+    "Bob Newhart",
+    "Larry Blyden",
+    "Simon Oakland"
+   ],
+   "dir": [
+    "Vincente Minnelli"
    ]
   },
   "tt0066193": {
@@ -40029,6 +40236,19 @@
     "Fred Zinnemann"
    ]
   },
+  "tt0069966": {
+   "checked": "2026-12-21",
+   "names": [
+    "Alex Rocco",
+    "Hari Rhodes",
+    "Vonetta McGee",
+    "Herbert Jefferson Jr.",
+    "Robert Phillips"
+   ],
+   "dir": [
+    "Arthur Marks"
+   ]
+  },
   "tt0069995": {
    "checked": "2026-11-18",
    "names": [
@@ -40145,6 +40365,19 @@
    ],
    "dir": [
     "Saul Bass"
+   ]
+  },
+  "tt0070640": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jack Lemmon",
+    "Jack Gilford",
+    "Laurie Heineman",
+    "Norman Burton",
+    "Patricia Smith"
+   ],
+   "dir": [
+    "John G. Avildsen"
    ]
   },
   "tt0070666": {
@@ -40317,6 +40550,19 @@
     "Mark Robson"
    ]
   },
+  "tt0071519": {
+   "checked": "2026-12-21",
+   "names": [
+    "Peter Cushing",
+    "Shane Briant",
+    "Madeline Smith",
+    "David Prowse",
+    "John Stratton"
+   ],
+   "dir": [
+    "Terence Fisher"
+   ]
+  },
   "tt0071562": {
    "checked": "2026-11-18",
    "names": [
@@ -40408,6 +40654,19 @@
     "Sidney Lumet"
    ]
   },
+  "tt0071970": {
+   "checked": "2026-12-21",
+   "names": [
+    "Warren Beatty",
+    "Paula Prentiss",
+    "William Daniels",
+    "Walter McGinn",
+    "Hume Cronyn"
+   ],
+   "dir": [
+    "Alan J. Pakula"
+   ]
+  },
   "tt0072226": {
    "checked": "2026-12-08",
    "names": [
@@ -40433,6 +40692,19 @@
    "dir": [
     "Jules Bass",
     "Arthur Rankin Jr."
+   ]
+  },
+  "tt0072610": {
+   "checked": "2026-12-21",
+   "names": [
+    "Robert Logan",
+    "Susan Damante",
+    "Hollye Holmes",
+    "Ham Larsen",
+    "George 'Buck' Flower"
+   ],
+   "dir": [
+    "Stewart Raffill"
    ]
   },
   "tt0072684": {
@@ -40729,6 +41001,19 @@
     "Dick Moder"
    ]
   },
+  "tt0074084": {
+   "checked": "2026-12-21",
+   "names": [
+    "Robert De Niro",
+    "Gérard Depardieu",
+    "Dominique Sanda",
+    "Francesca Bertini",
+    "Laura Betti"
+   ],
+   "dir": [
+    "Bernardo Bertolucci"
+   ]
+  },
   "tt0074119": {
    "checked": "2026-11-18",
    "names": [
@@ -40753,6 +41038,19 @@
    ],
    "dir": [
     "Michael Ritchie"
+   ]
+  },
+  "tt0074205": {
+   "checked": "2026-12-21",
+   "names": [
+    "Joseph Bologna",
+    "Stockard Channing",
+    "John Beck",
+    "René Auberjonois",
+    "Ned Beatty"
+   ],
+   "dir": [
+    "James Frawley"
    ]
   },
   "tt0074256": {
@@ -41148,6 +41446,19 @@
     "Franklin J. Schaffner"
    ]
   },
+  "tt0076234": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ann-Margret",
+    "Peter Firth",
+    "Michael Hordern",
+    "Beryl Reid",
+    "Jim Dale"
+   ],
+   "dir": [
+    "Tony Richardson"
+   ]
+  },
   "tt0076327": {
    "checked": "2026-11-23",
    "names": [
@@ -41186,6 +41497,19 @@
    "dir": [
     "Jules Bass",
     "Arthur Rankin Jr."
+   ]
+  },
+  "tt0076504": {
+   "checked": "2026-12-21",
+   "names": [
+    "Richard Harris",
+    "Charlotte Rampling",
+    "Will Sampson",
+    "Bo Derek",
+    "Keenan Wynn"
+   ],
+   "dir": [
+    "Michael Anderson"
    ]
   },
   "tt0076578": {
@@ -41438,6 +41762,19 @@
    ],
    "dir": [
     "John Landis"
+   ]
+  },
+  "tt0078024": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ryan O'Neal",
+    "Candice Bergen",
+    "Nicola Pagett",
+    "Edward Binns",
+    "Benson Fong"
+   ],
+   "dir": [
+    "John Korty"
    ]
   },
   "tt0078111": {
@@ -42258,6 +42595,19 @@
     "John Bruno"
    ]
   },
+  "tt0082639": {
+   "checked": "2026-12-21",
+   "names": [
+    "Peter Donat",
+    "Diane Lane",
+    "Marin Kanter",
+    "Laura Dern",
+    "Christine Lahti"
+   ],
+   "dir": [
+    "Lou Adler"
+   ]
+  },
   "tt0082679": {
    "checked": "2026-11-18",
    "names": [
@@ -42373,6 +42723,20 @@
    ],
    "dir": [
     "Ivan Reitman"
+   ]
+  },
+  "tt0083133": {
+   "checked": "2026-12-21",
+   "names": [
+    "Kristen Riter",
+    "Matthew Goldsby",
+    "Richard Brando",
+    "Joe Flood",
+    "Joe Talarowski"
+   ],
+   "dir": [
+    "Mickey Rose",
+    "Michael Ritchie"
    ]
   },
   "tt0083399": {
@@ -42852,6 +43216,19 @@
     "Sammo Kam-Bo Hung"
    ]
   },
+  "tt0085210": {
+   "checked": "2026-12-21",
+   "names": [
+    "Sean Penn",
+    "Reni Santoni",
+    "Jim Moody",
+    "Eric Gurry",
+    "Esai Morales"
+   ],
+   "dir": [
+    "Rick Rosenthal"
+   ]
+  },
   "tt0085244": {
    "checked": "2026-11-20",
    "names": [
@@ -42994,6 +43371,19 @@
     "Terry Jones"
    ]
   },
+  "tt0085994": {
+   "checked": "2026-12-21",
+   "names": [
+    "Tommy Lee Jones",
+    "Michael O'Keefe",
+    "Max Phipps",
+    "Jenny Seagrove",
+    "Grant Tilly"
+   ],
+   "dir": [
+    "Ferdinand Fairfax"
+   ]
+  },
   "tt0085995": {
    "checked": "2026-11-18",
    "names": [
@@ -43111,6 +43501,19 @@
     "Tommy Chong"
    ]
   },
+  "tt0086423": {
+   "checked": "2026-12-21",
+   "names": [
+    "Robert Duvall",
+    "Tess Harper",
+    "Betty Buckley",
+    "Wilford Brimley",
+    "Ellen Barkin"
+   ],
+   "dir": [
+    "Bruce Beresford"
+   ]
+  },
   "tt0086425": {
    "checked": "2026-11-18",
    "names": [
@@ -43122,6 +43525,19 @@
    ],
    "dir": [
     "James L. Brooks"
+   ]
+  },
+  "tt0086429": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jane Alexander",
+    "William Devane",
+    "Rossie Harris",
+    "Roxana Zal",
+    "Lukas Haas"
+   ],
+   "dir": [
+    "Lynne Littman"
    ]
   },
   "tt0086465": {
@@ -43215,6 +43631,19 @@
    ],
    "dir": [
     "Taylor Hackford"
+   ]
+  },
+  "tt0086873": {
+   "checked": "2026-12-21",
+   "names": [
+    "Steve Martin",
+    "Lily Tomlin",
+    "Victoria Tennant",
+    "Madolyn Smith Osborne",
+    "Richard Libertini"
+   ],
+   "dir": [
+    "Carl Reiner"
    ]
   },
   "tt0086879": {
@@ -43819,6 +44248,19 @@
    ],
    "dir": [
     "Michael Ritchie"
+   ]
+  },
+  "tt0089173": {
+   "checked": "2026-12-21",
+   "names": [
+    "Melanie Kinnaman",
+    "John Shepherd",
+    "Anthony Barrile",
+    "Suzanne Bateman",
+    "Dominick Brascia"
+   ],
+   "dir": [
+    "Danny Steinmann"
    ]
   },
   "tt0089175": {
@@ -45054,6 +45496,19 @@
     "Rick Rosenthal"
    ]
   },
+  "tt0095179": {
+   "checked": "2026-12-21",
+   "names": [
+    "Terry Kiser",
+    "Jennifer Banko",
+    "John Otrin",
+    "Susan Blu",
+    "Lar Park-Lincoln"
+   ],
+   "dir": [
+    "John Carl Buechler"
+   ]
+  },
   "tt0095188": {
    "checked": "2026-11-18",
    "names": [
@@ -45171,6 +45626,19 @@
     "Giuseppe Tornatore"
    ]
   },
+  "tt0095853": {
+   "checked": "2026-12-21",
+   "names": [
+    "Alan Boyce",
+    "Keanu Reeves",
+    "Pamela Gidley",
+    "Michael Elgart",
+    "Jennifer Rubin"
+   ],
+   "dir": [
+    "Marisa Silver"
+   ]
+  },
   "tt0095863": {
    "checked": "2026-12-05",
    "names": [
@@ -45221,6 +45689,19 @@
    ],
    "dir": [
     "Peter MacDonald"
+   ]
+  },
+  "tt0095958": {
+   "checked": "2026-12-21",
+   "names": [
+    "Michael Biehn",
+    "Alex McArthur",
+    "Nicholas Campbell",
+    "Deborah Van Valkenburgh",
+    "John Harkins"
+   ],
+   "dir": [
+    "William Friedkin"
    ]
   },
   "tt0095963": {
@@ -45299,6 +45780,19 @@
    ],
    "dir": [
     "John Carpenter"
+   ]
+  },
+  "tt0096316": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jeff Bridges",
+    "Joan Allen",
+    "Martin Landau",
+    "Frederic Forrest",
+    "Mako"
+   ],
+   "dir": [
+    "Francis Ford Coppola"
    ]
   },
   "tt0096380": {
@@ -45483,6 +45977,19 @@
    ],
    "dir": [
     "Michael Ritchie"
+   ]
+  },
+  "tt0097388": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jensen Daggett",
+    "Kane Hodder",
+    "Todd Caldecott",
+    "Tiffany Paulsen",
+    "Tim Mirkovich"
+   ],
+   "dir": [
+    "Rob Hedden"
    ]
   },
   "tt0097428": {
@@ -46365,6 +46872,19 @@
     "John Singleton"
    ]
   },
+  "tt0101531": {
+   "checked": "2026-12-21",
+   "names": [
+    "Charlie Sheen",
+    "Martin Sheen",
+    "Jay Brazeau",
+    "Matt Clark",
+    "Tom McBeath"
+   ],
+   "dir": [
+    "Martin Sheen"
+   ]
+  },
   "tt0101669": {
    "checked": "2026-11-18",
    "names": [
@@ -46520,6 +47040,19 @@
    ],
    "dir": [
     "Spike Lee"
+   ]
+  },
+  "tt0102178": {
+   "checked": "2026-12-21",
+   "names": [
+    "Michael Biehn",
+    "Matt Craven",
+    "Annie Grindlay",
+    "Elena Wohl",
+    "Blu Mankuma"
+   ],
+   "dir": [
+    "Franc Roddam"
    ]
   },
   "tt0102266": {
@@ -47925,6 +48458,19 @@
     "Joe Dante"
    ]
   },
+  "tt0107606": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jamie Lee Curtis",
+    "Peter Gallagher",
+    "Joanne Whalley",
+    "Vanessa Redgrave",
+    "Luke Edwards"
+   ],
+   "dir": [
+    "Yves Simoneau"
+   ]
+  },
   "tt0107756": {
    "checked": "2026-11-18",
    "names": [
@@ -48107,6 +48653,19 @@
     "Harry Harris"
    ]
   },
+  "tt0108517": {
+   "checked": "2026-12-21",
+   "names": [
+    "Julian Sands",
+    "Chris Young",
+    "Paula Marshall",
+    "Joanna Pacula",
+    "Steve Kahan"
+   ],
+   "dir": [
+    "Anthony Hickox"
+   ]
+  },
   "tt0108525": {
    "checked": "2026-11-18",
    "names": [
@@ -48200,6 +48759,19 @@
    "dir": [
     "Jeff Doud",
     "C. Martin Croker"
+   ]
+  },
+  "tt0108941": {
+   "checked": "2026-12-21",
+   "names": [
+    "Gary Sinise",
+    "Molly Ringwald",
+    "Jamey Sheridan",
+    "Laura San Giacomo",
+    "Ruby Dee"
+   ],
+   "dir": [
+    "Mick Garris"
    ]
   },
   "tt0109021": {
@@ -48930,6 +49502,19 @@
    "dir": [
     "Gerry Cohen",
     "Sam Simon"
+   ]
+  },
+  "tt0112040": {
+   "checked": "2026-12-21",
+   "names": [
+    "Patricia Wettig",
+    "Dean Stockwell",
+    "Tom Holland",
+    "Kate Maberly",
+    "Mark Lindsay Chapman"
+   ],
+   "dir": [
+    "Tom Holland"
    ]
   },
   "tt0112064": {
@@ -49664,6 +50249,19 @@
    ],
    "dir": [
     "Lasse Hallström"
+   ]
+  },
+  "tt0114571": {
+   "checked": "2026-12-21",
+   "names": [
+    "Al Franken",
+    "Laura San Giacomo",
+    "Vincent D'Onofrio",
+    "Shirley Knight",
+    "Harris Yulin"
+   ],
+   "dir": [
+    "Harold Ramis"
    ]
   },
   "tt0114608": {
@@ -52420,6 +53018,19 @@
     "Daisy von Scherler Mayer"
    ]
   },
+  "tt0124102": {
+   "checked": "2026-12-21",
+   "names": [
+    "Kevin Gage",
+    "Elizabeth Peña",
+    "Dee Snider",
+    "Linda Cardellini",
+    "Amal Rhoe"
+   ],
+   "dir": [
+    "John Pieplow"
+   ]
+  },
   "tt0124198": {
    "checked": "2026-11-18",
    "names": [
@@ -53181,6 +53792,19 @@
     "Gus Van Sant"
    ]
   },
+  "tt0157171": {
+   "checked": "2026-12-21",
+   "names": [
+    "Bruce Payne",
+    "Ashley Laurence",
+    "Boti Bliss",
+    "Angel Boris Reed",
+    "Paul Francis"
+   ],
+   "dir": [
+    "Eric Freiser"
+   ]
+  },
   "tt0157503": {
    "checked": "2026-12-04",
    "names": [
@@ -53323,6 +53947,19 @@
    ],
    "dir": [
     "Gary Fleder"
+   ]
+  },
+  "tt0160401": {
+   "checked": "2026-12-21",
+   "names": [
+    "Lloyd Adams",
+    "Philip Akin",
+    "Anna Carolina Arias",
+    "Karina Arroyave",
+    "Richard Blackburn"
+   ],
+   "dir": [
+    "Michael Rymer"
    ]
   },
   "tt0160596": {
@@ -54267,6 +54904,19 @@
    ],
    "dir": [
     "Howard Deutch"
+   ]
+  },
+  "tt0192071": {
+   "checked": "2026-12-21",
+   "names": [
+    "Kirsten Dunst",
+    "Ben Foster",
+    "Melissa Sagemiller",
+    "Sisqó",
+    "Shane West"
+   ],
+   "dir": [
+    "Tommy O'Haver"
    ]
   },
   "tt0193164": {
@@ -55230,6 +55880,20 @@
    "dir": [
     "Henry Madden",
     "George Chialtas"
+   ]
+  },
+  "tt0235918": {
+   "checked": "2026-12-21",
+   "names": [
+    "Tara Strong",
+    "Susanne Blakeslee",
+    "Daran Norris",
+    "Carlos Alazraqui",
+    "Grey DeLisle"
+   ],
+   "dir": [
+    "Gary Conrad",
+    "Ken Bruce"
    ]
   },
   "tt0235923": {
@@ -59524,6 +60188,19 @@
     "Paul Haggis"
    ]
   },
+  "tt0375735": {
+   "checked": "2026-12-21",
+   "names": [
+    "Rhys Ifans",
+    "Daniel Craig",
+    "Samantha Morton",
+    "Bill Weston",
+    "Jeremy McCurdie"
+   ],
+   "dir": [
+    "Roger Michell"
+   ]
+  },
   "tt0376390": {
    "checked": "2026-12-18",
    "names": [
@@ -59536,6 +60213,19 @@
    "dir": [
     "Spike Brandt",
     "Tony Cervone"
+   ]
+  },
+  "tt0376479": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ewan McGregor",
+    "Jennifer Connelly",
+    "Dakota Fanning",
+    "Peter Riegert",
+    "Rupert Evans"
+   ],
+   "dir": [
+    "Ewan McGregor"
    ]
   },
   "tt0377091": {
@@ -60237,6 +60927,19 @@
     "Ken Kwapis"
    ]
   },
+  "tt0403537": {
+   "checked": "2026-12-21",
+   "names": [
+    "Beanie Sigel",
+    "N.O.R.E.",
+    "Damon Dash",
+    "Michael Bentt",
+    "Omillio Sparks"
+   ],
+   "dir": [
+    "Damon Dash"
+   ]
+  },
   "tt0404032": {
    "checked": "2026-12-11",
    "names": [
@@ -60868,6 +61571,19 @@
     "Andrzej Bartkowiak"
    ]
   },
+  "tt0419724": {
+   "checked": "2026-12-21",
+   "names": [
+    "Joe Alaskey",
+    "Ken Foree",
+    "Sheri Moon Zombie",
+    "Tom Papa",
+    "Rosario Dawson"
+   ],
+   "dir": [
+    "Rob Zombie"
+   ]
+  },
   "tt0419887": {
    "checked": "2026-11-18",
    "names": [
@@ -61090,6 +61806,19 @@
    ],
    "dir": [
     "Paul McGuigan"
+   ]
+  },
+  "tt0426592": {
+   "checked": "2026-12-21",
+   "names": [
+    "Drake Bell",
+    "Leslie Nielsen",
+    "Sara Paxton",
+    "Christopher McDonald",
+    "Kevin Hart"
+   ],
+   "dir": [
+    "Craig Mazin"
    ]
   },
   "tt0426738": {
@@ -61472,6 +62201,19 @@
     "Dennis Dugan"
    ]
   },
+  "tt0438205": {
+   "checked": "2026-12-21",
+   "names": [
+    "Heather Berman",
+    "Emma Therese Biegacki",
+    "Eva Carrozza",
+    "Evangelina Carrozzo",
+    "Paul Daggett"
+   ],
+   "dir": [
+    "Marilyn Agrelo"
+   ]
+  },
   "tt0438488": {
    "checked": "2026-12-10",
    "names": [
@@ -61602,6 +62344,19 @@
    ],
    "dir": [
     "Raja Gosnell"
+   ]
+  },
+  "tt0443465": {
+   "checked": "2026-12-21",
+   "names": [
+    "Chris Evans",
+    "Alice Eve",
+    "Emma Fitzpatrick",
+    "John Cullum",
+    "Mark Kassen"
+   ],
+   "dir": [
+    "Chris Evans"
    ]
   },
   "tt0443473": {
@@ -62249,6 +63004,19 @@
     "Claudio Fäh"
    ]
   },
+  "tt0470705": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ashley Judd",
+    "Michael Shannon",
+    "Harry Connick Jr.",
+    "Lynn Collins",
+    "Brían F. O'Byrne"
+   ],
+   "dir": [
+    "William Friedkin"
+   ]
+  },
   "tt0472027": {
    "checked": "2026-11-20",
    "names": [
@@ -62407,6 +63175,19 @@
     "Brian Robbins"
    ]
   },
+  "tt0477139": {
+   "checked": "2026-12-21",
+   "names": [
+    "Patrick Fugit",
+    "Shea Whigham",
+    "Tom Waits",
+    "Will Arnett",
+    "Abraham Benrubi"
+   ],
+   "dir": [
+    "Goran Dukic"
+   ]
+  },
   "tt0477348": {
    "checked": "2026-11-18",
    "names": [
@@ -62540,6 +63321,20 @@
    "dir": [
     "Jon Hurwitz",
     "Hayden Schlossberg"
+   ]
+  },
+  "tt0481937": {
+   "checked": "2026-12-21",
+   "names": [
+    "Curtis Blake",
+    "Marva King",
+    "Ty London",
+    "Tamela J. Mann",
+    "Regina McCrary"
+   ],
+   "dir": [
+    "Tyler Perry",
+    "Chet Brewster"
    ]
   },
   "tt0482606": {
@@ -62685,6 +63480,20 @@
    ],
    "dir": [
     "Paul Feig"
+   ]
+  },
+  "tt0489237": {
+   "checked": "2026-12-21",
+   "names": [
+    "Scarlett Johansson",
+    "Laura Linney",
+    "Paul Giamatti",
+    "Donna Murphy",
+    "John Henry Cox"
+   ],
+   "dir": [
+    "Shari Springer Berman",
+    "Robert Pulcini"
    ]
   },
   "tt0489270": {
@@ -63593,6 +64402,19 @@
     "Marcus Nispel"
    ]
   },
+  "tt0816556": {
+   "checked": "2026-12-21",
+   "names": [
+    "Rosie Traynor",
+    "David Pledger",
+    "Martin Sharpe",
+    "Talia Zucker",
+    "Tania Lentini"
+   ],
+   "dir": [
+    "Joel Anderson"
+   ]
+  },
   "tt0816692": {
    "checked": "2026-11-18",
    "names": [
@@ -63801,6 +64623,20 @@
    "dir": [
     "Jon Schnepp",
     "Chris Prynoski"
+   ]
+  },
+  "tt0840040": {
+   "checked": "2026-12-21",
+   "names": [
+    "Cheryl Pepsii Riley",
+    "LaVan Davis",
+    "Donna Stewart",
+    "Greg Stewart",
+    "Tony Grant"
+   ],
+   "dir": [
+    "Tyler Perry",
+    "Chet Brewster"
    ]
   },
   "tt0840361": {
@@ -64176,6 +65012,19 @@
     "Mike Mitchell"
    ]
   },
+  "tt0893412": {
+   "checked": "2026-12-21",
+   "names": [
+    "Camilla Belle",
+    "Alexa PenaVega",
+    "Kuno Becker",
+    "Tina French",
+    "Luis Rosales"
+   ],
+   "dir": [
+    "Angel Gracia"
+   ]
+  },
   "tt0896522": {
    "checked": "2026-11-18",
    "names": [
@@ -64545,6 +65394,19 @@
    ],
    "dir": [
     "Marc Webb"
+   ]
+  },
+  "tt0951216": {
+   "checked": "2026-12-21",
+   "names": [
+    "Diane Keaton",
+    "Queen Latifah",
+    "Katie Holmes",
+    "Ted Danson",
+    "Adam Rothenberg"
+   ],
+   "dir": [
+    "Callie Khouri"
    ]
   },
   "tt0951335": {
@@ -65136,6 +65998,19 @@
    ],
    "dir": [
     "Ava DuVernay"
+   ]
+  },
+  "tt10207710": {
+   "checked": "2026-12-21",
+   "names": [
+    "Shea Whigham",
+    "Olivia Munn",
+    "Zach Avery",
+    "Bruce Dern",
+    "Frank Grillo"
+   ],
+   "dir": [
+    "Michele Civetta"
    ]
   },
   "tt10234362": {
@@ -66496,6 +67371,19 @@
     "Richard Boddington"
    ]
   },
+  "tt11056594": {
+   "checked": "2026-12-21",
+   "names": [
+    "Francesco Filice",
+    "Vivica A. Fox",
+    "Hannah Gordon",
+    "Sam Asante",
+    "Fegan DeCordova"
+   ],
+   "dir": [
+    "Ant Horasanli"
+   ]
+  },
   "tt11057302": {
    "checked": "2026-11-20",
    "names": [
@@ -66573,6 +67461,19 @@
    ],
    "dir": [
     "Tony Scott"
+   ]
+  },
+  "tt1111948": {
+   "checked": "2026-12-21",
+   "names": [
+    "Samuel L. Jackson",
+    "Bernie Mac",
+    "Sharon Leal",
+    "Adam Herschman",
+    "Sean Hayes"
+   ],
+   "dir": [
+    "Malcolm D. Lee"
    ]
   },
   "tt11127388": {
@@ -67064,6 +67965,19 @@
     "Charles Grosvenor"
    ]
   },
+  "tt1139328": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ewan McGregor",
+    "Pierce Brosnan",
+    "Olivia Williams",
+    "Jon Bernthal",
+    "Tim Preece"
+   ],
+   "dir": [
+    "Roman Polanski"
+   ]
+  },
   "tt1139668": {
    "checked": "2026-11-18",
    "names": [
@@ -67154,6 +68068,19 @@
    ],
    "dir": [
     "Michael Haneke"
+   ]
+  },
+  "tt1151915": {
+   "checked": "2026-12-21",
+   "names": [
+    "John Leguizamo",
+    "Freddy Rodríguez",
+    "Debra Messing",
+    "Alfred Molina",
+    "Elizabeth Peña"
+   ],
+   "dir": [
+    "Alfredo Rodriguez de Villa"
    ]
   },
   "tt1152398": {
@@ -67351,6 +68278,20 @@
     "Simon Curtis"
    ]
   },
+  "tt11712058": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jeremy Renner",
+    "Tobi Bamtefa",
+    "Taylor Handley",
+    "Hugh Dillon",
+    "Derek Webster"
+   ],
+   "dir": [
+    "Christoph Schrewe",
+    "Guy Ferland"
+   ]
+  },
   "tt11729298": {
    "checked": "2026-11-21",
    "names": [
@@ -67510,6 +68451,20 @@
    "dir": [
     "Lucia Aniello",
     "Paul W. Downs"
+   ]
+  },
+  "tt11826450": {
+   "checked": "2026-12-21",
+   "names": [
+    "Melanie Lynskey",
+    "Judy Greer",
+    "Justin Long",
+    "Ryan Phillippe",
+    "Luis Guzmán"
+   ],
+   "dir": [
+    "Christian Long",
+    "Justin Long"
    ]
   },
   "tt11832046": {
@@ -67895,6 +68850,19 @@
     "Zach Hadel"
    ]
   },
+  "tt1210042": {
+   "checked": "2026-12-21",
+   "names": [
+    "Richard Gere",
+    "Don Cheadle",
+    "Ethan Hawke",
+    "Wesley Snipes",
+    "Will Patton"
+   ],
+   "dir": [
+    "Antoine Fuqua"
+   ]
+  },
   "tt1210166": {
    "checked": "2026-12-18",
    "names": [
@@ -67999,6 +68967,19 @@
    ],
    "dir": [
     "Edgar Wright"
+   ]
+  },
+  "tt12143990": {
+   "checked": "2026-12-21",
+   "names": [
+    "Britt Robertson",
+    "Ty Simpkins",
+    "Jaime Pressly",
+    "Holland Roden",
+    "Nico Santos"
+   ],
+   "dir": [
+    "Andy Palmer"
    ]
   },
   "tt1214962": {
@@ -68605,6 +69586,19 @@
     "Chris Weitz"
    ]
   },
+  "tt1260502": {
+   "checked": "2026-12-21",
+   "names": [
+    "Atsuko Tanaka",
+    "Akio Otsuka",
+    "Koichi Yamadera",
+    "Tessyo Genda",
+    "Masato Yamanouchi"
+   ],
+   "dir": [
+    "Mamoru Oshii"
+   ]
+  },
   "tt12610390": {
    "checked": "2026-11-18",
    "names": [
@@ -68865,6 +69859,19 @@
    ],
    "dir": [
     "David Fincher"
+   ]
+  },
+  "tt12861508": {
+   "checked": "2026-12-21",
+   "names": [
+    "Chad Michael Murray",
+    "Bruce Willis",
+    "Swen Temmel",
+    "Michael Sirow",
+    "Kate Katzman"
+   ],
+   "dir": [
+    "James Cullen Bressack"
    ]
   },
   "tt12873562": {
@@ -69239,6 +70246,19 @@
    ],
    "dir": [
     "Steve Rash"
+   ]
+  },
+  "tt1320244": {
+   "checked": "2026-12-21",
+   "names": [
+    "Patrick Fabian",
+    "Ashley Bell",
+    "Iris Bahr",
+    "Louis Herthum",
+    "Caleb Landry Jones"
+   ],
+   "dir": [
+    "Daniel Stamm"
    ]
   },
   "tt1320253": {
@@ -69927,6 +70947,19 @@
     "Adam Anders"
    ]
   },
+  "tt13849558": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jon Hamm",
+    "Danny Pudi",
+    "Sarah Gadon",
+    "Christopher Heyerdahl",
+    "Allison Riley"
+   ],
+   "dir": [
+    "Joachim Back"
+   ]
+  },
   "tt13863334": {
    "checked": "2026-11-18",
    "names": [
@@ -69990,6 +71023,19 @@
    ],
    "dir": [
     "Alexander Payne"
+   ]
+  },
+  "tt1389127": {
+   "checked": "2026-12-21",
+   "names": [
+    "Sam Worthington",
+    "Jeffrey Dean Morgan",
+    "Chloë Grace Moretz",
+    "Jessica Chastain",
+    "Jason Clarke"
+   ],
+   "dir": [
+    "Ami Canaan Mann"
    ]
   },
   "tt1389781": {
@@ -70202,6 +71248,20 @@
    "dir": [
     "Henry Joost",
     "Ariel Schulman"
+   ]
+  },
+  "tt1401113": {
+   "checked": "2026-12-21",
+   "names": [
+    "Graham McTavish",
+    "Vanessa Branch",
+    "Steve Blum",
+    "Peter Jessop",
+    "Mark Hamill"
+   ],
+   "dir": [
+    "Victor Cook",
+    "Mike Disa"
    ]
   },
   "tt1402488": {
@@ -70496,6 +71556,19 @@
     "Lindsey Anderson Beer"
    ]
   },
+  "tt14151720": {
+   "checked": "2026-12-21",
+   "names": [
+    "Keri Hilson",
+    "Rotimi",
+    "Jason Mitchell",
+    "D.C. Young Fly",
+    "Katt Williams"
+   ],
+   "dir": [
+    "Leslie Small"
+   ]
+  },
   "tt1415283": {
    "checked": "2026-11-24",
    "names": [
@@ -70749,6 +71822,20 @@
    ],
    "dir": [
     "George Tillman Jr."
+   ]
+  },
+  "tt14351748": {
+   "checked": "2026-12-21",
+   "names": [
+    "Joshua Jackson",
+    "Lizzy Caplan",
+    "Amanda Peet",
+    "Toby Huss",
+    "Brian Goodman"
+   ],
+   "dir": [
+    "Silver Tree",
+    "Alexandra Cunningham"
    ]
   },
   "tt1435513": {
@@ -71452,6 +72539,19 @@
     "Jon Erwin"
    ]
   },
+  "tt1486834": {
+   "checked": "2026-12-21",
+   "names": [
+    "Daniel Radcliffe",
+    "Zoe Kazan",
+    "Megan Park",
+    "Adam Driver",
+    "Mackenzie Davis"
+   ],
+   "dir": [
+    "Michael Dowse"
+   ]
+  },
   "tt14879018": {
    "checked": "2026-11-20",
    "names": [
@@ -71610,6 +72710,19 @@
    ],
    "dir": [
     "Adam Deacon"
+   ]
+  },
+  "tt14972766": {
+   "checked": "2026-12-21",
+   "names": [
+    "Maurice Compte",
+    "Oksana Orlan",
+    "Alanna De La Rossa",
+    "Maria del Rosario Barreto",
+    "Chase Coleman"
+   ],
+   "dir": [
+    "Michael S. Ojeda"
    ]
   },
   "tt1499658": {
@@ -72194,6 +73307,19 @@
     "Jaffar Mahmood"
    ]
   },
+  "tt15451150": {
+   "checked": "2026-12-21",
+   "names": [
+    "J.K. Simmons",
+    "Fernanda Urrejola",
+    "Allen Leech",
+    "Isabelle Anaya",
+    "Graham Patrick Martin"
+   ],
+   "dir": [
+    "Michelle Schumacher"
+   ]
+  },
   "tt15474916": {
    "checked": "2026-11-18",
    "names": [
@@ -72285,6 +73411,19 @@
    "dir": [
     "Jack Bender",
     "Peter Leto"
+   ]
+  },
+  "tt1554091": {
+   "checked": "2026-12-21",
+   "names": [
+    "Demián Bichir",
+    "José Julián",
+    "Eddie 'Piolin' Sotelo",
+    "Joaquín Cosio",
+    "Nancy Lenehan"
+   ],
+   "dir": [
+    "Chris Weitz"
    ]
   },
   "tt1560220": {
@@ -72898,6 +74037,20 @@
     "Colin Bucksey"
    ]
   },
+  "tt16026032": {
+   "checked": "2026-12-21",
+   "names": [
+    "Lyon Daniels",
+    "Joy Bryant",
+    "Noah Cottrell",
+    "Mychala Lee",
+    "Jack Dylan Grazer"
+   ],
+   "dir": [
+    "Kat Coiro",
+    "Aron Eli Coleite"
+   ]
+  },
   "tt1602613": {
    "checked": "2026-12-17",
    "names": [
@@ -73334,6 +74487,19 @@
     "Christian Ditter"
    ]
   },
+  "tt1639397": {
+   "checked": "2026-12-21",
+   "names": [
+    "Paul Sorvino",
+    "Michael Rapaport",
+    "Renee Props",
+    "Andrea Nittoli",
+    "Lev Gorn"
+   ],
+   "dir": [
+    "David Rodriguez"
+   ]
+  },
   "tt1641384": {
    "checked": "2026-12-18",
    "names": [
@@ -73476,6 +74642,19 @@
    ],
    "dir": [
     "Michel Hazanavicius"
+   ]
+  },
+  "tt1655461": {
+   "checked": "2026-12-21",
+   "names": [
+    "Shirley MacLaine",
+    "Jessica Lange",
+    "Demi Moore",
+    "Ptolemy Slocum",
+    "Colin Walker"
+   ],
+   "dir": [
+    "Andy Tennant"
    ]
   },
   "tt1656190": {
@@ -73742,6 +74921,19 @@
    ],
    "dir": [
     "Brian Roberts"
+   ]
+  },
+  "tt1697800": {
+   "checked": "2026-12-21",
+   "names": [
+    "Diego Boneta",
+    "Alexandra Daddario",
+    "Justin Chatwin",
+    "Wade Allain-Marcus",
+    "Billy Crudup"
+   ],
+   "dir": [
+    "Collin Schiffli"
    ]
   },
   "tt1699748": {
@@ -74886,6 +76078,20 @@
     "Neil Burger"
    ]
   },
+  "tt1840417": {
+   "checked": "2026-12-21",
+   "names": [
+    "Bradley Cooper",
+    "Dennis Quaid",
+    "Olivia Wilde",
+    "Zoe Saldaña",
+    "John Hannah"
+   ],
+   "dir": [
+    "Brian Klugman",
+    "Lee Sternthal"
+   ]
+  },
   "tt1842127": {
    "checked": "2026-12-04",
    "names": [
@@ -74924,6 +76130,20 @@
    ],
    "dir": [
     "Donovan Marsh"
+   ]
+  },
+  "tt1849213": {
+   "checked": "2026-12-21",
+   "names": [
+    "Matisha Baldwin",
+    "Terrell Carter",
+    "Chantell D. Christopher",
+    "Chandra Currelley-Young",
+    "Ryan Gentles"
+   ],
+   "dir": [
+    "Tyler Perry",
+    "Chet Brewster"
    ]
   },
   "tt1850457": {
@@ -75335,6 +76555,19 @@
     "Simon J. Smith"
    ]
   },
+  "tt1913166": {
+   "checked": "2026-12-21",
+   "names": [
+    "Paz de la Huerta",
+    "Katrina Bowden",
+    "Judd Nelson",
+    "Corbin Bleu",
+    "Boris Kodjoe"
+   ],
+   "dir": [
+    "Doug Aarniokoski"
+   ]
+  },
   "tt1915581": {
    "checked": "2026-12-14",
    "names": [
@@ -75650,6 +76883,18 @@
    ],
    "dir": [
     "Francis Lawrence"
+   ]
+  },
+  "tt1954610": {
+   "checked": "2026-12-21",
+   "names": [
+    "Dorothy Elias-Fahn",
+    "Cindy Robinson",
+    "Richard Rosenblatt",
+    "Jessica Straus"
+   ],
+   "dir": [
+    "Ron Myrick"
    ]
   },
   "tt1956620": {
@@ -76836,6 +78081,32 @@
     "Savage Steve Holland"
    ]
   },
+  "tt2167266": {
+   "checked": "2026-12-21",
+   "names": [
+    "Mia Wasikowska",
+    "Adam Driver",
+    "Lily Pearl",
+    "Philip Dodd",
+    "Fiona Press"
+   ],
+   "dir": [
+    "John Curran"
+   ]
+  },
+  "tt2171867": {
+   "checked": "2026-12-21",
+   "names": [
+    "Liam Hemsworth",
+    "Michael Angarano",
+    "Dwayne Johnson",
+    "Paul Ben-Victor",
+    "Jerry Ferrara"
+   ],
+   "dir": [
+    "Dito Montiel"
+   ]
+  },
   "tt2172103": {
    "checked": "2026-11-21",
    "names": [
@@ -77430,6 +78701,19 @@
     "John Sullivan"
    ]
   },
+  "tt2248891": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ashleigh Ball",
+    "Shannon Chan-Kent",
+    "Richard Ian Cox",
+    "Jeannie Elias",
+    "Kazumi Evans"
+   ],
+   "dir": [
+    "Ron Myrick"
+   ]
+  },
   "tt2248893": {
    "checked": "2026-11-18",
    "names": [
@@ -77548,6 +78832,20 @@
     "Jon Cassar"
    ]
   },
+  "tt2272336": {
+   "checked": "2026-12-21",
+   "names": [
+    "Carlos Santos",
+    "J.R. Villarreal",
+    "Fernanda Romero",
+    "Tony Cavalero",
+    "Meghan Falcone"
+   ],
+   "dir": [
+    "Ben Peyser",
+    "Scott Rutherford"
+   ]
+  },
   "tt2274648": {
    "checked": "2026-11-21",
    "names": [
@@ -77626,6 +78924,19 @@
    ],
    "dir": [
     "Shaun Paul Piccinino"
+   ]
+  },
+  "tt2282016": {
+   "checked": "2026-12-21",
+   "names": [
+    "Shane Johnson",
+    "Ella Anderson",
+    "Cara Pifko",
+    "Julie McNiven",
+    "Tomas Arana"
+   ],
+   "dir": [
+    "David Jung"
    ]
   },
   "tt2283336": {
@@ -77864,6 +79175,19 @@
    ],
    "dir": [
     "Jesse V. Johnson"
+   ]
+  },
+  "tt2304771": {
+   "checked": "2026-12-21",
+   "names": [
+    "Idris Elba",
+    "Naomie Harris",
+    "Terry Pheto",
+    "Robert Hobbs",
+    "Tony Kgoroge"
+   ],
+   "dir": [
+    "Justin Chadwick"
    ]
   },
   "tt2304933": {
@@ -78264,6 +79588,19 @@
     "Christopher McQuarrie"
    ]
   },
+  "tt2381335": {
+   "checked": "2026-12-21",
+   "names": [
+    "Michele Simon",
+    "Katie Couric",
+    "Bill Clinton",
+    "Michael Pollan",
+    "Michael Bloomberg"
+   ],
+   "dir": [
+    "Stephanie Soechtig"
+   ]
+  },
   "tt2381991": {
    "checked": "2026-11-18",
    "names": [
@@ -78343,6 +79680,19 @@
     "Dean Bennett"
    ]
   },
+  "tt2395219": {
+   "checked": "2026-12-21",
+   "names": [
+    "Lucas Cruikshank",
+    "Jake Weary",
+    "Siobhan Fallon Hogan",
+    "Carlos Knight",
+    "Daniella Monet"
+   ],
+   "dir": [
+    "Jonathan Judge"
+   ]
+  },
   "tt2396431": {
    "checked": "2026-11-18",
    "names": [
@@ -78354,6 +79704,19 @@
    ],
    "dir": [
     "Bobby Farrelly"
+   ]
+  },
+  "tt2396566": {
+   "checked": "2026-12-21",
+   "names": [
+    "Darlene Love",
+    "Merry Clayton",
+    "Lisa Fischer",
+    "Judith Hill",
+    "Lou Adler"
+   ],
+   "dir": [
+    "Morgan Neville"
    ]
   },
   "tt2397461": {
@@ -78816,6 +80179,20 @@
     "Kay Cannon"
    ]
   },
+  "tt2535732": {
+   "checked": "2026-12-21",
+   "names": [
+    "Chico Benymon",
+    "Ginifer King",
+    "Amber Frank",
+    "Breanna Yde",
+    "Curtis Harris"
+   ],
+   "dir": [
+    "Roger Christiansen",
+    "Trevor Kirschner"
+   ]
+  },
   "tt2537176": {
    "checked": "2026-11-18",
    "names": [
@@ -78853,6 +80230,19 @@
    ],
    "dir": [
     "Stephen Chbosky"
+   ]
+  },
+  "tt25470468": {
+   "checked": "2026-12-21",
+   "names": [
+    "Hyeonseo Lee",
+    "Sung-eun Kim",
+    "So-yeon Lee",
+    "Sue Mi Terry",
+    "Barbara Demick"
+   ],
+   "dir": [
+    "Madeleine Gavin"
    ]
   },
   "tt2557478": {
@@ -78972,6 +80362,20 @@
    ],
    "dir": [
     "Yann Demange"
+   ]
+  },
+  "tt2628232": {
+   "checked": "2026-12-21",
+   "names": [
+    "Josh Hartnett",
+    "Timothy Dalton",
+    "Eva Green",
+    "Reeve Carney",
+    "Rory Kinnear"
+   ],
+   "dir": [
+    "Damon Thomas",
+    "James Hawes"
    ]
   },
   "tt2632424": {
@@ -79292,6 +80696,19 @@
     "Denzel Washington"
    ]
   },
+  "tt26742994": {
+   "checked": "2026-12-21",
+   "names": [
+    "Alex Pettyfer",
+    "Guy Pearce",
+    "Crystal Yu",
+    "William Gao",
+    "Olwen Fouéré"
+   ],
+   "dir": [
+    "Andrew Baird"
+   ]
+  },
   "tt26743210": {
    "checked": "2026-11-21",
    "names": [
@@ -79303,6 +80720,19 @@
    ],
    "dir": [
     "Dean DeBlois"
+   ]
+  },
+  "tt2674358": {
+   "checked": "2026-12-21",
+   "names": [
+    "Sam Worthington",
+    "Odeya Rush",
+    "Allen Leech",
+    "Amy Landecker",
+    "Martin Compston"
+   ],
+   "dir": [
+    "Jonathan Mostow"
    ]
   },
   "tt2674426": {
@@ -79655,6 +81085,19 @@
     "Johnny Martin"
    ]
   },
+  "tt27440937": {
+   "checked": "2026-12-21",
+   "names": [
+    "Sathyaraj",
+    "Vasanth Ravi",
+    "Tanya Hope",
+    "Rajiv Menon",
+    "Rajeev Pillai"
+   ],
+   "dir": [
+    "Guhan Senniappan"
+   ]
+  },
   "tt27489557": {
    "checked": "2026-11-21",
    "names": [
@@ -79975,6 +81418,46 @@
     "Lorcan Finnegan"
    ]
   },
+  "tt2781832": {
+   "checked": "2026-12-21",
+   "names": [
+    "Gordon Kennedy",
+    "Robin Hill",
+    "Aidan McArdle",
+    "Sarah Annis",
+    "Lee Arnold"
+   ],
+   "dir": [
+    "Elliot Goldner"
+   ]
+  },
+  "tt2784678": {
+   "checked": "2026-12-21",
+   "names": [
+    "Chris Rock",
+    "Rosario Dawson",
+    "Gabrielle Union",
+    "Kevin Hart",
+    "J.B. Smoove"
+   ],
+   "dir": [
+    "Chris Rock"
+   ]
+  },
+  "tt2785390": {
+   "checked": "2026-12-21",
+   "names": [
+    "Dinesh D'Souza",
+    "Josh Bonzie",
+    "Rich Bentz",
+    "Chris Bruza",
+    "Burke McCrory"
+   ],
+   "dir": [
+    "Dinesh D'Souza",
+    "John Sullivan"
+   ]
+  },
   "tt2788710": {
    "checked": "2026-11-20",
    "names": [
@@ -80041,6 +81524,19 @@
    "dir": [
     "Charles McDougall",
     "Uta Briesewitz"
+   ]
+  },
+  "tt28082769": {
+   "checked": "2026-12-21",
+   "names": [
+    "Peter Sarsgaard",
+    "John Magaro",
+    "Ben Chaplin",
+    "Leonie Benesch",
+    "Zinedine Soualem"
+   ],
+   "dir": [
+    "Tim Fehlbaum"
    ]
   },
   "tt2820852": {
@@ -80184,6 +81680,19 @@
    "dir": [
     "Wes Archer",
     "Jacob Hair"
+   ]
+  },
+  "tt28637902": {
+   "checked": "2026-12-21",
+   "names": [
+    "Clive Standen",
+    "Alec Baldwin",
+    "Stephen Dorff",
+    "Lochlyn Munro",
+    "Jesse Metcalfe"
+   ],
+   "dir": [
+    "Brian Skiba"
    ]
   },
   "tt28650488": {
@@ -80596,6 +82105,19 @@
    ],
    "dir": [
     "Zack Snyder"
+   ]
+  },
+  "tt2980472": {
+   "checked": "2026-12-21",
+   "names": [
+    "Seann William Scott",
+    "Olivia Thirlby",
+    "Garret Dillahunt",
+    "Kate Walsh",
+    "Kyle Gallner"
+   ],
+   "dir": [
+    "Courteney Cox"
    ]
   },
   "tt2980516": {
@@ -82356,6 +83878,19 @@
     "Joshua Enck"
    ]
   },
+  "tt3330764": {
+   "checked": "2026-12-21",
+   "names": [
+    "Josh Stewart",
+    "Bill Engvall",
+    "Alexandra Essoe",
+    "Ronnie Gene Blevins",
+    "Luke Edwards"
+   ],
+   "dir": [
+    "Marcus Dunstan"
+   ]
+  },
   "tt33311069": {
    "checked": "2026-11-20",
    "names": [
@@ -82435,6 +83970,19 @@
    ],
    "dir": [
     "Simon Verhoeven"
+   ]
+  },
+  "tt3367294": {
+   "checked": "2026-12-21",
+   "names": [
+    "Omar Chaparro",
+    "Joey Morgan",
+    "Eric Roberts",
+    "Kevin Pollak",
+    "Erick Elias"
+   ],
+   "dir": [
+    "Enrique Begné"
    ]
   },
   "tt33712667": {
@@ -82726,6 +84274,19 @@
     "Christophe Lourdelet"
    ]
   },
+  "tt3480796": {
+   "checked": "2026-12-21",
+   "names": [
+    "Thomas Jane",
+    "Bruce Willis",
+    "Ambyr Childers",
+    "Johnathon Schaech",
+    "Bryan Greenberg"
+   ],
+   "dir": [
+    "Brian A. Miller"
+   ]
+  },
   "tt3481634": {
    "checked": "2026-11-20",
    "names": [
@@ -82991,6 +84552,20 @@
    ],
    "dir": [
     "John Carney"
+   ]
+  },
+  "tt3553442": {
+   "checked": "2026-12-21",
+   "names": [
+    "Tina Fey",
+    "Margot Robbie",
+    "Martin Freeman",
+    "Alfred Molina",
+    "Christopher Abbott"
+   ],
+   "dir": [
+    "Glenn Ficarra",
+    "John Requa"
    ]
   },
   "tt3554046": {
@@ -83433,6 +85008,19 @@
     "Don Michael Paul"
    ]
   },
+  "tt3703908": {
+   "checked": "2026-12-21",
+   "names": [
+    "Laurence Fishburne",
+    "Thomas Jane",
+    "Ted Atherton",
+    "Joanna Douglas",
+    "J.J. Dimichele"
+   ],
+   "dir": [
+    "Adam Alleca"
+   ]
+  },
   "tt3704428": {
    "checked": "2026-11-19",
    "names": [
@@ -83548,6 +85136,19 @@
    ],
    "dir": [
     "Curry Barker"
+   ]
+  },
+  "tt3729920": {
+   "checked": "2026-12-21",
+   "names": [
+    "James McAvoy",
+    "Jessica Chastain",
+    "Viola Davis",
+    "Bill Hader",
+    "Nina Arianda"
+   ],
+   "dir": [
+    "Ned Benson"
    ]
   },
   "tt3731562": {
@@ -83733,6 +85334,19 @@
    "dir": [
     "Fill Marc Sagadraca",
     "Erik Kling"
+   ]
+  },
+  "tt3770662": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ben Peck",
+    "Terri Abney",
+    "Pat Asanti",
+    "Marcus Chase",
+    "Rome Flynn"
+   ],
+   "dir": [
+    "Tyler Perry"
    ]
   },
   "tt3783958": {
@@ -84660,6 +86274,20 @@
    ],
    "dir": [
     "William Oldroyd"
+   ]
+  },
+  "tt4357170": {
+   "checked": "2026-12-21",
+   "names": [
+    "Aislinn Derbez",
+    "Mauricio Ochmann",
+    "Aurora Papile",
+    "Luis Arrieta",
+    "Daniela Schmidt"
+   ],
+   "dir": [
+    "Pedro Pablo Ibarra",
+    "Pitipol Ybarra"
    ]
   },
   "tt4366830": {
@@ -85795,6 +87423,19 @@
     "Elizabeth Banks"
    ]
   },
+  "tt5034474": {
+   "checked": "2026-12-21",
+   "names": [
+    "Michelle Rodriguez",
+    "Tony Shalhoub",
+    "Anthony LaPaglia",
+    "Kit Goldsmith",
+    "Ken Kirzinger"
+   ],
+   "dir": [
+    "Walter Hill"
+   ]
+  },
   "tt5034838": {
    "checked": "2026-12-15",
    "names": [
@@ -86752,6 +88393,19 @@
     "André Øvredal"
    ]
   },
+  "tt5716848": {
+   "checked": "2026-12-21",
+   "names": [
+    "Andrew Bachelor",
+    "Logan Paul",
+    "Kat Graham",
+    "Retta",
+    "Terry Crews"
+   ],
+   "dir": [
+    "Scott Zabielski"
+   ]
+  },
   "tt5719748": {
    "checked": "2026-11-18",
    "names": [
@@ -87211,6 +88865,19 @@
     "Oz Scott"
    ]
   },
+  "tt6046212": {
+   "checked": "2026-12-21",
+   "names": [
+    "Mauricio Ochmann",
+    "Alfonso Dosal",
+    "Humberto Busto",
+    "Aislinn Derbez",
+    "Ignacia Allamand"
+   ],
+   "dir": [
+    "Nicolás López"
+   ]
+  },
   "tt6048922": {
    "checked": "2026-11-20",
    "names": [
@@ -87261,6 +88928,19 @@
    ],
    "dir": [
     "Joseph Barbera"
+   ]
+  },
+  "tt6068960": {
+   "checked": "2026-12-21",
+   "names": [
+    "Michalina Labacz",
+    "Arkadiusz Jakubik",
+    "Wasyl Wasylik",
+    "Adrian Zaremba",
+    "Izabela Kuna"
+   ],
+   "dir": [
+    "Wojciech Smarzowski"
    ]
   },
   "tt6079772": {
@@ -87474,6 +89154,19 @@
    ],
    "dir": [
     "Oleg Stepchenko"
+   ]
+  },
+  "tt6222118": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ruby Rose",
+    "Jean Reno",
+    "Aksel Hennie",
+    "Rupert Evans",
+    "Julian Feder"
+   ],
+   "dir": [
+    "Ryūhei Kitamura"
    ]
   },
   "tt6225520": {
@@ -87929,6 +89622,19 @@
     "Brian A. Miller"
    ]
   },
+  "tt6547786": {
+   "checked": "2026-12-21",
+   "names": [
+    "Drew Van Acker",
+    "Addison Timlin",
+    "Justine J. Hall",
+    "James D'Arcy",
+    "Elle Army"
+   ],
+   "dir": [
+    "Josh Janowicz"
+   ]
+  },
   "tt6549510": {
    "checked": "2026-11-20",
    "names": [
@@ -88284,6 +89990,19 @@
     "Adrian Bol"
    ]
   },
+  "tt6838918": {
+   "checked": "2026-12-21",
+   "names": [
+    "Theo Rossi",
+    "Clive Standen",
+    "Samira Wiley",
+    "Don Johnson",
+    "Chazz Palminteri"
+   ],
+   "dir": [
+    "Tom DeNucci"
+   ]
+  },
   "tt6857112": {
    "checked": "2026-12-05",
    "names": [
@@ -88453,6 +90172,19 @@
    "dir": [
     "Katie Rice",
     "Brett Varon"
+   ]
+  },
+  "tt6964076": {
+   "checked": "2026-12-21",
+   "names": [
+    "Andrea Griminelli",
+    "Nicoletta Mantovani",
+    "Plácido Domingo",
+    "Angela Gheorghiu",
+    "Carol Vaness"
+   ],
+   "dir": [
+    "Ron Howard"
    ]
   },
   "tt6966692": {
@@ -88772,6 +90504,19 @@
     "Marcos Siega"
    ]
   },
+  "tt7336182": {
+   "checked": "2026-12-21",
+   "names": [
+    "Lauren Lofberg",
+    "Taylor Wiese",
+    "Brendan Donoghue",
+    "Kym Cramp",
+    "Jim Winton Porter"
+   ],
+   "dir": [
+    "Mike Green"
+   ]
+  },
   "tt7338732": {
    "checked": "2026-12-10",
    "names": [
@@ -88875,6 +90620,20 @@
    ],
    "dir": [
     "Sean Anders"
+   ]
+  },
+  "tt7403614": {
+   "checked": "2026-12-21",
+   "names": [
+    "Drake Bell",
+    "Pauly Shore",
+    "Danila Medvedev",
+    "Jonathan Salway",
+    "Bernard Carl"
+   ],
+   "dir": [
+    "Vasiliy Rovenskiy",
+    "Natalya Nilova"
    ]
   },
   "tt7405458": {
@@ -89216,6 +90975,19 @@
     "Andrij Parekh"
    ]
   },
+  "tt7661376": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jay Pharoah",
+    "Katt Williams",
+    "Keke Palmer",
+    "RonReaco Lee",
+    "Andy Allo"
+   ],
+   "dir": [
+    "Leslie Small"
+   ]
+  },
   "tt7661384": {
    "checked": "2026-12-08",
    "names": [
@@ -89402,6 +91174,19 @@
     "Lior Geller"
    ]
   },
+  "tt7919810": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ryan Hansen",
+    "Matt Jones",
+    "Alan Ritchson",
+    "Kristen Hager",
+    "Da'Vone McDonald"
+   ],
+   "dir": [
+    "Greg Coolidge"
+   ]
+  },
   "tt7942794": {
    "checked": "2026-11-18",
    "names": [
@@ -89484,6 +91269,19 @@
     "Jeff Rowe"
    ]
   },
+  "tt7981318": {
+   "checked": "2026-12-21",
+   "names": [
+    "Wilson Biswell",
+    "Tomas Brickhill",
+    "Memory Bususu",
+    "Chati Butao",
+    "Chimwemwe Chipidza"
+   ],
+   "dir": [
+    "Tomas Brickhill"
+   ]
+  },
   "tt7985704": {
    "checked": "2026-11-20",
    "names": [
@@ -89495,6 +91293,19 @@
    ],
    "dir": [
     "Guy Ritchie"
+   ]
+  },
+  "tt7991508": {
+   "checked": "2026-12-21",
+   "names": [
+    "Ben Foster",
+    "Toby Wallace",
+    "Jenna Ortega",
+    "Tommy Lee Jones",
+    "Ismael Cruz Cordova"
+   ],
+   "dir": [
+    "Brian Helgeland"
    ]
   },
   "tt8002382": {
@@ -89548,6 +91359,32 @@
    "dir": [
     "Kevin Heffernan",
     "Steve Lemme"
+   ]
+  },
+  "tt8036174": {
+   "checked": "2026-12-21",
+   "names": [
+    "Anthony Anderson",
+    "Dapper Dan",
+    "Mark Wahlberg",
+    "Carmelo Anthony",
+    "Kenya Barris"
+   ],
+   "dir": [
+    "Dexton Deboree"
+   ]
+  },
+  "tt8058874": {
+   "checked": "2026-12-21",
+   "names": [
+    "Alexandra Daddario",
+    "Keean Johnson",
+    "Maddie Hasson",
+    "Amy Forsyth",
+    "Logan Miller"
+   ],
+   "dir": [
+    "Marc Meyers"
    ]
   },
   "tt8093700": {
@@ -90292,6 +92129,19 @@
     "Craig Gillespie"
    ]
   },
+  "tt8816194": {
+   "checked": "2026-12-21",
+   "names": [
+    "Elijah Wood",
+    "Stephen McHattie",
+    "Garfield Wilson",
+    "Madeleine Sami",
+    "Martin Donovan"
+   ],
+   "dir": [
+    "Ant Timpson"
+   ]
+  },
   "tt8829830": {
    "checked": "2026-11-21",
    "names": [
@@ -90381,6 +92231,19 @@
    ],
    "dir": [
     "Petr Jákl"
+   ]
+  },
+  "tt8902978": {
+   "checked": "2026-12-21",
+   "names": [
+    "Sienna Miller",
+    "Diego Luna",
+    "Beth Grant",
+    "Brett Rice",
+    "Vanessa Bayer"
+   ],
+   "dir": [
+    "Tara Miele"
    ]
   },
   "tt8912936": {
@@ -90570,6 +92433,19 @@
    ],
    "dir": [
     "Mark Lambert Bristol"
+   ]
+  },
+  "tt9202550": {
+   "checked": "2026-12-21",
+   "names": [
+    "Jordan Hayes",
+    "Max Topplin",
+    "James McGowan",
+    "Rosemary Dunsmore",
+    "Tom Colford"
+   ],
+   "dir": [
+    "Michael Nader"
    ]
   },
   "tt9214772": {
@@ -90835,6 +92711,19 @@
     "Dimitri Logothetis"
    ]
   },
+  "tt9625664": {
+   "checked": "2026-12-21",
+   "names": [
+    "Nicky Whelan",
+    "Bruce Willis",
+    "Tito Ortiz",
+    "Texas Battle",
+    "Catherine Davis"
+   ],
+   "dir": [
+    "Matt Eskandari"
+   ]
+  },
   "tt9639470": {
    "checked": "2026-11-18",
    "names": [
@@ -90912,6 +92801,20 @@
    "dir": [
     "Sung Shin",
     "Andrew L. Schmidt"
+   ]
+  },
+  "tt9813792": {
+   "checked": "2026-12-21",
+   "names": [
+    "Harold Perrineau",
+    "Catalina Sandino Moreno",
+    "David Alpay",
+    "Elizabeth Saunders",
+    "Scott McCord"
+   ],
+   "dir": [
+    "Jack Bender",
+    "Alexandra La Roche"
    ]
   },
   "tt9844522": {
@@ -94725,6 +96628,14 @@
    "y": 1968,
    "rt": 105
   },
+  "tt0065371": {
+   "checked": "2026-12-21",
+   "g": [
+    "Drama"
+   ],
+   "y": 1970,
+   "rt": 100
+  },
   "tt0065486": {
    "checked": "2026-12-09",
    "g": [
@@ -96184,6 +98095,16 @@
    ],
    "y": 1977,
    "rt": 30
+  },
+  "tt0076504": {
+   "checked": "2026-12-21",
+   "g": [
+    "Adventure",
+    "Drama",
+    "Horror"
+   ],
+   "y": 1977,
+   "rt": 92
   },
   "tt0076578": {
    "checked": "2026-11-18",
@@ -98150,6 +100071,16 @@
    "y": 1985,
    "rt": 98
   },
+  "tt0089173": {
+   "checked": "2026-12-21",
+   "g": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "y": 1985,
+   "rt": 92
+  },
   "tt0089175": {
    "checked": "2026-12-17",
    "g": [
@@ -99036,6 +100967,15 @@
    "y": 1988,
    "rt": 114
   },
+  "tt0095179": {
+   "checked": "2026-12-21",
+   "g": [
+    "Horror",
+    "Thriller"
+   ],
+   "y": 1988,
+   "rt": 88
+  },
   "tt0095188": {
    "checked": "2026-11-18",
    "g": [
@@ -99380,6 +101320,16 @@
    ],
    "y": 1989,
    "rt": 95
+  },
+  "tt0097388": {
+   "checked": "2026-12-21",
+   "g": [
+    "Adventure",
+    "Horror",
+    "Thriller"
+   ],
+   "y": 1989,
+   "rt": 100
   },
   "tt0097428": {
    "checked": "2026-12-16",
@@ -101305,6 +103255,16 @@
    "y": 1993,
    "rt": 92
   },
+  "tt0108517": {
+   "checked": "2026-12-21",
+   "g": [
+    "Action",
+    "Fantasy",
+    "Horror"
+   ],
+   "y": 1993,
+   "rt": 98
+  },
   "tt0108525": {
    "checked": "2026-11-18",
    "g": [
@@ -101367,6 +103327,16 @@
    ],
    "y": 1993,
    "rt": 15
+  },
+  "tt0108941": {
+   "checked": "2026-12-21",
+   "g": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "y": 1994,
+   "rt": 90
   },
   "tt0109021": {
    "checked": "2026-12-15",
@@ -105033,6 +107003,16 @@
    ],
    "y": 1998,
    "rt": 105
+  },
+  "tt0157171": {
+   "checked": "2026-12-21",
+   "g": [
+    "Fantasy",
+    "Horror",
+    "Mystery"
+   ],
+   "y": 1999,
+   "rt": 94
   },
   "tt0157503": {
    "checked": "2026-12-04",
@@ -110707,6 +112687,16 @@
    "y": 2005,
    "rt": 102
   },
+  "tt0419724": {
+   "checked": "2026-12-21",
+   "g": [
+    "Action",
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2009,
+   "rt": 77
+  },
   "tt0419887": {
    "checked": "2026-11-18",
    "g": [
@@ -111973,6 +113963,15 @@
    "y": 2008,
    "rt": 102
   },
+  "tt0481937": {
+   "checked": "2026-12-21",
+   "g": [
+    "Comedy",
+    "Drama"
+   ],
+   "y": 2002,
+   "rt": 103
+  },
   "tt0482606": {
    "checked": "2026-12-05",
    "g": [
@@ -112905,6 +114904,16 @@
    ],
    "y": 2006,
    "rt": 11
+  },
+  "tt0840040": {
+   "checked": "2026-12-21",
+   "g": [
+    "Comedy",
+    "Drama",
+    "Musical"
+   ],
+   "y": 2006,
+   "rt": 131
   },
   "tt0840361": {
    "checked": "2026-12-15",
@@ -121241,6 +123250,14 @@
    "y": 2018,
    "rt": 121
   },
+  "tt1849213": {
+   "checked": "2026-12-21",
+   "g": [
+    "Comedy"
+   ],
+   "y": 2008,
+   "rt": 140
+  },
   "tt1850457": {
    "checked": "2026-11-21",
    "g": [
@@ -121782,6 +123799,15 @@
    ],
    "y": 2015,
    "rt": 137
+  },
+  "tt1954610": {
+   "checked": "2026-12-21",
+   "g": [
+    "Family",
+    "Short"
+   ],
+   "y": 2011,
+   "rt": 35
   },
   "tt1956620": {
    "checked": "2026-12-16",
@@ -123090,6 +125116,15 @@
    ],
    "y": 2012,
    "rt": 87
+  },
+  "tt2248891": {
+   "checked": "2026-12-21",
+   "g": [
+    "Animation",
+    "Short"
+   ],
+   "y": 2012,
+   "rt": 36
   },
   "tt2248893": {
    "checked": "2026-11-18",
@@ -127688,6 +129723,15 @@
    "y": 2025,
    "rt": 109
   },
+  "tt3729920": {
+   "checked": "2026-12-21",
+   "g": [
+    "Drama",
+    "Romance"
+   ],
+   "y": 2014,
+   "rt": 123
+  },
   "tt3731562": {
    "checked": "2026-12-15",
    "g": [
@@ -127820,6 +129864,14 @@
    ],
    "y": 2026,
    "rt": 30
+  },
+  "tt3770662": {
+   "checked": "2026-12-21",
+   "g": [
+    "Musical"
+   ],
+   "y": 2013,
+   "rt": 131
   },
   "tt3783958": {
    "checked": "2026-11-21",
