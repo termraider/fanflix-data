@@ -27349,6 +27349,11 @@
    "votes": 31973,
    "checked": "2026-12-22"
   },
+  "tt0080907": {
+   "rating": 6.2,
+   "votes": 7923,
+   "checked": "2026-12-22"
+  },
   "tt0081856": {
    "rating": 6.4,
    "votes": 9599,
@@ -27732,6 +27737,11 @@
   "tt0116817": {
    "rating": 5.7,
    "votes": 5983,
+   "checked": "2026-12-22"
+  },
+  "tt0117496": {
+   "rating": 6,
+   "votes": 14866,
    "checked": "2026-12-22"
   },
   "tt0117826": {
@@ -28588,6 +28598,11 @@
    "rating": 6.9,
    "votes": 4669,
    "checked": "2026-12-19"
+  },
+  "tt13111078": {
+   "rating": 7.9,
+   "votes": 111175,
+   "checked": "2026-12-22"
   },
   "tt1313092": {
    "rating": 7.2,
@@ -31312,6 +31327,26 @@
      "rating": 8.459,
      "votes": 17555,
      "episodes": 10
+    }
+   }
+  },
+  "tt13111078": {
+   "checked": "2026-12-22",
+   "s": {
+    "1": {
+     "rating": 7.797,
+     "votes": 27987,
+     "episodes": 8
+    },
+    "2": {
+     "rating": 8.038,
+     "votes": 22250,
+     "episodes": 8
+    },
+    "3": {
+     "rating": 8.478,
+     "votes": 21806,
+     "episodes": 8
     }
    }
   },
@@ -51106,6 +51141,20 @@
     "Gregory Hoblit"
    ]
   },
+  "tt0117496": {
+   "checked": "2026-12-22",
+   "names": [
+    "Pierce Brosnan",
+    "William Takaku",
+    "Polly Walker",
+    "Ian Hart",
+    "James Frain"
+   ],
+   "dir": [
+    "Rod Hardy",
+    "George Miller"
+   ]
+  },
   "tt0117571": {
    "checked": "2026-11-18",
    "names": [
@@ -70164,6 +70213,20 @@
    "dir": [
     "Adam Arkin",
     "Colin Bucksey"
+   ]
+  },
+  "tt13111078": {
+   "checked": "2026-12-22",
+   "names": [
+    "Zoe Saldaña",
+    "Laysla De Oliveira",
+    "Dave Annable",
+    "Jill Wagner",
+    "LaMonica Garrett"
+   ],
+   "dir": [
+    "Michael Friedman",
+    "John Hillcoat"
    ]
   },
   "tt1313092": {
@@ -105060,6 +105123,15 @@
    "y": 1996,
    "rt": 129
   },
+  "tt0117496": {
+   "checked": "2026-12-22",
+   "g": [
+    "Adventure",
+    "Drama"
+   ],
+   "y": 1997,
+   "rt": 105
+  },
   "tt0117571": {
    "checked": "2026-11-18",
    "g": [
@@ -118981,6 +119053,15 @@
    ],
    "y": 2022,
    "rt": 60
+  },
+  "tt13111078": {
+   "checked": "2026-12-22",
+   "g": [
+    "Action",
+    "Thriller"
+   ],
+   "y": 2023,
+   "rt": 42
   },
   "tt1313092": {
    "checked": "2026-11-18",

@@ -1184,7 +1184,30 @@
             "Fandango at Home"
           ],
           "year": 1997,
-          "runtime": 105
+          "runtime": 105,
+          "imdb": {
+            "id": "tt0117496",
+            "rating": 6,
+            "votes": 14866,
+            "manual": true,
+            "cast": [
+              "Pierce Brosnan",
+              "William Takaku",
+              "Polly Walker",
+              "Ian Hart",
+              "James Frain"
+            ],
+            "genres": [
+              "Adventure",
+              "Drama"
+            ],
+            "year": 1997,
+            "runtime": 105,
+            "directors": [
+              "Rod Hardy",
+              "George Miller"
+            ]
+          }
         },
         {
           "title": "Primal Fear",
@@ -1226,7 +1249,36 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt13111078",
+            "rating": 7.9,
+            "votes": 111175,
+            "manual": true,
+            "season": {
+              "n": 1,
+              "rating": 7.8,
+              "votes": 27987,
+              "episodes": 8
+            },
+            "cast": [
+              "Zoe Saldaña",
+              "Laysla De Oliveira",
+              "Dave Annable",
+              "Jill Wagner",
+              "LaMonica Garrett"
+            ],
+            "genres": [
+              "Action",
+              "Thriller"
+            ],
+            "year": 2023,
+            "runtime": 42,
+            "directors": [
+              "Michael Friedman",
+              "John Hillcoat"
+            ]
+          }
         },
         {
           "title": "Special Ops: Lioness: Season 2",
@@ -1411,6 +1463,7 @@
             "id": "tt0080907",
             "rating": 6.2,
             "votes": 7923,
+            "manual": true,
             "cast": [
               "Steve McQueen",
               "Eli Wallach",
@@ -40240,6 +40293,7 @@
                 "id": "tt0080907",
                 "rating": 6.2,
                 "votes": 7923,
+                "manual": true,
                 "cast": [
                   "Steve McQueen",
                   "Eli Wallach",

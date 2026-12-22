@@ -83545,6 +83545,7 @@
               "id": "tt0080907",
               "rating": 6.2,
               "votes": 7923,
+              "manual": true,
               "cast": [
                 "Steve McQueen",
                 "Eli Wallach",
@@ -276639,6 +276640,7 @@
               "id": "tt0080907",
               "rating": 6.2,
               "votes": 7923,
+              "manual": true,
               "cast": [
                 "Steve McQueen",
                 "Eli Wallach",
@@ -297605,7 +297607,30 @@
         "image": "https://img.fanflix.co/PARAMOUNT/e563747a2b5631840a1e4cf39951c8705ade2b94a922c2c1d716dcda2005b925",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0117496",
+          "rating": 6,
+          "votes": 14866,
+          "manual": true,
+          "cast": [
+            "Pierce Brosnan",
+            "William Takaku",
+            "Polly Walker",
+            "Ian Hart",
+            "James Frain"
+          ],
+          "genres": [
+            "Adventure",
+            "Drama"
+          ],
+          "year": 1997,
+          "runtime": 105,
+          "directors": [
+            "Rod Hardy",
+            "George Miller"
+          ]
+        }
       },
       {
         "title": "Primal Fear",
@@ -297647,7 +297672,36 @@
         "image": "https://img.fanflix.co/PARAMOUNT/eb9e5fc7e0889e65f4ecf37788bc212578510ef8d30ada6ed5245fb54d8ba371",
         "platforms": [
           "Fandango at Home"
-        ]
+        ],
+        "imdb": {
+          "id": "tt13111078",
+          "rating": 7.9,
+          "votes": 111175,
+          "manual": true,
+          "season": {
+            "n": 1,
+            "rating": 7.8,
+            "votes": 27987,
+            "episodes": 8
+          },
+          "cast": [
+            "Zoe Saldaña",
+            "Laysla De Oliveira",
+            "Dave Annable",
+            "Jill Wagner",
+            "LaMonica Garrett"
+          ],
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "year": 2023,
+          "runtime": 42,
+          "directors": [
+            "Michael Friedman",
+            "John Hillcoat"
+          ]
+        }
       },
       {
         "title": "Special Ops: Lioness: Season 2",
@@ -297832,6 +297886,7 @@
           "id": "tt0080907",
           "rating": 6.2,
           "votes": 7923,
+          "manual": true,
           "cast": [
             "Steve McQueen",
             "Eli Wallach",
