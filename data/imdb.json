@@ -1538,6 +1538,12 @@
    "votes": 10877,
    "checked": "2026-12-18"
   },
+  "m|americas sweethearts|2001": {
+   "id": "tt0265029",
+   "rating": 5.7,
+   "votes": 62279,
+   "checked": "2026-12-22"
+  },
   "m|amistad|1997": {
    "id": "tt0118607",
    "rating": 7.3,
@@ -5134,6 +5140,12 @@
    "votes": 105673,
    "checked": "2026-12-21"
   },
+  "m|crawlers|2026": {
+   "id": "tt32329539",
+   "rating": 5.3,
+   "votes": 3370,
+   "checked": "2026-12-22"
+  },
   "m|crazies|2010": {
    "id": "tt0455407",
    "rating": 6.5,
@@ -6632,6 +6644,12 @@
    "id": "tt0765443",
    "rating": 7.6,
    "votes": 282262,
+   "checked": "2026-12-22"
+  },
+  "m|easy a|2010": {
+   "id": "tt1282140",
+   "rating": 7,
+   "votes": 450782,
    "checked": "2026-12-22"
   },
   "m|easy come easy go|1967": {
@@ -8620,6 +8638,12 @@
    "votes": 2606,
    "checked": "2026-12-16"
   },
+  "m|gigli|2003": {
+   "id": "tt0299930",
+   "rating": 2.7,
+   "votes": 51236,
+   "checked": "2026-12-22"
+  },
   "m|gilda|": {
    "id": "tt0038559",
    "rating": 7.6,
@@ -9257,6 +9281,12 @@
    "rating": 7.1,
    "votes": 7682,
    "checked": "2026-12-17"
+  },
+  "m|ha chan shake your booty|2026": {
+   "id": "tt39149197",
+   "rating": 6.9,
+   "votes": 745,
+   "checked": "2026-12-22"
   },
   "m|hachi a dogs tale|2010": {
    "id": "tt1028532",
@@ -14386,6 +14416,12 @@
    "votes": 32547,
    "checked": "2026-12-18"
   },
+  "m|miss bala|2019": {
+   "id": "tt5941692",
+   "rating": 5.8,
+   "votes": 14628,
+   "checked": "2026-12-22"
+  },
   "m|miss congeniality|2000": {
    "id": "tt0212346",
    "rating": 6.4,
@@ -16436,6 +16472,12 @@
    "votes": 44855,
    "checked": "2026-12-18"
   },
+  "m|people vs larry flynt|1996": {
+   "id": "tt0117318",
+   "rating": 7.3,
+   "votes": 107497,
+   "checked": "2026-12-22"
+  },
   "m|perfect storm|2000": {
    "id": "tt0177971",
    "rating": 6.5,
@@ -17850,6 +17892,12 @@
    "none": true,
    "checked": "2026-11-13"
   },
+  "m|resident evil|2026": {
+   "id": "tt35538033",
+   "rating": 7.4,
+   "votes": 202026,
+   "checked": "2026-12-22"
+  },
   "m|retribution|2023": {
    "id": "tt6906292",
    "rating": 5.4,
@@ -18249,6 +18297,12 @@
    "rating": 6.6,
    "votes": 5169,
    "checked": "2026-12-16"
+  },
+  "m|rudy|1993": {
+   "id": "tt0108002",
+   "rating": 7.5,
+   "votes": 76322,
+   "checked": "2026-12-22"
   },
   "m|rugrats go wild|2003": {
    "id": "tt0337711",
@@ -20208,6 +20262,12 @@
    "votes": 1098088,
    "checked": "2026-12-22"
   },
+  "m|spider man no way home|2022": {
+   "id": "tt10872600",
+   "rating": 8.1,
+   "votes": 1098088,
+   "checked": "2026-12-22"
+  },
   "m|spider man|2002": {
    "id": "tt0145487",
    "rating": 7.5,
@@ -21051,6 +21111,12 @@
    "rating": 6.5,
    "votes": 166602,
    "checked": "2026-12-21"
+  },
+  "m|takeout|2025": {
+   "id": "tt37521114",
+   "rating": 5.4,
+   "votes": 1142,
+   "checked": "2026-12-22"
   },
   "m|taking chance|2009": {
    "id": "tt1019454",
@@ -48596,6 +48662,19 @@
     "Brian Yuzna"
    ]
   },
+  "tt0108002": {
+   "checked": "2026-12-22",
+   "names": [
+    "Sean Astin",
+    "Jon Favreau",
+    "Ned Beatty",
+    "Greta Lind",
+    "Scott Benjaminson"
+   ],
+   "dir": [
+    "David Anspaugh"
+   ]
+  },
   "tt0108065": {
    "checked": "2026-12-15",
    "names": [
@@ -51113,6 +51192,19 @@
    ],
    "dir": [
     "Ian Emes"
+   ]
+  },
+  "tt0117318": {
+   "checked": "2026-12-22",
+   "names": [
+    "Woody Harrelson",
+    "Courtney Love",
+    "Edward Norton",
+    "Brett Harrelson",
+    "Donna Hanover"
+   ],
+   "dir": [
+    "Miloš Forman"
    ]
   },
   "tt0117331": {
@@ -56890,6 +56982,19 @@
     "Bill Paxton"
    ]
   },
+  "tt0265029": {
+   "checked": "2026-12-22",
+   "names": [
+    "Julia Roberts",
+    "John Cusack",
+    "Billy Crystal",
+    "Catherine Zeta-Jones",
+    "Hank Azaria"
+   ],
+   "dir": [
+    "Joe Roth"
+   ]
+  },
   "tt0265086": {
    "checked": "2026-12-17",
    "names": [
@@ -58059,6 +58164,19 @@
    ],
    "dir": [
     "Rob Marshall"
+   ]
+  },
+  "tt0299930": {
+   "checked": "2026-12-22",
+   "names": [
+    "Ben Affleck",
+    "Jennifer Lopez",
+    "Justin Bartha",
+    "Terry Camilleri",
+    "David Backus"
+   ],
+   "dir": [
+    "Martin Brest"
    ]
   },
   "tt0299981": {
@@ -69908,6 +70026,19 @@
    "dir": [
     "Michael Grossman",
     "Robert J. Wilson"
+   ]
+  },
+  "tt1282140": {
+   "checked": "2026-12-22",
+   "names": [
+    "Emma Stone",
+    "Amanda Bynes",
+    "Penn Badgley",
+    "Dan Byrd",
+    "Thomas Haden Church"
+   ],
+   "dir": [
+    "Will Gluck"
    ]
   },
   "tt12838958": {
@@ -83361,6 +83492,19 @@
     "Daniel Attias"
    ]
   },
+  "tt32329539": {
+   "checked": "2026-12-22",
+   "names": [
+    "Matilda Lutz",
+    "Gary Anthony Stennette",
+    "Elena Sanz",
+    "Andrea Scott Méndez",
+    "Isabella Egizi"
+   ],
+   "dir": [
+    "Ángel Gómez Hernández"
+   ]
+  },
   "tt32333324": {
    "checked": "2026-11-19",
    "names": [
@@ -84670,6 +84814,19 @@
     "John Requa"
    ]
   },
+  "tt35538033": {
+   "checked": "2026-12-22",
+   "names": [
+    "Austin Abrams",
+    "Zach Cherry",
+    "Kali Reis",
+    "Paul Walter Hauser",
+    "Will Merrick"
+   ],
+   "dir": [
+    "Zach Cregger"
+   ]
+  },
   "tt3554046": {
    "checked": "2026-11-18",
    "names": [
@@ -85331,6 +85488,19 @@
     "Danny Cannon"
    ]
   },
+  "tt37521114": {
+   "checked": "2026-12-22",
+   "names": [
+    "N'kone Mametja",
+    "Deoudoné Pretorius",
+    "Daniel Janks",
+    "Darron Meyer",
+    "Damien Wantenaar"
+   ],
+   "dir": [
+    "Jem Garrard"
+   ]
+  },
   "tt37522729": {
    "checked": "2026-11-20",
    "names": [
@@ -85724,6 +85894,19 @@
    "dir": [
     "Laura Way",
     "Bindu De Stoppani"
+   ]
+  },
+  "tt39149197": {
+   "checked": "2026-12-22",
+   "names": [
+    "Rinko Kikuchi",
+    "Alberto Guerra",
+    "Alejandro Edda",
+    "You",
+    "Yoh Yoshida"
+   ],
+   "dir": [
+    "Josef Kubota Wladyka"
    ]
   },
   "tt39150120": {
@@ -88823,6 +89006,19 @@
    ],
    "dir": [
     "Joseph Barbera"
+   ]
+  },
+  "tt5941692": {
+   "checked": "2026-12-22",
+   "names": [
+    "Gina Rodriguez",
+    "Thomas Dekker",
+    "Vivian Chan",
+    "Barbarella Pardo",
+    "Cristina Rodlo"
+   ],
+   "dir": [
+    "Catherine Hardwicke"
    ]
   },
   "tt5950044": {
@@ -103283,6 +103479,16 @@
    "y": 1993,
    "rt": 97
   },
+  "tt0108002": {
+   "checked": "2026-12-22",
+   "g": [
+    "Biography",
+    "Drama",
+    "Sport"
+   ],
+   "y": 1993,
+   "rt": 114
+  },
   "tt0108065": {
    "checked": "2026-12-15",
    "g": [
@@ -105102,6 +105308,15 @@
    ],
    "y": 1996,
    "rt": 91
+  },
+  "tt0117318": {
+   "checked": "2026-12-22",
+   "g": [
+    "Biography",
+    "Drama"
+   ],
+   "y": 1996,
+   "rt": 130
   },
   "tt0117331": {
    "checked": "2026-11-18",
@@ -109335,6 +109550,15 @@
    "y": 2001,
    "rt": 100
   },
+  "tt0265029": {
+   "checked": "2026-12-22",
+   "g": [
+    "Comedy",
+    "Romance"
+   ],
+   "y": 2001,
+   "rt": 102
+  },
   "tt0265086": {
    "checked": "2026-12-17",
    "g": [
@@ -110195,6 +110419,16 @@
    ],
    "y": 2002,
    "rt": 113
+  },
+  "tt0299930": {
+   "checked": "2026-12-22",
+   "g": [
+    "Comedy",
+    "Crime",
+    "Romance"
+   ],
+   "y": 2003,
+   "rt": 121
   },
   "tt0299981": {
    "checked": "2026-11-18",
@@ -118831,6 +119065,16 @@
    ],
    "y": 2009,
    "rt": 60
+  },
+  "tt1282140": {
+   "checked": "2026-12-22",
+   "g": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "y": 2010,
+   "rt": 92
   },
   "tt12838958": {
    "checked": "2026-11-18",
@@ -128528,6 +128772,15 @@
    "y": 2014,
    "rt": 45
   },
+  "tt32329539": {
+   "checked": "2026-12-22",
+   "g": [
+    "Horror",
+    "Thriller"
+   ],
+   "y": 2026,
+   "rt": 81
+  },
   "tt32333324": {
    "checked": "2026-11-19",
    "g": [
@@ -129460,6 +129713,14 @@
    "y": 2016,
    "rt": 112
   },
+  "tt35538033": {
+   "checked": "2026-12-22",
+   "g": [
+    "Horror"
+   ],
+   "y": 2026,
+   "rt": 94
+  },
   "tt3554046": {
    "checked": "2026-11-18",
    "g": [
@@ -129932,6 +130193,15 @@
    "y": 2014,
    "rt": 42
   },
+  "tt37521114": {
+   "checked": "2026-12-22",
+   "g": [
+    "Horror",
+    "Thriller"
+   ],
+   "y": 2025,
+   "rt": 96
+  },
   "tt37522729": {
    "checked": "2026-11-20",
    "g": [
@@ -130216,6 +130486,16 @@
    ],
    "y": 2026,
    "rt": 0
+  },
+  "tt39149197": {
+   "checked": "2026-12-22",
+   "g": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "y": 2026,
+   "rt": 122
   },
   "tt39150120": {
    "checked": "2026-11-21",
@@ -132450,6 +132730,16 @@
    ],
    "y": 2002,
    "rt": 75
+  },
+  "tt5941692": {
+   "checked": "2026-12-22",
+   "g": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "y": 2019,
+   "rt": 104
   },
   "tt5950044": {
    "checked": "2026-11-19",
