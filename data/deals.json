@@ -55,12 +55,23 @@
               "votes": 29537,
               "episodes": 10
             },
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
             "genres": [
               "Animation",
               "Comedy"
             ],
             "year": 1997,
-            "runtime": 22
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
           }
         },
         {
@@ -80,12 +91,23 @@
               "votes": 28499,
               "episodes": 10
             },
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
             "genres": [
               "Animation",
               "Comedy"
             ],
             "year": 1997,
-            "runtime": 22
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
           }
         },
         {
@@ -106,12 +128,23 @@
               "votes": 29627,
               "episodes": 10
             },
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
             "genres": [
               "Animation",
               "Comedy"
             ],
             "year": 1997,
-            "runtime": 22
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
           }
         },
         {
@@ -126,12 +159,23 @@
             "id": "tt0121955",
             "rating": 8.7,
             "votes": 455687,
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
             "genres": [
               "Animation",
               "Comedy"
             ],
             "year": 1997,
-            "runtime": 22
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
           }
         },
         {
@@ -152,12 +196,23 @@
               "votes": 16891,
               "episodes": 6
             },
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
             "genres": [
               "Animation",
               "Comedy"
             ],
             "year": 1997,
-            "runtime": 22
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
           }
         },
         {
@@ -178,12 +233,23 @@
               "votes": 20300,
               "episodes": 6
             },
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
             "genres": [
               "Animation",
               "Comedy"
             ],
             "year": 1997,
-            "runtime": 22
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
           }
         },
         {
@@ -203,12 +269,23 @@
               "votes": 32466,
               "episodes": 5
             },
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
             "genres": [
               "Animation",
               "Comedy"
             ],
             "year": 1997,
-            "runtime": 22
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
           }
         },
         {
@@ -228,12 +305,23 @@
               "votes": 13504,
               "episodes": 5
             },
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
             "genres": [
               "Animation",
               "Comedy"
             ],
             "year": 1997,
-            "runtime": 22
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
           }
         },
         {
@@ -70036,12 +70124,22 @@
             "rating": 5.1,
             "votes": 22,
             "manual": true,
+            "cast": [
+              "Tom Sizemore",
+              "Scout Taylor-Compton",
+              "Sean Whalen",
+              "James Duval",
+              "Vernon Wells"
+            ],
             "genres": [
               "Horror",
               "Thriller"
             ],
             "year": 2026,
-            "runtime": 93
+            "runtime": 93,
+            "directors": [
+              "Shawn C. Phillips"
+            ]
           }
         },
         {
