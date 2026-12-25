@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-24T08:07:36.306Z",
+  "updatedAt": "2026-12-25T08:05:46.631Z",
   "deals": [
+    {
+      "id": "/c/1ml5d7aeg255w-flash-sale-essential-holiday-collection-4-movie-bundle",
+      "url": "https://fanflix.co/c/1ml5d7aeg255w-flash-sale-essential-holiday-collection-4-movie-bundle",
+      "banner": "https://img.fanflix.co/T12Y/e3de5df6a9bd2399e06fd61341411fb75482b287e02cf1d8fa5357febfd02157",
+      "bannerFile": "images/1ml5d7aeg255w-flash-sale-essential-holiday-collection-4-movie-bundle--banner.png",
+      "screenshot": "images/1ml5d7aeg255w-flash-sale-essential-holiday-collection-4-movie-bundle.png",
+      "locationScreenshots": {},
+      "bannerAlt": "Essential Holiday 4-Film Bundle - $19.99 - Flash Sale - 1 Day Only!",
+      "bundle": {
+        "count": 4,
+        "price": 19.99,
+        "perItem": 5
+      },
+      "resolutions": {},
+      "title": "ESSENTIAL HOLIDAY 4-FILM COLLECTION",
+      "canSplit": false,
+      "checkoutPrice": "$19.99",
+      "platforms": [
+        "Movies Anywhere"
+      ],
+      "itemCount": 4,
+      "items": [
+        {
+          "title": "The Polar Express",
+          "price": "$5.00",
+          "resolution": "",
+          "image": "https://img.fanflix.co/WB/8fab6c6c4b758b1cee304831fbcf7bc3414ce9cd3f52d42a02643f591e8f2933",
+          "priceFromBundle": true
+        },
+        {
+          "title": "National Lampoon's Christmas Vacation",
+          "price": "$5.00",
+          "resolution": "",
+          "image": "https://img.fanflix.co/WB/a96a6fe69eb5f61e821fb51a0f9f04f20dafe54a63bf9c7d76c06e72859397bb",
+          "priceFromBundle": true
+        },
+        {
+          "title": "Elf",
+          "price": "$5.00",
+          "resolution": "",
+          "image": "https://img.fanflix.co/WB/486efb3b237742918499e0c6ea202ab15990e47501370f615622abbd124b3e00",
+          "priceFromBundle": true
+        },
+        {
+          "title": "A Christmas Story",
+          "price": "$5.00",
+          "resolution": "",
+          "image": "https://img.fanflix.co/WB/5a56020855822fc9fd3b99ca5192417c4420e0043e55e05b639901d843e25ea6",
+          "priceFromBundle": true
+        }
+      ]
+    },
     {
       "id": "/c/1mnl8us6dfp4h-weekend-flash-sale-south-park-sale-2-or-more-starting-at-4-99",
       "url": "https://fanflix.co/c/1mnl8us6dfp4h-weekend-flash-sale-south-park-sale-2-or-more-starting-at-4-99",
