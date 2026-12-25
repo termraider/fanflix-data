@@ -165,7 +165,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/c93e4a7439fcdd57733aaf2d9a95b4216653b966de79d7edd1b1caa679d5fbb0",
           "seasons": 10,
-          "year": 1997
+          "year": 1997,
+          "imdb": {
+            "id": "tt0121955",
+            "rating": 8.7,
+            "votes": 455707,
+            "manual": true,
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1997,
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
+          }
         },
         {
           "title": "South Park Seasons 11-20 Bundle",
@@ -173,7 +196,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/8658e0d59f0920f0943c96e3a6440607a0432813539facb6c17de2e761fb7e48",
           "seasons": 10,
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt0121955",
+            "rating": 8.7,
+            "votes": 455707,
+            "manual": true,
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Isaac Hayes",
+              "Mona Marshall",
+              "April Stewart"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy"
+            ],
+            "year": 1997,
+            "runtime": 22,
+            "directors": [
+              "Trey Parker",
+              "Eric Stough"
+            ]
+          }
         },
         {
           "title": "South Park: Season 21",
@@ -467,7 +513,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/de8c04c3c99aed67fc845a03bdd171bf78bcecf2aa5691742c690cc614273851",
           "year": 2022,
-          "runtime": 59
+          "runtime": 59,
+          "imdb": {
+            "id": "tt15005868",
+            "rating": 7.5,
+            "votes": 14083,
+            "manual": true,
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "April Stewart",
+              "Mona Marshall",
+              "Kimberly Brooks"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2021,
+            "runtime": 57,
+            "directors": [
+              "Trey Parker"
+            ]
+          }
         },
         {
           "title": "South Park: Post COVID: The Return of COVID",
@@ -475,7 +543,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/799e6b2e13a1bc534f7da32a67862e4a9e59c55fa581daafa0806bc66434bf9e",
           "year": 2022,
-          "runtime": 62
+          "runtime": 62,
+          "imdb": {
+            "id": "tt16375288",
+            "rating": 7.5,
+            "votes": 9777,
+            "manual": true,
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "April Stewart",
+              "Kimberly Brooks",
+              "Adrien Beard"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2021,
+            "runtime": 62,
+            "directors": [
+              "Trey Parker"
+            ]
+          }
         },
         {
           "title": "South Park: The Streaming Wars, Part 1",
@@ -483,7 +573,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/626f43a75e6b9e874ae29f1283213271e7d2d1c6a6e0e41da0d693b03d02c1d7",
           "year": 2022,
-          "runtime": 48
+          "runtime": 48,
+          "imdb": {
+            "id": "tt15783698",
+            "rating": 6.8,
+            "votes": 7071,
+            "manual": true,
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "April Stewart",
+              "Kimberly Brooks",
+              "Adrien Beard"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2022,
+            "runtime": 48,
+            "directors": [
+              "Trey Parker"
+            ]
+          }
         },
         {
           "title": "South Park: The Streaming Wars, Part 2",
@@ -491,7 +603,29 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/9f5496e7b4f9528661622b11b27e984c43c3529f6f09349432b921703415b41e",
           "year": 2022,
-          "runtime": 51
+          "runtime": 51,
+          "imdb": {
+            "id": "tt21198156",
+            "rating": 6.7,
+            "votes": 4816,
+            "manual": true,
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "April Stewart",
+              "Kimberly Brooks",
+              "Adrien Beard"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2022,
+            "runtime": 51,
+            "directors": [
+              "Trey Parker"
+            ]
+          }
         },
         {
           "title": "South Park: Bigger, Longer & Uncut - Remastered",
@@ -528,7 +662,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/PARAMOUNT/c5ad353887adf73ef4e6f7e85d4539d7b5a6e2ea93ae8031270ff6755fae6f86",
           "year": 1999,
-          "runtime": 81
+          "runtime": 81,
+          "imdb": {
+            "id": "tt0158983",
+            "rating": 7.7,
+            "votes": 225667,
+            "manual": true,
+            "cast": [
+              "Trey Parker",
+              "Matt Stone",
+              "Mary Kay Bergman",
+              "Isaac Hayes",
+              "Jesse Brant Howell"
+            ],
+            "genres": [
+              "Animation",
+              "Comedy",
+              "Fantasy"
+            ],
+            "year": 1999,
+            "runtime": 81,
+            "directors": [
+              "Trey Parker"
+            ]
+          }
         }
       ]
     },

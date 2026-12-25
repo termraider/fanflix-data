@@ -28201,6 +28201,11 @@
    "votes": 19088,
    "checked": "2026-12-23"
   },
+  "tt0121955": {
+   "rating": 8.7,
+   "votes": 455707,
+   "checked": "2026-12-25"
+  },
   "tt0123950": {
    "rating": 5.9,
    "votes": 5417,
@@ -28235,6 +28240,11 @@
    "rating": 3.8,
    "votes": 2881,
    "checked": "2026-12-21"
+  },
+  "tt0158983": {
+   "rating": 7.7,
+   "votes": 225667,
+   "checked": "2026-12-25"
   },
   "tt0166792": {
    "rating": 7.7,
@@ -29116,6 +29126,11 @@
    "votes": 121154,
    "checked": "2026-12-25"
   },
+  "tt15005868": {
+   "rating": 7.5,
+   "votes": 14083,
+   "checked": "2026-12-25"
+  },
   "tt1509833": {
    "rating": 6.8,
    "votes": 205,
@@ -29146,6 +29161,11 @@
    "votes": 76354,
    "checked": "2026-12-22"
   },
+  "tt15783698": {
+   "rating": 6.8,
+   "votes": 7071,
+   "checked": "2026-12-25"
+  },
   "tt15800378": {
    "rating": 5.2,
    "votes": 173,
@@ -29170,6 +29190,11 @@
    "rating": 7.9,
    "votes": 824455,
    "checked": "2026-12-24"
+  },
+  "tt16375288": {
+   "rating": 7.5,
+   "votes": 9777,
+   "checked": "2026-12-25"
   },
   "tt1695826": {
    "rating": 7.1,
@@ -29280,6 +29305,11 @@
    "rating": 5.6,
    "votes": 356185,
    "checked": "2026-12-23"
+  },
+  "tt21198156": {
+   "rating": 6.7,
+   "votes": 4816,
+   "checked": "2026-12-25"
   },
   "tt21445686": {
    "rating": 7.5,
@@ -73876,6 +73906,19 @@
     "Seth Gordon"
    ]
   },
+  "tt15005868": {
+   "checked": "2026-12-25",
+   "names": [
+    "Trey Parker",
+    "Matt Stone",
+    "April Stewart",
+    "Mona Marshall",
+    "Kimberly Brooks"
+   ],
+   "dir": [
+    "Trey Parker"
+   ]
+  },
   "tt15012044": {
    "checked": "2026-12-10",
    "names": [
@@ -74748,6 +74791,19 @@
     "Robert Lorenz"
    ]
   },
+  "tt15783698": {
+   "checked": "2026-12-25",
+   "names": [
+    "Trey Parker",
+    "Matt Stone",
+    "April Stewart",
+    "Kimberly Brooks",
+    "Adrien Beard"
+   ],
+   "dir": [
+    "Trey Parker"
+   ]
+  },
   "tt1578873": {
    "checked": "2026-12-04",
    "names": [
@@ -75597,6 +75653,19 @@
    ],
    "dir": [
     "Nima Nourizadeh"
+   ]
+  },
+  "tt16375288": {
+   "checked": "2026-12-25",
+   "names": [
+    "Trey Parker",
+    "Matt Stone",
+    "April Stewart",
+    "Kimberly Brooks",
+    "Adrien Beard"
+   ],
+   "dir": [
+    "Trey Parker"
    ]
   },
   "tt16375952": {
@@ -79112,6 +79181,19 @@
    ],
    "dir": [
     "Eli Roth"
+   ]
+  },
+  "tt21198156": {
+   "checked": "2026-12-25",
+   "names": [
+    "Trey Parker",
+    "Matt Stone",
+    "April Stewart",
+    "Kimberly Brooks",
+    "Adrien Beard"
+   ],
+   "dir": [
+    "Trey Parker"
    ]
   },
   "tt21222434": {
@@ -122565,6 +122647,15 @@
    "y": 2011,
    "rt": 98
   },
+  "tt15005868": {
+   "checked": "2026-12-25",
+   "g": [
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2021,
+   "rt": 57
+  },
   "tt15012044": {
    "checked": "2026-12-10",
    "g": [
@@ -123197,6 +123288,15 @@
    "y": 2023,
    "rt": 106
   },
+  "tt15783698": {
+   "checked": "2026-12-25",
+   "g": [
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2022,
+   "rt": 48
+  },
   "tt1578873": {
    "checked": "2026-12-04",
    "g": [
@@ -123797,6 +123897,15 @@
    ],
    "y": 2012,
    "rt": 88
+  },
+  "tt16375288": {
+   "checked": "2026-12-25",
+   "g": [
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2021,
+   "rt": 62
   },
   "tt16375952": {
    "checked": "2026-11-18",
@@ -126358,6 +126467,15 @@
    ],
    "y": 2018,
    "rt": 105
+  },
+  "tt21198156": {
+   "checked": "2026-12-25",
+   "g": [
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2022,
+   "rt": 51
   },
   "tt21222434": {
    "checked": "2026-11-20",
