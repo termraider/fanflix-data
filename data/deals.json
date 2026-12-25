@@ -1845,7 +1845,31 @@
             "Fandango at Home"
           ],
           "year": 1997,
-          "runtime": 89
+          "runtime": 89,
+          "imdb": {
+            "id": "tt0091431",
+            "rating": 6.9,
+            "votes": 25091,
+            "manual": true,
+            "cast": [
+              "Jackie Chan",
+              "Alan Tam",
+              "Lola Forner",
+              "Rosamund Kwan",
+              "Ken Boyle"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy"
+            ],
+            "year": 1986,
+            "runtime": 88,
+            "directors": [
+              "Jackie Chan",
+              "Eric Tsang"
+            ]
+          }
         },
         {
           "title": "The Accidental Spy",
@@ -2570,7 +2594,30 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/261b2208-e02c-43c2-9df8-739715278d19-2x3.png",
           "year": 2015,
-          "runtime": 111
+          "runtime": 111,
+          "imdb": {
+            "id": "tt1981677",
+            "rating": 7.1,
+            "votes": 356032,
+            "manual": true,
+            "cast": [
+              "Anna Kendrick",
+              "Brittany Snow",
+              "Rebel Wilson",
+              "Anna Camp",
+              "Skylar Astin"
+            ],
+            "genres": [
+              "Comedy",
+              "Music",
+              "Romance"
+            ],
+            "year": 2012,
+            "runtime": 112,
+            "directors": [
+              "Jason Moore"
+            ]
+          }
         },
         {
           "title": "Sisters (Unrated)",
@@ -2829,7 +2876,31 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/4551f02e-b0ed-46b6-9e90-9a34d3b3a8a9-2x3.png",
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt1482459",
+            "rating": 6.4,
+            "votes": 148164,
+            "manual": true,
+            "cast": [
+              "Zac Efron",
+              "Taylor Swift",
+              "Danny DeVito",
+              "Ed Helms",
+              "Betty White"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2012,
+            "runtime": 86,
+            "directors": [
+              "Chris Renaud",
+              "Kyle Balda"
+            ]
+          }
         },
         {
           "title": "Paul (Unrated)",
@@ -3467,7 +3538,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/5d196a91-e94f-4f71-9e9a-1be770a6cfee-2x3.png",
-          "year": 1993
+          "year": 1993,
+          "imdb": {
+            "id": "tt0106613",
+            "rating": 4.3,
+            "votes": 9665,
+            "manual": true,
+            "cast": [
+              "Burt Reynolds",
+              "Norman D. Golden II",
+              "Ruby Dee",
+              "Holland Taylor",
+              "Ray Sharkey"
+            ],
+            "genres": [
+              "Comedy",
+              "Crime",
+              "Family"
+            ],
+            "year": 1993,
+            "runtime": 97,
+            "directors": [
+              "Henry Winkler"
+            ]
+          }
         },
         {
           "title": "Cop and A Half: New Recruit",
@@ -6580,7 +6674,36 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2024
+          "year": 2024,
+          "imdb": {
+            "id": "tt13111078",
+            "rating": 7.9,
+            "votes": 111175,
+            "manual": true,
+            "season": {
+              "n": 2,
+              "rating": 8,
+              "votes": 22250,
+              "episodes": 8
+            },
+            "cast": [
+              "Zoe Saldaña",
+              "Laysla De Oliveira",
+              "Dave Annable",
+              "Jill Wagner",
+              "LaMonica Garrett"
+            ],
+            "genres": [
+              "Action",
+              "Thriller"
+            ],
+            "year": 2023,
+            "runtime": 42,
+            "directors": [
+              "Michael Friedman",
+              "John Hillcoat"
+            ]
+          }
         },
         {
           "title": "Jack Ryan: Shadow Recruit",
@@ -44199,7 +44322,31 @@
               "resolution": "HD",
               "year": 1997,
               "runtime": 89,
-              "image": "https://img.fanflix.co/PARAMOUNT/96f9256039dee230bf9dbea757cf3288ac7ecb337c7babfe761e6e41f572ad72"
+              "image": "https://img.fanflix.co/PARAMOUNT/96f9256039dee230bf9dbea757cf3288ac7ecb337c7babfe761e6e41f572ad72",
+              "imdb": {
+                "id": "tt0091431",
+                "rating": 6.9,
+                "votes": 25091,
+                "manual": true,
+                "cast": [
+                  "Jackie Chan",
+                  "Alan Tam",
+                  "Lola Forner",
+                  "Rosamund Kwan",
+                  "Ken Boyle"
+                ],
+                "genres": [
+                  "Action",
+                  "Adventure",
+                  "Comedy"
+                ],
+                "year": 1986,
+                "runtime": 88,
+                "directors": [
+                  "Jackie Chan",
+                  "Eric Tsang"
+                ]
+              }
             },
             {
               "title": "The Accidental Spy",

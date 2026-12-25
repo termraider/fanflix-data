@@ -27886,6 +27886,11 @@
    "votes": 112261,
    "checked": "2026-12-23"
   },
+  "tt0091431": {
+   "rating": 6.9,
+   "votes": 25091,
+   "checked": "2026-12-25"
+  },
   "tt0091635": {
    "rating": 5.9,
    "votes": 47926,
@@ -28004,6 +28009,11 @@
   "tt0106544": {
    "rating": 6.1,
    "votes": 4946,
+   "checked": "2026-12-25"
+  },
+  "tt0106613": {
+   "rating": 4.3,
+   "votes": 9665,
    "checked": "2026-12-25"
   },
   "tt0106639": {
@@ -29126,6 +29136,11 @@
    "votes": 121154,
    "checked": "2026-12-25"
   },
+  "tt1482459": {
+   "rating": 6.4,
+   "votes": 148164,
+   "checked": "2026-12-25"
+  },
   "tt15005868": {
    "rating": 7.5,
    "votes": 14083,
@@ -29265,6 +29280,11 @@
    "rating": 8.6,
    "votes": 30,
    "checked": "2026-12-21"
+  },
+  "tt1981677": {
+   "rating": 7.1,
+   "votes": 356032,
+   "checked": "2026-12-25"
   },
   "tt1984279": {
    "rating": 3.1,
@@ -45455,6 +45475,20 @@
     "Frank Oz"
    ]
   },
+  "tt0091431": {
+   "checked": "2026-12-25",
+   "names": [
+    "Jackie Chan",
+    "Alan Tam",
+    "Lola Forner",
+    "Rosamund Kwan",
+    "Ken Boyle"
+   ],
+   "dir": [
+    "Jackie Chan",
+    "Eric Tsang"
+   ]
+  },
   "tt0091499": {
    "checked": "2026-11-20",
    "names": [
@@ -48968,6 +49002,19 @@
    ],
    "dir": [
     "Uli Edel"
+   ]
+  },
+  "tt0106613": {
+   "checked": "2026-12-25",
+   "names": [
+    "Burt Reynolds",
+    "Norman D. Golden II",
+    "Ruby Dee",
+    "Holland Taylor",
+    "Ray Sharkey"
+   ],
+   "dir": [
+    "Henry Winkler"
    ]
   },
   "tt0106639": {
@@ -73626,6 +73673,20 @@
    ],
    "dir": [
     "Martin Wood"
+   ]
+  },
+  "tt1482459": {
+   "checked": "2026-12-25",
+   "names": [
+    "Zac Efron",
+    "Taylor Swift",
+    "Danny DeVito",
+    "Ed Helms",
+    "Betty White"
+   ],
+   "dir": [
+    "Chris Renaud",
+    "Kyle Balda"
    ]
   },
   "tt14825736": {
@@ -101942,6 +102003,16 @@
    "y": 1986,
    "rt": 94
   },
+  "tt0091431": {
+   "checked": "2026-12-25",
+   "g": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "y": 1986,
+   "rt": 88
+  },
   "tt0091499": {
    "checked": "2026-11-20",
    "g": [
@@ -104482,6 +104553,16 @@
    ],
    "y": 1994,
    "rt": 82
+  },
+  "tt0106613": {
+   "checked": "2026-12-25",
+   "g": [
+    "Comedy",
+    "Crime",
+    "Family"
+   ],
+   "y": 1993,
+   "rt": 97
   },
   "tt0106639": {
    "checked": "2026-11-18",
@@ -122449,6 +122530,16 @@
    ],
    "y": 2021,
    "rt": 87
+  },
+  "tt1482459": {
+   "checked": "2026-12-25",
+   "g": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2012,
+   "rt": 86
   },
   "tt14825736": {
    "checked": "2026-11-20",
