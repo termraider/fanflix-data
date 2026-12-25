@@ -27936,6 +27936,11 @@
    "votes": 16474,
    "checked": "2026-12-19"
   },
+  "tt0074483": {
+   "rating": 6.7,
+   "votes": 54045,
+   "checked": "2026-12-25"
+  },
   "tt0074805": {
    "rating": 6.5,
    "votes": 1031,
@@ -27944,6 +27949,11 @@
   "tt0075572": {
    "rating": 8.4,
    "votes": 20438,
+   "checked": "2026-12-25"
+  },
+  "tt0076070": {
+   "rating": 6.4,
+   "votes": 27867,
    "checked": "2026-12-25"
   },
   "tt0076138": {
@@ -28161,6 +28171,11 @@
    "votes": 12905,
    "checked": "2026-12-25"
   },
+  "tt0094747": {
+   "rating": 7.1,
+   "votes": 14598,
+   "checked": "2026-12-25"
+  },
   "tt0094947": {
    "rating": 7.5,
    "votes": 81438,
@@ -28205,6 +28220,11 @@
    "rating": 7.5,
    "votes": 464535,
    "checked": "2026-12-22"
+  },
+  "tt0100514": {
+   "rating": 5.9,
+   "votes": 32342,
+   "checked": "2026-12-25"
   },
   "tt0100618": {
    "rating": 4.3,
@@ -42083,6 +42103,19 @@
     "Michael Schultz"
    ]
   },
+  "tt0074483": {
+   "checked": "2026-12-25",
+   "names": [
+    "Clint Eastwood",
+    "Tyne Daly",
+    "Harry Guardino",
+    "Bradford Dillman",
+    "John Mitchum"
+   ],
+   "dir": [
+    "James Fargo"
+   ]
+  },
   "tt0074751": {
    "checked": "2026-11-18",
    "names": [
@@ -42409,6 +42442,19 @@
    ],
    "dir": [
     "Jim Henson"
+   ]
+  },
+  "tt0076070": {
+   "checked": "2026-12-25",
+   "names": [
+    "Clint Eastwood",
+    "Sondra Locke",
+    "Pat Hingle",
+    "William Prince",
+    "Bill McKinney"
+   ],
+   "dir": [
+    "Clint Eastwood"
    ]
   },
   "tt0076138": {
@@ -46540,6 +46586,19 @@
     "Mike Nichols"
    ]
   },
+  "tt0094747": {
+   "checked": "2026-12-25",
+   "names": [
+    "Forest Whitaker",
+    "Diane Venora",
+    "Michael Zelniker",
+    "Samuel E. Wright",
+    "Keith David"
+   ],
+   "dir": [
+    "Clint Eastwood"
+   ]
+  },
   "tt0094764": {
    "checked": "2026-11-21",
    "names": [
@@ -47847,6 +47906,19 @@
    ],
    "dir": [
     "Dennis Dugan"
+   ]
+  },
+  "tt0100514": {
+   "checked": "2026-12-25",
+   "names": [
+    "Clint Eastwood",
+    "Charlie Sheen",
+    "Raul Julia",
+    "Sonia Braga",
+    "Tom Skerritt"
+   ],
+   "dir": [
+    "Clint Eastwood"
    ]
   },
   "tt0100557": {
@@ -99926,6 +99998,16 @@
    "y": 1976,
    "rt": 97
   },
+  "tt0074483": {
+   "checked": "2026-12-25",
+   "g": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "y": 1976,
+   "rt": 96
+  },
   "tt0074751": {
    "checked": "2026-11-18",
    "g": [
@@ -100159,6 +100241,16 @@
    ],
    "y": 1977,
    "rt": 48
+  },
+  "tt0076070": {
+   "checked": "2026-12-25",
+   "g": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "y": 1977,
+   "rt": 109
   },
   "tt0076138": {
    "checked": "2026-11-18",
@@ -103129,6 +103221,16 @@
    "y": 1988,
    "rt": 106
   },
+  "tt0094747": {
+   "checked": "2026-12-25",
+   "g": [
+    "Biography",
+    "Drama",
+    "Music"
+   ],
+   "y": 1988,
+   "rt": 161
+  },
   "tt0094764": {
    "checked": "2026-11-21",
    "g": [
@@ -104076,6 +104178,16 @@
    ],
    "y": 1990,
    "rt": 81
+  },
+  "tt0100514": {
+   "checked": "2026-12-25",
+   "g": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "y": 1990,
+   "rt": 120
   },
   "tt0100557": {
    "checked": "2026-11-18",

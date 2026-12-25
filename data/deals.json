@@ -114908,7 +114908,7 @@
       "bannerFile": "images/1lu5zey65fz51-clint-eastwood-43-film-bundle--banner.png",
       "screenshot": "images/1lu5zey65fz51-clint-eastwood-43-film-bundle.png",
       "locationScreenshots": {},
-      "bannerAlt": "",
+      "bannerAlt": "The Ultimate Clint Eastwood 43-Film Collection - $44.99 - 1 Day Only",
       "bundle": null,
       "resolutions": {},
       "title": "The Ultimate Clint Eastwood 43-Film Collection (HD, UHD)",
@@ -114978,7 +114978,30 @@
           "title": "Bird (A Film by Clint Eastwood)",
           "price": "",
           "resolution": "",
-          "image": "https://img.fanflix.co/martwork/wb/6956e6f2-ef89-4c00-9b12-cdc44494e358-2x3.png"
+          "image": "https://img.fanflix.co/martwork/wb/6956e6f2-ef89-4c00-9b12-cdc44494e358-2x3.png",
+          "imdb": {
+            "id": "tt0094747",
+            "rating": 7.1,
+            "votes": 14598,
+            "manual": true,
+            "cast": [
+              "Forest Whitaker",
+              "Diane Venora",
+              "Michael Zelniker",
+              "Samuel E. Wright",
+              "Keith David"
+            ],
+            "genres": [
+              "Biography",
+              "Drama",
+              "Music"
+            ],
+            "year": 1988,
+            "runtime": 161,
+            "directors": [
+              "Clint Eastwood"
+            ]
+          }
         },
         {
           "title": "Blood Work",
@@ -115179,7 +115202,30 @@
           "title": "The Enforcer",
           "price": "",
           "resolution": "",
-          "image": "https://img.fanflix.co/martwork/wb/03708cac-34ec-444c-90ab-3a7b8c6fd888-2x3.png"
+          "image": "https://img.fanflix.co/martwork/wb/03708cac-34ec-444c-90ab-3a7b8c6fd888-2x3.png",
+          "imdb": {
+            "id": "tt0074483",
+            "rating": 6.7,
+            "votes": 54045,
+            "manual": true,
+            "cast": [
+              "Clint Eastwood",
+              "Tyne Daly",
+              "Harry Guardino",
+              "Bradford Dillman",
+              "John Mitchum"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Thriller"
+            ],
+            "year": 1976,
+            "runtime": 96,
+            "directors": [
+              "James Fargo"
+            ]
+          }
         },
         {
           "title": "Every Which Way But Loose",
@@ -115240,7 +115286,30 @@
           "title": "The Gauntlet",
           "price": "",
           "resolution": "",
-          "image": "https://img.fanflix.co/martwork/wb/c8e5ef70-bdeb-45a4-b5e8-f4de2f852d09-2x3.png"
+          "image": "https://img.fanflix.co/martwork/wb/c8e5ef70-bdeb-45a4-b5e8-f4de2f852d09-2x3.png",
+          "imdb": {
+            "id": "tt0076070",
+            "rating": 6.4,
+            "votes": 27867,
+            "manual": true,
+            "cast": [
+              "Clint Eastwood",
+              "Sondra Locke",
+              "Pat Hingle",
+              "William Prince",
+              "Bill McKinney"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Thriller"
+            ],
+            "year": 1977,
+            "runtime": 109,
+            "directors": [
+              "Clint Eastwood"
+            ]
+          }
         },
         {
           "title": "Gran Torino",
@@ -115772,7 +115841,30 @@
           "title": "The Rookie",
           "price": "",
           "resolution": "",
-          "image": "https://img.fanflix.co/martwork/wb/5e87e91d-5f91-40c5-b454-9a4897cd3dc1-2x3.png"
+          "image": "https://img.fanflix.co/martwork/wb/5e87e91d-5f91-40c5-b454-9a4897cd3dc1-2x3.png",
+          "imdb": {
+            "id": "tt0100514",
+            "rating": 5.9,
+            "votes": 32342,
+            "manual": true,
+            "cast": [
+              "Clint Eastwood",
+              "Charlie Sheen",
+              "Raul Julia",
+              "Sonia Braga",
+              "Tom Skerritt"
+            ],
+            "genres": [
+              "Action",
+              "Crime",
+              "Drama"
+            ],
+            "year": 1990,
+            "runtime": 120,
+            "directors": [
+              "Clint Eastwood"
+            ]
+          }
         },
         {
           "title": "Space Cowboys",
