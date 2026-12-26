@@ -1261,7 +1261,7 @@ function viewDeal(slug, q) {
         h('div', { class: 'art' }, img(BASE + d.bannerFile, `${d.name} banner`, 'bimg')),
         h('div', { class: 'info' },
           h('div', { class: 'tags' },
-            d.live ? h('span', { class: 'badge b-green' }, d.endsAt ? `live · ends ${shortDate(d.endsAt)}` : 'live') : h('span', { class: 'badge b-ended' }, 'ended'),
+            d.live ? h('span', { class: 'badge b-green' }, !d.endsAt ? 'live' : d.endsAt < new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }) ? 'live · could end any time' : `live · ends ${shortDate(d.endsAt)}`) : h('span', { class: 'badge b-ended' }, 'ended'),
             d.hidden ? h('span', { class: 'badge b-gold' }, '🤫 hidden deal · email only') : '',
             isFlash(d) ? h('span', { class: 'badge b-red' }, 'flash sale') : null,
             h('span', { class: 'badge b-line' }, kindShort(d)),
