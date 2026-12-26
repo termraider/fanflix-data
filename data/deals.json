@@ -1,143 +1,6 @@
 {
-  "updatedAt": "2026-12-25T23:16:55.615Z",
+  "updatedAt": "2026-12-26T08:16:38.793Z",
   "deals": [
-    {
-      "id": "/c/1ml5d7aeg255w-flash-sale-essential-holiday-collection-4-movie-bundle",
-      "url": "https://fanflix.co/c/1ml5d7aeg255w-flash-sale-essential-holiday-collection-4-movie-bundle",
-      "banner": "https://img.fanflix.co/T12Y/e3de5df6a9bd2399e06fd61341411fb75482b287e02cf1d8fa5357febfd02157",
-      "bannerFile": "images/1ml5d7aeg255w-flash-sale-essential-holiday-collection-4-movie-bundle--banner.png",
-      "screenshot": "images/1ml5d7aeg255w-flash-sale-essential-holiday-collection-4-movie-bundle.png",
-      "locationScreenshots": {},
-      "bannerAlt": "Essential Holiday 4-Film Bundle - $19.99 - Flash Sale - 1 Day Only!",
-      "bundle": {
-        "count": 4,
-        "price": 19.99,
-        "perItem": 5
-      },
-      "resolutions": {},
-      "title": "ESSENTIAL HOLIDAY 4-FILM COLLECTION",
-      "canSplit": false,
-      "checkoutPrice": "$19.99",
-      "platforms": [
-        "Movies Anywhere"
-      ],
-      "itemCount": 4,
-      "items": [
-        {
-          "title": "The Polar Express",
-          "price": "$5.00",
-          "resolution": "",
-          "image": "https://img.fanflix.co/WB/8fab6c6c4b758b1cee304831fbcf7bc3414ce9cd3f52d42a02643f591e8f2933",
-          "priceFromBundle": true,
-          "imdb": {
-            "id": "tt0338348",
-            "rating": 6.6,
-            "votes": 279927,
-            "cast": [
-              "Tom Hanks",
-              "Chris Coppola",
-              "Michael Jeter",
-              "Leslie Zemeckis",
-              "Eddie Deezen"
-            ],
-            "genres": [
-              "Adventure",
-              "Animation",
-              "Family"
-            ],
-            "year": 2004,
-            "runtime": 100,
-            "directors": [
-              "Robert Zemeckis"
-            ]
-          }
-        },
-        {
-          "title": "National Lampoon's Christmas Vacation",
-          "price": "$5.00",
-          "resolution": "",
-          "image": "https://img.fanflix.co/WB/a96a6fe69eb5f61e821fb51a0f9f04f20dafe54a63bf9c7d76c06e72859397bb",
-          "priceFromBundle": true,
-          "imdb": {
-            "id": "tt0097958",
-            "rating": 7.5,
-            "votes": 255021,
-            "cast": [
-              "Chevy Chase",
-              "Beverly D'Angelo",
-              "Juliette Lewis",
-              "Johnny Galecki",
-              "John Randolph"
-            ],
-            "genres": [
-              "Comedy"
-            ],
-            "year": 1989,
-            "runtime": 97,
-            "directors": [
-              "Jeremiah S. Chechik"
-            ]
-          }
-        },
-        {
-          "title": "Elf",
-          "price": "$5.00",
-          "resolution": "",
-          "image": "https://img.fanflix.co/WB/486efb3b237742918499e0c6ea202ab15990e47501370f615622abbd124b3e00",
-          "priceFromBundle": true,
-          "imdb": {
-            "id": "tt0319343",
-            "rating": 7.1,
-            "votes": 357999,
-            "cast": [
-              "Will Ferrell",
-              "James Caan",
-              "Bob Newhart",
-              "Zooey Deschanel",
-              "Edward Asner"
-            ],
-            "genres": [
-              "Adventure",
-              "Comedy",
-              "Family"
-            ],
-            "year": 2003,
-            "runtime": 97,
-            "directors": [
-              "Jon Favreau"
-            ]
-          }
-        },
-        {
-          "title": "A Christmas Story",
-          "price": "$5.00",
-          "resolution": "",
-          "image": "https://img.fanflix.co/WB/5a56020855822fc9fd3b99ca5192417c4420e0043e55e05b639901d843e25ea6",
-          "priceFromBundle": true,
-          "imdb": {
-            "id": "tt0085334",
-            "rating": 7.9,
-            "votes": 182608,
-            "cast": [
-              "Peter Billingsley",
-              "Melinda Dillon",
-              "Darren McGavin",
-              "Scott Schwartz",
-              "Jean Shepherd"
-            ],
-            "genres": [
-              "Comedy",
-              "Family"
-            ],
-            "year": 1983,
-            "runtime": 93,
-            "directors": [
-              "Bob Clark"
-            ]
-          }
-        }
-      ]
-    },
     {
       "id": "/c/1mnl8us6dfp4h-weekend-flash-sale-south-park-sale-2-or-more-starting-at-4-99",
       "url": "https://fanflix.co/c/1mnl8us6dfp4h-weekend-flash-sale-south-park-sale-2-or-more-starting-at-4-99",
@@ -87763,8 +87626,8 @@
       "bannerAlt": "Holiday Movies & More! Starting at $4.99 ea",
       "bundle": null,
       "resolutions": {
-        "UHD": 76,
-        "HD": 53
+        "UHD": 70,
+        "HD": 51
       },
       "title": "Holiday Movies & More! - Starting at $4.99 ea",
       "canSplit": true,
@@ -87773,260 +87636,8 @@
         "Fandango at Home",
         "Movies Anywhere"
       ],
-      "itemCount": 129,
+      "itemCount": 121,
       "items": [
-        {
-          "title": "Bullet Train",
-          "price": "$6.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/SPHE/ea7e226453b284451303fe304affb22e271eba196b5aaa5ebaf405e7dc3f4671",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2022,
-          "imdb": {
-            "id": "tt12593682",
-            "rating": 7.3,
-            "votes": 555834,
-            "cast": [
-              "Brad Pitt",
-              "Joey King",
-              "Aaron Taylor-Johnson",
-              "Brian Tyree Henry",
-              "Andrew Koji"
-            ],
-            "genres": [
-              "Action",
-              "Comedy",
-              "Thriller"
-            ],
-            "year": 2022,
-            "runtime": 127,
-            "directors": [
-              "David Leitch"
-            ]
-          }
-        },
-        {
-          "title": "The Devil's Own",
-          "price": "$4.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/sphe/ced65cc5-9807-4f0e-9ea9-6dd88f73f2a7-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 1997,
-          "imdb": {
-            "id": "tt0118972",
-            "rating": 6.2,
-            "votes": 79654,
-            "cast": [
-              "Harrison Ford",
-              "Brad Pitt",
-              "Margaret Colin",
-              "Rubén Blades",
-              "Treat Williams"
-            ],
-            "genres": [
-              "Action",
-              "Crime",
-              "Drama"
-            ],
-            "year": 1997,
-            "runtime": 111,
-            "directors": [
-              "Alan J. Pakula"
-            ]
-          }
-        },
-        {
-          "title": "Fury",
-          "price": "$6.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/sphe/8647063a-08eb-4feb-8cd3-0b34f422da4e-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2014,
-          "imdb": {
-            "id": "tt2713180",
-            "rating": 7.6,
-            "votes": 625565,
-            "cast": [
-              "Brad Pitt",
-              "Shia LaBeouf",
-              "Logan Lerman",
-              "Michael Peña",
-              "Jon Bernthal"
-            ],
-            "genres": [
-              "Action",
-              "Drama",
-              "War"
-            ],
-            "year": 2014,
-            "runtime": 134,
-            "directors": [
-              "David Ayer"
-            ]
-          }
-        },
-        {
-          "title": "Legends of the Fall",
-          "price": "$4.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/sphe/3aee27f3-862a-473b-97f5-feb9dfc4fefe-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 1994,
-          "imdb": {
-            "id": "tt0110322",
-            "rating": 7.5,
-            "votes": 204041,
-            "cast": [
-              "Brad Pitt",
-              "Anthony Hopkins",
-              "Aidan Quinn",
-              "Julia Ormond",
-              "Henry Thomas"
-            ],
-            "genres": [
-              "Drama",
-              "Romance",
-              "War"
-            ],
-            "year": 1994,
-            "runtime": 133,
-            "directors": [
-              "Edward Zwick"
-            ]
-          }
-        },
-        {
-          "title": "Moneyball",
-          "price": "$4.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/sphe/808456ab-5336-4229-ae15-0a86f1d7622a-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2011,
-          "imdb": {
-            "id": "tt1210166",
-            "rating": 7.6,
-            "votes": 522024,
-            "cast": [
-              "Brad Pitt",
-              "Robin Wright",
-              "Jonah Hill",
-              "Philip Seymour Hoffman",
-              "Chris Pratt"
-            ],
-            "genres": [
-              "Biography",
-              "Drama",
-              "Sport"
-            ],
-            "year": 2011,
-            "runtime": 133,
-            "directors": [
-              "Bennett Miller"
-            ]
-          }
-        },
-        {
-          "title": "Once Upon A Time in Hollywood",
-          "price": "$7.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/sphe/db1248be-5355-4e89-acf0-8dd67f297e4e-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2019,
-          "imdb": {
-            "id": "tt7131622",
-            "rating": 7.6,
-            "votes": 992980,
-            "cast": [
-              "Leonardo DiCaprio",
-              "Brad Pitt",
-              "Margot Robbie",
-              "Emile Hirsch",
-              "Margaret Qualley"
-            ],
-            "genres": [
-              "Comedy",
-              "Drama"
-            ],
-            "year": 2019,
-            "runtime": 161,
-            "directors": [
-              "Quentin Tarantino"
-            ]
-          }
-        },
-        {
-          "title": "A River Runs Through It",
-          "price": "$7.99",
-          "resolution": "HD",
-          "image": "https://img.fanflix.co/martwork/sphe/57deb41d-2839-4d62-b467-969fcb0f9c89-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 1992,
-          "imdb": {
-            "id": "tt0105265",
-            "rating": 7.2,
-            "votes": 72980,
-            "cast": [
-              "Craig Sheffer",
-              "Brad Pitt",
-              "Tom Skerritt",
-              "Brenda Blethyn",
-              "Emily Lloyd"
-            ],
-            "genres": [
-              "Drama"
-            ],
-            "year": 1992,
-            "runtime": 123,
-            "directors": [
-              "Robert Redford"
-            ]
-          }
-        },
-        {
-          "title": "Snatch",
-          "price": "$4.99",
-          "resolution": "UHD",
-          "image": "https://img.fanflix.co/martwork/sphe/9629246d-cb9b-429e-b39f-cc283ca375bc-2x3.png",
-          "platforms": [
-            "Movies Anywhere"
-          ],
-          "year": 2000,
-          "imdb": {
-            "id": "tt0208092",
-            "rating": 8.2,
-            "votes": 993392,
-            "cast": [
-              "Jason Statham",
-              "Brad Pitt",
-              "Stephen Graham",
-              "Vinnie Jones",
-              "Ade"
-            ],
-            "genres": [
-              "Comedy",
-              "Crime"
-            ],
-            "year": 2000,
-            "runtime": 102,
-            "directors": [
-              "Guy Ritchie"
-            ]
-          }
-        },
         {
           "title": "The Angry Birds Movie",
           "price": "$9.99",
@@ -114909,11 +114520,15 @@
       "screenshot": "images/1lu5zey65fz51-clint-eastwood-43-film-bundle.png",
       "locationScreenshots": {},
       "bannerAlt": "The Ultimate Clint Eastwood 43-Film Collection - $44.99 - 1 Day Only",
-      "bundle": null,
+      "bundle": {
+        "count": 43,
+        "price": 44.99,
+        "perItem": 1.05
+      },
       "resolutions": {},
       "title": "The Ultimate Clint Eastwood 43-Film Collection (HD, UHD)",
       "canSplit": false,
-      "checkoutPrice": "$44.99",
+      "checkoutPrice": "$79.99",
       "platforms": [
         "Movies Anywhere"
       ],
@@ -114921,9 +114536,10 @@
       "items": [
         {
           "title": "American Sniper",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/efbb0c3b-56ae-42fe-b7f6-74662963fb10-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt2179136",
             "rating": 7.3,
@@ -114949,9 +114565,10 @@
         },
         {
           "title": "Any Which Way You Can",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/3932b2a7-5f3a-4106-8dd6-5f1a2a12c227-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0080377",
             "rating": 6.1,
@@ -114976,9 +114593,10 @@
         },
         {
           "title": "Bird (A Film by Clint Eastwood)",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/6956e6f2-ef89-4c00-9b12-cdc44494e358-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0094747",
             "rating": 7.1,
@@ -115005,9 +114623,10 @@
         },
         {
           "title": "Blood Work",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/eb535b30-fc2d-42a9-9308-0cd15ca33891-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0309377",
             "rating": 6.4,
@@ -115033,9 +114652,10 @@
         },
         {
           "title": "The Bridges of Madison County",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/e8179d40-2b09-4fe4-b210-8f7205b88cb0-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0112579",
             "rating": 7.6,
@@ -115060,9 +114680,10 @@
         },
         {
           "title": "Bronco Billy",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/046e1a60-66d3-474e-b531-6deeda7662de-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0080472",
             "rating": 6.2,
@@ -115088,9 +114709,10 @@
         },
         {
           "title": "City Heat",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/a41b637e-998b-4861-881b-832129270e2f-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0087062",
             "rating": 5.5,
@@ -115116,9 +114738,10 @@
         },
         {
           "title": "Cry Macho",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/WB/84a44358e71cd3544489769db1aed4845b6d0b368e0ba442673a513357fd0c97",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt1924245",
             "rating": 5.7,
@@ -115143,9 +114766,10 @@
         },
         {
           "title": "The Dead Pool",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/f2448e40-f24a-48cb-a838-b60c6195efac-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0094963",
             "rating": 6.3,
@@ -115171,9 +114795,10 @@
         },
         {
           "title": "Dirty Harry",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/WB/04e54b9c6dd639c9d1590670b273e5a613e2e794e8ef715a8960fec86cf6a1e1",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0066999",
             "rating": 7.7,
@@ -115200,9 +114825,10 @@
         },
         {
           "title": "The Enforcer",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/03708cac-34ec-444c-90ab-3a7b8c6fd888-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0074483",
             "rating": 6.7,
@@ -115229,9 +114855,10 @@
         },
         {
           "title": "Every Which Way But Loose",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/f3327593-8be9-467a-a57d-669213371948-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0077523",
             "rating": 6.3,
@@ -115256,9 +114883,10 @@
         },
         {
           "title": "Firefox",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/2eb98b8b-868f-4aa2-b003-16c78fdc38c0-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0083943",
             "rating": 5.9,
@@ -115284,9 +114912,10 @@
         },
         {
           "title": "The Gauntlet",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/c8e5ef70-bdeb-45a4-b5e8-f4de2f852d09-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0076070",
             "rating": 6.4,
@@ -115313,9 +114942,10 @@
         },
         {
           "title": "Gran Torino",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/dc8d9fdf-1646-407b-a4a7-53f6083ad00b-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt1205489",
             "rating": 8.1,
@@ -115339,9 +114969,10 @@
         },
         {
           "title": "Heartbreak Ridge",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/269ae20a-5fee-4b78-a442-7ef27097ec15-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0091187",
             "rating": 6.8,
@@ -115366,9 +114997,10 @@
         },
         {
           "title": "Hereafter",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/66681b72-5473-462c-ba40-b42e6dd4aaa3-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt1212419",
             "rating": 6.5,
@@ -115394,9 +115026,10 @@
         },
         {
           "title": "Honkytonk Man",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/cd116794-89e9-4c2c-bd91-103af8a29d3d-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0084088",
             "rating": 6.6,
@@ -115422,9 +115055,10 @@
         },
         {
           "title": "Invictus",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/40dde85c-70cc-45e1-9ff9-c526b4e89892-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt1057500",
             "rating": 7.3,
@@ -115450,9 +115084,10 @@
         },
         {
           "title": "J. Edgar",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/467ed68d-0790-4792-aa99-77c82fd376c7-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt1616195",
             "rating": 6.5,
@@ -115478,9 +115113,10 @@
         },
         {
           "title": "Jersey Boys",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/1b88fe5a-72c3-41e7-8aad-c19f8a788db7-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt1742044",
             "rating": 6.8,
@@ -115506,9 +115142,10 @@
         },
         {
           "title": "Juror #2",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/WB/1e899817d65070c92750e20fc7dff5eb7b0870537a40449adeeb6658a6e00b93",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt27403986",
             "rating": 7,
@@ -115534,9 +115171,10 @@
         },
         {
           "title": "Letters from Iwo Jima",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/074af224-4fbe-426a-a797-545de6adc162-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0498380",
             "rating": 7.8,
@@ -115562,9 +115200,10 @@
         },
         {
           "title": "Magnum Force",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/a6465c7a-8dd7-4e90-b607-629523336307-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0070355",
             "rating": 7.2,
@@ -115590,9 +115229,10 @@
         },
         {
           "title": "Midnight in the Garden of Good and Evil",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/43dcef12-62d7-4dfa-b4b8-8e77668637a0-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0119668",
             "rating": 6.6,
@@ -115618,9 +115258,10 @@
         },
         {
           "title": "Million Dollar Baby",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/ff1f1aac-e630-4339-b418-79d7932fb2c7-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0405159",
             "rating": 8.1,
@@ -115645,9 +115286,10 @@
         },
         {
           "title": "The Mule",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/d9b4ca8c-224b-4dc8-a09a-b42deb0c7e95-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt7959026",
             "rating": 7,
@@ -115673,9 +115315,10 @@
         },
         {
           "title": "Mystic River",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/d6e5f166-0635-4a2a-a376-2ae122fe2d85-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0327056",
             "rating": 7.9,
@@ -115701,9 +115344,10 @@
         },
         {
           "title": "The Outlaw Josey Wales",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/WB/645add58a336f29fcca25a7bbabc410e9643639e89018f8c069282cf2849295b",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0075029",
             "rating": 7.8,
@@ -115728,9 +115372,10 @@
         },
         {
           "title": "Pale Rider",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/WB/a536ff81853bfcdc91d44e95093d10b9a7d327cb44bd2757a2a0ab64f21c79e5",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0089767",
             "rating": 7.3,
@@ -115755,9 +115400,10 @@
         },
         {
           "title": "A Perfect World",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/54ab0bcd-00ce-40e4-bbc3-20cd2c905a62-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0107808",
             "rating": 7.5,
@@ -115783,9 +115429,10 @@
         },
         {
           "title": "Pink Cadillac",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/e6912cd5-ee8a-429e-af4c-3fa0ff9aced8-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0098097",
             "rating": 5.4,
@@ -115811,9 +115458,10 @@
         },
         {
           "title": "Richard Jewell",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/045cfa76-a685-4ba0-8737-05a440e7efbd-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt3513548",
             "rating": 7.5,
@@ -115839,9 +115487,10 @@
         },
         {
           "title": "The Rookie",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/5e87e91d-5f91-40c5-b454-9a4897cd3dc1-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0100514",
             "rating": 5.9,
@@ -115868,9 +115517,10 @@
         },
         {
           "title": "Space Cowboys",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/bbea56d3-9405-4763-9c7c-5c64136b6f9c-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0186566",
             "rating": 6.5,
@@ -115896,9 +115546,10 @@
         },
         {
           "title": "Sudden Impact",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/767902b5-3e59-4493-a60c-87bf5a09d391-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0086383",
             "rating": 6.6,
@@ -115924,9 +115575,10 @@
         },
         {
           "title": "Sully",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/353fbabd-c383-460d-9a2b-7fabe5a47c11-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt3263904",
             "rating": 7.4,
@@ -115952,9 +115604,10 @@
         },
         {
           "title": "The 15:17 To Paris",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/9843354c-5d3e-432b-ab6d-01732a8425b1-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt6802308",
             "rating": 5.3,
@@ -115980,9 +115633,10 @@
         },
         {
           "title": "Tightrope",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/ed2423ea-f7ee-4ea7-96df-e62c824c0e34-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0088272",
             "rating": 6.3,
@@ -116009,9 +115663,10 @@
         },
         {
           "title": "Trouble With The Curve",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/5087fc29-7270-4e99-9d85-ab67694c27b2-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt2083383",
             "rating": 6.8,
@@ -116037,9 +115692,10 @@
         },
         {
           "title": "True Crime",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/f8f70d5a-1aa1-4b32-833d-6d3e2b25ee6c-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0139668",
             "rating": 6.6,
@@ -116065,9 +115721,10 @@
         },
         {
           "title": "Unforgiven",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/fc74bafe-933b-49df-884a-db7b90d58b5c-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0105695",
             "rating": 8.2,
@@ -116092,9 +115749,10 @@
         },
         {
           "title": "White Hunter, Black Heart",
-          "price": "",
+          "price": "$1.05",
           "resolution": "",
           "image": "https://img.fanflix.co/martwork/wb/49d5998e-e8b5-4c9b-9188-8824257317dd-2x3.png",
+          "priceFromBundle": true,
           "imdb": {
             "id": "tt0100928",
             "rating": 6.5,
