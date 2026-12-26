@@ -304640,16 +304640,12 @@
     "hidden": true,
     "screenshot": "images/1lu5zey65fz51-clint-eastwood-43-film-bundle.png",
     "locationScreenshots": {},
-    "bundle": {
-      "count": 43,
-      "price": 44.99,
-      "perItem": 1.05
-    },
+    "bundle": null,
     "resolutions": {},
     "items": [
       {
         "title": "American Sniper",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/efbb0c3b-56ae-42fe-b7f6-74662963fb10-2x3.png",
         "imdb": {
@@ -304677,7 +304673,7 @@
       },
       {
         "title": "Any Which Way You Can",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/3932b2a7-5f3a-4106-8dd6-5f1a2a12c227-2x3.png",
         "imdb": {
@@ -304704,7 +304700,7 @@
       },
       {
         "title": "Bird (A Film by Clint Eastwood)",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/6956e6f2-ef89-4c00-9b12-cdc44494e358-2x3.png",
         "imdb": {
@@ -304733,7 +304729,7 @@
       },
       {
         "title": "Blood Work",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/eb535b30-fc2d-42a9-9308-0cd15ca33891-2x3.png",
         "imdb": {
@@ -304761,7 +304757,7 @@
       },
       {
         "title": "The Bridges of Madison County",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/e8179d40-2b09-4fe4-b210-8f7205b88cb0-2x3.png",
         "imdb": {
@@ -304788,7 +304784,7 @@
       },
       {
         "title": "Bronco Billy",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/046e1a60-66d3-474e-b531-6deeda7662de-2x3.png",
         "imdb": {
@@ -304816,7 +304812,7 @@
       },
       {
         "title": "City Heat",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/a41b637e-998b-4861-881b-832129270e2f-2x3.png",
         "imdb": {
@@ -304844,7 +304840,7 @@
       },
       {
         "title": "Cry Macho",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/WB/84a44358e71cd3544489769db1aed4845b6d0b368e0ba442673a513357fd0c97",
         "imdb": {
@@ -304871,7 +304867,7 @@
       },
       {
         "title": "The Dead Pool",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/f2448e40-f24a-48cb-a838-b60c6195efac-2x3.png",
         "imdb": {
@@ -304899,7 +304895,7 @@
       },
       {
         "title": "Dirty Harry",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/WB/04e54b9c6dd639c9d1590670b273e5a613e2e794e8ef715a8960fec86cf6a1e1",
         "imdb": {
@@ -304928,7 +304924,7 @@
       },
       {
         "title": "The Enforcer",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/03708cac-34ec-444c-90ab-3a7b8c6fd888-2x3.png",
         "imdb": {
@@ -304957,7 +304953,7 @@
       },
       {
         "title": "Every Which Way But Loose",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/f3327593-8be9-467a-a57d-669213371948-2x3.png",
         "imdb": {
@@ -304984,7 +304980,7 @@
       },
       {
         "title": "Firefox",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/2eb98b8b-868f-4aa2-b003-16c78fdc38c0-2x3.png",
         "imdb": {
@@ -305012,7 +305008,7 @@
       },
       {
         "title": "The Gauntlet",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/c8e5ef70-bdeb-45a4-b5e8-f4de2f852d09-2x3.png",
         "imdb": {
@@ -305041,7 +305037,7 @@
       },
       {
         "title": "Gran Torino",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/dc8d9fdf-1646-407b-a4a7-53f6083ad00b-2x3.png",
         "imdb": {
@@ -305067,7 +305063,7 @@
       },
       {
         "title": "Heartbreak Ridge",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/269ae20a-5fee-4b78-a442-7ef27097ec15-2x3.png",
         "imdb": {
@@ -305094,7 +305090,7 @@
       },
       {
         "title": "Hereafter",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/66681b72-5473-462c-ba40-b42e6dd4aaa3-2x3.png",
         "imdb": {
@@ -305122,7 +305118,7 @@
       },
       {
         "title": "Honkytonk Man",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/cd116794-89e9-4c2c-bd91-103af8a29d3d-2x3.png",
         "imdb": {
@@ -305150,7 +305146,7 @@
       },
       {
         "title": "Invictus",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/40dde85c-70cc-45e1-9ff9-c526b4e89892-2x3.png",
         "imdb": {
@@ -305178,7 +305174,7 @@
       },
       {
         "title": "J. Edgar",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/467ed68d-0790-4792-aa99-77c82fd376c7-2x3.png",
         "imdb": {
@@ -305206,7 +305202,7 @@
       },
       {
         "title": "Jersey Boys",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/1b88fe5a-72c3-41e7-8aad-c19f8a788db7-2x3.png",
         "imdb": {
@@ -305234,7 +305230,7 @@
       },
       {
         "title": "Juror #2",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/WB/1e899817d65070c92750e20fc7dff5eb7b0870537a40449adeeb6658a6e00b93",
         "imdb": {
@@ -305262,7 +305258,7 @@
       },
       {
         "title": "Letters from Iwo Jima",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/074af224-4fbe-426a-a797-545de6adc162-2x3.png",
         "imdb": {
@@ -305290,7 +305286,7 @@
       },
       {
         "title": "Magnum Force",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/a6465c7a-8dd7-4e90-b607-629523336307-2x3.png",
         "imdb": {
@@ -305318,7 +305314,7 @@
       },
       {
         "title": "Midnight in the Garden of Good and Evil",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/43dcef12-62d7-4dfa-b4b8-8e77668637a0-2x3.png",
         "imdb": {
@@ -305346,7 +305342,7 @@
       },
       {
         "title": "Million Dollar Baby",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/ff1f1aac-e630-4339-b418-79d7932fb2c7-2x3.png",
         "imdb": {
@@ -305373,7 +305369,7 @@
       },
       {
         "title": "The Mule",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/d9b4ca8c-224b-4dc8-a09a-b42deb0c7e95-2x3.png",
         "imdb": {
@@ -305401,7 +305397,7 @@
       },
       {
         "title": "Mystic River",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/d6e5f166-0635-4a2a-a376-2ae122fe2d85-2x3.png",
         "imdb": {
@@ -305429,7 +305425,7 @@
       },
       {
         "title": "The Outlaw Josey Wales",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/WB/645add58a336f29fcca25a7bbabc410e9643639e89018f8c069282cf2849295b",
         "imdb": {
@@ -305456,7 +305452,7 @@
       },
       {
         "title": "Pale Rider",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/WB/a536ff81853bfcdc91d44e95093d10b9a7d327cb44bd2757a2a0ab64f21c79e5",
         "imdb": {
@@ -305483,7 +305479,7 @@
       },
       {
         "title": "A Perfect World",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/54ab0bcd-00ce-40e4-bbc3-20cd2c905a62-2x3.png",
         "imdb": {
@@ -305511,7 +305507,7 @@
       },
       {
         "title": "Pink Cadillac",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/e6912cd5-ee8a-429e-af4c-3fa0ff9aced8-2x3.png",
         "imdb": {
@@ -305539,7 +305535,7 @@
       },
       {
         "title": "Richard Jewell",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/045cfa76-a685-4ba0-8737-05a440e7efbd-2x3.png",
         "imdb": {
@@ -305567,7 +305563,7 @@
       },
       {
         "title": "The Rookie",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/5e87e91d-5f91-40c5-b454-9a4897cd3dc1-2x3.png",
         "imdb": {
@@ -305596,7 +305592,7 @@
       },
       {
         "title": "Space Cowboys",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/bbea56d3-9405-4763-9c7c-5c64136b6f9c-2x3.png",
         "imdb": {
@@ -305624,7 +305620,7 @@
       },
       {
         "title": "Sudden Impact",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/767902b5-3e59-4493-a60c-87bf5a09d391-2x3.png",
         "imdb": {
@@ -305652,7 +305648,7 @@
       },
       {
         "title": "Sully",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/353fbabd-c383-460d-9a2b-7fabe5a47c11-2x3.png",
         "imdb": {
@@ -305680,7 +305676,7 @@
       },
       {
         "title": "The 15:17 To Paris",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/9843354c-5d3e-432b-ab6d-01732a8425b1-2x3.png",
         "imdb": {
@@ -305708,7 +305704,7 @@
       },
       {
         "title": "Tightrope",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/ed2423ea-f7ee-4ea7-96df-e62c824c0e34-2x3.png",
         "imdb": {
@@ -305737,7 +305733,7 @@
       },
       {
         "title": "Trouble With The Curve",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/5087fc29-7270-4e99-9d85-ab67694c27b2-2x3.png",
         "imdb": {
@@ -305765,7 +305761,7 @@
       },
       {
         "title": "True Crime",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/f8f70d5a-1aa1-4b32-833d-6d3e2b25ee6c-2x3.png",
         "imdb": {
@@ -305793,7 +305789,7 @@
       },
       {
         "title": "Unforgiven",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/fc74bafe-933b-49df-884a-db7b90d58b5c-2x3.png",
         "imdb": {
@@ -305820,7 +305816,7 @@
       },
       {
         "title": "White Hunter, Black Heart",
-        "price": "$1.05",
+        "price": "",
         "resolution": "",
         "image": "https://img.fanflix.co/martwork/wb/49d5998e-e8b5-4c9b-9188-8824257317dd-2x3.png",
         "imdb": {
