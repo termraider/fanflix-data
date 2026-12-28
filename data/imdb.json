@@ -1292,6 +1292,12 @@
    "votes": 295450,
    "checked": "2026-12-22"
   },
+  "m|alarum|2025": {
+   "id": "tt31456973",
+   "rating": 3.3,
+   "votes": 5448,
+   "checked": "2026-12-28"
+  },
   "m|alex cross|2012": {
    "id": "tt1712170",
    "rating": 5.2,
@@ -5394,6 +5400,12 @@
    "votes": 15761,
    "checked": "2026-12-22"
   },
+  "m|crossworlds|1998": {
+   "id": "tt0115985",
+   "rating": 5.3,
+   "votes": 3417,
+   "checked": "2026-12-28"
+  },
   "m|crouching tiger hidden dragon|2001": {
    "id": "tt0190332",
    "rating": 7.8,
@@ -8890,6 +8902,12 @@
    "votes": 56481,
    "checked": "2026-12-25"
   },
+  "m|girl with all the gifts|2017": {
+   "id": "tt4547056",
+   "rating": 6.6,
+   "votes": 70586,
+   "checked": "2026-12-28"
+  },
   "m|girl with the dragon tattoo|2011": {
    "id": "tt1568346",
    "rating": 7.8,
@@ -9403,6 +9421,14 @@
    "rating": 6.8,
    "votes": 33973,
    "checked": "2026-12-25"
+  },
+  "m|grindhouse death proof|2007": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
+  "m|grindhouse planet terror|2007": {
+   "none": true,
+   "checked": "2026-12-28"
   },
   "m|groundhog day|1993": {
    "id": "tt0107048",
@@ -10713,6 +10739,12 @@
    "rating": 6.6,
    "votes": 436340,
    "checked": "2026-12-25"
+  },
+  "m|hunger games sunrise on the reaping|2026": {
+   "id": "tt32558705",
+   "rating": 7.4,
+   "votes": 76906,
+   "checked": "2026-12-28"
   },
   "m|hunger games the ballad of songbirds and snakes|2023": {
    "id": "tt10545296",
@@ -17716,6 +17748,12 @@
    "votes": 201350,
    "checked": "2026-12-25"
   },
+  "m|punisher war zone|2008": {
+   "id": "tt0450314",
+   "rating": 5.9,
+   "votes": 72629,
+   "checked": "2026-12-28"
+  },
   "m|pure country pure heart|2016": {
    "id": "tt6148766",
    "rating": 6.2,
@@ -21114,6 +21152,12 @@
    "votes": 1096,
    "checked": "2026-12-28"
   },
+  "m|steel dawn|1987": {
+   "id": "tt0094033",
+   "rating": 5.1,
+   "votes": 6125,
+   "checked": "2026-12-28"
+  },
   "m|steel magnolias|1989": {
    "id": "tt0098384",
    "rating": 7.3,
@@ -21893,6 +21937,10 @@
    "rating": 7.4,
    "votes": 546689,
    "checked": "2026-12-22"
+  },
+  "m|terminator 2 judgement day|1991": {
+   "none": true,
+   "checked": "2026-12-28"
   },
   "m|terminator 2 judgment day|1991": {
    "id": "tt0103064",
@@ -46595,6 +46643,19 @@
     "Howard Deutch"
    ]
   },
+  "tt0094033": {
+   "checked": "2026-12-28",
+   "names": [
+    "Patrick Swayze",
+    "Lisa Niemi",
+    "Anthony Zerbe",
+    "Christopher Neame",
+    "Brion James"
+   ],
+   "dir": [
+    "Lance Hool"
+   ]
+  },
   "tt0094138": {
    "checked": "2026-11-18",
    "names": [
@@ -52192,6 +52253,19 @@
    ],
    "dir": [
     "Andrew Fleming"
+   ]
+  },
+  "tt0115985": {
+   "checked": "2026-12-28",
+   "names": [
+    "Rutger Hauer",
+    "Josh Charles",
+    "Stuart Wilson",
+    "Andrea Roth",
+    "Perry Anzilotti"
+   ],
+   "dir": [
+    "Krishna Rao"
    ]
   },
   "tt0115986": {
@@ -64311,6 +64385,19 @@
    ],
    "dir": [
     "Eli Roth"
+   ]
+  },
+  "tt0450314": {
+   "checked": "2026-12-28",
+   "names": [
+    "Ray Stevenson",
+    "Dominic West",
+    "Julie Benz",
+    "Doug Hutchison",
+    "Colin Salmon"
+   ],
+   "dir": [
+    "Lexi Alexander"
    ]
   },
   "tt0450385": {
@@ -84866,6 +84953,19 @@
     "Kerry Bellessa"
    ]
   },
+  "tt31456973": {
+   "checked": "2026-12-28",
+   "names": [
+    "Scott Eastwood",
+    "Sylvester Stallone",
+    "Willa Fitzgerald",
+    "Mike Colter",
+    "D.W. Moffett"
+   ],
+   "dir": [
+    "Michael Polish"
+   ]
+  },
   "tt3147316": {
    "checked": "2026-11-21",
    "names": [
@@ -85525,6 +85625,19 @@
    ],
    "dir": [
     "Anthony Maras"
+   ]
+  },
+  "tt32558705": {
+   "checked": "2026-12-28",
+   "names": [
+    "Joseph Zada",
+    "Jesse Plemons",
+    "Ralph Fiennes",
+    "Smylie Bradwell",
+    "Kara Tointon"
+   ],
+   "dir": [
+    "Francis Lawrence"
    ]
   },
   "tt32565484": {
@@ -88706,6 +88819,19 @@
    ],
    "dir": [
     "Yann Demange"
+   ]
+  },
+  "tt4547056": {
+   "checked": "2026-12-28",
+   "names": [
+    "Sennia Nanua",
+    "Fisayo Akinade",
+    "Dominique Tipper",
+    "Paddy Considine",
+    "Anamaria Marinca"
+   ],
+   "dir": [
+    "Colm McCarthy"
    ]
   },
   "tt4552118": {
@@ -103303,6 +103429,16 @@
    "y": 1987,
    "rt": 95
   },
+  "tt0094033": {
+   "checked": "2026-12-28",
+   "g": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "y": 1987,
+   "rt": 100
+  },
   "tt0094138": {
    "checked": "2026-11-18",
    "g": [
@@ -107359,6 +107495,16 @@
    ],
    "y": 1996,
    "rt": 101
+  },
+  "tt0115985": {
+   "checked": "2026-12-28",
+   "g": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "y": 1996,
+   "rt": 91
   },
   "tt0115986": {
    "checked": "2026-11-18",
@@ -116217,6 +116363,16 @@
    ],
    "y": 2005,
    "rt": 93
+  },
+  "tt0450314": {
+   "checked": "2026-12-28",
+   "g": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "y": 2008,
+   "rt": 103
   },
   "tt0450385": {
    "checked": "2026-11-21",
@@ -131095,6 +131251,16 @@
    "y": 2024,
    "rt": 90
   },
+  "tt31456973": {
+   "checked": "2026-12-28",
+   "g": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "y": 2025,
+   "rt": 95
+  },
   "tt3147316": {
    "checked": "2026-11-21",
    "g": [
@@ -131559,6 +131725,16 @@
    ],
    "y": 2026,
    "rt": 100
+  },
+  "tt32558705": {
+   "checked": "2026-12-28",
+   "g": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "y": 2026,
+   "rt": 158
   },
   "tt32565484": {
    "checked": "2026-11-20",
@@ -133833,6 +134009,16 @@
     "Drama"
    ],
    "y": 2018,
+   "rt": 111
+  },
+  "tt4547056": {
+   "checked": "2026-12-28",
+   "g": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "y": 2016,
    "rt": 111
   },
   "tt4552118": {
