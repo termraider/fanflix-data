@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:21:27.326Z",
+  "updatedAt": "2026-12-28T20:09:19.399Z",
   "deals": [
     {
       "id": "/c/1mnlbtr7l996z-flash-sale-yellowstone-complete-series",
@@ -369,8 +369,8 @@
       "bannerFile": "images/1mne4nz50tz22-sunrise-sale-3-or-more-starting-at-3-99-ea--banner.png",
       "screenshot": "images/1mne4nz50tz22-sunrise-sale-3-or-more-starting-at-3-99-ea.png",
       "locationScreenshots": {
-        "Movies Anywhere": "images/1mne4nz50tz22-sunrise-sale-3-or-more-starting-at-3-99-ea--movies-anywhere.png",
-        "Fandango at Home": "images/1mne4nz50tz22-sunrise-sale-3-or-more-starting-at-3-99-ea--fandango-at-home.png"
+        "Fandango at Home": "images/1mne4nz50tz22-sunrise-sale-3-or-more-starting-at-3-99-ea--fandango-at-home.png",
+        "Movies Anywhere": "images/1mne4nz50tz22-sunrise-sale-3-or-more-starting-at-3-99-ea--movies-anywhere.png"
       },
       "bannerAlt": "Sunrise Sale - 3 or more starting at $3.99 ea",
       "bundle": null,
@@ -383,8 +383,8 @@
       "canSplit": true,
       "checkoutPrice": "",
       "platforms": [
-        "Movies Anywhere",
-        "Fandango at Home"
+        "Fandango at Home",
+        "Movies Anywhere"
       ],
       "itemCount": 55,
       "items": [
