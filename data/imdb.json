@@ -28318,6 +28318,11 @@
    "votes": 144362,
    "checked": "2026-12-22"
   },
+  "tt0103064": {
+   "rating": 8.6,
+   "votes": 1316019,
+   "checked": "2026-12-28"
+  },
   "tt0103359": {
    "rating": 9,
    "votes": 141845,
@@ -29198,6 +29203,11 @@
    "votes": 19148,
    "checked": "2026-12-24"
   },
+  "tt1028528": {
+   "rating": 7,
+   "votes": 339306,
+   "checked": "2026-12-28"
+  },
   "tt10326928": {
    "rating": 5.3,
    "votes": 8468,
@@ -29242,6 +29252,11 @@
    "rating": 7.5,
    "votes": 15051,
    "checked": "2026-12-25"
+  },
+  "tt1077258": {
+   "rating": 7,
+   "votes": 236005,
+   "checked": "2026-12-28"
   },
   "tt1097636": {
    "rating": 6.5,
@@ -67988,6 +68003,19 @@
     "Jim Strouse"
    ]
   },
+  "tt1028528": {
+   "checked": "2026-12-28",
+   "names": [
+    "Kurt Russell",
+    "Zoë Bell",
+    "Rosario Dawson",
+    "Vanessa Ferlito",
+    "Sydney Tamiia Poitier"
+   ],
+   "dir": [
+    "Quentin Tarantino"
+   ]
+  },
   "tt1028532": {
    "checked": "2026-11-20",
    "names": [
@@ -68842,6 +68870,19 @@
    ],
    "dir": [
     "Don Michael Paul"
+   ]
+  },
+  "tt1077258": {
+   "checked": "2026-12-28",
+   "names": [
+    "Rose McGowan",
+    "Freddy Rodríguez",
+    "Josh Brolin",
+    "Marley Shelton",
+    "Jeff Fahey"
+   ],
+   "dir": [
+    "Robert Rodriguez"
    ]
   },
   "tt1077368": {
@@ -118981,6 +119022,15 @@
    "y": 2023,
    "rt": 104
   },
+  "tt1028528": {
+   "checked": "2026-12-28",
+   "g": [
+    "Drama",
+    "Thriller"
+   ],
+   "y": 2007,
+   "rt": 127
+  },
   "tt1028532": {
    "checked": "2026-11-20",
    "g": [
@@ -119613,6 +119663,16 @@
    ],
    "y": 2019,
    "rt": 103
+  },
+  "tt1077258": {
+   "checked": "2026-12-28",
+   "g": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "y": 2007,
+   "rt": 105
   },
   "tt1077368": {
    "checked": "2026-11-18",

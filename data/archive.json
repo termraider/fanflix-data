@@ -307526,7 +307526,30 @@
         "image": "https://img.fanflix.co/LG/6fc56602a043560cf0806c758309940db52adcdd472685f250e65d93adf820f8",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt0103064",
+          "rating": 8.6,
+          "votes": 1316019,
+          "manual": true,
+          "cast": [
+            "Arnold Schwarzenegger",
+            "Linda Hamilton",
+            "Edward Furlong",
+            "Robert Patrick",
+            "Earl Boen"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "year": 1991,
+          "runtime": 137,
+          "directors": [
+            "James Cameron"
+          ]
+        }
       },
       {
         "title": "Raw Deal",
@@ -307953,7 +307976,29 @@
         "image": "https://img.fanflix.co/LG/979232a41d383df72685e9cf62d3f8d42923fee34956ecdc26fa2dddfd9e1af1",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1028528",
+          "rating": 7,
+          "votes": 339306,
+          "manual": true,
+          "cast": [
+            "Kurt Russell",
+            "Zoë Bell",
+            "Rosario Dawson",
+            "Vanessa Ferlito",
+            "Sydney Tamiia Poitier"
+          ],
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "year": 2007,
+          "runtime": 127,
+          "directors": [
+            "Quentin Tarantino"
+          ]
+        }
       },
       {
         "title": "Grindhouse: Planet Terror",
@@ -307963,7 +308008,30 @@
         "image": "https://img.fanflix.co/LG/24bf1805ff69cf08efe78c737a6fbe493556a36cc3b4b4597d3ffb11549e4cd4",
         "platforms": [
           "Movies Anywhere"
-        ]
+        ],
+        "imdb": {
+          "id": "tt1077258",
+          "rating": 7,
+          "votes": 236005,
+          "manual": true,
+          "cast": [
+            "Rose McGowan",
+            "Freddy Rodríguez",
+            "Josh Brolin",
+            "Marley Shelton",
+            "Jeff Fahey"
+          ],
+          "genres": [
+            "Action",
+            "Comedy",
+            "Horror"
+          ],
+          "year": 2007,
+          "runtime": 105,
+          "directors": [
+            "Robert Rodriguez"
+          ]
+        }
       },
       {
         "title": "Crossworlds",

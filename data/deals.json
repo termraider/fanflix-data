@@ -1700,7 +1700,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 1991
+          "year": 1991,
+          "imdb": {
+            "id": "tt0103064",
+            "rating": 8.6,
+            "votes": 1316019,
+            "manual": true,
+            "cast": [
+              "Arnold Schwarzenegger",
+              "Linda Hamilton",
+              "Edward Furlong",
+              "Robert Patrick",
+              "Earl Boen"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi"
+            ],
+            "year": 1991,
+            "runtime": 137,
+            "directors": [
+              "James Cameron"
+            ]
+          }
         },
         {
           "title": "Raw Deal",
@@ -2127,7 +2150,29 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt1028528",
+            "rating": 7,
+            "votes": 339306,
+            "manual": true,
+            "cast": [
+              "Kurt Russell",
+              "Zoë Bell",
+              "Rosario Dawson",
+              "Vanessa Ferlito",
+              "Sydney Tamiia Poitier"
+            ],
+            "genres": [
+              "Drama",
+              "Thriller"
+            ],
+            "year": 2007,
+            "runtime": 127,
+            "directors": [
+              "Quentin Tarantino"
+            ]
+          }
         },
         {
           "title": "Grindhouse: Planet Terror",
@@ -2137,7 +2182,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2007
+          "year": 2007,
+          "imdb": {
+            "id": "tt1077258",
+            "rating": 7,
+            "votes": 236005,
+            "manual": true,
+            "cast": [
+              "Rose McGowan",
+              "Freddy Rodríguez",
+              "Josh Brolin",
+              "Marley Shelton",
+              "Jeff Fahey"
+            ],
+            "genres": [
+              "Action",
+              "Comedy",
+              "Horror"
+            ],
+            "year": 2007,
+            "runtime": 105,
+            "directors": [
+              "Robert Rodriguez"
+            ]
+          }
         },
         {
           "title": "Crossworlds",
