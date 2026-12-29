@@ -33,7 +33,35 @@
           "image": "https://img.fanflix.co/WB/ee55128d7b58a32f27221c19af83855a58ca18adca32725623f1ddc73f0c9b8c",
           "seasons": 1,
           "year": 1995,
-          "runtime": 114
+          "runtime": 114,
+          "imdb": {
+            "id": "tt0112084",
+            "rating": 8.4,
+            "votes": 11406,
+            "manual": true,
+            "season": {
+              "n": 1,
+              "rating": 7.7,
+              "votes": 1251,
+              "episodes": 4
+            },
+            "cast": [
+              "Bob Odenkirk",
+              "David Cross",
+              "John Ennis",
+              "Jay Johnston",
+              "Paul F. Tompkins"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1995,
+            "runtime": 30,
+            "directors": [
+              "John Moffitt",
+              "Troy Miller"
+            ]
+          }
         },
         {
           "title": "Mr. Show: Season 2",
@@ -42,7 +70,35 @@
           "image": "https://img.fanflix.co/WB/63771dcf6c07fa09fe89d4a78958a748007b324a3ce45ae9affabff0974fb9df",
           "seasons": 1,
           "year": 1996,
-          "runtime": 168
+          "runtime": 168,
+          "imdb": {
+            "id": "tt0112084",
+            "rating": 8.4,
+            "votes": 11406,
+            "manual": true,
+            "season": {
+              "n": 2,
+              "rating": 8.2,
+              "votes": 1242,
+              "episodes": 6
+            },
+            "cast": [
+              "Bob Odenkirk",
+              "David Cross",
+              "John Ennis",
+              "Jay Johnston",
+              "Paul F. Tompkins"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1995,
+            "runtime": 30,
+            "directors": [
+              "John Moffitt",
+              "Troy Miller"
+            ]
+          }
         },
         {
           "title": "Mr. Show: Season 3",
@@ -51,7 +107,35 @@
           "image": "https://img.fanflix.co/WB/a710559b7b90e49ed4a2a9b0d45e4031d3db4b25efc180c34c7b828e855d06cd",
           "seasons": 1,
           "year": 1997,
-          "runtime": 270
+          "runtime": 270,
+          "imdb": {
+            "id": "tt0112084",
+            "rating": 8.4,
+            "votes": 11406,
+            "manual": true,
+            "season": {
+              "n": 3,
+              "rating": 8.4,
+              "votes": 1550,
+              "episodes": 10
+            },
+            "cast": [
+              "Bob Odenkirk",
+              "David Cross",
+              "John Ennis",
+              "Jay Johnston",
+              "Paul F. Tompkins"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1995,
+            "runtime": 30,
+            "directors": [
+              "John Moffitt",
+              "Troy Miller"
+            ]
+          }
         },
         {
           "title": "Mr. Show: Season 4",
@@ -60,7 +144,35 @@
           "image": "https://img.fanflix.co/WB/871d488219da6d567fdb69179bd87b5cb68de9614c344d193c7debe5cfcdb7ec",
           "seasons": 1,
           "year": 1998,
-          "runtime": 270
+          "runtime": 270,
+          "imdb": {
+            "id": "tt0112084",
+            "rating": 8.4,
+            "votes": 11406,
+            "manual": true,
+            "season": {
+              "n": 4,
+              "rating": 8.6,
+              "votes": 1457,
+              "episodes": 10
+            },
+            "cast": [
+              "Bob Odenkirk",
+              "David Cross",
+              "John Ennis",
+              "Jay Johnston",
+              "Paul F. Tompkins"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 1995,
+            "runtime": 30,
+            "directors": [
+              "John Moffitt",
+              "Troy Miller"
+            ]
+          }
         }
       ]
     },
@@ -320,7 +432,28 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2026
+          "year": 2026,
+          "imdb": {
+            "id": "tt11404920",
+            "rating": 3.6,
+            "votes": 39,
+            "manual": true,
+            "cast": [
+              "Ptosha Storey",
+              "Vincent M. Ward",
+              "Lew Temple",
+              "Nick Gomez",
+              "Felissa Rose"
+            ],
+            "genres": [
+              "Thriller"
+            ],
+            "year": 2020,
+            "runtime": 96,
+            "directors": [
+              "Thomas J. Churchill"
+            ]
+          }
         },
         {
           "title": "Like Father Like Son",
@@ -1156,7 +1289,28 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2026
+          "year": 2026,
+          "imdb": {
+            "id": "tt14641364",
+            "rating": 4.2,
+            "votes": 104,
+            "manual": true,
+            "cast": [
+              "DJ Qualls",
+              "Lydia Hearst",
+              "Mike Apple",
+              "Shane Brady",
+              "Clair Brauer"
+            ],
+            "genres": [
+              "Thriller"
+            ],
+            "year": 2022,
+            "runtime": 87,
+            "directors": [
+              "Joshua Wagner"
+            ]
+          }
         },
         {
           "title": "Green Rush",
@@ -1389,7 +1543,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2023
+          "year": 2023,
+          "imdb": {
+            "id": "tt1756851",
+            "rating": 4.8,
+            "votes": 13686,
+            "manual": true,
+            "cast": [
+              "Val Kilmer",
+              "Bruce Dern",
+              "Elle Fanning",
+              "Ben Chaplin",
+              "Joanne Whalley"
+            ],
+            "genres": [
+              "Comedy",
+              "Fantasy",
+              "Horror"
+            ],
+            "year": 2011,
+            "runtime": 80,
+            "directors": [
+              "Francis Ford Coppola"
+            ]
+          }
         },
         {
           "title": "Red State",
@@ -2223,7 +2400,29 @@
           "price": "$6.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/sphe/dc7bc2f7-aa86-481d-9010-284e0c81c62f-2x3.png",
-          "year": 1984
+          "year": 1984,
+          "imdb": {
+            "id": "tt0087718",
+            "rating": 6,
+            "votes": 3703,
+            "manual": true,
+            "cast": [
+              "Dudley Moore",
+              "Amy Irving",
+              "Ann Reinking",
+              "Richard Mulligan",
+              "George Gaynes"
+            ],
+            "genres": [
+              "Comedy",
+              "Romance"
+            ],
+            "year": 1984,
+            "runtime": 118,
+            "directors": [
+              "Blake Edwards"
+            ]
+          }
         },
         {
           "title": "Midnight Express",
@@ -2659,7 +2858,29 @@
           "price": "$6.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/sphe/2256cdfc-a5e1-4d47-a0ed-2c77123a1ee2-2x3.png",
-          "year": 1975
+          "year": 1975,
+          "imdb": {
+            "id": "tt0073812",
+            "rating": 6.6,
+            "votes": 25009,
+            "manual": true,
+            "cast": [
+              "Roger Daltrey",
+              "Ann-Margret",
+              "Oliver Reed",
+              "Elton John",
+              "Eric Clapton"
+            ],
+            "genres": [
+              "Drama",
+              "Musical"
+            ],
+            "year": 1975,
+            "runtime": 111,
+            "directors": [
+              "Ken Russell"
+            ]
+          }
         },
         {
           "title": "Waltz With Bashir",
