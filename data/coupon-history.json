@@ -1,6 +1,15 @@
 {
   "coupons": [
     {
+      "added": "2027-01-01T19:11:00Z",
+      "code": "NEWYEAR10",
+      "headline": "Happy New Year!",
+      "note": "",
+      "pct": 10,
+      "until": "2027-01-14",
+      "firstAdded": "2027-01-01T19:11:00Z"
+    },
+    {
       "added": "2026-12-14T17:42:17Z",
       "code": "HOLIDAY10",
       "headline": "Time for a little holiday hookup",

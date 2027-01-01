@@ -23,6 +23,14 @@
       "note" : "",
       "pct" : 10,
       "until" : "2026-12-31"
+    },
+    {
+      "added" : "2027-01-01T19:11:00Z",
+      "code" : "NEWYEAR10",
+      "headline" : "Happy New Year!",
+      "note" : "",
+      "pct" : 10,
+      "until" : "2027-01-14"
     }
   ]
 }
