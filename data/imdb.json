@@ -29231,6 +29231,11 @@
    "votes": 310004,
    "checked": "2026-12-30"
   },
+  "tt0084445": {
+   "rating": 6.5,
+   "votes": 9321,
+   "checked": "2027-01-01"
+  },
   "tt0085017": {
    "rating": 7.9,
    "votes": 9214,
@@ -29245,6 +29250,11 @@
    "rating": 5.2,
    "votes": 70826,
    "checked": "2026-12-29"
+  },
+  "tt0085750": {
+   "rating": 3.8,
+   "votes": 54137,
+   "checked": "2027-01-01"
   },
   "tt0086066": {
    "rating": 7,
@@ -29616,6 +29626,11 @@
    "votes": 14874,
    "checked": "2026-12-29"
   },
+  "tt0117731": {
+   "rating": 7.6,
+   "votes": 140176,
+   "checked": "2027-01-01"
+  },
   "tt0117826": {
    "rating": 5.4,
    "votes": 17423,
@@ -29891,6 +29906,11 @@
    "votes": 154,
    "checked": "2026-12-31"
   },
+  "tt0284837": {
+   "rating": 6.2,
+   "votes": 102267,
+   "checked": "2027-01-01"
+  },
   "tt0284946": {
    "rating": 4.6,
    "votes": 1351,
@@ -29956,6 +29976,11 @@
    "votes": 13768,
    "checked": "2027-01-01"
   },
+  "tt0307453": {
+   "rating": 6,
+   "votes": 218241,
+   "checked": "2027-01-01"
+  },
   "tt0312004": {
    "rating": 7.5,
    "votes": 160193,
@@ -30010,6 +30035,11 @@
    "rating": 4.6,
    "votes": 5452,
    "checked": "2026-12-30"
+  },
+  "tt0338096": {
+   "rating": 5.9,
+   "votes": 31295,
+   "checked": "2027-01-01"
   },
   "tt0338580": {
    "rating": 6.2,
@@ -30256,6 +30286,11 @@
    "votes": 802858,
    "checked": "2026-12-29"
   },
+  "tt0825245": {
+   "rating": 4.8,
+   "votes": 3343,
+   "checked": "2027-01-01"
+  },
   "tt0840040": {
    "rating": 3.7,
    "votes": 911,
@@ -30371,6 +30406,11 @@
    "votes": 236005,
    "checked": "2026-12-28"
   },
+  "tt1093836": {
+   "rating": 7.3,
+   "votes": 974,
+   "checked": "2027-01-01"
+  },
   "tt1097636": {
    "rating": 6.5,
    "votes": 4713,
@@ -30409,6 +30449,11 @@
   "tt11198330": {
    "rating": 8.2,
    "votes": 582864,
+   "checked": "2027-01-01"
+  },
+  "tt11207240": {
+   "rating": 5.1,
+   "votes": 736,
    "checked": "2027-01-01"
   },
   "tt11242246": {
@@ -30469,6 +30514,11 @@
   "tt12305696": {
    "rating": 5.4,
    "votes": 5883,
+   "checked": "2027-01-01"
+  },
+  "tt1234654": {
+   "rating": 6.1,
+   "votes": 40572,
    "checked": "2027-01-01"
   },
   "tt1255916": {
@@ -30639,6 +30689,11 @@
   "tt1520211": {
    "rating": 8.1,
    "votes": 1226443,
+   "checked": "2027-01-01"
+  },
+  "tt1520498": {
+   "rating": 1.6,
+   "votes": 4503,
    "checked": "2027-01-01"
   },
   "tt15338966": {
@@ -30816,6 +30871,11 @@
    "votes": 4836,
    "checked": "2027-01-01"
   },
+  "tt2133214": {
+   "rating": 6.4,
+   "votes": 511,
+   "checked": "2027-01-01"
+  },
   "tt21445686": {
    "rating": 7.5,
    "votes": 4772,
@@ -30865,6 +30925,11 @@
    "rating": 6.3,
    "votes": 210,
    "checked": "2026-12-31"
+  },
+  "tt2346480": {
+   "rating": 6.6,
+   "votes": 638,
+   "checked": "2027-01-01"
   },
   "tt2356777": {
    "rating": 8.8,
@@ -31111,6 +31176,16 @@
    "votes": 251071,
    "checked": "2026-12-31"
   },
+  "tt4060544": {
+   "rating": 3.7,
+   "votes": 2469,
+   "checked": "2027-01-01"
+  },
+  "tt4063542": {
+   "rating": 7.6,
+   "votes": 15,
+   "checked": "2027-01-01"
+  },
   "tt4126340": {
    "rating": 4.2,
    "votes": 7181,
@@ -31205,6 +31280,11 @@
    "rating": 5.2,
    "votes": 7550,
    "checked": "2026-12-29"
+  },
+  "tt5262792": {
+   "rating": 3.2,
+   "votes": 6911,
+   "checked": "2027-01-01"
   },
   "tt5476182": {
    "rating": 4.3,
@@ -45873,6 +45953,19 @@
     "Taylor Hackford"
    ]
   },
+  "tt0084445": {
+   "checked": "2027-01-01",
+   "names": [
+    "Frederic Forrest",
+    "Teri Garr",
+    "Raul Julia",
+    "Nastassja Kinski",
+    "Lainie Kazan"
+   ],
+   "dir": [
+    "Francis Ford Coppola"
+   ]
+  },
   "tt0084516": {
    "checked": "2026-11-18",
    "names": [
@@ -46200,6 +46293,19 @@
    ],
    "dir": [
     "Tommy Lee Wallace"
+   ]
+  },
+  "tt0085750": {
+   "checked": "2027-01-01",
+   "names": [
+    "Dennis Quaid",
+    "Bess Armstrong",
+    "Simon MacCorkindale",
+    "Louis Gossett Jr.",
+    "John Putch"
+   ],
+   "dir": [
+    "Joe Alves"
    ]
   },
   "tt0085780": {
@@ -54644,6 +54750,19 @@
     "Joe Pytka"
    ]
   },
+  "tt0117731": {
+   "checked": "2027-01-01",
+   "names": [
+    "Patrick Stewart",
+    "Jonathan Frakes",
+    "Brent Spiner",
+    "LeVar Burton",
+    "Michael Dorn"
+   ],
+   "dir": [
+    "Jonathan Frakes"
+   ]
+  },
   "tt0117774": {
    "checked": "2026-11-21",
    "names": [
@@ -61207,6 +61326,19 @@
     "Bert Ring"
    ]
   },
+  "tt0284837": {
+   "checked": "2027-01-01",
+   "names": [
+    "Sacha Baron Cohen",
+    "Emilio Rivera",
+    "Gina La Piana",
+    "Dana de Celis",
+    "Dominic Delesilva"
+   ],
+   "dir": [
+    "Mark Mylod"
+   ]
+  },
   "tt0284946": {
    "checked": "2026-12-08",
    "names": [
@@ -61983,6 +62115,20 @@
    "dir": [
     "Joe Chappelle",
     "Ernest Dickerson"
+   ]
+  },
+  "tt0307453": {
+   "checked": "2027-01-01",
+   "names": [
+    "Will Smith",
+    "Robert De Niro",
+    "Renée Zellweger",
+    "Angelina Jolie",
+    "Jack Black"
+   ],
+   "dir": [
+    "Bibo Bergeron",
+    "Vicky Jenson"
    ]
   },
   "tt0307987": {
@@ -62903,6 +63049,19 @@
    ],
    "dir": [
     "Alexandre Aja"
+   ]
+  },
+  "tt0338096": {
+   "checked": "2027-01-01",
+   "names": [
+    "Diego Luna",
+    "Romola Garai",
+    "Sela Ward",
+    "John Slattery",
+    "Jonathan Jackson"
+   ],
+   "dir": [
+    "Guy Ferland"
    ]
   },
   "tt0338337": {
@@ -68581,6 +68740,19 @@
     "Antoine Fuqua"
    ]
   },
+  "tt0825245": {
+   "checked": "2027-01-01",
+   "names": [
+    "Michael Rosenbaum",
+    "Kiefer Sutherland",
+    "Lucy Lawless",
+    "Fred Tatasciore",
+    "Michelle Trachtenberg"
+   ],
+   "dir": [
+    "Will Meugniot"
+   ]
+  },
   "tt0825283": {
    "checked": "2026-11-18",
    "names": [
@@ -71430,6 +71602,19 @@
     "Craig William Macneill"
    ]
   },
+  "tt1093836": {
+   "checked": "2027-01-01",
+   "names": [
+    "Lou Reed",
+    "Steve Hunter",
+    "Fernando Saunders",
+    "Tony Thunder Smith",
+    "Rupert Christie"
+   ],
+   "dir": [
+    "Julian Schnabel"
+   ]
+  },
   "tt1094229": {
    "checked": "2026-11-18",
    "names": [
@@ -71946,6 +72131,19 @@
    "dir": [
     "Clare Kilner",
     "Geeta Vasant Patel"
+   ]
+  },
+  "tt11207240": {
+   "checked": "2027-01-01",
+   "names": [
+    "Michael Adamthwaite",
+    "Ashleigh Ball",
+    "Kathleen Barr",
+    "Brian Dobson",
+    "Brian Drummond"
+   ],
+   "dir": [
+    "Mark Baldo"
    ]
   },
   "tt11207270": {
@@ -73657,6 +73855,19 @@
    ],
    "dir": [
     "Grant Heslov"
+   ]
+  },
+  "tt1234654": {
+   "checked": "2027-01-01",
+   "names": [
+    "Ben Stiller",
+    "Greta Gerwig",
+    "Jennifer Jason Leigh",
+    "Rhys Ifans",
+    "Koby Rouviere"
+   ],
+   "dir": [
+    "Noah Baumbach"
    ]
   },
   "tt1235166": {
@@ -77546,6 +77757,19 @@
    "dir": [
     "Greg Nicotero",
     "Michael E. Satrazemis"
+   ]
+  },
+  "tt1520498": {
+   "checked": "2027-01-01",
+   "names": [
+    "Jaime Pressly",
+    "Cloris Leachman",
+    "Christopher Lloyd",
+    "Chazz Palminteri",
+    "Misty Miller"
+   ],
+   "dir": [
+    "Matthew Diamond"
    ]
   },
   "tt15239678": {
@@ -82887,6 +83111,19 @@
     "Ross Duffer"
    ]
   },
+  "tt2133214": {
+   "checked": "2027-01-01",
+   "names": [
+    "Simon Le Bon",
+    "John Taylor",
+    "Roger Taylor",
+    "Nick Rhodes",
+    "Gerard Way"
+   ],
+   "dir": [
+    "David Lynch"
+   ]
+  },
   "tt21335356": {
    "checked": "2026-11-18",
    "names": [
@@ -84390,6 +84627,19 @@
    ],
    "dir": [
     "Alex Kurtzman"
+   ]
+  },
+  "tt2346480": {
+   "checked": "2027-01-01",
+   "names": [
+    "Jennifer Lopez",
+    "Bryant Siono",
+    "Carnell Harrel",
+    "Norman Jackson",
+    "Charles Streeter"
+   ],
+   "dir": [
+    "Ted Kenney"
    ]
   },
   "tt23469212": {
@@ -91253,6 +91503,19 @@
     "Eagle Egilsson"
    ]
   },
+  "tt4060544": {
+   "checked": "2027-01-01",
+   "names": [
+    "Jade Chynoweth",
+    "Zack Roberts",
+    "Sean Lew",
+    "Jingjing Qu",
+    "Janelle Ginestra"
+   ],
+   "dir": [
+    "Ron Yuan"
+   ]
+  },
   "tt4061620": {
    "checked": "2026-12-16",
    "names": [
@@ -91264,6 +91527,17 @@
    ],
    "dir": [
     "Peeter Rebane"
+   ]
+  },
+  "tt4063542": {
+   "checked": "2027-01-01",
+   "names": [
+    "Terry Fator",
+    "Benjamin Harris",
+    "Taylor Makakoa"
+   ],
+   "dir": [
+    "Marty Callner"
    ]
   },
   "tt4094300": {
@@ -93190,6 +93464,19 @@
    ],
    "dir": [
     "Scott Mann"
+   ]
+  },
+  "tt5262792": {
+   "checked": "2027-01-01",
+   "names": [
+    "Abigail Breslin",
+    "Colt Prattes",
+    "Sarah Hyland",
+    "Nicole Scherzinger",
+    "Tony Roberts"
+   ],
+   "dir": [
+    "Wayne Blair"
    ]
   },
   "tt5270948": {
@@ -105331,6 +105618,16 @@
    "y": 1982,
    "rt": 124
   },
+  "tt0084445": {
+   "checked": "2027-01-01",
+   "g": [
+    "Drama",
+    "Musical",
+    "Romance"
+   ],
+   "y": 1981,
+   "rt": 107
+  },
   "tt0084516": {
    "checked": "2026-11-18",
    "g": [
@@ -105565,6 +105862,16 @@
     "Sci-Fi"
    ],
    "y": 1982,
+   "rt": 98
+  },
+  "tt0085750": {
+   "checked": "2027-01-01",
+   "g": [
+    "Adventure",
+    "Horror",
+    "Thriller"
+   ],
+   "y": 1983,
    "rt": 98
   },
   "tt0085780": {
@@ -111681,6 +111988,16 @@
    "y": 1996,
    "rt": 88
   },
+  "tt0117731": {
+   "checked": "2027-01-01",
+   "g": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "y": 1996,
+   "rt": 111
+  },
   "tt0117774": {
    "checked": "2026-11-21",
    "g": [
@@ -116494,6 +116811,14 @@
    "y": 1999,
    "rt": 48
   },
+  "tt0284837": {
+   "checked": "2027-01-01",
+   "g": [
+    "Comedy"
+   ],
+   "y": 2002,
+   "rt": 87
+  },
   "tt0284946": {
    "checked": "2026-12-08",
    "g": [
@@ -117054,6 +117379,16 @@
    ],
    "y": 2002,
    "rt": 60
+  },
+  "tt0307453": {
+   "checked": "2027-01-01",
+   "g": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2004,
+   "rt": 90
   },
   "tt0307987": {
    "checked": "2026-11-18",
@@ -117724,6 +118059,16 @@
    ],
    "y": 2003,
    "rt": 91
+  },
+  "tt0338096": {
+   "checked": "2027-01-01",
+   "g": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "y": 2004,
+   "rt": 86
   },
   "tt0338337": {
    "checked": "2026-11-18",
@@ -121871,6 +122216,16 @@
    "y": 2007,
    "rt": 124
   },
+  "tt0825245": {
+   "checked": "2027-01-01",
+   "g": [
+    "Action",
+    "Adventure",
+    "Animation"
+   ],
+   "y": 2008,
+   "rt": 90
+  },
   "tt0825283": {
    "checked": "2026-11-18",
    "g": [
@@ -123959,6 +124314,15 @@
    "y": 2021,
    "rt": 45
   },
+  "tt1093836": {
+   "checked": "2027-01-01",
+   "g": [
+    "Documentary",
+    "Music"
+   ],
+   "y": 2007,
+   "rt": 85
+  },
   "tt1094229": {
    "checked": "2026-11-18",
    "g": [
@@ -124335,6 +124699,16 @@
    ],
    "y": 2022,
    "rt": 60
+  },
+  "tt11207240": {
+   "checked": "2027-01-01",
+   "g": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "y": 2021,
+   "rt": 90
   },
   "tt11207270": {
    "checked": "2026-11-18",
@@ -125574,6 +125948,16 @@
    ],
    "y": 2009,
    "rt": 94
+  },
+  "tt1234654": {
+   "checked": "2027-01-01",
+   "g": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "y": 2010,
+   "rt": 107
   },
   "tt1235166": {
    "checked": "2026-11-18",
@@ -128387,6 +128771,16 @@
    ],
    "y": 2010,
    "rt": 45
+  },
+  "tt1520498": {
+   "checked": "2027-01-01",
+   "g": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "y": 2012,
+   "rt": 88
   },
   "tt15239678": {
    "checked": "2026-11-19",
@@ -132250,6 +132644,15 @@
    "y": 2015,
    "rt": 84
   },
+  "tt2133214": {
+   "checked": "2027-01-01",
+   "g": [
+    "Documentary",
+    "Music"
+   ],
+   "y": 2011,
+   "rt": 121
+  },
   "tt21335356": {
    "checked": "2026-11-18",
    "g": [
@@ -133334,6 +133737,16 @@
    ],
    "y": 2017,
    "rt": 110
+  },
+  "tt2346480": {
+   "checked": "2027-01-01",
+   "g": [
+    "Biography",
+    "Documentary",
+    "Music"
+   ],
+   "y": 2014,
+   "rt": 86
   },
   "tt23469212": {
    "checked": "2026-11-21",
@@ -138234,6 +138647,14 @@
    "y": 2016,
    "rt": 45
   },
+  "tt4060544": {
+   "checked": "2027-01-01",
+   "g": [
+    "Music"
+   ],
+   "y": 2019,
+   "rt": 100
+  },
   "tt4061620": {
    "checked": "2026-12-16",
    "g": [
@@ -138243,6 +138664,14 @@
    ],
    "y": 2021,
    "rt": 107
+  },
+  "tt4063542": {
+   "checked": "2027-01-01",
+   "g": [
+    "Comedy"
+   ],
+   "y": 2014,
+   "rt": 96
   },
   "tt4094300": {
    "checked": "2026-11-18",
@@ -139636,6 +140065,16 @@
    ],
    "y": 2018,
    "rt": 104
+  },
+  "tt5262792": {
+   "checked": "2027-01-01",
+   "g": [
+    "Drama",
+    "Musical",
+    "Romance"
+   ],
+   "y": 2017,
+   "rt": 130
   },
   "tt5270948": {
    "checked": "2026-12-29",

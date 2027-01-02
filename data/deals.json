@@ -355,7 +355,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2021
+          "year": 2021,
+          "imdb": {
+            "id": "tt11207240",
+            "rating": 5.1,
+            "votes": 736,
+            "manual": true,
+            "cast": [
+              "Michael Adamthwaite",
+              "Ashleigh Ball",
+              "Kathleen Barr",
+              "Brian Dobson",
+              "Brian Drummond"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2021,
+            "runtime": 90,
+            "directors": [
+              "Mark Baldo"
+            ]
+          }
         },
         {
           "title": "Zoey's Extraordinary Christmas",
@@ -430,7 +453,28 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2020
+          "year": 2020,
+          "imdb": {
+            "id": "tt4060544",
+            "rating": 3.7,
+            "votes": 2469,
+            "manual": true,
+            "cast": [
+              "Jade Chynoweth",
+              "Zack Roberts",
+              "Sean Lew",
+              "Jingjing Qu",
+              "Janelle Ginestra"
+            ],
+            "genres": [
+              "Music"
+            ],
+            "year": 2019,
+            "runtime": 100,
+            "directors": [
+              "Ron Yuan"
+            ]
+          }
         },
         {
           "title": "Pavarotti",
@@ -634,7 +678,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2016
+          "year": 2016,
+          "imdb": {
+            "id": "tt2346480",
+            "rating": 6.6,
+            "votes": 638,
+            "manual": true,
+            "cast": [
+              "Jennifer Lopez",
+              "Bryant Siono",
+              "Carnell Harrel",
+              "Norman Jackson",
+              "Charles Streeter"
+            ],
+            "genres": [
+              "Biography",
+              "Documentary",
+              "Music"
+            ],
+            "year": 2014,
+            "runtime": 86,
+            "directors": [
+              "Ted Kenney"
+            ]
+          }
         },
         {
           "title": "La La Land",
@@ -801,7 +868,26 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2014
+          "year": 2014,
+          "imdb": {
+            "id": "tt4063542",
+            "rating": 7.6,
+            "votes": 15,
+            "manual": true,
+            "cast": [
+              "Terry Fator",
+              "Benjamin Harris",
+              "Taylor Makakoa"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2014,
+            "runtime": 96,
+            "directors": [
+              "Marty Callner"
+            ]
+          }
         },
         {
           "title": "Step Up All In",
@@ -1063,7 +1149,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2012
+          "year": 2012,
+          "imdb": {
+            "id": "tt1520498",
+            "rating": 1.6,
+            "votes": 4503,
+            "manual": true,
+            "cast": [
+              "Jaime Pressly",
+              "Cloris Leachman",
+              "Christopher Lloyd",
+              "Chazz Palminteri",
+              "Misty Miller"
+            ],
+            "genres": [
+              "Adventure",
+              "Family",
+              "Fantasy"
+            ],
+            "year": 2012,
+            "runtime": 88,
+            "directors": [
+              "Matthew Diamond"
+            ]
+          }
         },
         {
           "title": "Step UP Revolution",
@@ -1105,7 +1214,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2014
+          "year": 2014,
+          "imdb": {
+            "id": "tt2133214",
+            "rating": 6.4,
+            "votes": 511,
+            "manual": true,
+            "cast": [
+              "Simon Le Bon",
+              "John Taylor",
+              "Roger Taylor",
+              "Nick Rhodes",
+              "Gerard Way"
+            ],
+            "genres": [
+              "Documentary",
+              "Music"
+            ],
+            "year": 2011,
+            "runtime": 121,
+            "directors": [
+              "David Lynch"
+            ]
+          }
         },
         {
           "title": "The Music Never Stopped",
@@ -1366,7 +1497,29 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt1093836",
+            "rating": 7.3,
+            "votes": 974,
+            "manual": true,
+            "cast": [
+              "Lou Reed",
+              "Steve Hunter",
+              "Fernando Saunders",
+              "Tony Thunder Smith",
+              "Rupert Christie"
+            ],
+            "genres": [
+              "Documentary",
+              "Music"
+            ],
+            "year": 2007,
+            "runtime": 85,
+            "directors": [
+              "Julian Schnabel"
+            ]
+          }
         },
         {
           "title": "Joy Division",
@@ -1630,7 +1783,30 @@
           "platforms": [
             "Movies Anywhere"
           ],
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0338096",
+            "rating": 5.9,
+            "votes": 31295,
+            "manual": true,
+            "cast": [
+              "Diego Luna",
+              "Romola Garai",
+              "Sela Ward",
+              "John Slattery",
+              "Jonathan Jackson"
+            ],
+            "genres": [
+              "Drama",
+              "Music",
+              "Romance"
+            ],
+            "year": 2004,
+            "runtime": 86,
+            "directors": [
+              "Guy Ferland"
+            ]
+          }
         },
         {
           "title": "The Red Violin",
@@ -1798,7 +1974,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 1982
+          "year": 1982,
+          "imdb": {
+            "id": "tt0084445",
+            "rating": 6.5,
+            "votes": 9321,
+            "manual": true,
+            "cast": [
+              "Frederic Forrest",
+              "Teri Garr",
+              "Raul Julia",
+              "Nastassja Kinski",
+              "Lainie Kazan"
+            ],
+            "genres": [
+              "Drama",
+              "Musical",
+              "Romance"
+            ],
+            "year": 1981,
+            "runtime": 107,
+            "directors": [
+              "Francis Ford Coppola"
+            ]
+          }
         },
         {
           "title": "The Jazz Singer",
@@ -1936,7 +2135,30 @@
           "platforms": [
             "Fandango at Home"
           ],
-          "year": 2017
+          "year": 2017,
+          "imdb": {
+            "id": "tt5262792",
+            "rating": 3.2,
+            "votes": 6911,
+            "manual": true,
+            "cast": [
+              "Abigail Breslin",
+              "Colt Prattes",
+              "Sarah Hyland",
+              "Nicole Scherzinger",
+              "Tony Roberts"
+            ],
+            "genres": [
+              "Drama",
+              "Musical",
+              "Romance"
+            ],
+            "year": 2017,
+            "runtime": 130,
+            "directors": [
+              "Wayne Blair"
+            ]
+          }
         },
         {
           "title": "Nashville: The Complete Series",
@@ -2905,7 +3127,31 @@
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/aed8e223-4dfa-4546-962a-389d78412d2e-2x3.png",
           "year": 2000,
-          "runtime": 89
+          "runtime": 89,
+          "imdb": {
+            "id": "tt0307453",
+            "rating": 6,
+            "votes": 218241,
+            "manual": true,
+            "cast": [
+              "Will Smith",
+              "Robert De Niro",
+              "Renée Zellweger",
+              "Angelina Jolie",
+              "Jack Black"
+            ],
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Comedy"
+            ],
+            "year": 2004,
+            "runtime": 90,
+            "directors": [
+              "Bibo Bergeron",
+              "Vicky Jenson"
+            ]
+          }
         },
         {
           "title": "Antz",
@@ -3912,7 +4158,28 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/5da56f8f-666e-4b3e-937a-ccc06cb56d24-2x3.png",
-          "year": 2004
+          "year": 2004,
+          "imdb": {
+            "id": "tt0284837",
+            "rating": 6.2,
+            "votes": 102267,
+            "manual": true,
+            "cast": [
+              "Sacha Baron Cohen",
+              "Emilio Rivera",
+              "Gina La Piana",
+              "Dana de Celis",
+              "Dominic Delesilva"
+            ],
+            "genres": [
+              "Comedy"
+            ],
+            "year": 2002,
+            "runtime": 87,
+            "directors": [
+              "Mark Mylod"
+            ]
+          }
         },
         {
           "title": "8 Mile",
@@ -4466,7 +4733,30 @@
           "price": "$4.99",
           "resolution": "UHD",
           "image": "https://img.fanflix.co/martwork/universal/6ab57044-1f79-412e-bdab-27bebdb9182e-2x3.png",
-          "year": 1983
+          "year": 1983,
+          "imdb": {
+            "id": "tt0085750",
+            "rating": 3.8,
+            "votes": 54137,
+            "manual": true,
+            "cast": [
+              "Dennis Quaid",
+              "Bess Armstrong",
+              "Simon MacCorkindale",
+              "Louis Gossett Jr.",
+              "John Putch"
+            ],
+            "genres": [
+              "Adventure",
+              "Horror",
+              "Thriller"
+            ],
+            "year": 1983,
+            "runtime": 98,
+            "directors": [
+              "Joe Alves"
+            ]
+          }
         },
         {
           "title": "Jaws: The Revenge",
@@ -4899,7 +5189,30 @@
               "title": "Jaws 3",
               "resolution": "UHD",
               "year": 1983,
-              "image": "https://img.fanflix.co/martwork/universal/6ab57044-1f79-412e-bdab-27bebdb9182e-2x3.png"
+              "image": "https://img.fanflix.co/martwork/universal/6ab57044-1f79-412e-bdab-27bebdb9182e-2x3.png",
+              "imdb": {
+                "id": "tt0085750",
+                "rating": 3.8,
+                "votes": 54137,
+                "manual": true,
+                "cast": [
+                  "Dennis Quaid",
+                  "Bess Armstrong",
+                  "Simon MacCorkindale",
+                  "Louis Gossett Jr.",
+                  "John Putch"
+                ],
+                "genres": [
+                  "Adventure",
+                  "Horror",
+                  "Thriller"
+                ],
+                "year": 1983,
+                "runtime": 98,
+                "directors": [
+                  "Joe Alves"
+                ]
+              }
             },
             {
               "title": "Jaws: The Revenge",
@@ -9724,7 +10037,30 @@
           "resolution": "UHD",
           "image": "https://img.fanflix.co/PARAMOUNT/c4d0150afd19a99500e5e054230e97bfe927ef31ad6eb7ec4d0e371ec1d13324",
           "priceFromBundle": true,
-          "year": 1996
+          "year": 1996,
+          "imdb": {
+            "id": "tt0117731",
+            "rating": 7.6,
+            "votes": 140176,
+            "manual": true,
+            "cast": [
+              "Patrick Stewart",
+              "Jonathan Frakes",
+              "Brent Spiner",
+              "LeVar Burton",
+              "Michael Dorn"
+            ],
+            "genres": [
+              "Action",
+              "Adventure",
+              "Drama"
+            ],
+            "year": 1996,
+            "runtime": 111,
+            "directors": [
+              "Jonathan Frakes"
+            ]
+          }
         },
         {
           "title": "Scream",
@@ -12217,7 +12553,30 @@
           "price": "$4.99",
           "resolution": "HD",
           "image": "https://img.fanflix.co/martwork/universal/3475c6ef-f4ed-4ea5-bb07-5480f1d4c0c3-2x3.png",
-          "year": 2008
+          "year": 2008,
+          "imdb": {
+            "id": "tt1234654",
+            "rating": 6.1,
+            "votes": 40572,
+            "manual": true,
+            "cast": [
+              "Ben Stiller",
+              "Greta Gerwig",
+              "Jennifer Jason Leigh",
+              "Rhys Ifans",
+              "Koby Rouviere"
+            ],
+            "genres": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ],
+            "year": 2010,
+            "runtime": 107,
+            "directors": [
+              "Noah Baumbach"
+            ]
+          }
         },
         {
           "title": "In Bruges",
@@ -63652,7 +64011,30 @@
               "title": "Star Trek VIII: First Contact",
               "resolution": "UHD",
               "year": 1996,
-              "image": "https://img.fanflix.co/PARAMOUNT/c4d0150afd19a99500e5e054230e97bfe927ef31ad6eb7ec4d0e371ec1d13324"
+              "image": "https://img.fanflix.co/PARAMOUNT/c4d0150afd19a99500e5e054230e97bfe927ef31ad6eb7ec4d0e371ec1d13324",
+              "imdb": {
+                "id": "tt0117731",
+                "rating": 7.6,
+                "votes": 140176,
+                "manual": true,
+                "cast": [
+                  "Patrick Stewart",
+                  "Jonathan Frakes",
+                  "Brent Spiner",
+                  "LeVar Burton",
+                  "Michael Dorn"
+                ],
+                "genres": [
+                  "Action",
+                  "Adventure",
+                  "Drama"
+                ],
+                "year": 1996,
+                "runtime": 111,
+                "directors": [
+                  "Jonathan Frakes"
+                ]
+              }
             },
             {
               "title": "Star Trek IX: Insurrection",
